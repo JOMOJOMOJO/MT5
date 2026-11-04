@@ -1,0 +1,218 @@
+{
+  "status": "PASS_OFFLINE_ENGINEERING_WITH_DATA_LIMITATIONS",
+  "core_checks": {
+    "offline_synthetic_checks": "PASS",
+    "native_MQL_tests_executed": false
+  },
+  "entry_rows": 1127,
+  "line_rows": 11917,
+  "source_or_anchor_future_violations": 0,
+  "source_unchanged": true,
+  "source_audits": {
+    "archive_2020_v180B_h1": {
+      "m1_rows": 355233,
+      "observed_buckets": 5929,
+      "complete_source_bars": 5665,
+      "dropped_incomplete_buckets": 264,
+      "dropped_incomplete_m1_rows": 15333,
+      "first_complete_bar": "2020.01.02 01:00:00",
+      "last_complete_bar": "2020.12.31 22:00:00",
+      "max_known_delay_seconds": 190800,
+      "entries": 353,
+      "line_rows": 1896,
+      "entries_with_lines": 353,
+      "entries_with_channel": 242,
+      "entries_full_pre60_history": 338,
+      "entries_mature_nearest_line": 287,
+      "full_source_history_entries": 341,
+      "channel_regions": {
+        "favorableoutside": 81,
+        "inside": 100,
+        "unavailable": 111,
+        "adverseoutside": 61
+      }
+    },
+    "archive_2020_v180B_h4": {
+      "m1_rows": 355233,
+      "observed_buckets": 1551,
+      "complete_source_bars": 1031,
+      "dropped_incomplete_buckets": 520,
+      "dropped_incomplete_m1_rows": 107793,
+      "first_complete_bar": "2020.01.02 04:00:00",
+      "last_complete_bar": "2020.12.31 16:00:00",
+      "max_known_delay_seconds": 190800,
+      "entries": 353,
+      "line_rows": 1889,
+      "entries_with_lines": 350,
+      "entries_with_channel": 250,
+      "entries_full_pre60_history": 338,
+      "entries_mature_nearest_line": 330,
+      "full_source_history_entries": 265,
+      "channel_regions": {
+        "unavailable": 103,
+        "favorableoutside": 101,
+        "adverseoutside": 69,
+        "inside": 80
+      }
+    },
+    "archive_2023_2024_v180B_h1": {
+      "m1_rows": 706658,
+      "observed_buckets": 11807,
+      "complete_source_bars": 11264,
+      "dropped_incomplete_buckets": 543,
+      "dropped_incomplete_m1_rows": 30818,
+      "first_complete_bar": "2023.01.03 01:00:00",
+      "last_complete_bar": "2024.12.30 22:00:00",
+      "max_known_delay_seconds": 60,
+      "entries": 674,
+      "line_rows": 3545,
+      "entries_with_lines": 674,
+      "entries_with_channel": 425,
+      "entries_full_pre60_history": 648,
+      "entries_mature_nearest_line": 552,
+      "full_source_history_entries": 658,
+      "channel_regions": {
+        "unavailable": 249,
+        "inside": 184,
+        "favorableoutside": 149,
+        "adverseoutside": 92
+      }
+    },
+    "archive_2023_2024_v180B_h4": {
+      "m1_rows": 706658,
+      "observed_buckets": 3091,
+      "complete_source_bars": 2049,
+      "dropped_incomplete_buckets": 1042,
+      "dropped_incomplete_m1_rows": 214898,
+      "first_complete_bar": "2023.01.03 04:00:00",
+      "last_complete_bar": "2024.12.30 16:00:00",
+      "max_known_delay_seconds": 2,
+      "entries": 674,
+      "line_rows": 3596,
+      "entries_with_lines": 672,
+      "entries_with_channel": 458,
+      "entries_full_pre60_history": 648,
+      "entries_mature_nearest_line": 633,
+      "full_source_history_entries": 588,
+      "channel_regions": {
+        "unavailable": 216,
+        "adverseoutside": 124,
+        "inside": 201,
+        "favorableoutside": 133
+      }
+    },
+    "native_jan_h1": {
+      "m1_rows": 30163,
+      "observed_buckets": 505,
+      "complete_source_bars": 482,
+      "dropped_incomplete_buckets": 23,
+      "dropped_incomplete_m1_rows": 1243,
+      "first_complete_bar": "2025.01.02 01:00:00",
+      "last_complete_bar": "2025.01.31 22:00:00",
+      "max_known_delay_seconds": 0,
+      "entries": 29,
+      "line_rows": 153,
+      "entries_with_lines": 29,
+      "entries_with_channel": 20,
+      "entries_full_pre60_history": 29,
+      "entries_mature_nearest_line": 28,
+      "full_source_history_entries": 13,
+      "channel_regions": {
+        "unavailable": 9,
+        "favorableoutside": 8,
+        "adverseoutside": 4,
+        "inside": 8
+      }
+    },
+    "native_jan_h4": {
+      "m1_rows": 30163,
+      "observed_buckets": 133,
+      "complete_source_bars": 88,
+      "dropped_incomplete_buckets": 45,
+      "dropped_incomplete_m1_rows": 9043,
+      "first_complete_bar": "2025.01.02 04:00:00",
+      "last_complete_bar": "2025.01.31 16:00:00",
+      "max_known_delay_seconds": 0,
+      "entries": 29,
+      "line_rows": 117,
+      "entries_with_lines": 27,
+      "entries_with_channel": 9,
+      "entries_full_pre60_history": 29,
+      "entries_mature_nearest_line": 25,
+      "full_source_history_entries": 0,
+      "channel_regions": {
+        "unavailable": 20,
+        "favorableoutside": 4,
+        "inside": 4,
+        "adverseoutside": 1
+      }
+    },
+    "native_febmar_h1": {
+      "m1_rows": 56327,
+      "observed_buckets": 942,
+      "complete_source_bars": 900,
+      "dropped_incomplete_buckets": 42,
+      "dropped_incomplete_m1_rows": 2327,
+      "first_complete_bar": "2025.02.03 01:00:00",
+      "last_complete_bar": "2025.03.31 22:00:00",
+      "max_known_delay_seconds": 0,
+      "entries": 71,
+      "line_rows": 391,
+      "entries_with_lines": 71,
+      "entries_with_channel": 55,
+      "entries_full_pre60_history": 65,
+      "entries_mature_nearest_line": 60,
+      "full_source_history_entries": 55,
+      "channel_regions": {
+        "unavailable": 16,
+        "adverseoutside": 8,
+        "inside": 34,
+        "favorableoutside": 13
+      }
+    },
+    "native_febmar_h4": {
+      "m1_rows": 56327,
+      "observed_buckets": 247,
+      "complete_source_bars": 164,
+      "dropped_incomplete_buckets": 83,
+      "dropped_incomplete_m1_rows": 16967,
+      "first_complete_bar": "2025.02.03 04:00:00",
+      "last_complete_bar": "2025.03.31 16:00:00",
+      "max_known_delay_seconds": 0,
+      "entries": 71,
+      "line_rows": 330,
+      "entries_with_lines": 69,
+      "entries_with_channel": 33,
+      "entries_full_pre60_history": 65,
+      "entries_mature_nearest_line": 63,
+      "full_source_history_entries": 0,
+      "channel_regions": {
+        "unavailable": 38,
+        "inside": 18,
+        "favorableoutside": 6,
+        "adverseoutside": 9
+      }
+    }
+  },
+  "limitations": [
+    "Reconstructed complete exported M1 buckets, not native HTF history; missing partial sessions and short warmup cause unavailable/different contexts.",
+    "2020/2023/2024 archived old v1.80 entries; 2025 current v1.92. Entry-generation differs; no claim all entries would be emitted by currentEA.",
+    "Source broker clock unverified; epochs arithmetic only; H4 bucket alignment assumes source-clock 00/04/08/12/16/20.",
+    "Fixed geometry extrapolation is retrospective for Wave1 times, always flagged; preentry tests never before source availability.",
+    "No higher-timeframe native warmup supplied; missing line contexts remain in denominator."
+  ],
+  "feature_missing_counts": {
+    "h1_obstacle_within_1r": 0,
+    "h1_obstacle_near_w1_peak": 0,
+    "h1_external_obstacle": 0,
+    "h1_breakout_held_3": 200,
+    "h1_favorable_then_adverse": 200,
+    "h1_breakout_retest_candidate": 200,
+    "h4_obstacle_within_1r": 9,
+    "h4_obstacle_near_w1_peak": 9,
+    "h4_external_obstacle": 9,
+    "h4_breakout_held_3": 76,
+    "h4_favorable_then_adverse": 76,
+    "h4_breakout_retest_candidate": 76
+  }
+}

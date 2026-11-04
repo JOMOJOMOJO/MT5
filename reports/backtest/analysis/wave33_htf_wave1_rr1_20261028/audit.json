@@ -1,0 +1,163 @@
+{
+  "status": "PASS_OFFLINE_WITH_MEASUREMENT_LIMITS",
+  "original_unique_entries": 1127,
+  "all_saved_line_geometry_rows": 11917,
+  "real_source_price_checks": 26818,
+  "shifted_parallel_ABC_checks": 1492,
+  "independent_fixed1R_barrier_sets": 1127,
+  "balanced_geometry_positions": 30,
+  "timeframe_position_checks": 60,
+  "primary_flag_checks": 360,
+  "statistical_exports": {
+    "state": "PASS",
+    "group_rows": 144,
+    "planned_test_rows": 48,
+    "nomination_reproduced": null,
+    "frozen_selection_sha256": "85e61a2a35d12897f7ee56ab1bf4b25670eb007b124f622664df22a716ce276f",
+    "scope": "one unique original position per group; all unknowns retained; partial PnL not target"
+  },
+  "source_buckets": [
+    {
+      "source_id": "archive_2020_v180B",
+      "m1_rows": 355233,
+      "complete_buckets": 5665,
+      "dropped_buckets": 264,
+      "source_seconds": 3600,
+      "scheduled_m1_per_bucket": 60
+    },
+    {
+      "source_id": "archive_2020_v180B",
+      "m1_rows": 355233,
+      "complete_buckets": 1031,
+      "dropped_buckets": 520,
+      "source_seconds": 14400,
+      "scheduled_m1_per_bucket": 240
+    },
+    {
+      "source_id": "archive_2023_2024_v180B",
+      "m1_rows": 706658,
+      "complete_buckets": 11264,
+      "dropped_buckets": 543,
+      "source_seconds": 3600,
+      "scheduled_m1_per_bucket": 60
+    },
+    {
+      "source_id": "archive_2023_2024_v180B",
+      "m1_rows": 706658,
+      "complete_buckets": 2049,
+      "dropped_buckets": 1042,
+      "source_seconds": 14400,
+      "scheduled_m1_per_bucket": 240
+    },
+    {
+      "source_id": "native_jan",
+      "m1_rows": 30163,
+      "complete_buckets": 482,
+      "dropped_buckets": 23,
+      "source_seconds": 3600,
+      "scheduled_m1_per_bucket": 60
+    },
+    {
+      "source_id": "native_jan",
+      "m1_rows": 30163,
+      "complete_buckets": 88,
+      "dropped_buckets": 45,
+      "source_seconds": 14400,
+      "scheduled_m1_per_bucket": 240
+    },
+    {
+      "source_id": "native_febmar",
+      "m1_rows": 56327,
+      "complete_buckets": 900,
+      "dropped_buckets": 42,
+      "source_seconds": 3600,
+      "scheduled_m1_per_bucket": 60
+    },
+    {
+      "source_id": "native_febmar",
+      "m1_rows": 56327,
+      "complete_buckets": 164,
+      "dropped_buckets": 83,
+      "source_seconds": 14400,
+      "scheduled_m1_per_bucket": 240
+    }
+  ],
+  "input_hashes_unchanged": [
+    {
+      "path": "reports/backtest/analysis/wave33_winner_features_20261027/paths/metadata.csv",
+      "sha256": "23561530e24e4a6fd9e51f691916ce65b85f716584bc2116b8280fe2d4ed4eb9",
+      "unchanged": true
+    },
+    {
+      "path": "reports/backtest/analysis/wave33_regime_diagnosis_20261027/source_manifest.json",
+      "sha256": "d1993c2712b8a8ff45181e7c206028e035f2d4530a101080a41d88c9c21b46ae",
+      "unchanged": true
+    },
+    {
+      "path": "reports/backtest/analysis/wave33_winner_features_20261027/inventory/cohort_manifest.json",
+      "sha256": "b4b8a817706799fcc5ffa1258c8f330aa440aa9bd223f503c083473ad933b3ba",
+      "unchanged": true
+    },
+    {
+      "path": "tools/wave33_visual/htf_channel_replay.py",
+      "sha256": "41544776cb42f23c08704271daabb29ae012d7c9fe15b733b326b08d8300d4e0",
+      "unchanged": true
+    },
+    {
+      "path": "mql/Include/Wave33Visual/HTFStructureCore.mqh",
+      "sha256": "0f8d4e78454a70e6405d5adb9b222b9c23620d620a3e2fe13cb464f64e5e72ea",
+      "unchanged": true
+    },
+    {
+      "path": "reports/backtest/runs/wave33_v180_2020/20261023_164915_831ff154/v180_b_both/lower_bars.csv",
+      "sha256": "9478f6c4511de29ed75af74fc4f160cf1bd2b3fb38b17d9a9ceb065390de2b4d",
+      "unchanged": true
+    },
+    {
+      "path": "reports/backtest/runs/wave33_v180_2020/20261023_164915_831ff154/v180_b_both/events.csv",
+      "sha256": "a95db0f65dda76e40f6b8881d066160b3575cad86410e4b750c859957d9d6457",
+      "unchanged": true
+    },
+    {
+      "path": "reports/backtest/analysis/wave33_winner_features_20261027/inventory/frozen_v180_2023_2024/lower_bars.csv",
+      "sha256": "9fe2ecbb6a8b9ea98d497993910e65f2164eed6f2c17ff4978eaceee1e6f48e9",
+      "unchanged": true
+    },
+    {
+      "path": "reports/backtest/analysis/wave33_winner_features_20261027/inventory/frozen_v180_2023_2024/events.csv",
+      "sha256": "8e85833c79c61dbb17182cf5ead08ef467abaa61fdbd9e75f86d42c1604b92b6",
+      "unchanged": true
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/off/source/w33h1_20261027_005658_UTC_0796b021_off_lower_bars.csv",
+      "sha256": "a29cbb37bfc67c5ce768fda2c6515c6ff72dfd0cac96c0c666ce99449c696aeb",
+      "unchanged": true
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/off/source/w33h1_20261027_005658_UTC_0796b021_off_events.csv",
+      "sha256": "9620f1ad06e4b4ce437d225453174c9021763fcb35c74a02b91374dda96ad060",
+      "unchanged": true
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/off/source/w33h1fm_20261027_013515_UTC_d6dba4c3_off_lower_bars.csv",
+      "sha256": "6db817e26e27affa18288dc84028df757c82af5ad623c30cad4e907caff772e1",
+      "unchanged": true
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/off/source/w33h1fm_20261027_013515_UTC_d6dba4c3_off_events.csv",
+      "sha256": "26ac32a33c8e0bd9c6bbf892af3fb53aeeddca51a766466ca1d0808c678d57fd",
+      "unchanged": true
+    }
+  ],
+  "native_terminal_started": false,
+  "ea_changed": false,
+  "limitations": [
+    "partial-exit native PnL is not used as outcome",
+    "M1 OHLC barrier sets cannot resolve intraminute sequencing or native Ask quotes",
+    "fixed entry-spread proxy is not historical Ask; fees/gap fills not observed",
+    "strict complete H1/H4 buckets exclude partial sessions and do not certify native HTF equivalence",
+    "entry-known geometry projections onto earlier W1 are retrospective unless availability flags true",
+    "crossing or OHLC envelope contact is association, not evidence of order-flow causation",
+    "archived years were previously examined; temporal replication is not untouched OOS"
+  ]
+}

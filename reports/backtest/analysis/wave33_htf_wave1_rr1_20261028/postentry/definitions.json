@@ -1,0 +1,16 @@
+{
+  "method": "ORDER_FROZEN_NEAREST_AHEAD_LINE_POSTENTRY_FULL_M1_PREFIX",
+  "selection": "Per accepted trade and H1/H4: unique geometry, is_nearest_ahead, 0<planned_ORDER_distance_R<=1. No later line refresh or alias vote.",
+  "outcome": "Existing PRIMARY fixed FULL1R labels: LONG_BID_OHLC or SHORT_FIXED_ENTRY_SPREAD_PROXY; no native realised PnL, partial, trail, opposite exit; path retained up to24h.",
+  "observation": "Only full M1 bars opening>=actual fill and closing/known_at<=fixed1R terminal minute OPEN. Terminal minute never supplies a crossing/contact/reaction event.",
+  "entry_partial": "Entry-containing partial minute cannot be a tested cross/contact bar. Its later available close may only baseline the next full M1. Actual fill Ask/Bid is not used as previous cross close.",
+  "crossing": "Direction-normalized previous/current Bid close minus frozen moving-line value at respective close times. Previous<=0,current>0 favorable; previous>=0,current<0 adverse.",
+  "gap_policy": "No crossing across missing previous minute. Missing/late-known full bars and censored outcomes keep absence UNKNOWN; events observed in prefix remain recorded TRUE.",
+  "contact": "Full-bar OHLC envelope intersects min/max frozen line value over the minute. Candidate only: no touch timing or tick order is known.",
+  "rejection_candidate": "A contact envelope candidate followed by a STRICTLY LATER full-bar close on entry side. Same-minute range and close do not establish rejection.",
+  "held": "At least one observed favorable full-M1 crossing, no later adverse crossing after first favorable crossing, last observable close on favorable side. Only through last observable preterminal close.",
+  "terminal_overlap_unknown": "No preceding full-bar contact candidate, but excluded terminal minute OHLC envelope overlaps line. The terminal minute may contact after TP/SL; reaction/order unknown. Missing terminal bar yields UNKNOWN.",
+  "price_line_motion": "Cross-side change = directional price change minus directional line change. Favorable line-motion dominated if -linechange>max(pricechange,0); adverse if linechange>max(-pricechange,0). Diagnostic only.",
+  "inference": "Descriptive path/outcome association. Post-entry categories cannot be treated as entry-selected strategy performance, causal proof, or prospective signals. No p values or new nomination.",
+  "target_alignment": "Entry features/line distances use ORDER planned R; fixed1R labels use accepted actual fill/originalSL. Both values retained separately."
+}

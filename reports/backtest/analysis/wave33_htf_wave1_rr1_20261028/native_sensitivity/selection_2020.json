@@ -1,0 +1,165 @@
+{
+  "frozen_utc": "2026-10-29T00:37:47.658752+00:00",
+  "selection": {
+    "protocol": "2020_discovery_then_frozen_nomination_before_2023_2024_feature_outcomes",
+    "primary_features": [
+      "h1_obstacle_within_1r",
+      "h1_obstacle_near_w1_peak",
+      "h1_external_obstacle",
+      "h1_breakout_held_3",
+      "h1_favorable_then_adverse",
+      "h1_breakout_retest_candidate",
+      "h4_obstacle_within_1r",
+      "h4_obstacle_near_w1_peak",
+      "h4_external_obstacle",
+      "h4_breakout_held_3",
+      "h4_favorable_then_adverse",
+      "h4_breakout_retest_candidate"
+    ],
+    "fixed_thresholds": "12 flags defined in protocol;no_cutoff_scan",
+    "ranking": "TRUE n>=30;FALSE n>=30;TRUE confirmedTP/all>.515;rank worstcaseideal_R_minus.03;lexicaltie;atmostone",
+    "nominated_feature": "h1_obstacle_within_1r",
+    "all_2020_records": [
+      {
+        "feature": "h1_obstacle_within_1r",
+        "true_n": 80,
+        "false_n": 273,
+        "true_confirmed_win": 42,
+        "true_censored": 1,
+        "true_tp_rate_lower_all": 0.525,
+        "true_tp_rate_upper_all": 0.5375,
+        "worst_case_ideal_mean_r_after_003": 0.020000000000000046,
+        "eligible": true
+      },
+      {
+        "feature": "h1_obstacle_near_w1_peak",
+        "true_n": 24,
+        "false_n": 329,
+        "true_confirmed_win": 12,
+        "true_censored": 0,
+        "true_tp_rate_lower_all": 0.5,
+        "true_tp_rate_upper_all": 0.5,
+        "worst_case_ideal_mean_r_after_003": -0.03,
+        "eligible": false
+      },
+      {
+        "feature": "h1_external_obstacle",
+        "true_n": 78,
+        "false_n": 275,
+        "true_confirmed_win": 40,
+        "true_censored": 1,
+        "true_tp_rate_lower_all": 0.5128205128205128,
+        "true_tp_rate_upper_all": 0.5256410256410257,
+        "worst_case_ideal_mean_r_after_003": -0.004358974358974449,
+        "eligible": false
+      },
+      {
+        "feature": "h1_breakout_held_3",
+        "true_n": 37,
+        "false_n": 251,
+        "true_confirmed_win": 17,
+        "true_censored": 2,
+        "true_tp_rate_lower_all": 0.4594594594594595,
+        "true_tp_rate_upper_all": 0.5135135135135135,
+        "worst_case_ideal_mean_r_after_003": -0.11108108108108103,
+        "eligible": false
+      },
+      {
+        "feature": "h1_favorable_then_adverse",
+        "true_n": 92,
+        "false_n": 196,
+        "true_confirmed_win": 43,
+        "true_censored": 2,
+        "true_tp_rate_lower_all": 0.4673913043478261,
+        "true_tp_rate_upper_all": 0.4891304347826087,
+        "worst_case_ideal_mean_r_after_003": -0.09521739130434778,
+        "eligible": false
+      },
+      {
+        "feature": "h1_breakout_retest_candidate",
+        "true_n": 12,
+        "false_n": 276,
+        "true_confirmed_win": 6,
+        "true_censored": 0,
+        "true_tp_rate_lower_all": 0.5,
+        "true_tp_rate_upper_all": 0.5,
+        "worst_case_ideal_mean_r_after_003": -0.03,
+        "eligible": false
+      },
+      {
+        "feature": "h4_obstacle_within_1r",
+        "true_n": 39,
+        "false_n": 314,
+        "true_confirmed_win": 18,
+        "true_censored": 3,
+        "true_tp_rate_lower_all": 0.46153846153846156,
+        "true_tp_rate_upper_all": 0.5384615384615384,
+        "worst_case_ideal_mean_r_after_003": -0.10692307692307687,
+        "eligible": false
+      },
+      {
+        "feature": "h4_obstacle_near_w1_peak",
+        "true_n": 12,
+        "false_n": 341,
+        "true_confirmed_win": 5,
+        "true_censored": 1,
+        "true_tp_rate_lower_all": 0.4166666666666667,
+        "true_tp_rate_upper_all": 0.5,
+        "worst_case_ideal_mean_r_after_003": -0.19666666666666663,
+        "eligible": false
+      },
+      {
+        "feature": "h4_external_obstacle",
+        "true_n": 39,
+        "false_n": 314,
+        "true_confirmed_win": 18,
+        "true_censored": 3,
+        "true_tp_rate_lower_all": 0.46153846153846156,
+        "true_tp_rate_upper_all": 0.5384615384615384,
+        "worst_case_ideal_mean_r_after_003": -0.10692307692307687,
+        "eligible": false
+      },
+      {
+        "feature": "h4_breakout_held_3",
+        "true_n": 26,
+        "false_n": 305,
+        "true_confirmed_win": 15,
+        "true_censored": 1,
+        "true_tp_rate_lower_all": 0.5769230769230769,
+        "true_tp_rate_upper_all": 0.6153846153846154,
+        "worst_case_ideal_mean_r_after_003": 0.12384615384615374,
+        "eligible": false
+      },
+      {
+        "feature": "h4_favorable_then_adverse",
+        "true_n": 58,
+        "false_n": 273,
+        "true_confirmed_win": 28,
+        "true_censored": 3,
+        "true_tp_rate_lower_all": 0.4827586206896552,
+        "true_tp_rate_upper_all": 0.5344827586206896,
+        "worst_case_ideal_mean_r_after_003": -0.06448275862068961,
+        "eligible": false
+      },
+      {
+        "feature": "h4_breakout_retest_candidate",
+        "true_n": 7,
+        "false_n": 324,
+        "true_confirmed_win": 3,
+        "true_censored": 1,
+        "true_tp_rate_lower_all": 0.42857142857142855,
+        "true_tp_rate_upper_all": 0.5714285714285714,
+        "worst_case_ideal_mean_r_after_003": -0.1728571428571429,
+        "eligible": false
+      }
+    ],
+    "input_hashes": {
+      "reports/backtest/analysis/wave33_htf_wave1_rr1_20261028/native_sensitivity/entry_features.csv": "97378088edc194960ed5c477be1d9da6763950d85d12735c7027a0aec5925c2e",
+      "reports/backtest/analysis/wave33_winner_features_20261027/paths/barrier_labels.csv": "d217a5a81066d9562affb1591152d520ada4e2bbcee2867dfe1326d0be123553",
+      "reports/backtest/analysis/wave33_winner_features_20261027/paths/metadata.csv": "23561530e24e4a6fd9e51f691916ce65b85f716584bc2116b8280fe2d4ed4eb9",
+      "tools/wave33_visual/htf_wave1_rr1_statistics.py": "50f3a8952f4b73eeee05f85ae551ed654a916a671184ebfb11fe21d98abf9c14"
+    },
+    "validation_gate": "2023 AND2024 nTRUE>=30,nFALSE>=30;TRUE lowerall>.515;TRUEminusFALSE identification lower>0",
+    "not_untouched_oos": "all source years examined in prior projects;frozen temporal replication only"
+  }
+}

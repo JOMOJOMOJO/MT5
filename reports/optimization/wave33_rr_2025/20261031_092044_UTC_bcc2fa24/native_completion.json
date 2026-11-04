@@ -1,0 +1,58 @@
+[
+  {
+    "pass": "rr1_2",
+    "reward_r": "1.2",
+    "native_optimization_finished": true,
+    "full_year_m1_m5_exact_baseline": true,
+    "native_self_tests": "PASS_GLOBAL_ONINIT_LOG_AND_EACH_PASS_INIT_GATE",
+    "h1_policy_safe_tag": "w33rr_20261031_092044_6c5b35_XAUUSD__4676D77F239EA881_0",
+    "h1_policy_test_sha256": "79ed876dfddb5776e0e40812b04f954a8c7859a6ede53189b66d7bd5c8cbce67",
+    "observer_summary": {
+      "source_csv": "w33rr_20261031_092044_6c5b35_cohort.csv",
+      "rr": "1.200000000000",
+      "cohort_rows": "347",
+      "last_valid_tick_msc": "1767225479740",
+      "closed": "347",
+      "observed_ticks": "71083382",
+      "profit_calc_failures": "0",
+      "started": "347",
+      "scope": "OBSERVED_QUOTE_PATH|HISTORICAL_COST_PROXY|NOT_NATIVE_BROKER_FILL_PNL",
+      "schema": "FIXED_ENTRY_RR_QUOTES_V1",
+      "invalid_quote_ticks": "0",
+      "orders_sent_by_observer": "0",
+      "unstarted_censored": "0",
+      "active_censored": "0",
+      "nonmonotonic_ticks": "0"
+    },
+    "observer_scope": "quote-path/cost-proxy, not native fill or changed swap equivalence",
+    "real_tick_purity": "NOT_CERTIFIED_REQUIRES_DATA_AUDIT"
+  },
+  {
+    "pass": "rr1_0",
+    "reward_r": "1.0",
+    "native_optimization_finished": true,
+    "full_year_m1_m5_exact_baseline": true,
+    "native_self_tests": "PASS_GLOBAL_ONINIT_LOG_AND_EACH_PASS_INIT_GATE",
+    "h1_policy_safe_tag": "w33rr_20261031_092044_6c5b35_XAUUSD__998E35BB95A6B7C9_0",
+    "h1_policy_test_sha256": "79ed876dfddb5776e0e40812b04f954a8c7859a6ede53189b66d7bd5c8cbce67",
+    "observer_summary": {
+      "source_csv": "w33rr_20261031_092044_6c5b35_cohort.csv",
+      "rr": "1.000000000000",
+      "cohort_rows": "347",
+      "last_valid_tick_msc": "1767225479740",
+      "closed": "347",
+      "observed_ticks": "71083382",
+      "profit_calc_failures": "0",
+      "started": "347",
+      "scope": "OBSERVED_QUOTE_PATH|HISTORICAL_COST_PROXY|NOT_NATIVE_BROKER_FILL_PNL",
+      "schema": "FIXED_ENTRY_RR_QUOTES_V1",
+      "invalid_quote_ticks": "0",
+      "orders_sent_by_observer": "0",
+      "unstarted_censored": "0",
+      "active_censored": "0",
+      "nonmonotonic_ticks": "0"
+    },
+    "observer_scope": "quote-path/cost-proxy, not native fill or changed swap equivalence",
+    "real_tick_purity": "NOT_CERTIFIED_REQUIRES_DATA_AUDIT"
+  }
+]

@@ -1,0 +1,77 @@
+{
+  "status": "COMPLETE_OFFLINE_DIAGNOSTIC",
+  "selection_sha256": "b5da769f7147fc4d609e3d146aa90ae59e4d6d90fcc1a5bdcaa5816e686b744a",
+  "frozen_utc": "2026-10-29T00:37:47.658752+00:00",
+  "nominated_feature": "h1_obstacle_within_1r",
+  "nominated_temporal_replication_pass": false,
+  "validation_checks": [
+    {
+      "year": 2023,
+      "feature": "h1_obstacle_within_1r",
+      "pass_gate": false,
+      "true_n": 80,
+      "false_n": 221,
+      "true_tp_lower_all": 0.375,
+      "difference_identification_lower": -0.1363122171945701
+    },
+    {
+      "year": 2024,
+      "feature": "h1_obstacle_within_1r",
+      "pass_gate": false,
+      "true_n": 98,
+      "false_n": 275,
+      "true_tp_lower_all": 0.3979591836734694,
+      "difference_identification_lower": -0.15476808905380335
+    }
+  ],
+  "decision": "NO_PROMOTION",
+  "primary_features": [
+    "h1_obstacle_within_1r",
+    "h1_obstacle_near_w1_peak",
+    "h1_external_obstacle",
+    "h1_breakout_held_3",
+    "h1_favorable_then_adverse",
+    "h1_breakout_retest_candidate",
+    "h4_obstacle_within_1r",
+    "h4_obstacle_near_w1_peak",
+    "h4_external_obstacle",
+    "h4_breakout_held_3",
+    "h4_favorable_then_adverse",
+    "h4_breakout_retest_candidate"
+  ],
+  "n_entries": 1127,
+  "year_counts": {
+    "2020": 353,
+    "2023": 301,
+    "2024": 373,
+    "2025": 100
+  },
+  "outcomes": {
+    "CONFIRMED_LOSS": 571,
+    "CONFIRMED_WIN": 490,
+    "CENSORED": 66
+  },
+  "payoff": "FULL_FIXED1R_NO_PARTIAL_NO_TRAIL_NO_OPPOSITE_EXIT_24H_MAX;after_native_exit_path_retained",
+  "primary_quotes": "long_bid_OHLC;short_fixed_entry_spread_Ask_proxy;not_native_tick_execution",
+  "inference": "all-candidate identification intervals;separate confirmed-only Wilson/Fisher;Holm12;daycluster_outerbootstrap2000",
+  "unknown_policy": "CENSORED/AMBIGUOUS kept in all denominators;TP-possible unknowns only added upper;timeouts never_binary",
+  "validation_role": "temporal_replication_on_previously_examined_years;2025_reused_descriptive_only",
+  "costs": "0/.03/.05R hypothetical scenarios;not measuredfees;constantentryspread alreadyinprice",
+  "limitations": [
+    "accepted fills only;not all original candidates;selection by original EA entry/position policy",
+    "2020 generated ticks;2023/24 EX5 identity and real tick quality unverified",
+    "closed-bar OHLC cannot establish withinminute ordering;gaps cause censored labels",
+    "M1 aggregate native H1/H4 partial-bar availability and source-clock limits remain",
+    "no native replay;execution friction/partialvolumes/native gap fills unmodelled",
+    "line/source event grouping is association not cause;thresholds were not retuned"
+  ],
+  "no_mt5_launch": true,
+  "no_ea_change": true,
+  "input_hashes": {
+    "reports/backtest/analysis/wave33_htf_wave1_rr1_20261028/native_sensitivity/entry_features.csv": "97378088edc194960ed5c477be1d9da6763950d85d12735c7027a0aec5925c2e",
+    "reports/backtest/analysis/wave33_winner_features_20261027/paths/barrier_labels.csv": "d217a5a81066d9562affb1591152d520ada4e2bbcee2867dfe1326d0be123553",
+    "reports/backtest/analysis/wave33_winner_features_20261027/paths/metadata.csv": "23561530e24e4a6fd9e51f691916ce65b85f716584bc2116b8280fe2d4ed4eb9",
+    "tools/wave33_visual/htf_wave1_rr1_statistics.py": "50f3a8952f4b73eeee05f85ae551ed654a916a671184ebfb11fe21d98abf9c14",
+    "reports/backtest/analysis/wave33_htf_wave1_rr1_20261028/native_sensitivity/selection_2020.json": "b5da769f7147fc4d609e3d146aa90ae59e4d6d90fcc1a5bdcaa5816e686b744a"
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "status": "PASS_OFFLINE_WITH_MEASUREMENT_LIMITS",
+  "original_unique_entries": 1127,
+  "all_saved_line_geometry_rows": 12050,
+  "real_source_price_checks": 27134,
+  "shifted_parallel_ABC_checks": 1517,
+  "independent_fixed1R_barrier_sets": 1127,
+  "balanced_geometry_positions": 30,
+  "timeframe_position_checks": 60,
+  "primary_flag_checks": 360,
+  "statistical_exports": {
+    "state": "PASS",
+    "group_rows": 144,
+    "planned_test_rows": 48,
+    "nomination_reproduced": "h1_obstacle_within_1r",
+    "frozen_selection_sha256": "b5da769f7147fc4d609e3d146aa90ae59e4d6d90fcc1a5bdcaa5816e686b744a",
+    "scope": "one unique original position per group; all unknowns retained; partial PnL not target"
+  },
+  "source_buckets": [
+    {
+      "source_id": "archive_2020_v180B",
+      "source_seconds": 3600,
+      "native_rows": 6183,
+      "bootstrap_known_at": 1577926800,
+      "prior_bars_available_at_bootstrap": 256,
+      "reference_sha256": "5ba3b718bb23acc75816378958eff979446fe9f3dbc02bfb2c0eb68321839ca9",
+      "partial_sessions_retained": true
+    },
+    {
+      "source_id": "archive_2020_v180B",
+      "source_seconds": 14400,
+      "native_rows": 1805,
+      "bootstrap_known_at": 1577926800,
+      "prior_bars_available_at_bootstrap": 256,
+      "reference_sha256": "8445758a5fa8438120755c68d70070912a8e98dd2a46d35144031c2da18fa907",
+      "partial_sessions_retained": true
+    },
+    {
+      "source_id": "archive_2023_2024_v180B",
+      "source_seconds": 3600,
+      "native_rows": 12061,
+      "bootstrap_known_at": 1672707600,
+      "prior_bars_available_at_bootstrap": 256,
+      "reference_sha256": "8692e21835fd699217c6363ceb562ed921b38cc3fa0c9332f49b96f506e39e46",
+      "partial_sessions_retained": true
+    },
+    {
+      "source_id": "archive_2023_2024_v180B",
+      "source_seconds": 14400,
+      "native_rows": 3345,
+      "bootstrap_known_at": 1672707600,
+      "prior_bars_available_at_bootstrap": 256,
+      "reference_sha256": "a9b2cd945d58d053b527435745bbf8299db2cfca33c5f2aa182c2f38c1417ba5",
+      "partial_sessions_retained": true
+    },
+    {
+      "source_id": "native_jan",
+      "source_seconds": 3600,
+      "native_rows": 759,
+      "bootstrap_known_at": 1735779602,
+      "prior_bars_available_at_bootstrap": 256,
+      "reference_sha256": "88fa49af466d2f42c25ae9ff03bd9827408e69ac815592b76a6bd9ccd0228de3",
+      "partial_sessions_retained": true
+    },
+    {
+      "source_id": "native_jan",
+      "source_seconds": 14400,
+      "native_rows": 387,
+      "bootstrap_known_at": 1735779602,
+      "prior_bars_available_at_bootstrap": 256,
+      "reference_sha256": "fff755c9a5d1718e32ba8fbcfd4e2262f31a4cfb940bb19fc87d2b41699ff418",
+      "partial_sessions_retained": true
+    },
+    {
+      "source_id": "native_febmar",
+      "source_seconds": 3600,
+      "native_rows": 1196,
+      "bootstrap_known_at": 1738544403,
+      "prior_bars_available_at_bootstrap": 256,
+      "reference_sha256": "88fa49af466d2f42c25ae9ff03bd9827408e69ac815592b76a6bd9ccd0228de3",
+      "partial_sessions_retained": true
+    },
+    {
+      "source_id": "native_febmar",
+      "source_seconds": 14400,
+      "native_rows": 501,
+      "bootstrap_known_at": 1738544403,
+      "prior_bars_available_at_bootstrap": 256,
+      "reference_sha256": "fff755c9a5d1718e32ba8fbcfd4e2262f31a4cfb940bb19fc87d2b41699ff418",
+      "partial_sessions_retained": true
+    }
+  ],
+  "input_hashes_unchanged": [
+    {
+      "path": "reports/backtest/analysis/wave33_winner_features_20261027/paths/metadata.csv",
+      "sha256": "23561530e24e4a6fd9e51f691916ce65b85f716584bc2116b8280fe2d4ed4eb9",
+      "unchanged": true
+    },
+    {
+      "path": "reports/backtest/analysis/wave33_regime_diagnosis_20261027/source_manifest.json",
+      "sha256": "d1993c2712b8a8ff45181e7c206028e035f2d4530a101080a41d88c9c21b46ae",
+      "unchanged": true
+    },
+    {
+      "path": "reports/backtest/analysis/wave33_winner_features_20261027/inventory/cohort_manifest.json",
+      "sha256": "b4b8a817706799fcc5ffa1258c8f330aa440aa9bd223f503c083473ad933b3ba",
+      "unchanged": true
+    },
+    {
+      "path": "tools/wave33_visual/htf_channel_replay.py",
+      "sha256": "41544776cb42f23c08704271daabb29ae012d7c9fe15b733b326b08d8300d4e0",
+      "unchanged": true
+    },
+    {
+      "path": "mql/Include/Wave33Visual/HTFStructureCore.mqh",
+      "sha256": "0f8d4e78454a70e6405d5adb9b222b9c23620d620a3e2fe13cb464f64e5e72ea",
+      "unchanged": true
+    },
+    {
+      "path": "reports/backtest/runs/wave33_v180_2020/20261023_164915_831ff154/v180_b_both/lower_bars.csv",
+      "sha256": "9478f6c4511de29ed75af74fc4f160cf1bd2b3fb38b17d9a9ceb065390de2b4d",
+      "unchanged": true
+    },
+    {
+      "path": "reports/backtest/runs/wave33_v180_2020/20261023_164915_831ff154/v180_b_both/events.csv",
+      "sha256": "a95db0f65dda76e40f6b8881d066160b3575cad86410e4b750c859957d9d6457",
+      "unchanged": true
+    },
+    {
+      "path": "reports/backtest/analysis/wave33_winner_features_20261027/inventory/frozen_v180_2023_2024/lower_bars.csv",
+      "sha256": "9fe2ecbb6a8b9ea98d497993910e65f2164eed6f2c17ff4978eaceee1e6f48e9",
+      "unchanged": true
+    },
+    {
+      "path": "reports/backtest/analysis/wave33_winner_features_20261027/inventory/frozen_v180_2023_2024/events.csv",
+      "sha256": "8e85833c79c61dbb17182cf5ead08ef467abaa61fdbd9e75f86d42c1604b92b6",
+      "unchanged": true
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/off/source/w33h1_20261027_005658_UTC_0796b021_off_lower_bars.csv",
+      "sha256": "a29cbb37bfc67c5ce768fda2c6515c6ff72dfd0cac96c0c666ce99449c696aeb",
+      "unchanged": true
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/off/source/w33h1_20261027_005658_UTC_0796b021_off_events.csv",
+      "sha256": "9620f1ad06e4b4ce437d225453174c9021763fcb35c74a02b91374dda96ad060",
+      "unchanged": true
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/off/source/w33h1fm_20261027_013515_UTC_d6dba4c3_off_lower_bars.csv",
+      "sha256": "6db817e26e27affa18288dc84028df757c82af5ad623c30cad4e907caff772e1",
+      "unchanged": true
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/off/source/w33h1fm_20261027_013515_UTC_d6dba4c3_off_events.csv",
+      "sha256": "26ac32a33c8e0bd9c6bbf892af3fb53aeeddca51a766466ca1d0808c678d57fd",
+      "unchanged": true
+    },
+    {
+      "path": "reports/backtest/analysis/wave33_htf_wave1_rr1_20261028/native_reference/manifest.json",
+      "sha256": "a415ef2876f5c1a2d760a7b57ea3f67b703c39e14df3ecbabdf6e30ca794f30d",
+      "unchanged": true
+    },
+    {
+      "path": "reports/backtest/analysis/wave33_htf_wave1_rr1_20261028/native_reference/archive_2020_v180B_PERIOD_H1.csv",
+      "sha256": "5ba3b718bb23acc75816378958eff979446fe9f3dbc02bfb2c0eb68321839ca9",
+      "unchanged": true
+    },
+    {
+      "path": "reports/backtest/analysis/wave33_htf_wave1_rr1_20261028/native_reference/archive_2020_v180B_PERIOD_H4.csv",
+      "sha256": "8445758a5fa8438120755c68d70070912a8e98dd2a46d35144031c2da18fa907",
+      "unchanged": true
+    },
+    {
+      "path": "reports/backtest/analysis/wave33_htf_wave1_rr1_20261028/native_reference/archive_2023_2024_v180B_PERIOD_H1.csv",
+      "sha256": "8692e21835fd699217c6363ceb562ed921b38cc3fa0c9332f49b96f506e39e46",
+      "unchanged": true
+    },
+    {
+      "path": "reports/backtest/analysis/wave33_htf_wave1_rr1_20261028/native_reference/archive_2023_2024_v180B_PERIOD_H4.csv",
+      "sha256": "a9b2cd945d58d053b527435745bbf8299db2cfca33c5f2aa182c2f38c1417ba5",
+      "unchanged": true
+    },
+    {
+      "path": "reports/backtest/analysis/wave33_htf_wave1_rr1_20261028/native_reference/current_2025_v192_PERIOD_H1.csv",
+      "sha256": "88fa49af466d2f42c25ae9ff03bd9827408e69ac815592b76a6bd9ccd0228de3",
+      "unchanged": true
+    },
+    {
+      "path": "reports/backtest/analysis/wave33_htf_wave1_rr1_20261028/native_reference/current_2025_v192_PERIOD_H4.csv",
+      "sha256": "fff755c9a5d1718e32ba8fbcfd4e2262f31a4cfb940bb19fc87d2b41699ff418",
+      "unchanged": true
+    }
+  ],
+  "native_terminal_started": false,
+  "ea_changed": false,
+  "limitations": [
+    "partial-exit native PnL is not used as outcome",
+    "M1 OHLC barrier sets cannot resolve intraminute sequencing or native Ask quotes",
+    "fixed entry-spread proxy is not historical Ask; fees/gap fills not observed",
+    "entry-known geometry projections onto earlier W1 are retrospective unless availability flags true",
+    "crossing or OHLC envelope contact is association, not evidence of order-flow causation",
+    "archived years were previously examined; temporal replication is not untouched OOS",
+    "Current cached native source OHLC may contain historical revisions; availability is conservatively reconstructed from saved M1 observations, not a native historical execution replay."
+  ],
+  "arm": "NATIVE_HISTORY_SOURCE_SENSITIVITY",
+  "native_history_read_from_saved_csv_only": true
+}

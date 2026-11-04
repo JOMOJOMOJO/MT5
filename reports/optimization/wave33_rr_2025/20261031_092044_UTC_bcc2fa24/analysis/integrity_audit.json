@@ -1,0 +1,172 @@
+{
+  "status": "PASS_WITH_DATA_LIMITATIONS",
+  "check_evaluations": 7209,
+  "check_families": {
+    "collected state": 1,
+    "fixed run identity": 1,
+    "two RR passes": 1,
+    "frozen deployment manifest": 1,
+    "frozen artifact sha": 82,
+    "current source artifact sha": 81,
+    "collector recorded revision": 1,
+    "collector revision did not alter tests or sources": 1,
+    "collected evidence sha": 41,
+    "original evidence preserved": 32,
+    "old EA include preset unchanged": 130,
+    "80 frozen inputs": 1,
+    "only RR optimized": 1,
+    "private ini sha preserved": 1,
+    "local only": 1,
+    "runtime EA preset binaries preserved": 4,
+    "clean compile evidence": 2,
+    "native optimization total2 complete": 1,
+    "actual native XML two RR rows": 1,
+    "config unique key": 545,
+    "one source file": 12,
+    "actual input RR": 2,
+    "contract fields same prior v200": 2,
+    "H1 test45 per actual pass": 2,
+    "one native execution log per tag": 2,
+    "native test per executing agent": 6,
+    "full bar bytes same prior baseline": 4,
+    "observed native tick count": 2,
+    "raw entry setup set equals fills": 2,
+    "confirmation and EXIT per filled setup": 2,
+    "actual weighted fill matches": 693,
+    "native broker confirmed requested RR target": 693,
+    "native confirmation after fill before exit": 693,
+    "original SL unchanged in execution snapshots": 2079,
+    "requested RR retained in execution snapshots": 2079,
+    "native XML tradecount actualfills": 2,
+    "native XML profit actualdeals": 2,
+    "native XML final balance": 2,
+    "frozen pre v200 database SHA reference checked": 1
+  },
+  "errors": [],
+  "frozen_artifacts_checked": 82,
+  "result_artifacts_checked": 41,
+  "old_assets_unchanged": 130,
+  "input_delta": [
+    "InpRewardR"
+  ],
+  "arms": {
+    "rr1_0": {
+      "reward_r": 1.0,
+      "native_log": "journal_02.log",
+      "contract_fields": {
+        "terminal_build": "6230",
+        "point": "0.01",
+        "tick_size": "0.01",
+        "account_currency": "USD",
+        "symbol_currency_profit": "USD",
+        "symbol_calc_mode": "2",
+        "volume_min": "0.01",
+        "volume_step": "0.01",
+        "contract_size": "100.0",
+        "stops_level": "20",
+        "freeze_level": "0"
+      },
+      "bars": {
+        "lower_bars": {
+          "rows": 353655,
+          "sha256": "70316f83d4630e5cf3452816a2143e0bd888045c7037899cc37cf4b255d87f1a"
+        },
+        "upper_bars": {
+          "rows": 70844,
+          "sha256": "9bbb056b53afe693057a9480ba580f1658106c72036f29ea12352ab20dc4b8af"
+        }
+      },
+      "event_counts": {
+        "ORDER": 348,
+        "FILL": 347,
+        "FIXED_RR_TP_CONFIRMED": 347,
+        "EXIT": 347
+      },
+      "filled_setups": 347,
+      "raw_net_cash": -672.8300000000002,
+      "actual_rr_min": 1.0,
+      "actual_rr_max": 1.0,
+      "native_xml": {
+        "Pass": "0",
+        "Result": "4327.17",
+        "Profit": "-672.83",
+        "Expected Payoff": "-1.938991",
+        "Profit Factor": "0.909243",
+        "Recovery Factor": "-0.474968",
+        "Sharpe Ratio": "-4.510379",
+        "Custom": "0",
+        "Equity DD %": "28.1685",
+        "Trades": "347",
+        "InpRewardR": "1.0"
+      }
+    },
+    "rr1_2": {
+      "reward_r": 1.2,
+      "native_log": "journal_03.log",
+      "contract_fields": {
+        "terminal_build": "6230",
+        "point": "0.01",
+        "tick_size": "0.01",
+        "account_currency": "USD",
+        "symbol_currency_profit": "USD",
+        "symbol_calc_mode": "2",
+        "volume_min": "0.01",
+        "volume_step": "0.01",
+        "contract_size": "100.0",
+        "stops_level": "20",
+        "freeze_level": "0"
+      },
+      "bars": {
+        "lower_bars": {
+          "rows": 353655,
+          "sha256": "70316f83d4630e5cf3452816a2143e0bd888045c7037899cc37cf4b255d87f1a"
+        },
+        "upper_bars": {
+          "rows": 70844,
+          "sha256": "9bbb056b53afe693057a9480ba580f1658106c72036f29ea12352ab20dc4b8af"
+        }
+      },
+      "event_counts": {
+        "ORDER": 347,
+        "FILL": 346,
+        "FIXED_RR_TP_CONFIRMED": 346,
+        "EXIT": 346
+      },
+      "filled_setups": 346,
+      "raw_net_cash": -707.7099999999999,
+      "actual_rr_min": 1.2,
+      "actual_rr_max": 1.2075471698,
+      "native_xml": {
+        "Pass": "1",
+        "Result": "4292.29",
+        "Profit": "-707.71",
+        "Expected Payoff": "-2.045405",
+        "Profit Factor": "0.912734",
+        "Recovery Factor": "-0.514455",
+        "Sharpe Ratio": "-3.985339",
+        "Custom": "0",
+        "Equity DD %": "27.0668",
+        "Trades": "346",
+        "InpRewardR": "1.2"
+      }
+    }
+  },
+  "collector_revision": {
+    "reason": "H1EfficiencyTests sanitizes plus in optimized symbol-containing tags and truncates80; original expected rawtag waswrong",
+    "before_sha256": "447d3edbcd4178c99bca53081edb7f953f59004536a7a71408347c1930fbf594",
+    "after_sha256": "69d543503753a2ef6533ca49f62ae6a26460f9eb86c1641bda1c753dae79b0cf",
+    "original_frozen_collector": "reports/optimization/wave33_rr_2025/20261031_092044_UTC_bcc2fa24/frozen/reports/optimization/wave33_rr_2025/collect_results.ps1",
+    "source_files_renamed": false,
+    "source_files_changed": false,
+    "test_gate_removed": false,
+    "tester_restarted": false
+  },
+  "limitations": [
+    "2025 was previously examined; no new OOS or forward proof",
+    "Native optimization journals do not reprint generated/mismatched-minute warnings; fixed source/bar identity inherits baseline6generated/14mismatch/1466ticks qualification",
+    "Both observer summaries record71083382observed ticks; this is not pure-real-tick certification",
+    "Initial11contract/build fields match oldnative; post-terminal symbolDB mutation remains unexplained and is not declared harmless",
+    "SL unchanged assertion is for all observed execution snapshots plus frozen source; private broker-state history is not separately captured",
+    "Fixed347 quote/costproxy outcome audit is separate; no broker-fill equivalence claimed here"
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "frozen_utc": "2026-10-28T13:42:54.441045+00:00",
+  "selection": {
+    "protocol": "2020_discovery_then_frozen_nomination_before_2023_2024_feature_outcomes",
+    "primary_features": [
+      "h1_obstacle_within_1r",
+      "h1_obstacle_near_w1_peak",
+      "h1_external_obstacle",
+      "h1_breakout_held_3",
+      "h1_favorable_then_adverse",
+      "h1_breakout_retest_candidate",
+      "h4_obstacle_within_1r",
+      "h4_obstacle_near_w1_peak",
+      "h4_external_obstacle",
+      "h4_breakout_held_3",
+      "h4_favorable_then_adverse",
+      "h4_breakout_retest_candidate"
+    ],
+    "fixed_thresholds": "12 flags defined in protocol;no_cutoff_scan",
+    "ranking": "TRUE n>=30;FALSE n>=30;TRUE confirmedTP/all>.515;rank worstcaseideal_R_minus.03;lexicaltie;atmostone",
+    "nominated_feature": null,
+    "all_2020_records": [
+      {
+        "feature": "h1_obstacle_within_1r",
+        "true_n": 79,
+        "false_n": 274,
+        "true_confirmed_win": 39,
+        "true_censored": 1,
+        "true_tp_rate_lower_all": 0.4936708860759494,
+        "true_tp_rate_upper_all": 0.5063291139240507,
+        "worst_case_ideal_mean_r_after_003": -0.04265822784810122,
+        "eligible": false
+      },
+      {
+        "feature": "h1_obstacle_near_w1_peak",
+        "true_n": 22,
+        "false_n": 331,
+        "true_confirmed_win": 11,
+        "true_censored": 0,
+        "true_tp_rate_lower_all": 0.5,
+        "true_tp_rate_upper_all": 0.5,
+        "worst_case_ideal_mean_r_after_003": -0.03,
+        "eligible": false
+      },
+      {
+        "feature": "h1_external_obstacle",
+        "true_n": 78,
+        "false_n": 275,
+        "true_confirmed_win": 38,
+        "true_censored": 1,
+        "true_tp_rate_lower_all": 0.48717948717948717,
+        "true_tp_rate_upper_all": 0.5,
+        "worst_case_ideal_mean_r_after_003": -0.05564102564102566,
+        "eligible": false
+      },
+      {
+        "feature": "h1_breakout_held_3",
+        "true_n": 35,
+        "false_n": 252,
+        "true_confirmed_win": 17,
+        "true_censored": 2,
+        "true_tp_rate_lower_all": 0.4857142857142857,
+        "true_tp_rate_upper_all": 0.5428571428571428,
+        "worst_case_ideal_mean_r_after_003": -0.05857142857142858,
+        "eligible": false
+      },
+      {
+        "feature": "h1_favorable_then_adverse",
+        "true_n": 93,
+        "false_n": 194,
+        "true_confirmed_win": 43,
+        "true_censored": 2,
+        "true_tp_rate_lower_all": 0.46236559139784944,
+        "true_tp_rate_upper_all": 0.4838709677419355,
+        "worst_case_ideal_mean_r_after_003": -0.10526881720430112,
+        "eligible": false
+      },
+      {
+        "feature": "h1_breakout_retest_candidate",
+        "true_n": 12,
+        "false_n": 275,
+        "true_confirmed_win": 7,
+        "true_censored": 0,
+        "true_tp_rate_lower_all": 0.5833333333333334,
+        "true_tp_rate_upper_all": 0.5833333333333334,
+        "worst_case_ideal_mean_r_after_003": 0.13666666666666674,
+        "eligible": false
+      },
+      {
+        "feature": "h4_obstacle_within_1r",
+        "true_n": 24,
+        "false_n": 326,
+        "true_confirmed_win": 10,
+        "true_censored": 1,
+        "true_tp_rate_lower_all": 0.4166666666666667,
+        "true_tp_rate_upper_all": 0.4583333333333333,
+        "worst_case_ideal_mean_r_after_003": -0.19666666666666663,
+        "eligible": false
+      },
+      {
+        "feature": "h4_obstacle_near_w1_peak",
+        "true_n": 6,
+        "false_n": 344,
+        "true_confirmed_win": 0,
+        "true_censored": 0,
+        "true_tp_rate_lower_all": 0.0,
+        "true_tp_rate_upper_all": 0.0,
+        "worst_case_ideal_mean_r_after_003": -1.03,
+        "eligible": false
+      },
+      {
+        "feature": "h4_external_obstacle",
+        "true_n": 24,
+        "false_n": 326,
+        "true_confirmed_win": 10,
+        "true_censored": 1,
+        "true_tp_rate_lower_all": 0.4166666666666667,
+        "true_tp_rate_upper_all": 0.4583333333333333,
+        "worst_case_ideal_mean_r_after_003": -0.19666666666666663,
+        "eligible": false
+      },
+      {
+        "feature": "h4_breakout_held_3",
+        "true_n": 24,
+        "false_n": 306,
+        "true_confirmed_win": 12,
+        "true_censored": 2,
+        "true_tp_rate_lower_all": 0.5,
+        "true_tp_rate_upper_all": 0.5833333333333334,
+        "worst_case_ideal_mean_r_after_003": -0.03,
+        "eligible": false
+      },
+      {
+        "feature": "h4_favorable_then_adverse",
+        "true_n": 44,
+        "false_n": 286,
+        "true_confirmed_win": 19,
+        "true_censored": 3,
+        "true_tp_rate_lower_all": 0.4318181818181818,
+        "true_tp_rate_upper_all": 0.5,
+        "worst_case_ideal_mean_r_after_003": -0.16636363636363635,
+        "eligible": false
+      },
+      {
+        "feature": "h4_breakout_retest_candidate",
+        "true_n": 6,
+        "false_n": 324,
+        "true_confirmed_win": 2,
+        "true_censored": 1,
+        "true_tp_rate_lower_all": 0.3333333333333333,
+        "true_tp_rate_upper_all": 0.5,
+        "worst_case_ideal_mean_r_after_003": -0.3633333333333334,
+        "eligible": false
+      }
+    ],
+    "input_hashes": {
+      "reports/backtest/analysis/wave33_htf_wave1_rr1_20261028/entry_features.csv": "bb4150b0ad080f54b48702d733a9e4d7643f5c95baea806c7ba2b92ba5ec422d",
+      "reports/backtest/analysis/wave33_winner_features_20261027/paths/barrier_labels.csv": "d217a5a81066d9562affb1591152d520ada4e2bbcee2867dfe1326d0be123553",
+      "reports/backtest/analysis/wave33_winner_features_20261027/paths/metadata.csv": "23561530e24e4a6fd9e51f691916ce65b85f716584bc2116b8280fe2d4ed4eb9",
+      "tools/wave33_visual/htf_wave1_rr1_statistics.py": "50f3a8952f4b73eeee05f85ae551ed654a916a671184ebfb11fe21d98abf9c14"
+    },
+    "validation_gate": "2023 AND2024 nTRUE>=30,nFALSE>=30;TRUE lowerall>.515;TRUEminusFALSE identification lower>0",
+    "not_untouched_oos": "all source years examined in prior projects;frozen temporal replication only"
+  }
+}

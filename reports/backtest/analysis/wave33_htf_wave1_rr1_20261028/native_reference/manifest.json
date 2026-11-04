@@ -1,0 +1,97 @@
+{
+  "mode": "READ_EXISTING_MATCHING_TERMINAL_ONLY",
+  "terminal_data_path": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675",
+  "terminal_started_by_script": false,
+  "ea_or_tester_started": false,
+  "orders_or_settings_changed": false,
+  "symbol": "XAUUSD+",
+  "records": [
+    {
+      "cohort": "archive_2020_v180B",
+      "tf": "PERIOD_H1",
+      "query_raw_start": "2019-10-01",
+      "query_raw_end": "2021-01-01",
+      "raw_times_not_verified_utc": true,
+      "status": "READ",
+      "rows": 7413,
+      "first": "2019.10.01 01:00:00",
+      "last": "2020.12.31 23:00:00",
+      "file": "archive_2020_v180B_PERIOD_H1.csv",
+      "sha256": "5ba3b718bb23acc75816378958eff979446fe9f3dbc02bfb2c0eb68321839ca9"
+    },
+    {
+      "cohort": "archive_2020_v180B",
+      "tf": "PERIOD_H4",
+      "query_raw_start": "2019-10-01",
+      "query_raw_end": "2021-01-01",
+      "raw_times_not_verified_utc": true,
+      "status": "READ",
+      "rows": 1939,
+      "first": "2019.10.01 00:00:00",
+      "last": "2020.12.31 20:00:00",
+      "file": "archive_2020_v180B_PERIOD_H4.csv",
+      "sha256": "8445758a5fa8438120755c68d70070912a8e98dd2a46d35144031c2da18fa907"
+    },
+    {
+      "cohort": "archive_2023_2024_v180B",
+      "tf": "PERIOD_H1",
+      "query_raw_start": "2022-10-01",
+      "query_raw_end": "2025-01-01",
+      "raw_times_not_verified_utc": true,
+      "status": "READ",
+      "rows": 13296,
+      "first": "2022.10.03 01:00:00",
+      "last": "2024.12.31 23:00:00",
+      "file": "archive_2023_2024_v180B_PERIOD_H1.csv",
+      "sha256": "8692e21835fd699217c6363ceb562ed921b38cc3fa0c9332f49b96f506e39e46"
+    },
+    {
+      "cohort": "archive_2023_2024_v180B",
+      "tf": "PERIOD_H4",
+      "query_raw_start": "2022-10-01",
+      "query_raw_end": "2025-01-01",
+      "raw_times_not_verified_utc": true,
+      "status": "READ",
+      "rows": 3480,
+      "first": "2022.10.03 00:00:00",
+      "last": "2024.12.31 20:00:00",
+      "file": "archive_2023_2024_v180B_PERIOD_H4.csv",
+      "sha256": "a9b2cd945d58d053b527435745bbf8299db2cfca33c5f2aa182c2f38c1417ba5"
+    },
+    {
+      "cohort": "current_2025_v192",
+      "tf": "PERIOD_H1",
+      "query_raw_start": "2024-10-01",
+      "query_raw_end": "2025-04-01",
+      "raw_times_not_verified_utc": true,
+      "status": "READ",
+      "rows": 2933,
+      "first": "2024.10.01 01:00:00",
+      "last": "2025.03.31 23:00:00",
+      "file": "current_2025_v192_PERIOD_H1.csv",
+      "sha256": "88fa49af466d2f42c25ae9ff03bd9827408e69ac815592b76a6bd9ccd0228de3"
+    },
+    {
+      "cohort": "current_2025_v192",
+      "tf": "PERIOD_H4",
+      "query_raw_start": "2024-10-01",
+      "query_raw_end": "2025-04-01",
+      "raw_times_not_verified_utc": true,
+      "status": "READ",
+      "rows": 768,
+      "first": "2024.10.01 00:00:00",
+      "last": "2025.03.31 20:00:00",
+      "file": "current_2025_v192_PERIOD_H4.csv",
+      "sha256": "fff755c9a5d1718e32ba8fbcfd4e2262f31a4cfb940bb19fc87d2b41699ff418"
+    },
+    {
+      "tf": "PERIOD_M1",
+      "cohort": "clock_probe",
+      "status": "READ",
+      "rows": 1,
+      "file": "clock_probe_m1_20250102.csv",
+      "sha256": "29a420250eece4b29afcaeead3b248452e75550028adcaa77834a344a9d42645"
+    }
+  ],
+  "availability": "Current native history is reference only; historical known_at must be derived conservatively from saved M1; revisions possible."
+}

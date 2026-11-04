@@ -1,0 +1,10 @@
+{
+  "reason": "H1EfficiencyTests sanitizes plus in optimized symbol-containing tags and truncates80; original expected rawtag waswrong",
+  "before_sha256": "447d3edbcd4178c99bca53081edb7f953f59004536a7a71408347c1930fbf594",
+  "after_sha256": "69d543503753a2ef6533ca49f62ae6a26460f9eb86c1641bda1c753dae79b0cf",
+  "original_frozen_collector": "reports/optimization/wave33_rr_2025/20261031_092044_UTC_bcc2fa24/frozen/reports/optimization/wave33_rr_2025/collect_results.ps1",
+  "source_files_renamed": false,
+  "source_files_changed": false,
+  "test_gate_removed": false,
+  "tester_restarted": false
+}

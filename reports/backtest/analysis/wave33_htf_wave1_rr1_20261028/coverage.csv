@@ -1,0 +1,9 @@
+source_id,source_tf,m1_rows,observed_buckets,complete_source_bars,dropped_incomplete_buckets,dropped_incomplete_m1_rows,first_complete_bar,last_complete_bar,max_known_delay_seconds,entries,line_rows,entries_with_lines,entries_with_channel,entries_full_pre60_history,entries_mature_nearest_line,full_source_history_entries,channel_regions
+archive_2020_v180B,PERIOD_H1,355233,5929,5665,264,15333,2020.01.02 01:00:00,2020.12.31 22:00:00,190800,353,1896,353,242,338,287,341,"{'favorableoutside': 81, 'inside': 100, 'unavailable': 111, 'adverseoutside': 61}"
+archive_2020_v180B,PERIOD_H4,355233,1551,1031,520,107793,2020.01.02 04:00:00,2020.12.31 16:00:00,190800,353,1889,350,250,338,330,265,"{'unavailable': 103, 'favorableoutside': 101, 'adverseoutside': 69, 'inside': 80}"
+archive_2023_2024_v180B,PERIOD_H1,706658,11807,11264,543,30818,2023.01.03 01:00:00,2024.12.30 22:00:00,60,674,3545,674,425,648,552,658,"{'unavailable': 249, 'inside': 184, 'favorableoutside': 149, 'adverseoutside': 92}"
+archive_2023_2024_v180B,PERIOD_H4,706658,3091,2049,1042,214898,2023.01.03 04:00:00,2024.12.30 16:00:00,2,674,3596,672,458,648,633,588,"{'unavailable': 216, 'adverseoutside': 124, 'inside': 201, 'favorableoutside': 133}"
+native_jan,PERIOD_H1,30163,505,482,23,1243,2025.01.02 01:00:00,2025.01.31 22:00:00,0,29,153,29,20,29,28,13,"{'unavailable': 9, 'favorableoutside': 8, 'adverseoutside': 4, 'inside': 8}"
+native_jan,PERIOD_H4,30163,133,88,45,9043,2025.01.02 04:00:00,2025.01.31 16:00:00,0,29,117,27,9,29,25,0,"{'unavailable': 20, 'favorableoutside': 4, 'inside': 4, 'adverseoutside': 1}"
+native_febmar,PERIOD_H1,56327,942,900,42,2327,2025.02.03 01:00:00,2025.03.31 22:00:00,0,71,391,71,55,65,60,55,"{'unavailable': 16, 'adverseoutside': 8, 'inside': 34, 'favorableoutside': 13}"
+native_febmar,PERIOD_H4,56327,247,164,83,16967,2025.02.03 04:00:00,2025.03.31 16:00:00,0,71,330,69,33,65,63,0,"{'unavailable': 38, 'inside': 18, 'favorableoutside': 6, 'adverseoutside': 9}"

@@ -1,0 +1,224 @@
+{
+  "status": "PASS_OFFLINE_DESCRIPTIVE",
+  "focused_checks": 4,
+  "n_trade_tf_lines": 385,
+  "unique_original_trades": 362,
+  "per_year_tf": [
+    {
+      "year": 2020,
+      "source_tf": "PERIOD_H1",
+      "n": 79
+    },
+    {
+      "year": 2020,
+      "source_tf": "PERIOD_H4",
+      "n": 24
+    },
+    {
+      "year": 2023,
+      "source_tf": "PERIOD_H1",
+      "n": 79
+    },
+    {
+      "year": 2023,
+      "source_tf": "PERIOD_H4",
+      "n": 31
+    },
+    {
+      "year": 2024,
+      "source_tf": "PERIOD_H1",
+      "n": 96
+    },
+    {
+      "year": 2024,
+      "source_tf": "PERIOD_H4",
+      "n": 43
+    },
+    {
+      "year": 2025,
+      "source_tf": "PERIOD_H1",
+      "n": 24
+    },
+    {
+      "year": 2025,
+      "source_tf": "PERIOD_H4",
+      "n": 9
+    }
+  ],
+  "rr1_outcomes_trade_tf": {
+    "CONFIRMED_LOSS": 208,
+    "CONFIRMED_WIN": 159,
+    "CENSORED": 18
+  },
+  "coverage_status": {
+    "COMPLETE_TO_PRETERMINAL_CUTOFF": 365,
+    "M1_OBSERVATION_GAP_OR_LATE_KNOWN": 18,
+    "NO_FULL_PRETERMINAL_BAR": 2
+  },
+  "terminal_overlap_unknown_n": 22,
+  "no_terminal_bar_events": true,
+  "no_entry_partial_bar_tests": true,
+  "no_actual_fill_cross_anchor": true,
+  "source_coverage": [
+    {
+      "source_id": "archive_2020_v180B",
+      "source_m1_rows": 355233,
+      "selected_trade_tf_lines": 103
+    },
+    {
+      "source_id": "archive_2023_2024_v180B",
+      "source_m1_rows": 706658,
+      "selected_trade_tf_lines": 249
+    },
+    {
+      "source_id": "native_jan",
+      "source_m1_rows": 30163,
+      "selected_trade_tf_lines": 9
+    },
+    {
+      "source_id": "native_febmar",
+      "source_m1_rows": 56327,
+      "selected_trade_tf_lines": 24
+    }
+  ],
+  "source_before": {
+    "reports/backtest/analysis/wave33_htf_wave1_rr1_20261028/entry_features.csv": {
+      "path": "reports/backtest/analysis/wave33_htf_wave1_rr1_20261028/entry_features.csv",
+      "bytes": 1355139,
+      "sha256": "bb4150b0ad080f54b48702d733a9e4d7643f5c95baea806c7ba2b92ba5ec422d"
+    },
+    "reports/backtest/analysis/wave33_htf_wave1_rr1_20261028/line_features.csv": {
+      "path": "reports/backtest/analysis/wave33_htf_wave1_rr1_20261028/line_features.csv",
+      "bytes": 9709837,
+      "sha256": "e5ad0bf47c4122fb92860a40cd4176d0a0a38585ebf0296b4d8a607999dc8893"
+    },
+    "reports/backtest/analysis/wave33_htf_wave1_rr1_20261028/selection_2020.json": {
+      "path": "reports/backtest/analysis/wave33_htf_wave1_rr1_20261028/selection_2020.json",
+      "bytes": 6140,
+      "sha256": "85e61a2a35d12897f7ee56ab1bf4b25670eb007b124f622664df22a716ce276f"
+    },
+    "reports/backtest/analysis/wave33_htf_wave1_rr1_20261028/validation.json": {
+      "path": "reports/backtest/analysis/wave33_htf_wave1_rr1_20261028/validation.json",
+      "bytes": 3011,
+      "sha256": "e06fdd891e383d1085c56fdcbaec56510ad5a776b0820768a7708a075921a077"
+    },
+    "reports/backtest/analysis/wave33_winner_features_20261027/paths/metadata.csv": {
+      "path": "reports/backtest/analysis/wave33_winner_features_20261027/paths/metadata.csv",
+      "bytes": 445814,
+      "sha256": "23561530e24e4a6fd9e51f691916ce65b85f716584bc2116b8280fe2d4ed4eb9"
+    },
+    "reports/backtest/analysis/wave33_winner_features_20261027/paths/barrier_labels.csv": {
+      "path": "reports/backtest/analysis/wave33_winner_features_20261027/paths/barrier_labels.csv",
+      "bytes": 2503952,
+      "sha256": "d217a5a81066d9562affb1591152d520ada4e2bbcee2867dfe1326d0be123553"
+    },
+    "tools/wave33_visual/htf_wave1_rr1_postentry.py": {
+      "path": "tools/wave33_visual/htf_wave1_rr1_postentry.py",
+      "bytes": 21359,
+      "sha256": "4f7e12701785fef99aa0e47e97c5d8ab5622f29fe03726879c2077cda2b0e872"
+    },
+    "tools/wave33_visual/htf_wave1_relation_features.py": {
+      "path": "tools/wave33_visual/htf_wave1_relation_features.py",
+      "bytes": 42360,
+      "sha256": "86ca4fc27b7ea052e4e7a1f01a2a33c0bc4851c17f4892b91da9219dc10acea5"
+    },
+    "reports/backtest/runs/wave33_v180_2020/20261023_164915_831ff154/v180_b_both/lower_bars.csv": {
+      "path": "reports/backtest/runs/wave33_v180_2020/20261023_164915_831ff154/v180_b_both/lower_bars.csv",
+      "bytes": 50798378,
+      "sha256": "9478f6c4511de29ed75af74fc4f160cf1bd2b3fb38b17d9a9ceb065390de2b4d"
+    },
+    "reports/backtest/analysis/wave33_winner_features_20261027/inventory/frozen_v180_2023_2024/lower_bars.csv": {
+      "path": "reports/backtest/analysis/wave33_winner_features_20261027/inventory/frozen_v180_2023_2024/lower_bars.csv",
+      "bytes": 101052153,
+      "sha256": "9fe2ecbb6a8b9ea98d497993910e65f2164eed6f2c17ff4978eaceee1e6f48e9"
+    },
+    "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/off/source/w33h1_20261027_005658_UTC_0796b021_off_lower_bars.csv": {
+      "path": "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/off/source/w33h1_20261027_005658_UTC_0796b021_off_lower_bars.csv",
+      "bytes": 4313368,
+      "sha256": "a29cbb37bfc67c5ce768fda2c6515c6ff72dfd0cac96c0c666ce99449c696aeb"
+    },
+    "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/off/source/w33h1fm_20261027_013515_UTC_d6dba4c3_off_lower_bars.csv": {
+      "path": "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/off/source/w33h1fm_20261027_013515_UTC_d6dba4c3_off_lower_bars.csv",
+      "bytes": 8054820,
+      "sha256": "6db817e26e27affa18288dc84028df757c82af5ad623c30cad4e907caff772e1"
+    }
+  },
+  "source_after": {
+    "reports/backtest/analysis/wave33_htf_wave1_rr1_20261028/entry_features.csv": {
+      "path": "reports/backtest/analysis/wave33_htf_wave1_rr1_20261028/entry_features.csv",
+      "bytes": 1355139,
+      "sha256": "bb4150b0ad080f54b48702d733a9e4d7643f5c95baea806c7ba2b92ba5ec422d"
+    },
+    "reports/backtest/analysis/wave33_htf_wave1_rr1_20261028/line_features.csv": {
+      "path": "reports/backtest/analysis/wave33_htf_wave1_rr1_20261028/line_features.csv",
+      "bytes": 9709837,
+      "sha256": "e5ad0bf47c4122fb92860a40cd4176d0a0a38585ebf0296b4d8a607999dc8893"
+    },
+    "reports/backtest/analysis/wave33_htf_wave1_rr1_20261028/selection_2020.json": {
+      "path": "reports/backtest/analysis/wave33_htf_wave1_rr1_20261028/selection_2020.json",
+      "bytes": 6140,
+      "sha256": "85e61a2a35d12897f7ee56ab1bf4b25670eb007b124f622664df22a716ce276f"
+    },
+    "reports/backtest/analysis/wave33_htf_wave1_rr1_20261028/validation.json": {
+      "path": "reports/backtest/analysis/wave33_htf_wave1_rr1_20261028/validation.json",
+      "bytes": 3011,
+      "sha256": "e06fdd891e383d1085c56fdcbaec56510ad5a776b0820768a7708a075921a077"
+    },
+    "reports/backtest/analysis/wave33_winner_features_20261027/paths/metadata.csv": {
+      "path": "reports/backtest/analysis/wave33_winner_features_20261027/paths/metadata.csv",
+      "bytes": 445814,
+      "sha256": "23561530e24e4a6fd9e51f691916ce65b85f716584bc2116b8280fe2d4ed4eb9"
+    },
+    "reports/backtest/analysis/wave33_winner_features_20261027/paths/barrier_labels.csv": {
+      "path": "reports/backtest/analysis/wave33_winner_features_20261027/paths/barrier_labels.csv",
+      "bytes": 2503952,
+      "sha256": "d217a5a81066d9562affb1591152d520ada4e2bbcee2867dfe1326d0be123553"
+    },
+    "tools/wave33_visual/htf_wave1_rr1_postentry.py": {
+      "path": "tools/wave33_visual/htf_wave1_rr1_postentry.py",
+      "bytes": 21359,
+      "sha256": "4f7e12701785fef99aa0e47e97c5d8ab5622f29fe03726879c2077cda2b0e872"
+    },
+    "tools/wave33_visual/htf_wave1_relation_features.py": {
+      "path": "tools/wave33_visual/htf_wave1_relation_features.py",
+      "bytes": 42360,
+      "sha256": "86ca4fc27b7ea052e4e7a1f01a2a33c0bc4851c17f4892b91da9219dc10acea5"
+    },
+    "reports/backtest/runs/wave33_v180_2020/20261023_164915_831ff154/v180_b_both/lower_bars.csv": {
+      "path": "reports/backtest/runs/wave33_v180_2020/20261023_164915_831ff154/v180_b_both/lower_bars.csv",
+      "bytes": 50798378,
+      "sha256": "9478f6c4511de29ed75af74fc4f160cf1bd2b3fb38b17d9a9ceb065390de2b4d"
+    },
+    "reports/backtest/analysis/wave33_winner_features_20261027/inventory/frozen_v180_2023_2024/lower_bars.csv": {
+      "path": "reports/backtest/analysis/wave33_winner_features_20261027/inventory/frozen_v180_2023_2024/lower_bars.csv",
+      "bytes": 101052153,
+      "sha256": "9fe2ecbb6a8b9ea98d497993910e65f2164eed6f2c17ff4978eaceee1e6f48e9"
+    },
+    "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/off/source/w33h1_20261027_005658_UTC_0796b021_off_lower_bars.csv": {
+      "path": "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/off/source/w33h1_20261027_005658_UTC_0796b021_off_lower_bars.csv",
+      "bytes": 4313368,
+      "sha256": "a29cbb37bfc67c5ce768fda2c6515c6ff72dfd0cac96c0c666ce99449c696aeb"
+    },
+    "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/off/source/w33h1fm_20261027_013515_UTC_d6dba4c3_off_lower_bars.csv": {
+      "path": "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/off/source/w33h1fm_20261027_013515_UTC_d6dba4c3_off_lower_bars.csv",
+      "bytes": 8054820,
+      "sha256": "6db817e26e27affa18288dc84028df757c82af5ad623c30cad4e907caff772e1"
+    }
+  },
+  "sources_unchanged": true,
+  "primary_nomination_unchanged": true,
+  "no_partial_outcomes": true,
+  "no_ea_changes": true,
+  "no_mt5_launch": true,
+  "outcome_model": "FULL_FIXED1R_ORIGINAL_RISK_24H;SHORT_CONSTANT_ENTRY_SPREAD_PROXY",
+  "inference": "retrospective_descriptive_only;not_entry_feature_or_strategy_return;no_p_value",
+  "limitations": [
+    "OHLC envelope cannot establish tick contact/order or causal reflection",
+    "terminal minute excluded;absence before it cannot establish no interaction in final minute",
+    "favorable side changes can result from line motion rather than price acceleration",
+    "censored/gap prefixes cannot prove full-path absence or persistence",
+    "accepted fills from differing historical EA versions;not all original candidates",
+    "no fees/swap/gap/slippage simulation;fixed entryspread shortAsk proxy",
+    "source H1/H4 primary geometry is strict complete-M1 reconstruction, native sensitivity separate"
+  ]
+}

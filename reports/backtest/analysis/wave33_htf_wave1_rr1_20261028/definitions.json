@@ -1,0 +1,43 @@
+{
+  "method": "FIXED_ENTRY_KNOWN_H1_H4_WAVE1_GEOMETRY_OFFLINE",
+  "parameters": {
+    "pivot_left": 2,
+    "pivot_right": 2,
+    "source_history_bars": 256,
+    "complete_m1_required": {
+      "H1": 60,
+      "H4": 240
+    },
+    "lookback_minutes": 60,
+    "obstacle_max_r": 1,
+    "wave1_peak_near_r": 0.25,
+    "breakout_hold_subsequent_bars": 3,
+    "retest_behind_max_r": 0.5
+  },
+  "primary_features_per_tf": [
+    "obstacle_within_1r",
+    "obstacle_near_w1_peak",
+    "external_obstacle",
+    "breakout_held_3",
+    "favorable_then_adverse",
+    "breakout_retest_candidate"
+  ],
+  "feature_reference": "Recorded ORDER entry/sl and initial plannedR, known at order; actual fills kept only as audit, no outcome used",
+  "geometry": "Latest two strict same-type pivots, latest high/low horizontal; rising lows or falling highs choose channel base; maximum opposite pivot offset between A/B defines C and translated parallel",
+  "channel_inside": "At ORDER time planned entry is between translated channel base and parallel inclusive; not between arbitrary H1 high/low lines",
+  "source_provenance": "For CHANNEL_PARALLEL a/b prices are true base pivots; geometry1/2 are shifted. C is real opposite pivot. Known_at is max A/B/C availability",
+  "lineage": "true B timestamp<=Wave1start => B_BEFORE_W1_START; within Wave1 => B_WITHIN_W1; later => B_AFTER_W1_PEAK. Channel C can be newer; all_sources_predate_w1 exposes that separately",
+  "projections": "Line at Wave1 start/peak is retrospective geometry projection only; availability flags explicitly state whether line was usable then",
+  "duplicate_geometry": "Preserve aliases. One representative per identical slope/level; tie priority TREND then CHANNEL then HORIZONTAL; distance selection otherwise price-closest",
+  "obstacle_within_1r": "Nearest unique geometry line ahead in trade direction has 0<distance<=1 plannedR, all line families eligible",
+  "obstacle_near_w1_peak": "Same nearest ahead line satisfies obstacle_within_1r and abs(line_at_order-Wave1peak)<=0.25 plannedR",
+  "external_obstacle": "Any unique geometry ahead within1R with true B<=Wave1start; channel C provenance retained separately",
+  "preentry_window": "60 exact consecutive complete M1 tests before floorORDERminute; plus contiguous preceding M1. Every known_at<=ORDER. Every tested bar.open>=line_available_at. Missing60 history OR line younger than60 tests => blank, never False",
+  "crossing": "Direction-normalized close-to-line side: previous<=0,current>0 favorable; previous>=0,current<0 adverse; line geometry frozen at ORDER; evaluate line at respective close times",
+  "line_motion_dominated_diagnostic": "Cross-side change=directional pricechange-directional linechange. Favorable motion dominated if -linechange>max(pricechange,0); adverse if linechange>max(-pricechange,0). Diagnostic only, does not alter12primary flags",
+  "breakout_held_3": "Nearest overall unique geometry only: latest favorable cross in60min,>=3 later complete M1 closes, all remain favorable throughORDER. Same cross bar excluded",
+  "favorable_then_adverse": "Nearest overall unique geometry only: favorable cross then later adverse recross in60min; entry direction normalized",
+  "breakout_retest_candidate": "Nearest overall only: after latest favorable cross a later OHLC envelope intersects line range and closes favorable, final close favorable, line behind planned entry within0.5R. OHLC candidate is NOT touch/order proof",
+  "missing": "No source line => primary flags blank; full60 market history but immature nearest line => entry geometry flags may exist, event flags blank",
+  "outcome_policy": "Not read here. Separate fixed full-position TP=+1R/SL=-1R, no partial or stepSL, evaluated by statistics script"
+}

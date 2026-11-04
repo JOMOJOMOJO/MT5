@@ -1,0 +1,9 @@
+source_id,source_tf,complete_saved_m1_aggregates,direct_raw_timestamp_matches,direct_equal_ohlc,direct_equal_rate,max_direct_ohlc_error,native_bars_in_saved_window,native_extra_vs_complete_aggregates,same_clock_and_price_reference_supported,m1_rows,observed_buckets,complete_source_bars,dropped_incomplete_buckets,dropped_incomplete_m1_rows,first_complete_bar,last_complete_bar,max_known_delay_seconds
+archive_2020_v180B,PERIOD_H1,5665,5665,5665,1.0,0.0,5929,264,True,355233,5929,5665,264,15333,2020.01.02 01:00:00,2020.12.31 22:00:00,190800
+archive_2020_v180B,PERIOD_H4,1031,1031,1031,1.0,0.0,1551,520,True,355233,1551,1031,520,107793,2020.01.02 04:00:00,2020.12.31 16:00:00,190800
+archive_2023_2024_v180B,PERIOD_H1,11264,11264,11264,1.0,0.0,11807,543,True,706658,11807,11264,543,30818,2023.01.03 01:00:00,2024.12.30 22:00:00,60
+archive_2023_2024_v180B,PERIOD_H4,2049,2049,2049,1.0,0.0,3091,1042,True,706658,3091,2049,1042,214898,2023.01.03 04:00:00,2024.12.30 16:00:00,2
+native_jan,PERIOD_H1,482,482,482,1.0,0.0,505,23,True,30163,505,482,23,1243,2025.01.02 01:00:00,2025.01.31 22:00:00,0
+native_jan,PERIOD_H4,88,88,88,1.0,0.0,133,45,True,30163,133,88,45,9043,2025.01.02 04:00:00,2025.01.31 16:00:00,0
+native_febmar,PERIOD_H1,900,900,900,1.0,0.0,942,42,True,56327,942,900,42,2327,2025.02.03 01:00:00,2025.03.31 22:00:00,0
+native_febmar,PERIOD_H4,164,164,164,1.0,0.0,247,83,True,56327,247,164,83,16967,2025.02.03 04:00:00,2025.03.31 16:00:00,0

@@ -1,0 +1,312 @@
+{
+  "recorded_at_utc": "2026-10-31T09:20:17.614448+00:00",
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "exactly eight declared integration functions changed",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function MergeExecution",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function OnChartEvent",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function FeedClosed",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function RecordIndex",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function Obstacle",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function AcceptedDeal",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function PositionBusy",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function TesterExecutionContext",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function Publish",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function ManageOppositeExits",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function Emit",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function OwnedPosition",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function Drain",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function SubmitFixedOrder",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function AuditOppositeTick",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function ArmOppositeExit",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function Screenshot",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function CloseOppositeRejected",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function PriceRound",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function HandleSignal",
+      "pass": true
+    },
+    {
+      "name": "Plan uses common requested RR target",
+      "pass": true
+    },
+    {
+      "name": "preorder uses common requested RR target",
+      "pass": true
+    },
+    {
+      "name": "weightedfill uses common requested RR target",
+      "pass": true
+    },
+    {
+      "name": "preorder records requestedRR rather than1",
+      "pass": true
+    },
+    {
+      "name": "Init rejects nonfinite RR",
+      "pass": true
+    },
+    {
+      "name": "no Init restriction to1R",
+      "pass": true
+    },
+    {
+      "name": "native close comment attributed",
+      "pass": true
+    },
+    {
+      "name": "settled fill native RR confirmed",
+      "pass": true
+    },
+    {
+      "name": "observer invoked only outside engine decisions",
+      "pass": true
+    },
+    {
+      "name": "observer closes even failed Init",
+      "pass": true
+    },
+    {
+      "name": "observer open guarded",
+      "pass": true
+    },
+    {
+      "name": "cohort diagnostic restricted to source symbol",
+      "pass": true
+    },
+    {
+      "name": "observer default disabled",
+      "pass": true
+    },
+    {
+      "name": "RR and observer selftests fail Init",
+      "pass": true
+    },
+    {
+      "name": "observer delegates common target",
+      "pass": true
+    },
+    {
+      "name": "changed costs labelled unverified",
+      "pass": true
+    },
+    {
+      "name": "unstarted and active censoring output",
+      "pass": true
+    },
+    {
+      "name": "config parameter names unique",
+      "pass": true
+    },
+    {
+      "name": "metadata records optimization and observer file",
+      "pass": true
+    },
+    {
+      "name": "80 inputs",
+      "pass": true
+    },
+    {
+      "name": "complete preset Wave33RewardRatio_v201_B_OPT_RR.set",
+      "pass": true
+    },
+    {
+      "name": "complete preset Wave33RewardRatio_v201_B_RR100.set",
+      "pass": true
+    },
+    {
+      "name": "complete preset Wave33RewardRatio_v201_B_RR120.set",
+      "pass": true
+    },
+    {
+      "name": "two-point fullsearch RR range",
+      "pass": true
+    },
+    {
+      "name": "RR only optimized field",
+      "pass": true
+    },
+    {
+      "name": "native real tester orders and conflict policy retained",
+      "pass": true
+    },
+    {
+      "name": "fixed disabled InpScaleOut",
+      "pass": true
+    },
+    {
+      "name": "fixed disabled InpStepSL",
+      "pass": true
+    },
+    {
+      "name": "fixed disabled InpExtendTPToWave1",
+      "pass": true
+    },
+    {
+      "name": "fixed disabled InpExitOnOppositeWave1",
+      "pass": true
+    },
+    {
+      "name": "fixed disabled InpH1BreakoutWait",
+      "pass": true
+    },
+    {
+      "name": "fixed disabled InpCloseBeforeWeekend",
+      "pass": true
+    },
+    {
+      "name": "fixed risk and elapsed24h",
+      "pass": true
+    },
+    {
+      "name": "no other strategy or rendering input changed",
+      "pass": true
+    },
+    {
+      "name": "frozen347 unique sorted input",
+      "pass": true
+    },
+    {
+      "name": "frozen cohort hash",
+      "pass": true
+    },
+    {
+      "name": "frozen source hash",
+      "pass": true
+    },
+    {
+      "name": "input risk geometry",
+      "pass": true
+    },
+    {
+      "name": "input native accounting reference",
+      "pass": true
+    },
+    {
+      "name": "symbol reference is frozen before v200",
+      "pass": true
+    },
+    {
+      "name": "frozen source database mismatch fails preparation",
+      "pass": true
+    },
+    {
+      "name": "postrun database changes not assumed harmless",
+      "pass": true
+    },
+    {
+      "name": "existing130 assets unchanged",
+      "pass": true
+    },
+    {
+      "name": "clean compile ea_compile_final.log",
+      "pass": true
+    },
+    {
+      "name": "clean compile pure_tests_compile.log",
+      "pass": true
+    }
+  ],
+  "checks_count": 66,
+  "changed_ea_functions": [
+    "Config",
+    "OnDeinit",
+    "OnInit",
+    "OnTick",
+    "OnTradeTransaction",
+    "Panel",
+    "Plan",
+    "RunInputHash"
+  ],
+  "unchanged_ea_functions": [
+    "AcceptedDeal",
+    "ArmOppositeExit",
+    "AuditOppositeTick",
+    "CloseOppositeRejected",
+    "Drain",
+    "Emit",
+    "FeedClosed",
+    "HandleSignal",
+    "ManageOppositeExits",
+    "MergeExecution",
+    "Obstacle",
+    "OnChartEvent",
+    "OwnedPosition",
+    "PositionBusy",
+    "PriceRound",
+    "Publish",
+    "RecordIndex",
+    "Screenshot",
+    "SubmitFixedOrder",
+    "TesterExecutionContext"
+  ],
+  "protected_existing_assets": 130,
+  "changed_protected": [],
+  "native_tests": {
+    "rr": 54,
+    "fixed_entry_helper": 46,
+    "compiled": true,
+    "executed": false
+  },
+  "native_equivalence_or_performance_verified": false
+}

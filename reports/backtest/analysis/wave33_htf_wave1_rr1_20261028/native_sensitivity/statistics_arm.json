@@ -1,0 +1,23 @@
+{
+  "arm": "NATIVE_HISTORY_SOURCE_SENSITIVITY",
+  "same_primary_features": [
+    "h1_obstacle_within_1r",
+    "h1_obstacle_near_w1_peak",
+    "h1_external_obstacle",
+    "h1_breakout_held_3",
+    "h1_favorable_then_adverse",
+    "h1_breakout_retest_candidate",
+    "h4_obstacle_within_1r",
+    "h4_obstacle_near_w1_peak",
+    "h4_external_obstacle",
+    "h4_breakout_held_3",
+    "h4_favorable_then_adverse",
+    "h4_breakout_retest_candidate"
+  ],
+  "same_selection_policy": true,
+  "thresholds_changed": false,
+  "reference_comparison": "reference_comparison.json",
+  "not_independent_oos": true,
+  "native_ea_or_tester_started": false,
+  "limits": "Current cached native OHLC; conservative availability reconstructed from saved M1; historical revisions and missing tick execution remain."
+}

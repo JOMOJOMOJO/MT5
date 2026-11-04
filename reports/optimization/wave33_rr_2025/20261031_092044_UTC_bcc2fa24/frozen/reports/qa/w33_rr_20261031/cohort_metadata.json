@@ -1,0 +1,29 @@
+{
+  "n": 347,
+  "fields": [
+    "cohort_id",
+    "entry_msc",
+    "entry_price",
+    "sl_price",
+    "volume",
+    "initial_risk_money",
+    "direction",
+    "commission",
+    "swap",
+    "fee",
+    "native_exit_msc",
+    "native_exit_price",
+    "native_exit_reason",
+    "native_net_cash",
+    "native_net_r"
+  ],
+  "source": "reports/backtest/runs/wave33_opposite_conflict_2025/20261031_035821_UTC_83f4aca4/analysis/positions_on.csv",
+  "source_sha256": "709560581586f6090df6c52cdbd534259f250cd0d93180f23ef9820b3ecd32d2",
+  "cohort_sha256": "14c6850429df9645bb106edd06043c33cba2fcf048c7c17a42583b0b26eb218b",
+  "purpose": "Frozen observed quote path diagnostic; future rows never enter signal engine",
+  "frozen": "entrytime/price/originalSL/volume/riskcash",
+  "costs": "historical entrycommission,swap,fee are reference; duration-dependent costs after different exits NOT exact",
+  "native_reference": "v200 ON; actual account results independently audited",
+  "earliest_entry_msc": 1735807800017,
+  "latest_entry_msc": 1767091260053
+}

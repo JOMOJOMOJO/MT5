@@ -1,0 +1,142 @@
+{
+  "rr1_0": {
+    "n": 347,
+    "wins": 171,
+    "losses": 176,
+    "flat": 0,
+    "win_rate": 0.49279538904899134,
+    "net_cash": -672.8299999999998,
+    "net_r": -12.036374828935664,
+    "mean_r": -0.03468695916119788,
+    "pf_cash": 0.9077100127702359,
+    "pf_r": 0.9340389301335801,
+    "max_loss_streak": 8,
+    "max_win_streak": 6,
+    "initial_risk_money_mean": 39.392593659942364,
+    "hold_hours_mean": 0.8303582548831253,
+    "over24h": 2,
+    "signal_count": 471,
+    "request_orders": 348,
+    "wait_events": {
+      "ENTRY_GATE": 348
+    },
+    "wait_csv_repaired_rows": 0,
+    "costs": {
+      "price_profit": -379.06,
+      "commission": -267.3,
+      "swap": -26.47,
+      "fee": 0.0
+    },
+    "native_optimization_row": {
+      "Pass": "0",
+      "Result": "4327.17",
+      "Profit": "-672.83",
+      "Expected Payoff": "-1.938991",
+      "Profit Factor": "0.909243",
+      "Recovery Factor": "-0.474968",
+      "Sharpe Ratio": "-4.510379",
+      "Custom": "0",
+      "Equity DD %": "28.1685",
+      "Trades": "347",
+      "InpRewardR": "1.0"
+    },
+    "equity_drawdown_percent_native": 28.1685
+  },
+  "rr1_2": {
+    "n": 346,
+    "wins": 155,
+    "losses": 191,
+    "flat": 0,
+    "win_rate": 0.4479768786127168,
+    "net_cash": -707.7099999999997,
+    "net_r": -12.646948417023944,
+    "mean_r": -0.03655187403764146,
+    "pf_cash": 0.911482918458371,
+    "pf_r": 0.935868149123348,
+    "max_loss_streak": 8,
+    "max_win_streak": 6,
+    "initial_risk_money_mean": 40.0971387283237,
+    "hold_hours_mean": 0.9371669926140014,
+    "over24h": 2,
+    "signal_count": 471,
+    "request_orders": 347,
+    "wait_events": {
+      "ENTRY_GATE": 348
+    },
+    "wait_csv_repaired_rows": 0,
+    "costs": {
+      "price_profit": -408.57999999999976,
+      "commission": -271.14,
+      "swap": -27.989999999999988,
+      "fee": 0.0
+    },
+    "native_optimization_row": {
+      "Pass": "1",
+      "Result": "4292.29",
+      "Profit": "-707.71",
+      "Expected Payoff": "-2.045405",
+      "Profit Factor": "0.912734",
+      "Recovery Factor": "-0.514455",
+      "Sharpe Ratio": "-3.985339",
+      "Custom": "0",
+      "Equity DD %": "27.0668",
+      "Trades": "346",
+      "InpRewardR": "1.2"
+    },
+    "equity_drawdown_percent_native": 27.0668
+  },
+  "comparison": {
+    "delta_r": -0.6105735880882759,
+    "delta_cash": -34.87999999999997,
+    "original_rr1_positions": 347,
+    "original_rr1_signals": 471,
+    "attribution": [
+      {
+        "category": "REMOVED_OFF_POSITION",
+        "n": 1,
+        "rr1_0_wins": 0,
+        "rr1_0_losses": 1,
+        "rr1_2_wins": 0,
+        "rr1_2_losses": 0,
+        "rr1_0_r": -1.0749063670411987,
+        "rr1_2_r": 0.0,
+        "delta_r": 1.0749063670411987,
+        "delta_cash": 48.790000000000006
+      },
+      {
+        "category": "RETAINED_SAME_ENTRY",
+        "n": 346,
+        "rr1_0_wins": 171,
+        "rr1_0_losses": 175,
+        "rr1_2_wins": 155,
+        "rr1_2_losses": 191,
+        "rr1_0_r": -10.961468461894464,
+        "rr1_2_r": -12.64694841702394,
+        "delta_r": -1.6854799551294737,
+        "delta_cash": -83.66999999999996
+      }
+    ],
+    "matched_migrations": {
+      "n": 346,
+      "wins_to_losses": 16,
+      "losses_to_wins": 0,
+      "wins_kept": 155,
+      "losses_kept": 175
+    },
+    "delta_r_per_original_rr1_position": -0.0017595780636549738,
+    "weekly_cluster_bootstrap_95_delta_r_per_original_position": [
+      -0.052186035022694165,
+      0.04377105533645675
+    ],
+    "weekly_clusters": 53,
+    "bootstrap_reps": 20000,
+    "inference": "DESCRIPTIVE_DEPENDENT_VIEWED_YEAR_NOT_NEW_OOS"
+  },
+  "limits": [
+    "Only two frozen RR points; not globally optimal RR",
+    "Viewed2025, no new OOS",
+    "Model4 generated/mismatched tick limitations",
+    "Native EA future entries/position sizes may change; not fixed347",
+    "Fixed-cohort price/cost proxies audited separately"
+  ]
+}
