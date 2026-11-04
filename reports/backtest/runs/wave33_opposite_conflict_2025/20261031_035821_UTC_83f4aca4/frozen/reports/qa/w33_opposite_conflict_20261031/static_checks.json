@@ -1,0 +1,331 @@
+{
+  "recorded_at_utc": "2026-10-31T03:58:15.335532+00:00",
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "EA changes limited to five integration functions",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function TesterExecutionContext",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function RecordIndex",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function PriceRound",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function Publish",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function Emit",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function OwnedPosition",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function AcceptedDeal",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function ArmOppositeExit",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function AuditOppositeTick",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function CloseOppositeRejected",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function ManageOppositeExits",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function Screenshot",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function Obstacle",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function Plan",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function PositionBusy",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function SubmitFixedOrder",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function Drain",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function FeedClosed",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function Panel",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function OnTick",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function OnChartEvent",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function OnTradeTransaction",
+      "pass": true
+    },
+    {
+      "name": "unchanged EA function OnDeinit",
+      "pass": true
+    },
+    {
+      "name": "approved engine addition present: #include \"OppositeConflict.mqh\"",
+      "pass": true
+    },
+    {
+      "name": "approved engine addition present: bool m_skip_confirmed_opposite,m_order_ever_submitted[2];",
+      "pass": true
+    },
+    {
+      "name": "approved engine addition present: m_order_ever_submitted[i]=false;",
+      "pass": true
+    },
+    {
+      "name": "approved engine addition present: m_order_ever_submitted[i]=false;",
+      "pass": true
+    },
+    {
+      "name": "approved engine addition present: bool everSubmitted=m_order_ever_submitted[side];",
+      "pass": true
+    },
+    {
+      "name": "approved engine addition present: m_order_ever_submitted[side]=everSubmitted;",
+      "pass": true
+    },
+    {
+      "name": "approved engine addition present: m_skip_confirmed_opposite=false;",
+      "pass": true
+    },
+    {
+      "name": "approved engine addition present: void SetConfirmedOppositePolicy(const bool enabled=false) { m_skip_confirmed_opposite=enabled; }",
+      "pass": true
+    },
+    {
+      "name": "approved engine addition present: ResolveConfirmedOppositeConflict(knownAt);",
+      "pass": true
+    },
+    {
+      "name": "approved engine addition present: // A rejected request is still an actual submission attempt. This",
+      "pass": true
+    },
+    {
+      "name": "approved engine addition present: // sticky guard belongs only to the new conflict policy.",
+      "pass": true
+    },
+    {
+      "name": "approved engine addition present: if(submitted) m_order_ever_submitted[i]=true;",
+      "pass": true
+    },
+    {
+      "name": "Engine exact parity after removing declared additions",
+      "pass": true
+    },
+    {
+      "name": "atomic policy only called once by engine",
+      "pass": true
+    },
+    {
+      "name": "gate after both LowerStructure updates",
+      "pass": true
+    },
+    {
+      "name": "sticky history protects both legs",
+      "pass": true
+    },
+    {
+      "name": "both invalidations explicit",
+      "pass": true
+    },
+    {
+      "name": "no fabricated shared endpoints",
+      "pass": true
+    },
+    {
+      "name": "stale signal blocked before order planning",
+      "pass": true
+    },
+    {
+      "name": "invalidated status survives execution merge",
+      "pass": true
+    },
+    {
+      "name": "tester OnInit fails on self-test failure",
+      "pass": true
+    },
+    {
+      "name": "78 declared inputs",
+      "pass": true
+    },
+    {
+      "name": "complete preset Wave33OppositeConflict_v200_A_OFF_VISUAL.set",
+      "pass": true
+    },
+    {
+      "name": "new policy setting Wave33OppositeConflict_v200_A_OFF_VISUAL.set",
+      "pass": true
+    },
+    {
+      "name": "complete preset Wave33OppositeConflict_v200_A_ON_VISUAL.set",
+      "pass": true
+    },
+    {
+      "name": "new policy setting Wave33OppositeConflict_v200_A_ON_VISUAL.set",
+      "pass": true
+    },
+    {
+      "name": "complete preset Wave33OppositeConflict_v200_B_OFF.set",
+      "pass": true
+    },
+    {
+      "name": "new policy setting Wave33OppositeConflict_v200_B_OFF.set",
+      "pass": true
+    },
+    {
+      "name": "complete preset Wave33OppositeConflict_v200_B_OFF_VISUAL.set",
+      "pass": true
+    },
+    {
+      "name": "new policy setting Wave33OppositeConflict_v200_B_OFF_VISUAL.set",
+      "pass": true
+    },
+    {
+      "name": "complete preset Wave33OppositeConflict_v200_B_ON.set",
+      "pass": true
+    },
+    {
+      "name": "new policy setting Wave33OppositeConflict_v200_B_ON.set",
+      "pass": true
+    },
+    {
+      "name": "complete preset Wave33OppositeConflict_v200_B_ON_VISUAL.set",
+      "pass": true
+    },
+    {
+      "name": "new policy setting Wave33OppositeConflict_v200_B_ON_VISUAL.set",
+      "pass": true
+    },
+    {
+      "name": "single annual policy delta",
+      "pass": true
+    },
+    {
+      "name": "annual fixed OFF InpScaleOut",
+      "pass": true
+    },
+    {
+      "name": "annual fixed OFF InpStepSL",
+      "pass": true
+    },
+    {
+      "name": "annual fixed OFF InpExtendTPToWave1",
+      "pass": true
+    },
+    {
+      "name": "annual fixed OFF InpExitOnOppositeWave1",
+      "pass": true
+    },
+    {
+      "name": "annual fixed OFF InpH1BreakoutWait",
+      "pass": true
+    },
+    {
+      "name": "annual fixed OFF InpCloseBeforeWeekend",
+      "pass": true
+    },
+    {
+      "name": "annual fixed OFF InpDraw",
+      "pass": true
+    },
+    {
+      "name": "annual fixed OFF InpHTFDraw",
+      "pass": true
+    },
+    {
+      "name": "annual fixed RR1 and 24h",
+      "pass": true
+    },
+    {
+      "name": "all protected existing assets unchanged",
+      "pass": true
+    },
+    {
+      "name": "clean fresh compile ea_compile.log",
+      "pass": true
+    },
+    {
+      "name": "clean fresh compile policy_tests_compile.log",
+      "pass": true
+    }
+  ],
+  "checks_count": 71,
+  "changed_ea_functions": [
+    "Config",
+    "HandleSignal",
+    "MergeExecution",
+    "OnInit",
+    "RunInputHash"
+  ],
+  "unchanged_ea_functions": [
+    "AcceptedDeal",
+    "ArmOppositeExit",
+    "AuditOppositeTick",
+    "CloseOppositeRejected",
+    "Drain",
+    "Emit",
+    "FeedClosed",
+    "ManageOppositeExits",
+    "Obstacle",
+    "OnChartEvent",
+    "OnDeinit",
+    "OnTick",
+    "OnTradeTransaction",
+    "OwnedPosition",
+    "Panel",
+    "Plan",
+    "PositionBusy",
+    "PriceRound",
+    "Publish",
+    "RecordIndex",
+    "Screenshot",
+    "SubmitFixedOrder",
+    "TesterExecutionContext"
+  ],
+  "existing_files_unchanged": 119,
+  "changed_protected": [],
+  "native_policy_tests": {
+    "compiled": true,
+    "executed": false,
+    "planned_checks": 76
+  },
+  "native_equivalence_or_performance_verified": false
+}

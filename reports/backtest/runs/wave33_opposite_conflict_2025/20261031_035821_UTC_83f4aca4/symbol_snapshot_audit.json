@@ -1,0 +1,51 @@
+{
+  "old_prepared_symbols_digest": "882c1de3b0e7af54d8b9e503a92e9bc50563c0aa27cad72a78cfab029bec7a8c",
+  "current_source_symbols_digest": "d810ec3827aef40b3f380b6d8f53ed2da34ffc4094c0e027a17f8ec2cff16830",
+  "source_matches_old_prepared_full_tree": false,
+  "source_snapshot_basis": "PRESERVED_COMPLETED_OFF_CURRENT_TREE;NEW_OFF_ON_FREEZE_IDENTICAL_FULL_TREE",
+  "current_completed_arm_full_tree_digests": {
+    "on": "5c8e7882aaeb50a025e1eaf5c0de18cbd3bd7869135b854a904a63d42d0094b1",
+    "off": "d810ec3827aef40b3f380b6d8f53ed2da34ffc4094c0e027a17f8ec2cff16830"
+  },
+  "database_files_checked": 2,
+  "database_files": [
+    {
+      "name": "\\symbols-4830866.dat",
+      "sha256": "3aee137d63904fc7a9f5229067243c84a59b902625cf14ea3d7e2851007948a3",
+      "bytes": 307200,
+      "modified_at_utc": "2026-10-28T13:58:52.1572143Z"
+    },
+    {
+      "name": "\\symbols-8349437.dat",
+      "sha256": "8372a2c85157acaeba5a6a8f170b24462612f65ea1424e2e4ee804e73022e986",
+      "bytes": 110592,
+      "modified_at_utc": "2025-08-15T10:27:36.8194695Z"
+    }
+  ],
+  "database_parity": "SOURCE_SYMBOLS_DAT_MATCH_BOTH_COMPLETED_ARMS",
+  "completed_arm_tree_differences": [
+    {
+      "name": "\\selected-4830866.dat",
+      "kind": "VOLATILE_SELECTION_CACHE",
+      "off": [
+        {
+          "name": "\\selected-4830866.dat",
+          "sha256": "794731e7d41b1264335b68d9310d90c1ce111493865f1111429d51936764fab8",
+          "bytes": 14026,
+          "modified_at_utc": "2026-10-29T05:25:57.1002611Z"
+        }
+      ],
+      "on": [
+        {
+          "name": "\\selected-4830866.dat",
+          "sha256": "1a813f78402232d36128395697c11b4af296a326e57f41808250e3516bbc962a",
+          "bytes": 14026,
+          "modified_at_utc": "2026-10-29T05:25:53.0154164Z"
+        }
+      ]
+    }
+  ],
+  "historical_pretest_database_equality": "NOT_ESTABLISHED_NO_PRETEST_PER_FILE_HASHES",
+  "runtime_contract_equivalence": "PENDING_NATIVE_INIT_CONFIG_AND_OFF_BASELINE_COMPARE",
+  "selection_cache_note": "Current completed-arm trees differ only in selected-*.dat; run-time writes are consistent with their timestamps. Old aggregate equality is not claimed."
+}

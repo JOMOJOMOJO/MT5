@@ -1,0 +1,144 @@
+{
+  "off": {
+    "n": 356,
+    "wins": 174,
+    "losses": 182,
+    "flat": 0,
+    "win_rate": 0.4887640449438202,
+    "net_cash": -791.9299999999998,
+    "net_r": -15.530945257151682,
+    "mean_r": -0.04362625072233619,
+    "pf_cash": 0.8928413885303088,
+    "pf_r": 0.917788055310847,
+    "max_loss_streak": 8,
+    "max_win_streak": 6,
+    "initial_risk_money_mean": 38.606460674157304,
+    "hold_hours_mean": 0.8279467017790263,
+    "over24h": 2,
+    "signal_count": 482,
+    "request_orders": 357,
+    "native_html": {
+      "Total Net Profit:": "-791.93",
+      "Gross Profit:": "6 721.75",
+      "Balance Drawdown Maximal:": "1 422.44 (28.45%)",
+      "Equity Drawdown Maximal:": "1 459.22 (29.02%)",
+      "Gross Loss:": "-7 513.68",
+      "Profit Factor:": "0.89",
+      "Total Trades:": "356"
+    },
+    "wait_events": {
+      "ENTRY_GATE": 358
+    },
+    "wait_csv_repaired_rows": 0,
+    "costs": {
+      "price_profit": -484.10999999999996,
+      "commission": -268.5,
+      "swap": -39.32000000000001,
+      "fee": 0.0
+    },
+    "net_r_per_original_off_signal": -0.03222187812687071
+  },
+  "on": {
+    "n": 347,
+    "wins": 171,
+    "losses": 176,
+    "flat": 0,
+    "win_rate": 0.49279538904899134,
+    "net_cash": -672.8299999999998,
+    "net_r": -12.036374828935664,
+    "mean_r": -0.03468695916119788,
+    "pf_cash": 0.9077100127702359,
+    "pf_r": 0.9340389301335801,
+    "max_loss_streak": 8,
+    "max_win_streak": 6,
+    "initial_risk_money_mean": 39.392593659942364,
+    "hold_hours_mean": 0.8303582548831253,
+    "over24h": 2,
+    "signal_count": 471,
+    "request_orders": 348,
+    "native_html": {
+      "Total Net Profit:": "-672.83",
+      "Gross Profit:": "6 740.68",
+      "Balance Drawdown Maximal:": "1 360.46 (27.21%)",
+      "Equity Drawdown Maximal:": "1 416.58 (28.17%)",
+      "Gross Loss:": "-7 413.51",
+      "Profit Factor:": "0.91",
+      "Total Trades:": "347"
+    },
+    "wait_events": {
+      "ENTRY_GATE": 348
+    },
+    "wait_csv_repaired_rows": 0,
+    "costs": {
+      "price_profit": -379.06,
+      "commission": -267.3,
+      "swap": -26.47,
+      "fee": 0.0
+    },
+    "net_r_per_original_off_signal": -0.024971732010239965
+  },
+  "comparison": {
+    "delta_r": 3.494570428216019,
+    "delta_cash": 119.10000000000004,
+    "attribution": [
+      {
+        "category": "ADDED_ON_POSITION",
+        "n": 2,
+        "off_wins": 0,
+        "off_losses": 0,
+        "on_wins": 1,
+        "on_losses": 1,
+        "off_r": 0.0,
+        "on_r": -0.07170695405308547,
+        "delta_r": -0.07170695405308547,
+        "delta_cash": -6.119999999999997
+      },
+      {
+        "category": "REMOVED_OFF_POSITION",
+        "n": 11,
+        "off_wins": 4,
+        "off_losses": 7,
+        "on_wins": 0,
+        "on_losses": 0,
+        "off_r": -3.5663206079036085,
+        "on_r": 0.0,
+        "delta_r": 3.5663206079036085,
+        "delta_cash": 142.91
+      },
+      {
+        "category": "RETAINED_SAME_ENTRY",
+        "n": 345,
+        "off_wins": 170,
+        "off_losses": 175,
+        "on_wins": 170,
+        "on_losses": 175,
+        "off_r": -11.964624649248075,
+        "on_r": -11.964667874882577,
+        "delta_r": -4.322563450298578e-05,
+        "delta_cash": -17.690000000000005
+      }
+    ],
+    "original_off_positions": 356,
+    "original_off_signals": 482,
+    "delta_r_per_original_off_position": 0.009816209068022526,
+    "weekly_cluster_bootstrap_95_delta_r_per_original_off_position": [
+      -0.0056076052393914675,
+      0.027542984575674404
+    ],
+    "weekly_clusters": 53,
+    "bootstrap_reps": 20000,
+    "bootstrap_qualification": "descriptive paired-week resampling; viewed2025; no untouchedOOS; serial dependence may remain",
+    "conflict_pairs": 14,
+    "conflict_candidates": 28,
+    "removed_directly_matched_cancel": 11,
+    "signal_conflict_blocked": 0
+  },
+  "limits": [
+    "Previously examined 2025, not new OOS",
+    "XAUUSD+ only; generalization unestablished",
+    "Model4 contains generated/mismatched ticks; native audit required",
+    "Closed R curve is not native intratrade equity DD",
+    "Two weekend holds can exceed24h; frozen first executable quote exit",
+    "No threshold/month rescue retuning"
+  ]
+}

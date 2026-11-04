@@ -1,0 +1,484 @@
+{
+  "status": "PASS_WITH_DATA_LIMITATIONS",
+  "check_evaluations": 2340734,
+  "check_families": {
+    "both_results_collected": 1,
+    "deployment_manifest_frozen": 1,
+    "frozen_artifact_hash": 79,
+    "collected_result_hash": 40,
+    "original_source_copy_byte_identical": 36,
+    "complete_equal_78_input_schema": 1,
+    "only_one_policy_input_differs": 1,
+    "correct_off_on_policy": 1,
+    "prepared_native_history_cache_equal": 1,
+    "prepared_current_full_symbol_tree_equal": 1,
+    "full_position_fixed_exit_policy": 1,
+    "initial_contract_or_build_parity_point": 1,
+    "initial_contract_or_build_parity_tick_size": 1,
+    "initial_contract_or_build_parity_volume_min": 1,
+    "initial_contract_or_build_parity_volume_step": 1,
+    "initial_contract_or_build_parity_contract_size": 1,
+    "initial_contract_or_build_parity_symbol_calc_mode": 1,
+    "initial_contract_or_build_parity_symbol_currency_profit": 1,
+    "initial_contract_or_build_parity_account_currency": 1,
+    "initial_contract_or_build_parity_stops_level": 1,
+    "initial_contract_or_build_parity_freeze_level": 1,
+    "initial_contract_or_build_parity_terminal_build": 1,
+    "native_completed_full_year": 2,
+    "requested_annual_window_in_journal": 2,
+    "native_selftest_OPPOSITE_CONFLICT_TEST_SUMMARY": 2,
+    "native_selftest_H1_WAIT_TEST_SUMMARY": 2,
+    "native_selftest_HTF_HUMAN_TEST_RESULT": 2,
+    "native_selftest_HTF_CHANNEL_SELECTION_TEST_RESULT": 2,
+    "native_selftest_HTF_SNAPSHOT_TIMING_TEST_RESULT": 2,
+    "native_selftest_HTF_BREAKOUT_TEST_SUMMARY": 2,
+    "native_selftest_HTF_CORE_TEST_RESULT": 2,
+    "native_conflict_exact_76_checks": 2,
+    "event_csv_field_count": 320974,
+    "raw_event_clock_nondecreasing": 320974,
+    "one_invalidation_per_cancelled_snapshot": 2,
+    "cancelled_setup_ids_unique": 2,
+    "strictly_chronological_unique_bar_PERIOD_M5": 141688,
+    "closed_native_bar_available_PERIOD_M5": 141688,
+    "strictly_chronological_unique_bar_PERIOD_M1": 707310,
+    "closed_native_bar_available_PERIOD_M1": 707310,
+    "conflict_only_enabled_arm": 28,
+    "both_endpoints_fixed_not_extension_pending": 28,
+    "conflict_snapshot_unordered_unfilled": 28,
+    "no_prior_order_attempt_or_fill": 28,
+    "no_prior_engine_terminal_event": 28,
+    "peak_confirmation_already_published_in_raw_prefix": 28,
+    "canonical_conflict_status": 28,
+    "no_fabricated_connected_endpoint_metadata": 28,
+    "conflict_asof_candidate_detected_at": 28,
+    "conflict_asof_upper_break_confirmed_at": 28,
+    "conflict_asof_wave1_start_known_at": 28,
+    "conflict_asof_wave1_peak_known_at": 28,
+    "source_endpoint_time_order": 28,
+    "positive_directional_wave1_span": 28,
+    "explicit_phase_and_counterpart_ids": 28,
+    "exactly_two_snapshots_per_conflict": 14,
+    "long_short_snapshot_order": 14,
+    "opposite_directions": 14,
+    "same_symbol": 14,
+    "same_upper_tf": 14,
+    "same_lower_tf": 14,
+    "pair_snapshots_consecutive": 14,
+    "pair_invalidation_after_both_snapshots": 28,
+    "cancelled_id_never_ordered_or_filled_in_full_run": 28,
+    "conflict_at_accepted_lower_bar_known_time": 14,
+    "equal_observed_native_bar_stream_PERIOD_M1": 1,
+    "old_off_observed_bar_stream_equal_PERIOD_M1": 1,
+    "equal_observed_native_bar_stream_PERIOD_M5": 1,
+    "old_off_observed_bar_stream_equal_PERIOD_M5": 1
+  },
+  "errors": [],
+  "artifact_hashes_checked": 79,
+  "result_hashes_checked": 40,
+  "input_delta": [
+    "InpSkipBothConfirmedOpposite"
+  ],
+  "native_contract_or_build": {
+    "point": {
+      "off": "0.01",
+      "on": "0.01",
+      "old_off": "0.01"
+    },
+    "tick_size": {
+      "off": "0.01",
+      "on": "0.01",
+      "old_off": "0.01"
+    },
+    "volume_min": {
+      "off": "0.01",
+      "on": "0.01",
+      "old_off": "0.01"
+    },
+    "volume_step": {
+      "off": "0.01",
+      "on": "0.01",
+      "old_off": "0.01"
+    },
+    "contract_size": {
+      "off": "100.0",
+      "on": "100.0",
+      "old_off": "100.0"
+    },
+    "symbol_calc_mode": {
+      "off": "2",
+      "on": "2",
+      "old_off": "2"
+    },
+    "symbol_currency_profit": {
+      "off": "USD",
+      "on": "USD",
+      "old_off": "USD"
+    },
+    "account_currency": {
+      "off": "USD",
+      "on": "USD",
+      "old_off": "USD"
+    },
+    "stops_level": {
+      "off": "20",
+      "on": "20",
+      "old_off": "20"
+    },
+    "freeze_level": {
+      "off": "0",
+      "on": "0",
+      "old_off": "0"
+    },
+    "terminal_build": {
+      "off": "6230",
+      "on": "6230",
+      "old_off": "6230"
+    }
+  },
+  "arms": {
+    "off": {
+      "raw_events": 160888,
+      "event_columns": 131,
+      "event_counts": {
+        "INIT": 1,
+        "PIVOT_CONFIRMED": 117473,
+        "WAVE1_BREAK": 1371,
+        "STATE": 7618,
+        "WAVE1_PROVISIONAL": 4049,
+        "INVALIDATE": 835,
+        "WAVE1_PEAK_CONFIRMED": 1124,
+        "WAVE1_EXTENSION_LOCKED": 1059,
+        "WAVE2_EXTREME": 11249,
+        "FIB_TOUCH": 933,
+        "LOWER_STRUCTURE_CONFIRMED": 2987,
+        "LOWER_STRUCTURE_LOST": 1229,
+        "FIB_TOO_DEEP": 432,
+        "FIB_CLOSE_TOO_DEEP": 394,
+        "LOWER_STRUCTURE_REJECTED": 1288,
+        "PIVOT_TRIGGER": 482,
+        "TRENDLINE_TRIGGER": 172,
+        "SIGNAL": 482,
+        "H1_ER_ENTRY_FILTER": 482,
+        "RISK_CHECK": 482,
+        "CHOP_ENTRY_FILTER": 482,
+        "PRIOR_CONTEXT_FILTER": 482,
+        "ORDER": 357,
+        "FILL": 356,
+        "DAYTRADE_RISK_FROZEN": 356,
+        "POSITION_TRACKING": 356,
+        "FIXED_1R_TP_CONFIRMED": 356,
+        "EXIT": 356,
+        "DAYTRADE_POSITION_CLOSED": 356,
+        "COMPLETED": 482,
+        "INITIAL_MOVE_PROGRESS": 128,
+        "WAVE1_EXTENSION_PREVIOUS_ANCHORS": 498,
+        "WAVE1_EXTENSION_STARTED": 498,
+        "WAVE1_EXTENSION_TRACKING": 894,
+        "WAVE1_EXTENDED_CONFIRMED": 493,
+        "SKIP": 180,
+        "DAYTRADE_CLOSE_REQUEST": 58,
+        "DAYTRADE_CLOSE_REJECTED": 56,
+        "DAYTRADE_CLOSE_ACCEPTED": 2
+      },
+      "conflict_pairs": 0,
+      "conflict_setups": 0,
+      "blocked_signals": 0,
+      "pairs": [],
+      "bars": {
+        "PERIOD_M5": {
+          "rows": 70844,
+          "first": "2024.12.31 23:55:00",
+          "last": "2025.12.31 23:50:00",
+          "sha256": "9bbb056b53afe693057a9480ba580f1658106c72036f29ea12352ab20dc4b8af"
+        },
+        "PERIOD_M1": {
+          "rows": 353655,
+          "first": "2024.12.31 23:57:00",
+          "last": "2025.12.31 23:56:00",
+          "sha256": "70316f83d4630e5cf3452816a2143e0bd888045c7037899cc37cf4b255d87f1a"
+        }
+      }
+    },
+    "on": {
+      "raw_events": 160086,
+      "event_columns": 131,
+      "event_counts": {
+        "INIT": 1,
+        "PIVOT_CONFIRMED": 117473,
+        "WAVE1_BREAK": 1371,
+        "STATE": 7469,
+        "WAVE1_PROVISIONAL": 4069,
+        "INVALIDATE": 852,
+        "WAVE1_PEAK_CONFIRMED": 1129,
+        "WAVE1_EXTENSION_LOCKED": 1053,
+        "WAVE2_EXTREME": 11010,
+        "FIB_TOUCH": 928,
+        "LOWER_STRUCTURE_CONFIRMED": 2895,
+        "LOWER_STRUCTURE_LOST": 1183,
+        "FIB_TOO_DEEP": 428,
+        "FIB_CLOSE_TOO_DEEP": 388,
+        "LOWER_STRUCTURE_REJECTED": 1217,
+        "PIVOT_TRIGGER": 471,
+        "TRENDLINE_TRIGGER": 167,
+        "SIGNAL": 471,
+        "H1_ER_ENTRY_FILTER": 471,
+        "RISK_CHECK": 471,
+        "CHOP_ENTRY_FILTER": 471,
+        "PRIOR_CONTEXT_FILTER": 471,
+        "ORDER": 348,
+        "FILL": 347,
+        "DAYTRADE_RISK_FROZEN": 347,
+        "POSITION_TRACKING": 347,
+        "FIXED_1R_TP_CONFIRMED": 347,
+        "EXIT": 347,
+        "DAYTRADE_POSITION_CLOSED": 347,
+        "COMPLETED": 471,
+        "INITIAL_MOVE_PROGRESS": 126,
+        "WAVE1_EXTENSION_PREVIOUS_ANCHORS": 477,
+        "WAVE1_EXTENSION_STARTED": 477,
+        "WAVE1_EXTENSION_TRACKING": 856,
+        "WAVE1_EXTENDED_CONFIRMED": 474,
+        "SKIP": 172,
+        "OPPOSITE_W1_CONFLICT": 28,
+        "DAYTRADE_CLOSE_REQUEST": 58,
+        "DAYTRADE_CLOSE_REJECTED": 56,
+        "DAYTRADE_CLOSE_ACCEPTED": 2
+      },
+      "conflict_pairs": 14,
+      "conflict_setups": 28,
+      "blocked_signals": 0,
+      "pairs": [
+        {
+          "known_at": "2025.01.22 10:50:00",
+          "long_setup_id": "W33_XAUUSD+_5_1_LONG_1737541800_80",
+          "short_setup_id": "W33_XAUUSD+_5_1_SHORT_1737533700_79",
+          "first_raw_ordinal": 9253,
+          "last_raw_ordinal": 9256
+        },
+        {
+          "known_at": "2025.02.04 22:40:00",
+          "long_setup_id": "W33_XAUUSD+_5_1_LONG_1738692900_123",
+          "short_setup_id": "W33_XAUUSD+_5_1_SHORT_1738707300_125",
+          "first_raw_ordinal": 15143,
+          "last_raw_ordinal": 15146
+        },
+        {
+          "known_at": "2025.02.07 22:20:00",
+          "long_setup_id": "W33_XAUUSD+_5_1_LONG_1738965900_148",
+          "short_setup_id": "W33_XAUUSD+_5_1_SHORT_1738951800_147",
+          "first_raw_ordinal": 17251,
+          "last_raw_ordinal": 17254
+        },
+        {
+          "known_at": "2025.03.28 06:00:00",
+          "long_setup_id": "W33_XAUUSD+_5_1_LONG_1743129600_343",
+          "short_setup_id": "W33_XAUUSD+_5_1_SHORT_1743139800_344",
+          "first_raw_ordinal": 38664,
+          "last_raw_ordinal": 38667
+        },
+        {
+          "known_at": "2025.04.23 08:00:00",
+          "long_setup_id": "W33_XAUUSD+_5_1_LONG_1745393700_457",
+          "short_setup_id": "W33_XAUUSD+_5_1_SHORT_1745386500_456",
+          "first_raw_ordinal": 50078,
+          "last_raw_ordinal": 50081
+        },
+        {
+          "known_at": "2025.05.12 14:25:00",
+          "long_setup_id": "W33_XAUUSD+_5_1_LONG_1747058400_540",
+          "short_setup_id": "W33_XAUUSD+_5_1_SHORT_1747053000_539",
+          "first_raw_ordinal": 58713,
+          "last_raw_ordinal": 58716
+        },
+        {
+          "known_at": "2025.06.09 22:05:00",
+          "long_setup_id": "W33_XAUUSD+_5_1_LONG_1749492900_630",
+          "short_setup_id": "W33_XAUUSD+_5_1_SHORT_1749505800_631",
+          "first_raw_ordinal": 70974,
+          "last_raw_ordinal": 70977
+        },
+        {
+          "known_at": "2025.06.20 20:50:00",
+          "long_setup_id": "W33_XAUUSD+_5_1_LONG_1750435800_670",
+          "short_setup_id": "W33_XAUUSD+_5_1_SHORT_1750451100_672",
+          "first_raw_ordinal": 76389,
+          "last_raw_ordinal": 76392
+        },
+        {
+          "known_at": "2025.07.23 06:00:00",
+          "long_setup_id": "W33_XAUUSD+_5_1_LONG_1753249500_794",
+          "short_setup_id": "W33_XAUUSD+_5_1_SHORT_1753242900_793",
+          "first_raw_ordinal": 90183,
+          "last_raw_ordinal": 90186
+        },
+        {
+          "known_at": "2025.09.10 08:50:00",
+          "long_setup_id": "W33_XAUUSD+_5_1_LONG_1757479800_961",
+          "short_setup_id": "W33_XAUUSD+_5_1_SHORT_1757493300_962",
+          "first_raw_ordinal": 111603,
+          "last_raw_ordinal": 111606
+        },
+        {
+          "known_at": "2025.09.19 13:55:00",
+          "long_setup_id": "W33_XAUUSD+_5_1_LONG_1758283200_1002",
+          "short_setup_id": "W33_XAUUSD+_5_1_SHORT_1758288300_1003",
+          "first_raw_ordinal": 115978,
+          "last_raw_ordinal": 115981
+        },
+        {
+          "known_at": "2025.09.23 15:25:00",
+          "long_setup_id": "W33_XAUUSD+_5_1_LONG_1758626100_1010",
+          "short_setup_id": "W33_XAUUSD+_5_1_SHORT_1758640200_1011",
+          "first_raw_ordinal": 117098,
+          "last_raw_ordinal": 117101
+        },
+        {
+          "known_at": "2025.09.30 21:00:00",
+          "long_setup_id": "W33_XAUUSD+_5_1_LONG_1759259100_1043",
+          "short_setup_id": "W33_XAUUSD+_5_1_SHORT_1759265100_1044",
+          "first_raw_ordinal": 120684,
+          "last_raw_ordinal": 120687
+        },
+        {
+          "known_at": "2025.10.21 14:30:00",
+          "long_setup_id": "W33_XAUUSD+_5_1_LONG_1761055800_1120",
+          "short_setup_id": "W33_XAUUSD+_5_1_SHORT_1761042600_1119",
+          "first_raw_ordinal": 129600,
+          "last_raw_ordinal": 129603
+        }
+      ],
+      "bars": {
+        "PERIOD_M5": {
+          "rows": 70844,
+          "first": "2024.12.31 23:55:00",
+          "last": "2025.12.31 23:50:00",
+          "sha256": "9bbb056b53afe693057a9480ba580f1658106c72036f29ea12352ab20dc4b8af"
+        },
+        "PERIOD_M1": {
+          "rows": 353655,
+          "first": "2024.12.31 23:57:00",
+          "last": "2025.12.31 23:56:00",
+          "sha256": "70316f83d4630e5cf3452816a2143e0bd888045c7037899cc37cf4b255d87f1a"
+        }
+      }
+    }
+  },
+  "journals": {
+    "off": {
+      "selftests": {
+        "OPPOSITE_CONFLICT_TEST_SUMMARY": [
+          [
+            "76",
+            "0"
+          ]
+        ],
+        "H1_WAIT_TEST_SUMMARY": [
+          [
+            "63",
+            "0"
+          ]
+        ],
+        "HTF_HUMAN_TEST_RESULT": [
+          [
+            "45",
+            "0"
+          ]
+        ],
+        "HTF_CHANNEL_SELECTION_TEST_RESULT": [
+          [
+            "14",
+            "0"
+          ]
+        ],
+        "HTF_SNAPSHOT_TIMING_TEST_RESULT": [
+          [
+            "25",
+            "0"
+          ]
+        ],
+        "HTF_BREAKOUT_TEST_SUMMARY": [
+          [
+            "43",
+            "0"
+          ]
+        ],
+        "HTF_CORE_TEST_RESULT": [
+          [
+            "44",
+            "0"
+          ]
+        ]
+      },
+      "quality_and_tick_lines": [
+        "CS\t0\t13:00:37.619\tTester\tXAUUSD+,M1 (Bybit-Live): generating based on real ticks",
+        "CS\t3\t13:00:38.969\tTicks\tXAUUSD+ : 2025.02.27 23:59 - 169 tick prices mismatch for 5 minute bars",
+        "CS\t3\t13:00:39.257\tTicks\tXAUUSD+ : 2025.03.27 23:59 - real ticks absent for 6 minutes out of 1378 total minute bars within a day",
+        "CS\t3\t13:00:39.257\tTicks\tXAUUSD+ : 2025.03.27 23:59 - 1297 tick prices mismatch for 9 minute bars",
+        "CS\t3\t13:00:47.580\tTicks\tXAUUSD+ : 2025.01.01 00:00 - 2026.01.01 00:00  real ticks absent for 6 minutes of 353655 total minute bars, every tick generation used",
+        "CS\t0\t13:19:46.550\tTester\tXAUUSD+,M1: 71083382 ticks, 353655 bars generated. Environment synchronized in 0:00:17.493. Test passed in 0:19:09.176 (including ticks preprocessing 0:00:09.188)."
+      ]
+    },
+    "on": {
+      "selftests": {
+        "OPPOSITE_CONFLICT_TEST_SUMMARY": [
+          [
+            "76",
+            "0"
+          ]
+        ],
+        "H1_WAIT_TEST_SUMMARY": [
+          [
+            "63",
+            "0"
+          ]
+        ],
+        "HTF_HUMAN_TEST_RESULT": [
+          [
+            "45",
+            "0"
+          ]
+        ],
+        "HTF_CHANNEL_SELECTION_TEST_RESULT": [
+          [
+            "14",
+            "0"
+          ]
+        ],
+        "HTF_SNAPSHOT_TIMING_TEST_RESULT": [
+          [
+            "25",
+            "0"
+          ]
+        ],
+        "HTF_BREAKOUT_TEST_SUMMARY": [
+          [
+            "43",
+            "0"
+          ]
+        ],
+        "HTF_CORE_TEST_RESULT": [
+          [
+            "44",
+            "0"
+          ]
+        ]
+      },
+      "quality_and_tick_lines": [
+        "CS\t0\t13:00:39.862\tTester\tXAUUSD+,M1 (Bybit-Live): generating based on real ticks",
+        "CS\t3\t13:00:40.925\tTicks\tXAUUSD+ : 2025.02.27 23:59 - 169 tick prices mismatch for 5 minute bars",
+        "CS\t3\t13:00:41.262\tTicks\tXAUUSD+ : 2025.03.27 23:59 - real ticks absent for 6 minutes out of 1378 total minute bars within a day",
+        "CS\t3\t13:00:41.262\tTicks\tXAUUSD+ : 2025.03.27 23:59 - 1297 tick prices mismatch for 9 minute bars",
+        "CS\t3\t13:00:53.219\tTicks\tXAUUSD+ : 2025.01.01 00:00 - 2026.01.01 00:00  real ticks absent for 6 minutes of 353655 total minute bars, every tick generation used",
+        "CS\t0\t13:19:42.210\tTester\tXAUUSD+,M1: 71083382 ticks, 353655 bars generated. Environment synchronized in 0:00:18.960. Test passed in 0:19:02.659 (including ticks preprocessing 0:00:13.047)."
+      ]
+    }
+  },
+  "limitations": [
+    "Raw ledger omits private active/position_open/ever-submitted booleans. Pair preconditions are corroborated by frozen conditional code, prior lifecycle events and absence of any ORDER/FILL, not direct pre-mutation snapshots of every private flag.",
+    "Conflict snapshots are post-mutation; no order cancellation of an already-submitted order was observed.",
+    "No SIGNAL_CONFLICT_BLOCKED events in this annual sample means the staged same-Feed SIGNAL suppression branch is not natively exercised here.",
+    "Model4 requested; generated/mismatched ticks in native journal prevent pure-real-tick certification.",
+    "Old pre-launch full symbols directory digest cannot be re-established after selection cache mutation; initial recorded contract fields match, not all possible broker properties.",
+    "2025 was previously examined; this audit does not establish OOS expectancy, chart visual correctness or live readiness."
+  ]
+}

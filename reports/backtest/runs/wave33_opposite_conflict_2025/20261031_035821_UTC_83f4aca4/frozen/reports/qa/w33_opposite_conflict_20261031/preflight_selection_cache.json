@@ -1,0 +1,12 @@
+{
+  "stage": "PREPARATION_BEFORE_ANY_RUNTIME_CREATION",
+  "tester_started": false,
+  "failure": "historical whole symbol-tree digest differs after completed old tests",
+  "source": "preserved previous annual OFF runtime",
+  "observed": "selected cache changed timestamp while specification databases predate old run; requires per-file verification before gate refinement",
+  "decision": "do not launch; verify spec databases and preserve equal current fulltree OFF/ON gate",
+  "resolution": "SOURCE_SYMBOLS_DAT_MATCH_BOTH_COMPLETED_ARMS;CURRENT_PRESERVED_OFF_FULL_TREE_FROZEN_IDENTICAL_NEW_OFF_ON",
+  "historical_prepared_full_tree_equal": false,
+  "native_old_contract_and_off_parity": "PENDING",
+  "evidence": "reports/backtest/runs/wave33_opposite_conflict_2025/symbol_snapshot_recovery_evidence.json"
+}
