@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "entries": 353,
+  "source_version": "1.80",
+  "source_year": 2020,
+  "symbol": "XAUUSD+",
+  "pair": "M5/M1",
+  "policy": "Native ORDER.h1_direction categories only; no thresholds/extra filters",
+  "native_cash_and_r_audit": "Same validated353 map as ../annual_extension/audit.json",
+  "category_counts": {
+    "H1_RANGE": 153,
+    "WITH_H1": 101,
+    "AGAINST_H1": 99
+  },
+  "history_incomplete": 0,
+  "label_rebuild_mismatches": 0,
+  "cold_range_ambiguity": "H1_RANGE conflates insufficient2H/2L history and mixed/equal H/L structure; split audit only, keep native category.",
+  "input_sha256": {
+    "reports\\backtest\\analysis\\wave33_regime_diagnosis_20261027\\structure\\annual_extension\\features.csv": "ef667d85e4f62e5e85f1a6342b37603730a372d33509e00d975f2e21653c05a2",
+    "reports\\backtest\\runs\\wave33_v180_2020\\20261023_164915_831ff154\\v180_b_both\\events.csv": "a95db0f65dda76e40f6b8881d066160b3575cad86410e4b750c859957d9d6457"
+  },
+  "exclusions": "Archived generated ticks0%real, different exits, previously examined. Not pristine OOS; never pooled with2025."
+}

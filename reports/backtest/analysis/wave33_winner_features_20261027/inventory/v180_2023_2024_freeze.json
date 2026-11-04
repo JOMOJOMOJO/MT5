@@ -1,0 +1,209 @@
+{
+  "status": "PASS_ARCHIVE_FREEZE",
+  "prefix": "wave33_v161_B_M5_M1_orders_1672531200_49857062",
+  "source": {
+    "config": {
+      "path": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\Common\\Files\\wave33_v161_B_M5_M1_orders_1672531200_49857062_config.csv",
+      "exists": true,
+      "size": 3355,
+      "sha256": "4c000afa1b2c60a1bc110a9d48b282cede5d3203bf580d4d624b77b906596606"
+    },
+    "events": {
+      "path": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\Common\\Files\\wave33_v161_B_M5_M1_orders_1672531200_49857062_events.csv",
+      "exists": true,
+      "size": 363017295,
+      "sha256": "8e85833c79c61dbb17182cf5ead08ef467abaa61fdbd9e75f86d42c1604b92b6"
+    },
+    "lower_bars": {
+      "path": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\Common\\Files\\wave33_v161_B_M5_M1_orders_1672531200_49857062_lower_bars.csv",
+      "exists": true,
+      "size": 101052153,
+      "sha256": "9fe2ecbb6a8b9ea98d497993910e65f2164eed6f2c17ff4978eaceee1e6f48e9"
+    },
+    "upper_bars": {
+      "path": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\Common\\Files\\wave33_v161_B_M5_M1_orders_1672531200_49857062_upper_bars.csv",
+      "exists": true,
+      "size": 20243997,
+      "sha256": "93886f1d750f2f1197562ca9b03b4bbf3874ebb1efa47280122de14ba9106580"
+    },
+    "opposite_ticks": {
+      "path": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\Common\\Files\\wave33_v161_B_M5_M1_orders_1672531200_49857062_opposite_ticks.csv",
+      "exists": false,
+      "size": null,
+      "sha256": null
+    }
+  },
+  "config_differences": {
+    "audit_opposite_exit_ticks": {
+      "additional_2023_2024": "false",
+      "prior_2020": "true"
+    },
+    "input_hash": {
+      "additional_2023_2024": "F40C07B10888725D",
+      "prior_2020": "ECEC6DE153BDEEBB"
+    },
+    "resolved_run_tag": {
+      "additional_2023_2024": "wave33_v161_B_M5_M1_orders_1672531200_49857062",
+      "prior_2020": "wave33_20261023_164915_831ff154_v180_b_both"
+    },
+    "screenshot_limit": {
+      "additional_2023_2024": "100",
+      "prior_2020": "12"
+    },
+    "screenshots": {
+      "additional_2023_2024": "false",
+      "prior_2020": "true"
+    },
+    "visual": {
+      "additional_2023_2024": "1",
+      "prior_2020": "0"
+    }
+  },
+  "strategy_only_hash_definition": "SHA256 canonical sorted JSON of all config keys excluding exactly the six listed differences; retains strategy/symbol/runtime parameters",
+  "strategy_only_sha256": "691cb590671d5e18f185f7f341b50e13e7a5cb7b9693844e8e81f748665899fe",
+  "strategy_only_equal_to_2020": true,
+  "raw_input_hash_2023_2024": "F40C07B10888725D",
+  "raw_input_hash_2020": "ECEC6DE153BDEEBB",
+  "events_first_at": "2023.01.01 00:00:00",
+  "events_last_at": "2024.12.30 23:57:58",
+  "event_counts": {
+    "INIT": 1,
+    "PIVOT_CONFIRMED": 227762,
+    "WAVE1_BREAK": 2668,
+    "STATE": 14614,
+    "WAVE1_PROVISIONAL": 7862,
+    "WAVE1_PEAK_CONFIRMED": 2365,
+    "WAVE1_EXTENSION_LOCKED": 2250,
+    "WAVE2_EXTREME": 21526,
+    "FIB_TOUCH": 1944,
+    "LOWER_STRUCTURE_CONFIRMED": 5307,
+    "PIVOT_TRIGGER": 978,
+    "SIGNAL": 978,
+    "RISK_CHECK": 978,
+    "ORDER": 675,
+    "FILL": 674,
+    "POSITION_TRACKING": 674,
+    "EXIT": 674,
+    "COMPLETED": 978,
+    "FIB_CLOSE_TOO_DEEP": 859,
+    "INVALIDATE": 1584,
+    "LOWER_STRUCTURE_REJECTED": 2246,
+    "LOWER_STRUCTURE_LOST": 2144,
+    "FIB_TOO_DEEP": 863,
+    "TRENDLINE_TRIGGER": 387,
+    "WAVE1_EXTENSION_PREVIOUS_ANCHORS": 875,
+    "WAVE1_EXTENSION_STARTED": 875,
+    "WAVE1_EXTENSION_TRACKING": 1454,
+    "WAVE1_EXTENDED_CONFIRMED": 866,
+    "FILL_ROOM_DRIFT": 13,
+    "SKIP": 409,
+    "INITIAL_MOVE_PROGRESS": 315,
+    "TP_WAVE1_EXTENDED": 211,
+    "OPPOSITE_WAVE1_ARMED": 37,
+    "OPPOSITE_CLOSE_REQUEST": 23,
+    "OPPOSITE_CLOSE_ACCEPTED": 23,
+    "TEST_END": 1
+  },
+  "event_counts_by_year": {
+    "2023": {
+      "INIT": 1,
+      "PIVOT_CONFIRMED": 112751,
+      "WAVE1_BREAK": 1309,
+      "STATE": 7182,
+      "WAVE1_PROVISIONAL": 3900,
+      "WAVE1_PEAK_CONFIRMED": 1156,
+      "WAVE1_EXTENSION_LOCKED": 1089,
+      "WAVE2_EXTREME": 10621,
+      "FIB_TOUCH": 931,
+      "LOWER_STRUCTURE_CONFIRMED": 2642,
+      "PIVOT_TRIGGER": 465,
+      "SIGNAL": 465,
+      "RISK_CHECK": 465,
+      "ORDER": 301,
+      "FILL": 301,
+      "POSITION_TRACKING": 301,
+      "EXIT": 301,
+      "COMPLETED": 465,
+      "FIB_CLOSE_TOO_DEEP": 425,
+      "INVALIDATE": 785,
+      "LOWER_STRUCTURE_REJECTED": 1168,
+      "LOWER_STRUCTURE_LOST": 1080,
+      "FIB_TOO_DEEP": 429,
+      "TRENDLINE_TRIGGER": 174,
+      "WAVE1_EXTENSION_PREVIOUS_ANCHORS": 445,
+      "WAVE1_EXTENSION_STARTED": 445,
+      "WAVE1_EXTENSION_TRACKING": 741,
+      "WAVE1_EXTENDED_CONFIRMED": 439,
+      "FILL_ROOM_DRIFT": 8,
+      "SKIP": 223,
+      "INITIAL_MOVE_PROGRESS": 154,
+      "TP_WAVE1_EXTENDED": 82,
+      "OPPOSITE_WAVE1_ARMED": 22,
+      "OPPOSITE_CLOSE_REQUEST": 14,
+      "OPPOSITE_CLOSE_ACCEPTED": 14
+    },
+    "2024": {
+      "PIVOT_CONFIRMED": 115011,
+      "WAVE1_BREAK": 1359,
+      "STATE": 7432,
+      "WAVE1_PROVISIONAL": 3962,
+      "WAVE1_PEAK_CONFIRMED": 1209,
+      "WAVE2_EXTREME": 10905,
+      "LOWER_STRUCTURE_CONFIRMED": 2665,
+      "WAVE1_EXTENSION_LOCKED": 1161,
+      "FIB_TOUCH": 1013,
+      "LOWER_STRUCTURE_LOST": 1064,
+      "LOWER_STRUCTURE_REJECTED": 1078,
+      "PIVOT_TRIGGER": 513,
+      "SIGNAL": 513,
+      "RISK_CHECK": 513,
+      "ORDER": 374,
+      "FILL": 373,
+      "POSITION_TRACKING": 373,
+      "EXIT": 373,
+      "COMPLETED": 513,
+      "INVALIDATE": 799,
+      "FIB_TOO_DEEP": 434,
+      "FIB_CLOSE_TOO_DEEP": 434,
+      "TRENDLINE_TRIGGER": 213,
+      "TP_WAVE1_EXTENDED": 129,
+      "SKIP": 186,
+      "WAVE1_EXTENSION_PREVIOUS_ANCHORS": 430,
+      "WAVE1_EXTENSION_STARTED": 430,
+      "WAVE1_EXTENSION_TRACKING": 713,
+      "WAVE1_EXTENDED_CONFIRMED": 427,
+      "INITIAL_MOVE_PROGRESS": 161,
+      "FILL_ROOM_DRIFT": 5,
+      "OPPOSITE_WAVE1_ARMED": 15,
+      "OPPOSITE_CLOSE_REQUEST": 9,
+      "OPPOSITE_CLOSE_ACCEPTED": 9,
+      "TEST_END": 1
+    }
+  },
+  "accepted_positions": 674,
+  "fill_ids_equal_exit_ids": true,
+  "unmatched_order_ids": [
+    "W33_XAUUSD+_5_1_SHORT_1728570000_2365"
+  ],
+  "quality": {
+    "tick_quality": "UNVERIFIED_NATIVE_REPORT_NOT_LOCATED; do not infer real ticks from local cache existence",
+    "source_clock": "BROKER_SOURCE_TIME_UNVERIFIED_UTC",
+    "range": "2023.01.01 through 2024.12.30; warmup bar2022.12.30; no2026 payload",
+    "entry_definition": "same logged strategy and symbol parameters as v1.80B2020 after six explicit diagnostics/display identity exclusions",
+    "code_identity": "Not established by version string alone; no contemporaneous EX5 hash found for this user-run archive",
+    "differences_from_current_v192": "No v192 partial1R and stepSL; old connected cancel is older pending only; different candidate/execution branch possible; keep separate",
+    "source_scope": "Accepted FILL cohort; SIGNAL978/order675/Fill674 do not represent all possible standalone entries",
+    "path_limits": "M1 BidOHLC only; withinbar target-versus-stop order/Askspread unknown; use bounds not actual performance",
+    "prior_use": "User already viewed/analysed portions; year split is retrospective, not pristine OOS"
+  },
+  "extracted_files": {
+    "v180_2023_2024_entry_events.csv": {
+      "sha256": "e468e6ad7a4dcd6ab424549b6663d865e190e8887ce65ba6d56de0efc55b3211",
+      "size": 4916780
+    },
+    "v180_2023_2024_positions.csv": {
+      "sha256": "ce20441a8e6788a667be63335662534ee67ac77d0aa0e60b3b8fe074e8e8cebd",
+      "size": 1167429
+    }
+  }
+}

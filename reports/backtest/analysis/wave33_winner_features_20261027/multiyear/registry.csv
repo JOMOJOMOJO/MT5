@@ -1,0 +1,94 @@
+feature,definition,type
+m1_atr14_to_100,m1: causal complete observed bars; atr14_to_100,continuous
+m1_atr_pct,m1: causal complete observed bars; atr_pct,continuous
+m1_rv20_to_100,m1: causal complete observed bars; rv20_to_100,continuous
+m1_er12,m1: causal complete observed bars; er12,continuous
+m1_body_fraction,m1: causal complete observed bars; body_fraction,continuous
+m1_range_atr24,m1: causal complete observed bars; range_atr24,continuous
+m1_ema_gap_atr,m1: entry-direction sign multiplied; ema_gap_atr,continuous
+m1_slope3_atr,m1: entry-direction sign multiplied; slope3_atr,continuous
+m1_momentum3_atr,m1: entry-direction sign multiplied; momentum3_atr,continuous
+m1_rsi14_centered,m1: entry-direction sign multiplied; rsi14_centered,continuous
+m1_body_signed,m1: entry-direction sign multiplied; body_signed,continuous
+m1_entry_ema20_atr,"m1: direction*(ORDER entry-EMA20)/SMA(TR,14)",continuous
+m1_risk_atr,"m1: ORDER initial SL width / SMA(TR,14)",continuous
+m1_directional_position24,"m1: ORDER entry position in last24 observed range, reversed for short; outside allowed",continuous
+m1_facing_wick,m1: lastbar entry-facing wick fraction,continuous
+m1_age_hours,m1: elapsed sourceclock since latest available close,continuous
+m5_atr14_to_100,m5: causal complete observed bars; atr14_to_100,continuous
+m5_atr_pct,m5: causal complete observed bars; atr_pct,continuous
+m5_rv20_to_100,m5: causal complete observed bars; rv20_to_100,continuous
+m5_er12,m5: causal complete observed bars; er12,continuous
+m5_body_fraction,m5: causal complete observed bars; body_fraction,continuous
+m5_range_atr24,m5: causal complete observed bars; range_atr24,continuous
+m5_ema_gap_atr,m5: entry-direction sign multiplied; ema_gap_atr,continuous
+m5_slope3_atr,m5: entry-direction sign multiplied; slope3_atr,continuous
+m5_momentum3_atr,m5: entry-direction sign multiplied; momentum3_atr,continuous
+m5_rsi14_centered,m5: entry-direction sign multiplied; rsi14_centered,continuous
+m5_body_signed,m5: entry-direction sign multiplied; body_signed,continuous
+m5_entry_ema20_atr,"m5: direction*(ORDER entry-EMA20)/SMA(TR,14)",continuous
+m5_risk_atr,"m5: ORDER initial SL width / SMA(TR,14)",continuous
+m5_directional_position24,"m5: ORDER entry position in last24 observed range, reversed for short; outside allowed",continuous
+m5_facing_wick,m5: lastbar entry-facing wick fraction,continuous
+m5_age_hours,m5: elapsed sourceclock since latest available close,continuous
+m15_atr14_to_100,m15: causal complete observed bars; atr14_to_100,continuous
+m15_atr_pct,m15: causal complete observed bars; atr_pct,continuous
+m15_rv20_to_100,m15: causal complete observed bars; rv20_to_100,continuous
+m15_er12,m15: causal complete observed bars; er12,continuous
+m15_body_fraction,m15: causal complete observed bars; body_fraction,continuous
+m15_range_atr24,m15: causal complete observed bars; range_atr24,continuous
+m15_ema_gap_atr,m15: entry-direction sign multiplied; ema_gap_atr,continuous
+m15_slope3_atr,m15: entry-direction sign multiplied; slope3_atr,continuous
+m15_momentum3_atr,m15: entry-direction sign multiplied; momentum3_atr,continuous
+m15_rsi14_centered,m15: entry-direction sign multiplied; rsi14_centered,continuous
+m15_body_signed,m15: entry-direction sign multiplied; body_signed,continuous
+m15_entry_ema20_atr,"m15: direction*(ORDER entry-EMA20)/SMA(TR,14)",continuous
+m15_risk_atr,"m15: ORDER initial SL width / SMA(TR,14)",continuous
+m15_directional_position24,"m15: ORDER entry position in last24 observed range, reversed for short; outside allowed",continuous
+m15_facing_wick,m15: lastbar entry-facing wick fraction,continuous
+m15_age_hours,m15: elapsed sourceclock since latest available close,continuous
+h1_atr14_to_100,h1: causal complete observed bars; atr14_to_100,continuous
+h1_atr_pct,h1: causal complete observed bars; atr_pct,continuous
+h1_rv20_to_100,h1: causal complete observed bars; rv20_to_100,continuous
+h1_er12,h1: causal complete observed bars; er12,continuous
+h1_body_fraction,h1: causal complete observed bars; body_fraction,continuous
+h1_range_atr24,h1: causal complete observed bars; range_atr24,continuous
+h1_ema_gap_atr,h1: entry-direction sign multiplied; ema_gap_atr,continuous
+h1_slope3_atr,h1: entry-direction sign multiplied; slope3_atr,continuous
+h1_momentum3_atr,h1: entry-direction sign multiplied; momentum3_atr,continuous
+h1_rsi14_centered,h1: entry-direction sign multiplied; rsi14_centered,continuous
+h1_body_signed,h1: entry-direction sign multiplied; body_signed,continuous
+h1_entry_ema20_atr,"h1: direction*(ORDER entry-EMA20)/SMA(TR,14)",continuous
+h1_risk_atr,"h1: ORDER initial SL width / SMA(TR,14)",continuous
+h1_directional_position24,"h1: ORDER entry position in last24 observed range, reversed for short; outside allowed",continuous
+h1_facing_wick,h1: lastbar entry-facing wick fraction,continuous
+h1_age_hours,h1: elapsed sourceclock since latest available close,continuous
+h4_atr14_to_100,h4: causal complete observed bars; atr14_to_100,continuous
+h4_atr_pct,h4: causal complete observed bars; atr_pct,continuous
+h4_rv20_to_100,h4: causal complete observed bars; rv20_to_100,continuous
+h4_er12,h4: causal complete observed bars; er12,continuous
+h4_body_fraction,h4: causal complete observed bars; body_fraction,continuous
+h4_range_atr24,h4: causal complete observed bars; range_atr24,continuous
+h4_ema_gap_atr,h4: entry-direction sign multiplied; ema_gap_atr,continuous
+h4_slope3_atr,h4: entry-direction sign multiplied; slope3_atr,continuous
+h4_momentum3_atr,h4: entry-direction sign multiplied; momentum3_atr,continuous
+h4_rsi14_centered,h4: entry-direction sign multiplied; rsi14_centered,continuous
+h4_body_signed,h4: entry-direction sign multiplied; body_signed,continuous
+h4_entry_ema20_atr,"h4: direction*(ORDER entry-EMA20)/SMA(TR,14)",continuous
+h4_risk_atr,"h4: ORDER initial SL width / SMA(TR,14)",continuous
+h4_directional_position24,"h4: ORDER entry position in last24 observed range, reversed for short; outside allowed",continuous
+h4_facing_wick,h4: lastbar entry-facing wick fraction,continuous
+h4_age_hours,h4: elapsed sourceclock since latest available close,continuous
+wave1_span_r,ORDER W1 span / risk,continuous
+wave1_room_r,ORDER remaining distance to W1 endpoint / risk,continuous
+wave1_entry_progress,ORDER progress within W1,continuous
+wave1_revision,ORDER revision; no postorder extension,continuous
+wave2_depth,ORDER W2 wick depth,continuous
+trigger_body_ratio,ORDER trigger body/range,continuous
+trigger_body_atr,ORDER native trigger body/ATR,continuous
+spread_risk,ORDER spread/risk points,continuous
+wave1_duration_min,ORDER source/known time difference: wave1_peak_time - wave1_start_time,continuous
+wave1_peak_age_min,ORDER source/known time difference: event_at - wave1_peak_time,continuous
+wave1_peak_confirmation_min,ORDER source/known time difference: wave1_peak_known_at - wave1_peak_time,continuous
+wave2_extreme_age_min,ORDER source/known time difference: event_at - wave2_extreme_time,continuous
+lower_structure_age_min,ORDER source/known time difference: event_at - lower_structure_known_at,continuous

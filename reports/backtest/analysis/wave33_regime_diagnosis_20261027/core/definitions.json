@@ -1,0 +1,96 @@
+{
+  "features": {
+    "flag_entry_progress_gt075": [
+      "order_entry_progress",
+      "gt",
+      0.75,
+      "ORDER geometry: direction*(planned entry-W1origin)/W1span"
+    ],
+    "flag_wave1_room_lt1r": [
+      "order_wave1_room_r",
+      "lt",
+      1,
+      "ORDER W1peak-to-entry / planned risk"
+    ],
+    "flag_risk_atr_gt4": [
+      "planned_risk_over_m1_atr14",
+      "gt",
+      4,
+      "planned SL distance / mean last14 available M1 TR"
+    ],
+    "flag_obstacle_inside1r": [
+      "order_obstacle_r",
+      "le",
+      1,
+      "existing nearest known obstacle; missing level stays NA"
+    ],
+    "flag_body_ratio_lt05": [
+      "trigger_body_ratio",
+      "lt",
+      0.5,
+      "EA trigger candle absolute body/range"
+    ],
+    "flag_body_atr_ge1": [
+      "trigger_body_atr",
+      "ge",
+      1,
+      "EA trigger body/ATR observation, not a new order rule"
+    ],
+    "flag_spread_risk_gt005": [
+      "order_spread_risk",
+      "gt",
+      0.05,
+      "ORDER spread_points/risk_points"
+    ],
+    "flag_pre15_low_er": [
+      "pre15_close_er",
+      "le",
+      0.25,
+      "15 scheduled preentry minute slots, completed+known"
+    ],
+    "flag_pre60_low_er": [
+      "pre60_close_er",
+      "le",
+      0.25,
+      "60 scheduled preentry minute slots, completed+known"
+    ],
+    "flag_pre15_momentum_against": [
+      "pre15_signed_momentum_atr",
+      "lt",
+      0,
+      "direction*(last-first close)/preentryATR"
+    ],
+    "flag_risk_exceeds_pre60_range": [
+      "planned_risk_over_pre60_range",
+      "gt",
+      1,
+      "planned SL distance > available previous60min high-low"
+    ],
+    "flag_wave1_smaller_pre60_range": [
+      "wave1_over_pre60_range",
+      "lt",
+      1,
+      "W1span / previous60min high-low"
+    ],
+    "flag_signal_fill_latency_gt1s": [
+      "signal_to_fill_seconds",
+      "gt",
+      1,
+      "execution explanatory; unavailable before fill"
+    ],
+    "flag_adverse_fill_slippage_gt005r": [
+      "actual_adverse_slippage_r",
+      "gt",
+      0.05,
+      "execution explanatory: direction*(fill-planned)/plannedSLdistance"
+    ]
+  },
+  "window": "exact scheduledM1slots; gaps missing; ATR last14 observed TR",
+  "postoutcome_columns": [
+    "outcome_*",
+    "actual_*",
+    "signal_to_fill_seconds",
+    "order_to_fill_seconds"
+  ],
+  "classification": "exploratory, fixed cuts, not adoption"
+}

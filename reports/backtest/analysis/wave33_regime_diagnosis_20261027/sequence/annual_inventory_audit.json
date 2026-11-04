@@ -1,0 +1,12 @@
+{
+  "status": "PASS_READ_ONLY_INVENTORY",
+  "source_hashes": {
+    "reports\\backtest\\runs\\wave33_v170_2020\\analysis\\streak_summary.json": "1f4daf38415201380b0190ca6942c30666b8d5678a071b1ecf31c79a9ca2da3f",
+    "reports\\backtest\\runs\\wave33_v180_2020\\analysis\\streak_summary.json": "8b33732a955d9d8b63051299bb3cf0ee509eb4bb871e2870c12de63badb22029",
+    "reports\\backtest\\runs\\wave33_v185_2020\\20261026_100045_50909ab6\\analysis\\summary.json": "2c407c2fbfb7435cb05838db531176fd877cc6bed09aa0f1b0ee9cbfc822ddef",
+    "reports\\backtest\\runs\\wave33_v185_prior_2020\\20261026_164002_b8936809\\analysis\\summary.json": "90d802061c5f61fa8b8453504d0dcdc844fde84644b3cad190609e860eac5f00"
+  },
+  "no_pooling": true,
+  "inventory_row_count": 2297,
+  "caution": "versions and comparisonarms share many underlying entries and the same year; sum is rowinventory count only, not independent observations; priorOFF exactly reproduces scaleOFF"
+}

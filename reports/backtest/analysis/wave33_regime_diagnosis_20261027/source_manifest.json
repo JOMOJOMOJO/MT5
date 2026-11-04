@@ -1,0 +1,137 @@
+{
+  "native_jan": {
+    "base": "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021",
+    "source": {
+      "config": {
+        "path": "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/off/source/w33h1_20261027_005658_UTC_0796b021_off_config.csv",
+        "sha256": "a5be37a4a7adcea92feba1b5029f173142dd507d64626fcc4de42462516c313b",
+        "size": 7431
+      },
+      "events": {
+        "path": "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/off/source/w33h1_20261027_005658_UTC_0796b021_off_events.csv",
+        "sha256": "9620f1ad06e4b4ce437d225453174c9021763fcb35c74a02b91374dda96ad060",
+        "size": 16881450
+      },
+      "lower_bars": {
+        "path": "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/off/source/w33h1_20261027_005658_UTC_0796b021_off_lower_bars.csv",
+        "sha256": "a29cbb37bfc67c5ce768fda2c6515c6ff72dfd0cac96c0c666ce99449c696aeb",
+        "size": 4313368
+      },
+      "upper_bars": {
+        "path": "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/off/source/w33h1_20261027_005658_UTC_0796b021_off_upper_bars.csv",
+        "sha256": "c7945a2cf0ae4ccf05eb1e82cd6de70aca54eda34307b426982a8ae35747bb67",
+        "size": 864065
+      },
+      "raw_deals": {
+        "path": "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/off/source/w33h1_20261027_005658_UTC_0796b021_off_raw_deals.csv",
+        "sha256": "c4855001651cebc6abd38b1394882dc496c124677244301f7b81b1977458cf1e",
+        "size": 14442
+      },
+      "daytrade": {
+        "path": "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/off/source/w33h1_20261027_005658_UTC_0796b021_off_daytrade.csv",
+        "sha256": "d8a5c7549845ff60f6ff7ec0a6632328df639c846b37154b3056f9b53a51119c",
+        "size": 39888
+      },
+      "partial": {
+        "path": "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/off/source/w33h1_20261027_005658_UTC_0796b021_off_partial.csv",
+        "sha256": "a9fe45d8d4cf59460a8e126142b7db041b8f2345481bf8d6b87def4db2b46bf1",
+        "size": 22021
+      },
+      "h1_efficiency": {
+        "path": "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/off/source/w33h1_20261027_005658_UTC_0796b021_off_h1_efficiency.csv",
+        "sha256": "812989acb893dec51ce4190cdfb1d66343b820f60e0c04186dcd956eedfb92a9",
+        "size": 33512
+      },
+      "chop": {
+        "path": "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/off/source/w33h1_20261027_005658_UTC_0796b021_off_chop.csv",
+        "sha256": "f10748560b3611486da409dad8740dd935224383a2a18bd5a8375ffab2c35f4e",
+        "size": 412166
+      },
+      "context": {
+        "path": "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/off/source/w33h1_20261027_005658_UTC_0796b021_off_context.csv",
+        "sha256": "d07c4c271f9c864b8994ee28fde1c2d4ea27640dd4a2ef6b59083e282504ff00",
+        "size": 154850
+      },
+      "positions": {
+        "path": "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/analysis/positions.csv",
+        "sha256": "7c4bd894e2476c4972b94e4144bc57e25c7fe753c3e705fc534e5139142763cb",
+        "size": 12445
+      }
+    },
+    "off_entries": 29,
+    "monthly_counts": {
+      "2025.01": 29
+    },
+    "source_clock": "BROKER_SOURCE_TIME_UNVERIFIED_UTC",
+    "actual_account_restart": "January and February start separate accounts; Feb-Mar continuous",
+    "tick_limit": "Jan reported pure real-ticks; Feb-Mar6absent+14discardedminutes generated with identicalarms; full tickstream not exported"
+  },
+  "native_febmar": {
+    "base": "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3",
+    "source": {
+      "config": {
+        "path": "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/off/source/w33h1fm_20261027_013515_UTC_d6dba4c3_off_config.csv",
+        "sha256": "cabe8c5d59579b117990125f099fb018d5024d740338afa64778993646f8130b",
+        "size": 7433
+      },
+      "events": {
+        "path": "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/off/source/w33h1fm_20261027_013515_UTC_d6dba4c3_off_events.csv",
+        "sha256": "26ac32a33c8e0bd9c6bbf892af3fb53aeeddca51a766466ca1d0808c678d57fd",
+        "size": 33024113
+      },
+      "lower_bars": {
+        "path": "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/off/source/w33h1fm_20261027_013515_UTC_d6dba4c3_off_lower_bars.csv",
+        "sha256": "6db817e26e27affa18288dc84028df757c82af5ad623c30cad4e907caff772e1",
+        "size": 8054820
+      },
+      "upper_bars": {
+        "path": "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/off/source/w33h1fm_20261027_013515_UTC_d6dba4c3_off_upper_bars.csv",
+        "sha256": "1dbfc202fd5059d5d5ffa4f46dbe6cf8c1fc1a4b5baf8e0b49fbbef7f15ea113",
+        "size": 1613528
+      },
+      "raw_deals": {
+        "path": "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/off/source/w33h1fm_20261027_013515_UTC_d6dba4c3_off_raw_deals.csv",
+        "sha256": "1225715e1c5456de53eebc0149e5ef9be35f0d277a380e8bd00e65581f64716b",
+        "size": 38489
+      },
+      "daytrade": {
+        "path": "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/off/source/w33h1fm_20261027_013515_UTC_d6dba4c3_off_daytrade.csv",
+        "sha256": "386664ae55bbd8fe62d0fc9721a84c539ebff8223bcecb9cd9fa314abd3d1811",
+        "size": 120537
+      },
+      "partial": {
+        "path": "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/off/source/w33h1fm_20261027_013515_UTC_d6dba4c3_off_partial.csv",
+        "sha256": "148c8ed17885d69e37dbb30acf6509f21f080e0a8f817a9620c4dad953e506d1",
+        "size": 82888
+      },
+      "h1_efficiency": {
+        "path": "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/off/source/w33h1fm_20261027_013515_UTC_d6dba4c3_off_h1_efficiency.csv",
+        "sha256": "eb6e08c100ae994c8afc6290b8bf29c3b8f2cb83c20b11d44d598393927d3592",
+        "size": 77938
+      },
+      "chop": {
+        "path": "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/off/source/w33h1fm_20261027_013515_UTC_d6dba4c3_off_chop.csv",
+        "sha256": "b59e7b9b8d9c964ce498f79a12098fcb6ce9f40b7dd6fa8bf1095328827f4b4f",
+        "size": 908370
+      },
+      "context": {
+        "path": "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/off/source/w33h1fm_20261027_013515_UTC_d6dba4c3_off_context.csv",
+        "sha256": "a04a984f1358d5c58bd59a16f17e1f66ae7dffdc4e0521c1fdeab2968606d320",
+        "size": 346712
+      },
+      "positions": {
+        "path": "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/analysis/positions.csv",
+        "sha256": "0890dfb04b770d99072153c68bdcd47e592fee16995def6a07329b8f72180218",
+        "size": 30078
+      }
+    },
+    "off_entries": 71,
+    "monthly_counts": {
+      "2025.02": 28,
+      "2025.03": 43
+    },
+    "source_clock": "BROKER_SOURCE_TIME_UNVERIFIED_UTC",
+    "actual_account_restart": "January and February start separate accounts; Feb-Mar continuous",
+    "tick_limit": "Jan reported pure real-ticks; Feb-Mar6absent+14discardedminutes generated with identicalarms; full tickstream not exported"
+  }
+}

@@ -1,0 +1,497 @@
+{
+  "files": {
+    ".company/qa/2026-10-27-wave33-regime-diagnosis.md": {
+      "size": 1652,
+      "sha256": "62c3db304cd91f4d80c3f8d55a48c38e7d8534c6a72ba96c35f380fb42c9f995"
+    },
+    "content/seeds/2026-10-27-losing-streak-vs-entry-phase.md": {
+      "size": 1359,
+      "sha256": "93bba10321e0ef6e8426353c4fc95dbf451c14f30fc83bd58b305ae24aa2e849"
+    },
+    "docs/devlog/2026-10-27-wave33-regime-diagnosis.md": {
+      "size": 2501,
+      "sha256": "013d5b992894b367cef8ebb3df9ab191ca40c37174af9f8579400c23b55572d1"
+    },
+    "knowledge/backtests/2026-10-27-wave33-regime-diagnosis.md": {
+      "size": 2543,
+      "sha256": "1822dc262b51d45a4a15a084307fd9bf27718eb93fc190efea6ebf62e4e20d1e"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/all_features.csv": {
+      "size": 560013,
+      "sha256": "02ffb4c29f8f3c8fd8f0d555e35cbb5de29dd3329af4cb8db39564a1af59e438"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/all_fixed_cells.csv": {
+      "size": 185144,
+      "sha256": "ff015b6188a3fb3e9e4b4ce6f448340b734e5c4fb44e299166cd9b52f77fb627"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/all_fixed_contrasts.csv": {
+      "size": 11972,
+      "sha256": "712ab9b1cf8582703819da3870df6f6dc32417028cdf7b8c05554fad284a2bb6"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/cases/case_01.png": {
+      "size": 138768,
+      "sha256": "2d05a8f10bfca2a5c76c43b7c5ab5ef036df2e4101cd00dbc51b06b51f1deca2"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/cases/case_02.png": {
+      "size": 160478,
+      "sha256": "bf712f4c82e0b941a4aadea17eacf63ade4e80a9521d3b89d8ef2d0dcae2943f"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/cases/case_03.png": {
+      "size": 150297,
+      "sha256": "0d03bbe531177e9f1d144b0d18292b025c935690939ccb9c48663039bde62a0d"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/cases/case_04.png": {
+      "size": 139195,
+      "sha256": "7f7dc9384c03d0c4ddd8cfb96714947fff0338b125d8bd01cb98699812b8a810"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/cases/case_05.png": {
+      "size": 158934,
+      "sha256": "da204f62d93f8857ca129709fb67f7f264db4a51c00b13bf848aa191abf5b2d1"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/cases/case_06.png": {
+      "size": 144097,
+      "sha256": "2cb68c8d2ebd9965c21f3c9803a995583885a5bebed16cc2d0ca599b1045902c"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/cases/case_07.png": {
+      "size": 151145,
+      "sha256": "0d68dd1b0075bf87b9432b8a0a70e4dc085d71df01e95cf1ab0389c5f1ae3238"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/cases/case_08.png": {
+      "size": 156058,
+      "sha256": "d26806f822f18e79dc3ae8c94653fbf508c55437c9eaa42ad38eadf53bfad49c"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/cases/case_09.png": {
+      "size": 155984,
+      "sha256": "eb256d8c979b36b3a42590e674305a95c4451741e2e98af0678fa4113c8576fa"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/cases/case_10.png": {
+      "size": 158984,
+      "sha256": "6ccda92ed100913cc1f628cf684be4024d332d51581b4bea17f9d9ff01faa4bd"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/cases/case_11.png": {
+      "size": 170598,
+      "sha256": "4ecbafc87bfb6480f739c3a981b24978eb6083b2c7bc057bcc1e8af21cd6bbe5"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/cases/case_12.png": {
+      "size": 143078,
+      "sha256": "2b06983d051f09c918dca8fc28bc9fd4a165adbbbda54c0a596ca65bc197fa64"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/cases/case_13.png": {
+      "size": 159614,
+      "sha256": "efb12d799098b4eb1e882145ad8fe6834dded5aa4ccb06845df790b404445070"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/cases/case_14.png": {
+      "size": 156688,
+      "sha256": "6f5c7f0e43bb8738130b9de21e1b5e877fd509241bad1e42671302c420df1849"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/cases/case_15.png": {
+      "size": 165750,
+      "sha256": "876d01ded064edb92e07d3f1d8ba554c0c9ef219384e4da6c65dcf1618c7c9ea"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/cases/case_16.png": {
+      "size": 156024,
+      "sha256": "dbddc338cf08eb08354c9d971c3bac7f4c58047ed0968262d9592b6ff1f88290"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/cases/index.html": {
+      "size": 3453,
+      "sha256": "e12dab2ada6502f9f0be409f9685ab1371e52adec859a8db0639c348057cf8c6"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/cases/manifest.csv": {
+      "size": 2947,
+      "sha256": "4cf7dce65380f6153e27fd7cc3fa5ed87edb4cfe57989e3869a7a25b54498495"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/completion_audit.json": {
+      "size": 60294,
+      "sha256": "b5d5a29e31ac554216e5511b1b5d30b3fe53c910f681812ffc9c47fc7e09b85c"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/consolidation_audit.json": {
+      "size": 7419,
+      "sha256": "047eaf0ba0ad947837fff3d551f12fbf55ed5d078d924d1c0965378c86d4223c"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/core/audit.json": {
+      "size": 2154,
+      "sha256": "ef228c87f84dfe0490f8a9ce74252071c8a4d4367b8f660ffcab5d0d77235bb7"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/core/availability_audit.csv": {
+      "size": 7697,
+      "sha256": "4550c17b22d09ac18feaeddd9cd0072b52e8babc61fce8932ef30083e9805e18"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/core/definitions.json": {
+      "size": 2457,
+      "sha256": "6fa02946c51a9903a4a78f2b3ee931475a481844d602da9e770be08fc32176d5"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/core/features.csv": {
+      "size": 101732,
+      "sha256": "7504b923d350612c4db1d8e51d8780317ee6cc77bf606c8199460a2353cf12b7"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/core/fixed_cells.csv": {
+      "size": 48908,
+      "sha256": "3fff9bfb6cdd12179bd09b1cccf16386a2768613d1a369f7515f84403abd3529"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/core/scale_outcome_diagnostic.csv": {
+      "size": 2177,
+      "sha256": "e3d8d86f1fb63c958acd4650f099f16ac0b11a03379c21928b4805a6cce0aaaf"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/diagnostic_overview.png": {
+      "size": 124843,
+      "sha256": "5930e9273b8de43df35e84edd730c8fab72cdffc0f28e2c6cf597e3db6ee63b7"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/entries.csv": {
+      "size": 41735,
+      "sha256": "b7f2d6324f6fe2f455ec008b87772ed4e249831096edf47ebecdc05bc7df9574"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/aggregate_prefix_audit.csv": {
+      "size": 12290,
+      "sha256": "ba803bfecdd926f43af26029da9473a50f895aaa2dc422c06cb8ff4f790bba2b"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/all_cell_members.csv": {
+      "size": 323116,
+      "sha256": "b60361f0103b3245d91346ae7096193e81dc1cd90dd78e5e41787164f684c4ce"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/analyze_htf.py": {
+      "size": 26761,
+      "sha256": "7128c60d80f726eed07c5710083b34e3fe0002a493db3e5ca90716cf98f1d549"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/audit.json": {
+      "size": 3515,
+      "sha256": "ebcd0db5653e965004db96630401590718af6535b98a499858418ebf58bfabd9"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/baseline.csv": {
+      "size": 1707,
+      "sha256": "568b7bd77dbe06e55b92801559b417deebc6e4b3011ed1895f3adf5a87b10c40"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/continuous_by_outcome.csv": {
+      "size": 25907,
+      "sha256": "177e7d3f7eea01bab438cfa890b5d2c5001555db2e1fd26b152646065781f143"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/day_cluster_bootstrap.csv": {
+      "size": 4725,
+      "sha256": "a676db9a20613d51509a340d7af934259d559cb6dfbb2e3eb1d2a39013fef43f"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/definitions.json": {
+      "size": 7430,
+      "sha256": "28c65de0390c11812cc81d7e44a38988c7b44feb831d1bca00a2a45bbdd1af19"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/DEFINITIONS.md": {
+      "size": 3187,
+      "sha256": "c9947a63362f597630358497c144ead6f617db52b275fe569ef756605d1fb886"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/descriptive_overlaps.csv": {
+      "size": 4176,
+      "sha256": "5e5f85a4752d727f92f0f543676351ebd27b36f837ebd10b2db9c2859c455af9"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/entry_causal_audit.csv": {
+      "size": 9255,
+      "sha256": "897eb3401f34d3f33b52889dc6b0e903655da1ea9d07e2f48b44070ef1c09f26"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/features.csv": {
+      "size": 329828,
+      "sha256": "ad246739b6aeff163e19519457bf74ed1d979c3d14a474f0addc189e2e704d28"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/fixed_cells.csv": {
+      "size": 110691,
+      "sha256": "cde06f510b4f6e058432941cf1cd07c634a30394842db5c3acb465883153ad1d"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/fixed_contrasts.csv": {
+      "size": 27535,
+      "sha256": "d5b3e2666190b500c6f8a90410dac94c79f2a99769f33e74357bdb6be7d77514"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/incomplete_h1.csv": {
+      "size": 212,
+      "sha256": "864939d5b9392511f73c40346f64709fb7f685468919acbd00074b5a818f474b"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/incomplete_h4.csv": {
+      "size": 2923,
+      "sha256": "002e39cf192f99eaa46e260beda5beaaaf7b607c81b6af0b1bd61670688bc806"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/leave_one_day_out.csv": {
+      "size": 59835,
+      "sha256": "325a1f135df173368ee1b16fdcf60d2e5723651146c791319461d310d2108031"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/measurement_audit.json": {
+      "size": 912,
+      "sha256": "5fb5f7da1f3e7d41bca46c05afaaddf4635112e2872393e5d33cb84d39f2b96e"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/month_direction_standardized.csv": {
+      "size": 10745,
+      "sha256": "7a68b02aadf124dfb15bb0861864e6f48c392cde440ecdb9028b1864a74b78f1"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/README.md": {
+      "size": 11754,
+      "sha256": "03aa07947e93548f58b24442b73b60ce6a5dc06d134730aac5046120a0290e03"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/sensitivity.py": {
+      "size": 5269,
+      "sha256": "68d08d48283bf7246633644fbd2fd30b19767d083fa2104730623a498da6ec0a"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/write_report.py": {
+      "size": 14859,
+      "sha256": "cb77de12d9c3190b0dc934d760c5ac55e5c294e10b4590b39e99ac236202504b"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/PLAN.md": {
+      "size": 4887,
+      "sha256": "cd590e57d6f70d50990c7aa2f6cb90e2f99790c1c23cf9f910fa2393976534a1"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/README.md": {
+      "size": 15165,
+      "sha256": "a7d5debb2e1ede87f639c84743b9c4ce1049c5ff9210437e64e1493ffc406496"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/render_audit.json": {
+      "size": 567,
+      "sha256": "9f03187edc3fca6d6ba76c0fc3e71f89f2f96e6edff56c2943959cd6878f5621"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/review/consolidation_independent_audit.json": {
+      "size": 581,
+      "sha256": "936ac4e91e285d2659fc9ed78192d821c9a484fef7cc760084024260438885ed"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/review/consolidation_review.md": {
+      "size": 4056,
+      "sha256": "2d23dc08c28fd0c5fa8d0f55a8a3276a5fc74560c79b66ecade7a4cfb7656278"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/review/verify_consolidation.py": {
+      "size": 4126,
+      "sha256": "083c22052dcd3f2597e5d119f9e441ad660270069e566a32a7aa586d7b1e298d"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/selected_diagnostic_contrasts.csv": {
+      "size": 1100,
+      "sha256": "51e6ad8a0000cfdddb5c4dbcb1fb3063bf86078a90bcacde12e5ca2048f4bf3e"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/selected_overlap_cells.csv": {
+      "size": 2901,
+      "sha256": "fa85df533470fc29b95092fa4fb8289054cb4179c091f515409f58d3824daeb0"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/analyze.py": {
+      "size": 28438,
+      "sha256": "cca117d83adea6c184e5514328aa1d7c36b251c530867efc121903b31eac99d6"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/annual_clock_audit.json": {
+      "size": 838,
+      "sha256": "52115380a8edbba594124189975cfc6ef7134efee4bf1e9e259e9df7a18aaae4"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/annual_clock_cells.csv": {
+      "size": 759173,
+      "sha256": "a89fb6b60146c498e3f4ee54b91e84f9ff1f79945708174901a7f723fcb63213"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/annual_clock_counterevidence.py": {
+      "size": 2884,
+      "sha256": "8238ac91beba2b96fc001c22d1ba4ae2b3ee00e35d104f201c36a5c39379818e"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/annual_inventory.csv": {
+      "size": 4266,
+      "sha256": "9cfe48078c19b344cefcc6820d7a6b434e3481de1110c0073fa948319f2fc394"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/annual_inventory.py": {
+      "size": 3823,
+      "sha256": "8cab3f4ee84bb5012af4b93f3e894a295b29e1369ececc34c4cf558f766fb7db"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/annual_inventory.stdout.json": {
+      "size": 16156,
+      "sha256": "8be9c22c1667c5d88e8690ce9bd463d748b4ff12157a41c896e957206be17351"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/annual_inventory_audit.json": {
+      "size": 959,
+      "sha256": "4283afa6645b786d22592dc20a8360e11fa15d0b27b352f3a991a44b73ac726f"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/audit.json": {
+      "size": 2113,
+      "sha256": "670517276955efbd74eb87ffe9bbaa01093e071747077aa5e5c1ec2d25e2857a"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/clock_contrasts.csv": {
+      "size": 3314,
+      "sha256": "2f37a8d19940d544df0d15817580e9b55a935cdb789a03595a8d08333900dff4"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/costs_and_risk.csv": {
+      "size": 3370,
+      "sha256": "581db8a540cc1eae04daf93a2a705a90cf3cea5b49d79d93bdaa5a2712ee755a"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/daily.csv": {
+      "size": 10904,
+      "sha256": "18056840a8e0db47078a1987c302eb1c555039877d674148e28d31773c796022"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/day_cluster_intervals.csv": {
+      "size": 2312,
+      "sha256": "cba4843a25143cb11d12dfc169c48767e973a73eabb9d0afc8757684a5100932"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/entries_execution.csv": {
+      "size": 77880,
+      "sha256": "eb99fffdfdf3c10cca1f5f1b5a633118e247d8854dba9c264d5368f1e933a837"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/episodes.csv": {
+      "size": 15891,
+      "sha256": "fe2e77b0444bcaad5abba76ab9d9a4ce6592e306ab244a2e2c0b780b81403803"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/event_census.csv": {
+      "size": 4115,
+      "sha256": "15a4b70a75d1446df6c9b148b58bbc92ea9c16da786be9099a0bc306d0901ca0"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/final_audit.json": {
+      "size": 3017,
+      "sha256": "bc478b8390f03f6cfe289191f9fb07c9820b7cbbac1dabd774eaf96cefd7743e"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/finalize.py": {
+      "size": 18640,
+      "sha256": "cf8fc53cd6c25be5f7d1a103e1d22c1763af22ddcad8ad08b8c29c499b82ce47"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/fixed_groups.csv": {
+      "size": 111865,
+      "sha256": "e01a16f537c9f068250af1eccffccdc06a62044168803598ea4c71c231c6e534"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/losses_after_1r.csv": {
+      "size": 591,
+      "sha256": "1dd091ad3990c7d066d1c709ca99ac10685c7ce6c5d5c296cf5da77a4a386ce6"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/monthly_direction.csv": {
+      "size": 2697,
+      "sha256": "bcd8adb88a38979bd549ea9f604b777d92e50c326364b770bb78f85de5d241b2"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/monthly_sampling.csv": {
+      "size": 1472,
+      "sha256": "39d4256a869c7db6826d59addb22034b6ed2c11f29eb43245af221bb4dba48aa"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/README.md": {
+      "size": 11842,
+      "sha256": "46469f4bfe969e56bd273e93157c935ff740c8ff7fa27644ca0b23f896698245"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/rejected_requests.csv": {
+      "size": 1905,
+      "sha256": "cd618e39aeffa41656f9c6058ca25aa525bac860cd28ed7ff5c0bcd0b5283882"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/rollover_cases.csv": {
+      "size": 853,
+      "sha256": "6af61ec288a448f6029387e891ef5e851c65e853d16b9d65493a5ef83968fd07"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/sequence_execution.png": {
+      "size": 152219,
+      "sha256": "e04aab1ec1c83f467f41233960484315210c6fa4e8df4748bd21102c97ca5a9e"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/sequence_nulls.csv": {
+      "size": 23129,
+      "sha256": "a0e6d80b9328263248c93f1f1a065e25ead2b3508a6a7ec200940d445da1af6d"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/sequence_nulls_adjusted.csv": {
+      "size": 23410,
+      "sha256": "d835bca9f27d03b562e5a252bec59c56260ff3fc4ca8585f7446a0c3f5537aca"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/stop_fill_deviation.csv": {
+      "size": 11985,
+      "sha256": "064fb6d9e8e95c658427608243b90301354e51f66655418e3c773060c6f39e43"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/summary.json": {
+      "size": 3021,
+      "sha256": "5eb0904f4be0d0b90be54c9d768af65911f35607a2631375043914ac329d63dd"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/source_manifest.json": {
+      "size": 7544,
+      "sha256": "d1993c2712b8a8ff45181e7c206028e035f2d4530a101080a41d88c9c21b46ae"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/structure/annual_extension/audit.json": {
+      "size": 1436,
+      "sha256": "23d73e1c7b71f1fd3ed04a50dbc8968e52f32da0822f714af80d96c4f0b249f5"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/structure/annual_extension/features.csv": {
+      "size": 72862,
+      "sha256": "ef667d85e4f62e5e85f1a6342b37603730a372d33509e00d975f2e21653c05a2"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/structure/annual_extension/fixed_cells.csv": {
+      "size": 2292,
+      "sha256": "48f6108e8f7b1e4b00abe59e13a9e4fdcccfca19b38549b30c65c498d0222ce2"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/structure/annual_extension/README.md": {
+      "size": 4181,
+      "sha256": "5593b4b941a1ac3bbbd01201134f30953da2b2b2ad5467d290da4d1fbd98b97c"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/structure/annual_h1_direction/audit.json": {
+      "size": 1126,
+      "sha256": "abeee2bb6bdb2e36571a54302ae5ee56c1ee4e532e877f78b35006a71c2c5fc8"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/structure/annual_h1_direction/features.csv": {
+      "size": 163117,
+      "sha256": "4fda6560ed7c3be652b013df032803216134b76ff9f492f8a6d69882f187b0cf"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/structure/annual_h1_direction/fixed_cells.csv": {
+      "size": 4020,
+      "sha256": "8a77245ab2266bba585c111035b26939ecc10c567ce0a3a058b7300ceb3d8f66"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/structure/annual_h1_direction/README.md": {
+      "size": 4428,
+      "sha256": "61bbe43d24ed21d5298a8eda17d167ca03e67dba3a815ef19409c84984f124ca"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/structure/audit.json": {
+      "size": 5160,
+      "sha256": "f1bd4ca20a73c886b45781378d3905f03f59d69acc0c3d4516b965245bf16961"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/structure/availability_audit.csv": {
+      "size": 12842,
+      "sha256": "f628a72aa1c38920c135c8a24679d5a43ff438d571e6559e58feea6cdbdf20f8"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/structure/continuous_summary.csv": {
+      "size": 162796,
+      "sha256": "0674bf6d02f99ee5960f2f1f4123c0f60fe4f5ce2714a9c4da493b180e63ab52"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/structure/definitions.md": {
+      "size": 6913,
+      "sha256": "d2b2b6bb137e4ba30c57ff8ce1700f102259efb43baa1f391c55b6ee684bc9be"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/structure/features.csv": {
+      "size": 107378,
+      "sha256": "37e57742ac649ee4d397f76726e8f12d65c393d1debc39624ae7cecd4dbe533a"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/structure/fixed_cells.csv": {
+      "size": 51154,
+      "sha256": "9a7b1521d029647353f1736a2541cbb3088129d7acd3a42cbeff7e30ee939707"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/structure/README.md": {
+      "size": 9814,
+      "sha256": "41fe7197f90d16eb11ed32b3a90417fdc470a456682e5e82d266acee28e8db41"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/structure/representative_cases.csv": {
+      "size": 10572,
+      "sha256": "2a897942e43ca1adf9c57df9ac483859b4b81e0e4d4b7871a3e2d93a8b91bd7b"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/structure/representative_event_traces.csv": {
+      "size": 38449,
+      "sha256": "9191482f19e1c7243cde6aec5e9bf1c7cd262ee2f64466e84ca0d5f0c5a5041b"
+    },
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/structure/stability.csv": {
+      "size": 1711,
+      "sha256": "abf560c45b6b303ecb20997da23a6c7cbe3d15dc1529dcc9725e4e8dd0318cce"
+    },
+    "tools/wave33_visual/regime_annual_extension.py": {
+      "size": 6373,
+      "sha256": "666f7bf20d01670a0d6d6d032bceb19b79337e6b15c92e8c0dbf47c9fdc2763f"
+    },
+    "tools/wave33_visual/regime_annual_h1_direction.py": {
+      "size": 6926,
+      "sha256": "9a8fefeeba5279944fb40f9f1e3dc3bbaf374a3c3d19ea9333b0717fdc932fec"
+    },
+    "tools/wave33_visual/regime_complete.py": {
+      "size": 9986,
+      "sha256": "2630cb004a283972f04edf7762c081b9d3f08016b22fc9d43b3d61de0a79bcf2"
+    },
+    "tools/wave33_visual/regime_consolidate.py": {
+      "size": 7957,
+      "sha256": "2de0a1d308c66dedaed20ea4f039c8d19e197821620597646e0205aa8d3c6109"
+    },
+    "tools/wave33_visual/regime_core.py": {
+      "size": 10487,
+      "sha256": "2ee8999c6c7a3aeabb8e981532debbc167ead7df32ef2f773b6d3cbcb71b75c5"
+    },
+    "tools/wave33_visual/regime_prepare.py": {
+      "size": 2643,
+      "sha256": "6950baa726aac9a0c0a432ebc27f36e090f37cd1d5129ac53c4cec14eb0d6dca"
+    },
+    "tools/wave33_visual/regime_render.py": {
+      "size": 10550,
+      "sha256": "3d349b1637c715be833ea4df6515949af73af61ee72f6ea8ca300411db8fb58c"
+    },
+    "tools/wave33_visual/regime_structure.py": {
+      "size": 22079,
+      "sha256": "76a75683f337a1e13a3c47b03446b4c5cf6844e1f7ce70fad8b9a36770f3698f"
+    }
+  },
+  "excludes": [
+    "artifact_manifest.json itself",
+    "__pycache__"
+  ],
+  "source": "completion_audit.json"
+}

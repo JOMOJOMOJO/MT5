@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "self_tests": 10,
+  "unique_entries": 1127,
+  "cohorts": {
+    "archive_2020_v180B": 353,
+    "archive_2023_2024_v180B": 674,
+    "current_2025_v192": 100
+  },
+  "primary_label_rows": 3381,
+  "saved_label_rows": 5187,
+  "fixed_rr": [
+    1,
+    2,
+    3
+  ],
+  "max_holding_hours": 24,
+  "data_ranges": {
+    "2025": [
+      "2024-12-31 23:57:00",
+      "2025-03-31 23:56:00"
+    ],
+    "2020": [
+      "2019-12-31 23:58:00",
+      "2020-12-31 23:56:00"
+    ],
+    "2023_2024": [
+      "2022-12-30 23:56:00",
+      "2024-12-30 23:56:00"
+    ]
+  },
+  "overlap_ohlc_identical": {
+    "2025": 0,
+    "2020": 0,
+    "2023_2024": 0
+  },
+  "input_hashes": {
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/entries.csv": "b7f2d6324f6fe2f455ec008b87772ed4e249831096edf47ebecdc05bc7df9574",
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/source_manifest.json": "d1993c2712b8a8ff45181e7c206028e035f2d4530a101080a41d88c9c21b46ae",
+    "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/off/source/w33h1_20261027_005658_UTC_0796b021_off_events.csv": "9620f1ad06e4b4ce437d225453174c9021763fcb35c74a02b91374dda96ad060",
+    "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/off/source/w33h1_20261027_005658_UTC_0796b021_off_config.csv": "a5be37a4a7adcea92feba1b5029f173142dd507d64626fcc4de42462516c313b",
+    "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/off/source/w33h1fm_20261027_013515_UTC_d6dba4c3_off_events.csv": "26ac32a33c8e0bd9c6bbf892af3fb53aeeddca51a766466ca1d0808c678d57fd",
+    "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/off/source/w33h1fm_20261027_013515_UTC_d6dba4c3_off_config.csv": "cabe8c5d59579b117990125f099fb018d5024d740338afa64778993646f8130b",
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/structure/annual_extension/features.csv": "ef667d85e4f62e5e85f1a6342b37603730a372d33509e00d975f2e21653c05a2",
+    "reports/backtest/runs/wave33_v180_2020/20261023_164915_831ff154/v180_b_both/events.csv": "a95db0f65dda76e40f6b8881d066160b3575cad86410e4b750c859957d9d6457",
+    "reports/backtest/runs/wave33_v180_2020/20261023_164915_831ff154/v180_b_both/config.csv": "cc54848255b9f6ad0ebb443b196451cd10ecdb2ae26323c4c2bd4b37f232a68c",
+    "reports/backtest/analysis/wave33_winner_features_20261027/inventory/frozen_v180_2023_2024/config.csv": "4c000afa1b2c60a1bc110a9d48b282cede5d3203bf580d4d624b77b906596606",
+    "reports/backtest/analysis/wave33_winner_features_20261027/inventory/v180_2023_2024_entry_events.csv": "e468e6ad7a4dcd6ab424549b6663d865e190e8887ce65ba6d56de0efc55b3211",
+    "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/off/source/w33h1_20261027_005658_UTC_0796b021_off_lower_bars.csv": "a29cbb37bfc67c5ce768fda2c6515c6ff72dfd0cac96c0c666ce99449c696aeb",
+    "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/off/source/w33h1fm_20261027_013515_UTC_d6dba4c3_off_lower_bars.csv": "6db817e26e27affa18288dc84028df757c82af5ad623c30cad4e907caff772e1",
+    "reports/backtest/runs/wave33_v180_2020/20261023_164915_831ff154/v180_b_both/lower_bars.csv": "9478f6c4511de29ed75af74fc4f160cf1bd2b3fb38b17d9a9ceb065390de2b4d",
+    "reports/backtest/analysis/wave33_winner_features_20261027/inventory/frozen_v180_2023_2024/lower_bars.csv": "9fe2ecbb6a8b9ea98d497993910e65f2164eed6f2c17ff4978eaceee1e6f48e9"
+  },
+  "native_tick_validation": false,
+  "short_ask_validation": false,
+  "fee_swap_model": false,
+  "note": "NO EA CHANGES; NO MT5 LAUNCH; OHLC INTERVAL DIAGNOSTIC ONLY"
+}

@@ -1,0 +1,2158 @@
+{
+  "status": "PASS_WITH_DATA_AND_EXPLORATORY_LIMITATIONS",
+  "verified_at_utc": "2026-10-27T14:27:32.129610+00:00",
+  "checks": 423,
+  "failures": [],
+  "source_files_hash_matched": 22,
+  "protected_prior_files_hash_matched": 125,
+  "deployment_repo_and_frozen_files_hash_matched_each": 34,
+  "entries": 100,
+  "wins": 39,
+  "losses": 61,
+  "flags": 47,
+  "fixed_cells": 1692,
+  "native_year": 2025,
+  "native_months": [
+    "2025-01",
+    "2025-02",
+    "2025-03"
+  ],
+  "old_year_not_pooled": 2020,
+  "case_images": 16,
+  "additional_mt5_runs_started": 0,
+  "ea_or_setting_changes": false,
+  "new_filters_adopted": [],
+  "existing_h1_er_default": "OFF",
+  "visual_inspection": [
+    "diagnostic_overview.png",
+    "cases/case_16.png"
+  ],
+  "visual_scope": "archived candle reconstruction; not native MT5 screenshot QA",
+  "limits": [
+    "100 fixed OFF entries, exploratory and prior-mined",
+    "Holm47 does not cover all previous or continuous exploration",
+    "permutation exchangeability and day resampling do not preserve multi-day regimes",
+    "Jan and Feb have separate account starts",
+    "Feb-Mar20 minutes substituted ticks, pure realtick gate unpassed",
+    "H1/H4 proxies from complete M5 bars; native OHLC/ATR/EMA equivalence unproven",
+    "2020 archives use other exits and generated ticks; no independent pooled replication",
+    "no causal, profitable, OOS, video agreement, demo or live pass"
+  ],
+  "check_details": [
+    {
+      "name": "source:native_jan:config",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source:native_jan:events",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source:native_jan:lower_bars",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source:native_jan:upper_bars",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source:native_jan:raw_deals",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source:native_jan:daytrade",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source:native_jan:partial",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source:native_jan:h1_efficiency",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source:native_jan:chop",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source:native_jan:context",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source:native_jan:positions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source:native_febmar:config",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source:native_febmar:events",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source:native_febmar:lower_bars",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source:native_febmar:upper_bars",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source:native_febmar:raw_deals",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source:native_febmar:daytrade",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source:native_febmar:partial",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source:native_febmar:h1_efficiency",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source:native_febmar:chop",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source:native_febmar:context",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source:native_febmar:positions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Include/Wave33Visual/BarOrder.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Include/Wave33Visual/Chop.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Include/Wave33Visual/ChopDisplay.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Include/Wave33Visual/ConnectedPair.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Include/Wave33Visual/ConnectedWave.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Include/Wave33Visual/DayTrade.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Include/Wave33Visual/DayTradeExecution.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Include/Wave33Visual/DayTradePartial.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Include/Wave33Visual/DayTradePartialExecution.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Include/Wave33Visual/DayTradePartialPolicyTests.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Include/Wave33Visual/DayTradePartialStops.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Include/Wave33Visual/DayTradePolicyTests.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Include/Wave33Visual/Display.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Include/Wave33Visual/Engine.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Include/Wave33Visual/LabelLayout.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Include/Wave33Visual/Ledger.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Include/Wave33Visual/OppositeExit.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Include/Wave33Visual/PriorContext.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Include/Wave33Visual/Room.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Include/Wave33Visual/ScaleOut.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Include/Wave33Visual/ScaleOutExecution.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Include/Wave33Visual/TesterRun.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Include/Wave33Visual/Types.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Include/Wave33Visual/Wave1Target.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/btcusd_20260124.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/btcusd_20260330_session_meanrev.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/btcusd_20260331_session_pair_rr.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/btcusd_20260401_compression_breakout.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/btcusd_20260401_intrabar_reversal.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/btcusd_20260401_overextension_flow.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/btcusd_20260401_regime_dual.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/btcusd_20260401_regime_single.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/btcusd_20260409_fractal_trend_research.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/ExpectedValue_LongOnly_BucketLab.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/ExpectedValue_LongOnly_RelativeScalper.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/ExpectedValue_MultiCurrency_FractalWave2TransitionTrader.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/ExpectedValue_MultiCurrency_FXBasket_ContextTrader.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/ExpectedValue_MultiCurrency_FXCurrencyStrengthTrader.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/ExpectedValue_MultiCurrency_FXElliottWaveRoadmapTrader.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/ExpectedValue_MultiCurrency_FXFractalDowElliottSessionTrader.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/ExpectedValue_MultiCurrency_FXRangeBoundaryReversion.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/ExpectedValue_MultiCurrency_FXSessionReversalPullbackTrader.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/ExpectedValue_MultiCurrency_ScoreScanner.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/ExpectedValue_MultiCurrency_TickShockResearch.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/ExpectedValue_MultiCurrency_TickShockScalper.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/ExpectedValue_MultiCurrency_TickShockTechnical4m2mCandidate.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/ExpectedValue_MultiCurrency_TickShockTechnicalCandidate.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/ExpectedValue_MultiCurrency_TickShockTechnicalResearch.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/ExpectedValue_NWave_Scalper.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/ExpectedValue_TickShockTwoStageBarrierCandidate.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/ExpectedValue_TickShockTwoStageCandidate.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/ExpectedValue_TickShockTwoStageCollector.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/ExpectedValue_USDJPY_TickShockMLHoldout.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/M15EnvironmentResearchReplay.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/RelativeContinuation.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/usdjpy_20260402_breakout_followthrough_long.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/usdjpy_20260402_downpersist_long.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/usdjpy_20260402_ema_continuation_long.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/usdjpy_20260402_followthrough_long.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/usdjpy_20260402_golden_method.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/usdjpy_20260402_long_stack.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/usdjpy_20260402_regime_buckets.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/usdjpy_20260402_round_continuation_long.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/usdjpy_20260402_zone_escape.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/usdjpy_20260409_round_quality_guarded.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/usdjpy_20260410_late_overextension_short_guarded.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/usdjpy_20260410_late_quiet_spike_short_guarded.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/usdjpy_20260410_m1_context_pullback.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/usdjpy_20260410_method2_s2_short_guarded.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/usdjpy_20260410_round_continuation_short_guarded.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/usdjpy_20260411_fractal_structure_method2_scaffold.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/usdjpy_20260411_fractal_structure_short_guarded.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/usdjpy_20260411_m5_short_breakout_guarded.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/usdjpy_20260411_triple_structure_method2_scaffold.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/usdjpy_20260413_failed_breakout_short_scaffold.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/usdjpy_20260414_dow_fractal_head_shoulders_engine.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/usdjpy_20260414_trend_continuation_pullback_engine.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/usdjpy_20260416_external_liquidity_sweep_failed_acceptance_engine.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/usdjpy_20260416_liquidity_sweep_failed_acceptance_engine.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/usdjpy_20260420_n_wave_third_leg_engine.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/usdjpy_20260421_higher_timeframe_swing_continuation_engine.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/usdjpy_20260421_tokyo_london_session_box_breakout_engine.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/USDJPY_3Wave_ContextResearch.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/USDJPY_3Wave_EntryResearch.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/USDJPY_3Wave_FeatureResearch.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/USDJPY_3Wave_FibHLExitResearch.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/USDJPY_3Wave_FibWave2Research.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/USDJPY_3Wave_HLEntryResearch.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/USDJPY_3Wave_HLRecognitionResearch.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/USDJPY_3Wave_M15PhaseResearch.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/USDJPY_M1_M5_3WaveIn3Wave_Long.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/USDJPY_M1_M5_3WaveIn3Wave_Long_CC.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/USDJPY_M1_M5_HL_Fib50_Long.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/USDJPY_Ready2024MLCollector.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/USDJPY_ReadyM15Audit.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/USDJPY_ReadyM15EMAOffResearch.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/Wave33ChopDiagnostic.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/Wave33DayTradePartialVerifier.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/Wave33DayTradeVerifier.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/Wave33VisualVerifier.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:mql/Experts/wrriam_fractal_add_range_for_btcusd_20250818.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:presets/wave33/Wave33Chop_v182_A_FilterOff.set",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:presets/wave33/Wave33Chop_v182_A_FilterOn.set",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:presets/wave33/Wave33Chop_v182_B_FilterOff.set",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:presets/wave33/Wave33Chop_v182_B_FilterOn.set",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:presets/wave33/Wave33Context_v183_A_FilterOff.set",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:presets/wave33/Wave33Context_v183_A_FilterOn.set",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:presets/wave33/Wave33Context_v183_B_FilterOff.set",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:presets/wave33/Wave33Context_v183_B_FilterOn.set",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:presets/wave33/Wave33DayTradePartial_v191_A_Visual.set",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:presets/wave33/Wave33DayTradePartial_v191_B_Visual.set",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:presets/wave33/Wave33DayTrade_v190_A_SLFixed_Visual.set",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:presets/wave33/Wave33DayTrade_v190_A_Visual.set",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:presets/wave33/Wave33DayTrade_v190_B_SLFixed_Visual.set",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:presets/wave33/Wave33DayTrade_v190_B_Visual.set",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:presets/wave33/Wave33Pair_v184_A_BothOff.set",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:presets/wave33/Wave33Pair_v184_A_BothOn.set",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:presets/wave33/Wave33Pair_v184_B_BothOff.set",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:presets/wave33/Wave33Pair_v184_B_BothOn.set",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:presets/wave33/Wave33Prior_v185_B_Off_Visual.set",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:presets/wave33/Wave33Prior_v185_B_On_Visual.set",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:presets/wave33/Wave33ScaleOut_v185_A_Off.set",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:presets/wave33/Wave33ScaleOut_v185_A_On.set",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:presets/wave33/Wave33ScaleOut_v185_B_Off.set",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "protected_prior:presets/wave33/Wave33ScaleOut_v185_B_On.set",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_repo:mql/Experts/Wave33H1EfficiencyVerifier.ex5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_repo:mql/Experts/Wave33H1EfficiencyVerifier.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_repo:mql/Include/Wave33Visual/BarOrder.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_repo:mql/Include/Wave33Visual/Chop.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_repo:mql/Include/Wave33Visual/ChopDisplay.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_repo:mql/Include/Wave33Visual/ConnectedPair.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_repo:mql/Include/Wave33Visual/ConnectedWave.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_repo:mql/Include/Wave33Visual/DayTrade.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_repo:mql/Include/Wave33Visual/DayTradePartial.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_repo:mql/Include/Wave33Visual/DayTradePartialExecution.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_repo:mql/Include/Wave33Visual/DayTradePartialStops.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_repo:mql/Include/Wave33Visual/Display.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_repo:mql/Include/Wave33Visual/Engine.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_repo:mql/Include/Wave33Visual/H1Efficiency.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_repo:mql/Include/Wave33Visual/H1EfficiencyExecution.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_repo:mql/Include/Wave33Visual/H1EfficiencyTests.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_repo:mql/Include/Wave33Visual/LabelLayout.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_repo:mql/Include/Wave33Visual/Ledger.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_repo:mql/Include/Wave33Visual/OppositeExit.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_repo:mql/Include/Wave33Visual/PriorContext.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_repo:mql/Include/Wave33Visual/Room.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_repo:mql/Include/Wave33Visual/ScaleOut.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_repo:mql/Include/Wave33Visual/TesterRun.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_repo:mql/Include/Wave33Visual/Types.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_repo:mql/Include/Wave33Visual/Wave1Target.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_repo:mql/Scripts/tests/Wave33H1EfficiencyTests.ex5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_repo:mql/Scripts/tests/Wave33H1EfficiencyTests.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_repo:presets/wave33/Wave33H1Efficiency_v192_B_OFF.set",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_repo:presets/wave33/Wave33H1Efficiency_v192_B_ON.set",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_repo:reports/backtest/runs/wave33_h1er_2025jan/launch.ps1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_repo:reports/backtest/runs/wave33_h1er_2025jan/PLAN.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_repo:reports/backtest/runs/wave33_h1er_2025jan/prepare.ps1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_repo:reports/qa/w33_h1eff_20261027/verify_static.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_repo:tools/wave33_visual/h1_er_fixed_compare.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_frozen:mql/Experts/Wave33H1EfficiencyVerifier.ex5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_frozen:mql/Experts/Wave33H1EfficiencyVerifier.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_frozen:mql/Include/Wave33Visual/BarOrder.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_frozen:mql/Include/Wave33Visual/Chop.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_frozen:mql/Include/Wave33Visual/ChopDisplay.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_frozen:mql/Include/Wave33Visual/ConnectedPair.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_frozen:mql/Include/Wave33Visual/ConnectedWave.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_frozen:mql/Include/Wave33Visual/DayTrade.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_frozen:mql/Include/Wave33Visual/DayTradePartial.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_frozen:mql/Include/Wave33Visual/DayTradePartialExecution.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_frozen:mql/Include/Wave33Visual/DayTradePartialStops.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_frozen:mql/Include/Wave33Visual/Display.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_frozen:mql/Include/Wave33Visual/Engine.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_frozen:mql/Include/Wave33Visual/H1Efficiency.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_frozen:mql/Include/Wave33Visual/H1EfficiencyExecution.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_frozen:mql/Include/Wave33Visual/H1EfficiencyTests.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_frozen:mql/Include/Wave33Visual/LabelLayout.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_frozen:mql/Include/Wave33Visual/Ledger.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_frozen:mql/Include/Wave33Visual/OppositeExit.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_frozen:mql/Include/Wave33Visual/PriorContext.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_frozen:mql/Include/Wave33Visual/Room.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_frozen:mql/Include/Wave33Visual/ScaleOut.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_frozen:mql/Include/Wave33Visual/TesterRun.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_frozen:mql/Include/Wave33Visual/Types.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_frozen:mql/Include/Wave33Visual/Wave1Target.mqh",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_frozen:mql/Scripts/tests/Wave33H1EfficiencyTests.ex5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_frozen:mql/Scripts/tests/Wave33H1EfficiencyTests.mq5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_frozen:presets/wave33/Wave33H1Efficiency_v192_B_OFF.set",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_frozen:presets/wave33/Wave33H1Efficiency_v192_B_ON.set",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_frozen:reports/backtest/runs/wave33_h1er_2025jan/launch.ps1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_frozen:reports/backtest/runs/wave33_h1er_2025jan/PLAN.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_frozen:reports/backtest/runs/wave33_h1er_2025jan/prepare.ps1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_frozen:reports/qa/w33_h1eff_20261027/verify_static.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "deployment_frozen:tools/wave33_visual/h1_er_fixed_compare.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_005658_UTC_0796b021:analysis/attribution/analyze.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_005658_UTC_0796b021:analysis/attribution/daily_effect.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_005658_UTC_0796b021:analysis/attribution/h1_precedence.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_005658_UTC_0796b021:analysis/attribution/matched_trades.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_005658_UTC_0796b021:analysis/attribution/new_on_fills.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_005658_UTC_0796b021:analysis/attribution/off_trades.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_005658_UTC_0796b021:analysis/attribution/on_trades.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_005658_UTC_0796b021:analysis/attribution/README.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_005658_UTC_0796b021:analysis/attribution/removed_off_fills.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_005658_UTC_0796b021:analysis/attribution/slices.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_005658_UTC_0796b021:analysis/attribution/summary.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_005658_UTC_0796b021:analysis/daily_entry_attribution.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_005658_UTC_0796b021:analysis/integrity/audit_native_integrity.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_005658_UTC_0796b021:analysis/integrity/integrity.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_005658_UTC_0796b021:analysis/integrity/off_journal_integrity_excerpts.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_005658_UTC_0796b021:analysis/integrity/on_journal_integrity_excerpts.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_005658_UTC_0796b021:analysis/integrity/README.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_005658_UTC_0796b021:analysis/matched_positions.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_005658_UTC_0796b021:analysis/math/audit.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_005658_UTC_0796b021:analysis/math/decimal_all_rows.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_005658_UTC_0796b021:analysis/math/independent_decimal_fixtures.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_005658_UTC_0796b021:analysis/math/native_logged_h1_closes.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_005658_UTC_0796b021:analysis/math/native_vs_complete_m5_proxy.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_005658_UTC_0796b021:analysis/math/off_incomplete_proxy_hours.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_005658_UTC_0796b021:analysis/math/old_archive_m5_overlap.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_005658_UTC_0796b021:analysis/math/on_incomplete_proxy_hours.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_005658_UTC_0796b021:analysis/math/paired_decisions.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_005658_UTC_0796b021:analysis/math/README.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_005658_UTC_0796b021:analysis/math/runtime_tests.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_005658_UTC_0796b021:analysis/math/summary.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_005658_UTC_0796b021:analysis/off_on_outcomes.png",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_005658_UTC_0796b021:analysis/performance.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_005658_UTC_0796b021:analysis/positions.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_005658_UTC_0796b021:analysis/README.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_005658_UTC_0796b021:analysis/summary.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_013515_UTC_d6dba4c3:analysis/attribution/analyze.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_013515_UTC_d6dba4c3:analysis/attribution/daily_effect.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_013515_UTC_d6dba4c3:analysis/attribution/h1_precedence.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_013515_UTC_d6dba4c3:analysis/attribution/matched_trades.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_013515_UTC_d6dba4c3:analysis/attribution/new_on_fills.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_013515_UTC_d6dba4c3:analysis/attribution/off_trades.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_013515_UTC_d6dba4c3:analysis/attribution/on_trades.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_013515_UTC_d6dba4c3:analysis/attribution/README.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_013515_UTC_d6dba4c3:analysis/attribution/removed_off_fills.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_013515_UTC_d6dba4c3:analysis/attribution/run_stdout.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_013515_UTC_d6dba4c3:analysis/attribution/slices.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_013515_UTC_d6dba4c3:analysis/attribution/summary.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_013515_UTC_d6dba4c3:analysis/daily_entry_attribution.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_013515_UTC_d6dba4c3:analysis/direction_summary.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_013515_UTC_d6dba4c3:analysis/integrity/audit_native_integrity.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_013515_UTC_d6dba4c3:analysis/integrity/integrity.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_013515_UTC_d6dba4c3:analysis/integrity/off_journal_integrity_excerpts.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_013515_UTC_d6dba4c3:analysis/integrity/on_journal_integrity_excerpts.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_013515_UTC_d6dba4c3:analysis/integrity/README.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_013515_UTC_d6dba4c3:analysis/integrity/warning_day_position_exposure.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_013515_UTC_d6dba4c3:analysis/matched_positions.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_013515_UTC_d6dba4c3:analysis/math/audit.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_013515_UTC_d6dba4c3:analysis/math/decimal_all_rows.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_013515_UTC_d6dba4c3:analysis/math/independent_decimal_fixtures.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_013515_UTC_d6dba4c3:analysis/math/native_logged_h1_closes.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_013515_UTC_d6dba4c3:analysis/math/native_vs_complete_m5_proxy.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_013515_UTC_d6dba4c3:analysis/math/off_incomplete_proxy_hours.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_013515_UTC_d6dba4c3:analysis/math/on_incomplete_proxy_hours.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_013515_UTC_d6dba4c3:analysis/math/paired_decisions.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_013515_UTC_d6dba4c3:analysis/math/README.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_013515_UTC_d6dba4c3:analysis/math/runtime_tests.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_013515_UTC_d6dba4c3:analysis/math/summary.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_013515_UTC_d6dba4c3:analysis/math/unmatched_decisions.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_013515_UTC_d6dba4c3:analysis/monthly_summary.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_013515_UTC_d6dba4c3:analysis/off_on_outcomes.png",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_013515_UTC_d6dba4c3:analysis/performance.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_013515_UTC_d6dba4c3:analysis/positions.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_013515_UTC_d6dba4c3:analysis/README.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_013515_UTC_d6dba4c3:analysis/root_execution_summary.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "previous_report:20261027_013515_UTC_d6dba4c3:analysis/summary.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "100_unique_OFF_entries",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "100_outcomes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "primary_year_2025",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "primary_sum_r",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "htf:features_hash_matches_consolidation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "htf:exact_100_IDs",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "htf:outcomes_same_as_primary",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "structure:features_hash_matches_consolidation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "structure:exact_100_IDs",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "structure:outcomes_same_as_primary",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "core:features_hash_matches_consolidation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "core:exact_100_IDs",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "core:outcomes_same_as_primary",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "combined_100_IDs",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "combined_417_columns",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "47_conditions_1692_cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "none_Holm47_below_005",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "independent_review",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "consolidation_reviewed_script_unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "htf_native_and_prefix_audits",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "structure_known_and_chop_audits",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "core_closed_and_known_audits",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sequence_execution_audit",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sequence_final:analyze.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sequence_final:annual_clock_audit.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sequence_final:annual_clock_cells.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sequence_final:annual_clock_counterevidence.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sequence_final:annual_inventory.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sequence_final:annual_inventory.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sequence_final:annual_inventory.stdout.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sequence_final:annual_inventory_audit.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sequence_final:audit.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sequence_final:clock_contrasts.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sequence_final:costs_and_risk.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sequence_final:daily.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sequence_final:day_cluster_intervals.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sequence_final:entries_execution.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sequence_final:episodes.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sequence_final:event_census.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sequence_final:finalize.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sequence_final:fixed_groups.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sequence_final:losses_after_1r.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sequence_final:monthly_direction.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sequence_final:monthly_sampling.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sequence_final:README.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sequence_final:rejected_requests.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sequence_final:rollover_cases.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sequence_final:sequence_execution.png",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sequence_final:sequence_nulls.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sequence_final:sequence_nulls_adjusted.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sequence_final:stop_fill_deviation.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sequence_final:summary.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "annual_distinct_2020_v180",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "annual_H1_labels",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "annual_extension_inputs:reports\\backtest\\runs\\wave33_v180_2020\\20261023_164915_831ff154\\v180_b_both\\config.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "annual_extension_inputs:reports\\backtest\\runs\\wave33_v180_2020\\20261023_164915_831ff154\\v180_b_both\\events.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "annual_extension_inputs:reports\\backtest\\runs\\wave33_v180_2020\\analysis\\integrity\\native_positions.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "annual_extension_inputs:reports\\backtest\\runs\\wave33_v180_2020\\analysis\\integrity\\native_integrity.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "annual_H1_inputs:reports\\backtest\\analysis\\wave33_regime_diagnosis_20261027\\structure\\annual_extension\\features.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "annual_H1_inputs:reports\\backtest\\runs\\wave33_v180_2020\\20261023_164915_831ff154\\v180_b_both\\events.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "16_unique_case_IDs",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "case:1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "case:2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "case:3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "case:4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "case:5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "case:6",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "case:7",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "case:8",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "case:9",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "case:10",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "case:11",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "case:12",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "case:13",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "case:14",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "case:15",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "case:16",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "visual_limits_recorded",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "doc:reports\\backtest\\analysis\\wave33_regime_diagnosis_20261027\\README.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "link:README.md:diagnostic_overview.png",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "link:README.md:cases/index.html",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "link:README.md:cases/manifest.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "link:README.md:PLAN.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "link:README.md:source_manifest.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "link:README.md:entries.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "link:README.md:htf/README.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "link:README.md:structure/README.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "link:README.md:sequence/README.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "link:README.md:all_features.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "link:README.md:all_fixed_cells.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "link:README.md:all_fixed_contrasts.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "link:README.md:selected_overlap_cells.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "link:README.md:core/availability_audit.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "link:README.md:core/scale_outcome_diagnostic.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "link:README.md:structure/annual_extension/README.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "link:README.md:structure/annual_h1_direction/README.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "link:README.md:review/consolidation_review.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "link:README.md:review/consolidation_independent_audit.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "link:README.md:completion_audit.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "link:README.md:artifact_manifest.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "doc:docs\\devlog\\2026-10-27-wave33-regime-diagnosis.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "link:2026-10-27-wave33-regime-diagnosis.md:../../reports/backtest/analysis/wave33_regime_diagnosis_20261027/README.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "link:2026-10-27-wave33-regime-diagnosis.md:../../reports/backtest/analysis/wave33_regime_diagnosis_20261027/all_fixed_contrasts.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "link:2026-10-27-wave33-regime-diagnosis.md:../../reports/backtest/analysis/wave33_regime_diagnosis_20261027/cases/index.html",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "link:2026-10-27-wave33-regime-diagnosis.md:../../reports/backtest/analysis/wave33_regime_diagnosis_20261027/review/consolidation_independent_audit.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "doc:knowledge\\backtests\\2026-10-27-wave33-regime-diagnosis.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "link:2026-10-27-wave33-regime-diagnosis.md:../../reports/backtest/analysis/wave33_regime_diagnosis_20261027/README.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "link:2026-10-27-wave33-regime-diagnosis.md:../../reports/backtest/analysis/wave33_regime_diagnosis_20261027/all_fixed_contrasts.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "link:2026-10-27-wave33-regime-diagnosis.md:../../reports/backtest/analysis/wave33_regime_diagnosis_20261027/cases/index.html",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "link:2026-10-27-wave33-regime-diagnosis.md:../../reports/backtest/analysis/wave33_regime_diagnosis_20261027/review/consolidation_independent_audit.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "doc:content\\seeds\\2026-10-27-losing-streak-vs-entry-phase.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "link:2026-10-27-losing-streak-vs-entry-phase.md:../../reports/backtest/analysis/wave33_regime_diagnosis_20261027/README.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "link:2026-10-27-losing-streak-vs-entry-phase.md:../../reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/README.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "link:2026-10-27-losing-streak-vs-entry-phase.md:../../reports/backtest/analysis/wave33_regime_diagnosis_20261027/core/scale_outcome_diagnostic.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "doc:.company\\qa\\2026-10-27-wave33-regime-diagnosis.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "link:2026-10-27-wave33-regime-diagnosis.md:../../reports/backtest/analysis/wave33_regime_diagnosis_20261027/README.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "link:2026-10-27-wave33-regime-diagnosis.md:../../reports/backtest/analysis/wave33_regime_diagnosis_20261027/completion_audit.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "python_syntax:reports\\backtest\\analysis\\wave33_regime_diagnosis_20261027\\htf\\analyze_htf.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "python_syntax:reports\\backtest\\analysis\\wave33_regime_diagnosis_20261027\\htf\\sensitivity.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "python_syntax:reports\\backtest\\analysis\\wave33_regime_diagnosis_20261027\\htf\\write_report.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "python_syntax:reports\\backtest\\analysis\\wave33_regime_diagnosis_20261027\\review\\verify_consolidation.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "python_syntax:reports\\backtest\\analysis\\wave33_regime_diagnosis_20261027\\sequence\\analyze.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "python_syntax:reports\\backtest\\analysis\\wave33_regime_diagnosis_20261027\\sequence\\annual_clock_counterevidence.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "python_syntax:reports\\backtest\\analysis\\wave33_regime_diagnosis_20261027\\sequence\\annual_inventory.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "python_syntax:reports\\backtest\\analysis\\wave33_regime_diagnosis_20261027\\sequence\\finalize.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "python_syntax:tools\\wave33_visual\\regime_annual_extension.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "python_syntax:tools\\wave33_visual\\regime_annual_h1_direction.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "python_syntax:tools\\wave33_visual\\regime_complete.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "python_syntax:tools\\wave33_visual\\regime_consolidate.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "python_syntax:tools\\wave33_visual\\regime_core.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "python_syntax:tools\\wave33_visual\\regime_prepare.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "python_syntax:tools\\wave33_visual\\regime_render.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "python_syntax:tools\\wave33_visual\\regime_structure.py",
+      "passed": true,
+      "detail": null
+    }
+  ]
+}

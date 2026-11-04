@@ -1,0 +1,14 @@
+{
+  "status": "PASS_WITH_EXPLORATORY_LIMITS",
+  "entries": 100,
+  "flags": 47,
+  "cells": 1692,
+  "weighted_beta_independent_lstsq_checks": 818,
+  "max_abs_weighted_beta_error": 3.608224830031759e-15,
+  "holm47_independent_match": true,
+  "all_overlaps_partition_100_entries": true,
+  "holm47_below_005": 0,
+  "permutation_add_one_grid_correct": true,
+  "reviewed_script_sha256": "2de0a1d308c66dedaed20ea4f039c8d19e197821620597646e0205aa8d3c6109",
+  "review_scope": "Code and frozen table integrity; not independent entry replay or causal/profitability validation"
+}

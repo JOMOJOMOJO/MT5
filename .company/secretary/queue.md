@@ -7,6 +7,17 @@
 
 ## Active
 
+- [x] Wave33①の出自・延長・前史診断：2026-10-30、現行356＋旧3年1027を別扱いで再構成、54341独立検査差異0。①は局所逆トレンド否定で上位の最初の推進波を保証しない。再到達・延長・長さの一律禁止は年/方向で再現せず不採用。①終点/0.5①幅先の到達2766行を1R損益と別保存。EA変更/起動なし。[結果](../../reports/backtest/analysis/wave33_wave1_origin_20261030/README.md)、[QA](../qa/2026-10-30-wave33-wave1-origin.md)。
+
+- [ ] Wave33 v1.99 H1/H4外側TL・チャネル【2026-10-30ユーザー意向で保留】：新規観測EA、上昇安値/下降高値・実体端点保持・2点/3点/突破済み、②SIGNAL限定を実装。EA/scriptコンパイル・42静的/保存足検査まで完了。45項目native selftest・MT5視認性・同条件注文結果一致は未確認。新線の売買フィルター採用なし、H1突破待ちOFF必須、EA/テスター未起動。[仕様](../../docs/validation/wave33-htf-human-lines-v199.md)、[QA](../qa/2026-10-29-wave33-htf-human-lines.md)。
+
+- [x] Wave33 v1.98 H1①付近抵抗の突破待ち：2025年OFF/ON年間比較・回収・独立会計/integrity監査完了。356→341件、純R -15.53095→-16.19786、連敗8→7でもDD悪化。見送り15件は元全敗、遅延13件は12勝1敗→4勝9敗。DO_NOT_PROMOTE_H1_WAIT、標準EA変更なし・追加実行なし。週末2件/腕は約49.17hで24h厳守未達、tick代替生成等の限定あり。[結果](../../reports/backtest/runs/wave33_h1_breakout_wait_2025/20261029_050414_UTC_c2978fbf/analysis/README.md)、[終了QA](../qa/2026-10-29-wave33-h1-breakout-wait-results.md)。
+
+- [x] Wave33 H1/H4???????1:1??????????2026-10-29????1,127????????????M1???H4?????????????????????????H1???????????????????????????????EA/??????????????????v1.97?native??/??QA????????[??](../../reports/backtest/analysis/wave33_htf_wave1_rr1_20261028/README.md)?[QA](../qa/2026-10-29-wave33-htf-wave1-rr1.md)?
+
+- [ ] Wave33上位足の線【2026-10-30ユーザー意向で保留】：別EA v1.97は②SIGNAL時に注目線＋成立した平行チャネルの両側を固定。同形TLを統合、元点A/B/C・静止文字を維持。compile/static済、native表示・速度確認待ち。[設定](../../docs/validation/wave33-htf-channel-snapshot-v197.md)。H1内外は別年1,027件で固定確認し、2023/24の残り平均R悪化のため内側一律除外を不採用。[固定結果](../../reports/backtest/analysis/wave33_htf_channel_validation_20261028/README.md)、[発見群と30事例](../../reports/backtest/analysis/wave33_htf_channels_20261028/README.md)。旧版維持。EA/テスト起動時は開始を伝えて停止する。
+- [ ] Wave33勝ち特徴：旧版3年1,027件＋現行別版100件の診断を保存。2020だけで選んだ9セルと固定した浅い組合せモデルは2023/2024の両方で採用基準を満たさず、新規条件は採用しない。[全結果](../../reports/backtest/analysis/wave33_winner_features_20261027/README.md)。
+- [ ] Wave33：H1往復度はOFFを維持。相場横断診断では入口の意味・①延長時の前提更新を次の監査対象とし、新しい禁止条件は未採用。[診断と反例](../../reports/backtest/analysis/wave33_regime_diagnosis_20261027/README.md)。EA/テスト開始時は開始を伝えて停止し、ユーザーの再開指示を待つ。
 - [ ] Treat the current `USDJPY` operations goal as `single-EA operationalization` of `quality12b_guarded`, not turnover expansion.
 - [ ] Use `.company/release/usdjpy_20260402_round_continuation_long-quality12b_guarded.md` as the single source of truth for the active `USDJPY` mainline `demo-forward candidate ready to launch`.
 - [ ] Use `scripts/start-usdjpy-mainline-demo-forward.ps1`, `scripts/close-usdjpy-mainline-demo-forward.ps1`, and `scripts/usdjpy-mainline-live-preflight.ps1` as the canonical public interface for the current `USDJPY` mainline ops cycle.
@@ -166,6 +177,8 @@
 
 ## Done
 
+- [x] Wave33：勝ち側の環境・ボラ・MA等100特徴、1/2/3R固定経路、別年固定比較を実施。追加2023〜24年674件を凍結し、93連続＋7カテゴリ・全14,328セルと別実装検算を保存。EA/preset変更・追加MT5起動なし。[証拠](../../reports/backtest/analysis/wave33_winner_features_20261027/README.md)。
+- [x] Wave33：2025年1〜3月の同一v1.92 OFF100件を環境・波形・入口・連敗・費用から横断診断。47条件の全結果、2020年の補助反例、16枚の再構成図、独立集計監査を保存。EA・設定変更および追加MT5起動なし。[証拠](../../reports/backtest/analysis/wave33_regime_diagnosis_20261027/README.md)。
 - [x] Create repo-local Codex plugin, marketplace, and skill scaffold.
 - [x] Create the first EA under `mql/Experts/`.
 - [x] Add the first tester config at `reports/backtest/tester.ini`.

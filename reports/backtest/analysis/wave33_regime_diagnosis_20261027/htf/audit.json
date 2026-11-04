@@ -1,0 +1,96 @@
+{
+  "entries": 100,
+  "sources_hash_match": [
+    {
+      "run": "native_jan",
+      "source": "config",
+      "sha256": "a5be37a4a7adcea92feba1b5029f173142dd507d64626fcc4de42462516c313b",
+      "match": true
+    },
+    {
+      "run": "native_jan",
+      "source": "events",
+      "sha256": "9620f1ad06e4b4ce437d225453174c9021763fcb35c74a02b91374dda96ad060",
+      "match": true
+    },
+    {
+      "run": "native_jan",
+      "source": "upper_bars",
+      "sha256": "c7945a2cf0ae4ccf05eb1e82cd6de70aca54eda34307b426982a8ae35747bb67",
+      "match": true
+    },
+    {
+      "run": "native_jan",
+      "source": "h1_efficiency",
+      "sha256": "812989acb893dec51ce4190cdfb1d66343b820f60e0c04186dcd956eedfb92a9",
+      "match": true
+    },
+    {
+      "run": "native_febmar",
+      "source": "config",
+      "sha256": "cabe8c5d59579b117990125f099fb018d5024d740338afa64778993646f8130b",
+      "match": true
+    },
+    {
+      "run": "native_febmar",
+      "source": "events",
+      "sha256": "26ac32a33c8e0bd9c6bbf892af3fb53aeeddca51a766466ca1d0808c678d57fd",
+      "match": true
+    },
+    {
+      "run": "native_febmar",
+      "source": "upper_bars",
+      "sha256": "1dbfc202fd5059d5d5ffa4f46dbe6cf8c1fc1a4b5baf8e0b49fbbef7f15ea113",
+      "match": true
+    },
+    {
+      "run": "native_febmar",
+      "source": "h1_efficiency",
+      "sha256": "eb6e08c100ae994c8afc6290b8bf29c3b8f2cb83c20b11d44d598393927d3592",
+      "match": true
+    }
+  ],
+  "reused_helper_sha256": "7805753756a6faae6b6845bccbff089c667a2ed4968d17939cddc55a0cd2af6d",
+  "analysis_script_sha256": "7128c60d80f726eed07c5710083b34e3fe0002a493db3e5ca90716cf98f1d549",
+  "union_m5_rows": 17325,
+  "crossrun_duplicate_m5_rows": 0,
+  "crossrun_ohlc_conflicts": 0,
+  "crossrun_merge": "same-symbol same-broker (parent manifest) native OFF M5; duplicates if any must match OHLC; minimum actual archived known_at; current sources have zero overlap so no crossrun price parity can be independently inferred",
+  "first_union_m5": "2024.12.31 23:55:00",
+  "last_union_m5": "2025.03.31 23:55:00",
+  "native_h1_er_matches": 100,
+  "aggregation_prefix_checks": 200,
+  "h4_pivot_prefix_checks": 100,
+  "fixed_conditions": 24,
+  "missing_by_flag": {
+    "h1_ema_against": 2,
+    "h4_ema_against": 12,
+    "h1_slope3_against": 2,
+    "h4_slope3_against": 6,
+    "h1_native_er12_low": 0,
+    "h1_native_momentum3_against": 0,
+    "h1_last_body_against": 0,
+    "h4_last_body_against": 0,
+    "h1_rejection_wick50": 0,
+    "h4_rejection_wick50": 0,
+    "h1_vol_expansion15": 2,
+    "h4_vol_expansion15": 12,
+    "h1_outer_quartile24": 2,
+    "h4_outer_quartile24": 6,
+    "h1_stretched1atr": 2,
+    "h1_native_structure_against": 2,
+    "h1_native_structure_range": 2,
+    "h1_context_structure_against": 1,
+    "h4_context_structure_against": 9,
+    "h1_known_obstacle_inside1r": 1,
+    "h4_known_obstacle_inside1r": 9,
+    "h1_prior_retest5pct": 1,
+    "h4_prior_retest5pct": 3,
+    "ea_obstacle_inside1r": 0
+  },
+  "measurement_limit": "Native H1 ER exact; OHLC H1/H4 complete-grid reconstructed, partial session bars omitted; SMA true range not native Wilder ATR; seeded EMA differs from native cache",
+  "predictor_scope": "ORDER time and serial, archived known<=ORDER. Planned entry-risk distances executable plan geometry; actual fill-risk retained separately and never used for flags.",
+  "exploratory": true,
+  "threshold_search": false,
+  "mt5_started": false
+}

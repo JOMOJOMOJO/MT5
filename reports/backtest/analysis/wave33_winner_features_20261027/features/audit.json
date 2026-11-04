@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "entries": 100,
+  "wins": 39,
+  "losses": 61,
+  "net_r": -18.489645249642233,
+  "entry_days": 53,
+  "flags_preorder": 45,
+  "categories": 11,
+  "continuous_whitelisted": 84,
+  "excluded_postorder_flags": [
+    "core__flag_signal_fill_latency_gt1s",
+    "core__flag_adverse_fill_slippage_gt005r"
+  ],
+  "excluded_all_outcome_columns": true,
+  "fixed_cells": 2052,
+  "continuous_distribution_rows": 2016,
+  "fixed_overlap_pairs": 990,
+  "historical_2020_separate_entries": 353,
+  "bootstrap_draws": 5000,
+  "seed": 3320271031,
+  "input_hashes": {
+    "reports\\backtest\\analysis\\wave33_regime_diagnosis_20261027\\all_features.csv": "02ffb4c29f8f3c8fd8f0d555e35cbb5de29dd3329af4cb8db39564a1af59e438",
+    "reports\\backtest\\analysis\\wave33_regime_diagnosis_20261027\\all_fixed_contrasts.csv": "712ab9b1cf8582703819da3870df6f6dc32417028cdf7b8c05554fad284a2bb6",
+    "reports\\backtest\\analysis\\wave33_regime_diagnosis_20261027\\htf\\definitions.json": "28c65de0390c11812cc81d7e44a38988c7b44feb831d1bca00a2a45bbdd1af19",
+    "reports\\backtest\\analysis\\wave33_regime_diagnosis_20261027\\structure\\definitions.md": "d2b2b6bb137e4ba30c57ff8ce1700f102259efb43baa1f391c55b6ee684bc9be",
+    "reports\\backtest\\analysis\\wave33_regime_diagnosis_20261027\\core\\definitions.json": "6fa02946c51a9903a4a78f2b3ee931475a481844d602da9e770be08fc32176d5",
+    "reports\\backtest\\analysis\\wave33_regime_diagnosis_20261027\\structure\\annual_extension\\features.csv": "ef667d85e4f62e5e85f1a6342b37603730a372d33509e00d975f2e21653c05a2",
+    "reports\\backtest\\analysis\\wave33_regime_diagnosis_20261027\\structure\\annual_h1_direction\\features.csv": "4fda6560ed7c3be652b013df032803216134b76ff9f492f8a6d69882f187b0cf"
+  },
+  "new_threshold_search": false,
+  "trained_model": false,
+  "ea_launched": false,
+  "label": "net realized position R > 0 under v1.92 actual exit; NOT TP-first1R/2R probability",
+  "limits": [
+    "Previously examined sample/postselection; not clean discovery or OOS",
+    "Wilson assumes Bernoulli independence; day bootstrap does not preserve long regimes",
+    "Marginal intervals are not simultaneous; previous Holm47 controls only prior fixed R family",
+    "2020 uses generated ticks and v1.80 exits; cannot be pooled or used as modern EA validation",
+    "All100 nearest EA obstacles are M5, at/before W1 endpoint; resistance filter constant"
+  ]
+}

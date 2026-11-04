@@ -1,0 +1,119 @@
+{
+  "status": "PASS",
+  "entries": 1127,
+  "counts": "{('archive_2020_v180B', 2020): 353, ('archive_2023_2024_v180B', 2023): 301, ('archive_2023_2024_v180B', 2024): 373, ('current_2025_v192', 2025): 100}",
+  "continuous_features": 93,
+  "input_hashes": {
+    "reports/backtest/runs/wave33_v180_2020/20261023_164915_831ff154/v180_b_both/events.csv": "a95db0f65dda76e40f6b8881d066160b3575cad86410e4b750c859957d9d6457",
+    "reports/backtest/analysis/wave33_winner_features_20261027/inventory/frozen_v180_2023_2024/events.csv": "8e85833c79c61dbb17182cf5ead08ef467abaa61fdbd9e75f86d42c1604b92b6",
+    "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/off/source/w33h1_20261027_005658_UTC_0796b021_off_events.csv": "9620f1ad06e4b4ce437d225453174c9021763fcb35c74a02b91374dda96ad060",
+    "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/off/source/w33h1fm_20261027_013515_UTC_d6dba4c3_off_events.csv": "26ac32a33c8e0bd9c6bbf892af3fb53aeeddca51a766466ca1d0808c678d57fd",
+    "reports/backtest/runs/wave33_v180_2020/20261023_164915_831ff154/v180_b_both/lower_bars.csv": "9478f6c4511de29ed75af74fc4f160cf1bd2b3fb38b17d9a9ceb065390de2b4d",
+    "reports/backtest/analysis/wave33_winner_features_20261027/inventory/frozen_v180_2023_2024/lower_bars.csv": "9fe2ecbb6a8b9ea98d497993910e65f2164eed6f2c17ff4978eaceee1e6f48e9",
+    "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/off/source/w33h1_20261027_005658_UTC_0796b021_off_lower_bars.csv": "a29cbb37bfc67c5ce768fda2c6515c6ff72dfd0cac96c0c666ce99449c696aeb",
+    "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/off/source/w33h1fm_20261027_013515_UTC_d6dba4c3_off_lower_bars.csv": "6db817e26e27affa18288dc84028df757c82af5ad623c30cad4e907caff772e1"
+  },
+  "incomplete_bins_rejected": {
+    "archive_2020_v180B": {
+      "m1": 0,
+      "m5": 273,
+      "m15": 264,
+      "h1": 264,
+      "h4": 520
+    },
+    "archive_2023_2024_v180B": {
+      "m1": 0,
+      "m5": 543,
+      "m15": 536,
+      "h1": 543,
+      "h4": 1042
+    },
+    "current_2025_v192": {
+      "m1": 0,
+      "m5": 62,
+      "m15": 62,
+      "h1": 64,
+      "h4": 127
+    }
+  },
+  "prefix_tests": [
+    {
+      "sample_id": "archive_2020_v180B|W33_XAUUSD+_5_1_LONG_1578081900_7",
+      "ema20_abs_error": 0.0,
+      "passed": true
+    },
+    {
+      "sample_id": "archive_2020_v180B|W33_XAUUSD+_5_1_SHORT_1578085200_8",
+      "ema20_abs_error": 0.0,
+      "passed": true
+    },
+    {
+      "sample_id": "archive_2020_v180B|W33_XAUUSD+_5_1_SHORT_1578291600_9",
+      "ema20_abs_error": 0.0,
+      "passed": true
+    },
+    {
+      "sample_id": "archive_2020_v180B|W33_XAUUSD+_5_1_LONG_1578379500_12",
+      "ema20_abs_error": 0.0,
+      "passed": true
+    },
+    {
+      "sample_id": "archive_2020_v180B|W33_XAUUSD+_5_1_SHORT_1578431100_18",
+      "ema20_abs_error": 0.0,
+      "passed": true
+    },
+    {
+      "sample_id": "archive_2023_2024_v180B|W33_XAUUSD+_5_1_LONG_1672755300_1",
+      "ema20_abs_error": 0.0,
+      "passed": true
+    },
+    {
+      "sample_id": "archive_2023_2024_v180B|W33_XAUUSD+_5_1_LONG_1672819500_4",
+      "ema20_abs_error": 0.0,
+      "passed": true
+    },
+    {
+      "sample_id": "archive_2023_2024_v180B|W33_XAUUSD+_5_1_SHORT_1672859700_7",
+      "ema20_abs_error": 0.0,
+      "passed": true
+    },
+    {
+      "sample_id": "archive_2023_2024_v180B|W33_XAUUSD+_5_1_LONG_1672969500_16",
+      "ema20_abs_error": 0.0,
+      "passed": true
+    },
+    {
+      "sample_id": "archive_2023_2024_v180B|W33_XAUUSD+_5_1_LONG_1673036700_25",
+      "ema20_abs_error": 0.0,
+      "passed": true
+    },
+    {
+      "sample_id": "native_jan|W33_XAUUSD+_5_1_SHORT_1735804800_3",
+      "ema20_abs_error": 0.0,
+      "passed": true
+    },
+    {
+      "sample_id": "native_jan|W33_XAUUSD+_5_1_LONG_1735832700_5",
+      "ema20_abs_error": 0.0,
+      "passed": true
+    },
+    {
+      "sample_id": "native_jan|W33_XAUUSD+_5_1_SHORT_1736177100_15",
+      "ema20_abs_error": 0.0,
+      "passed": true
+    },
+    {
+      "sample_id": "native_jan|W33_XAUUSD+_5_1_SHORT_1736314500_25",
+      "ema20_abs_error": 0.0,
+      "passed": true
+    },
+    {
+      "sample_id": "native_jan|W33_XAUUSD+_5_1_LONG_1736320500_26",
+      "ema20_abs_error": 0.0,
+      "passed": true
+    }
+  ],
+  "causal_audit_rows": 1127,
+  "native_indicator_equivalence": false,
+  "mt5_started": false
+}

@@ -1,0 +1,849 @@
+{
+  "status": "COMPLETE_DIAGNOSTIC_NO_NEW_RULE_ADOPTED",
+  "verified_at_utc": "2026-10-28T00:53:10.964958+00:00",
+  "user_facing_date": "2026-10-28 Asia/Tokyo",
+  "checks": 202,
+  "failures": [],
+  "entries": 1127,
+  "same_version_label_strategy_settings_archive_entries": 1027,
+  "different_version_current_entries": 100,
+  "years": {
+    "2020": 353,
+    "2023": 301,
+    "2024": 373,
+    "2025JanMar": 100
+  },
+  "features_new": 100,
+  "all_fixed_cells": 14328,
+  "full_vectorized_path_checks": 5187,
+  "cell_and_source_checks": 31552,
+  "current_feature_checks": 2291,
+  "no_EA_or_preset_changes": true,
+  "no_MT5_launch": true,
+  "new_rules_adopted": [],
+  "existing_h1_er_default": "OFF",
+  "combination_tree_walk_checks": 3381,
+  "visual_inspected": [
+    "multiyear/frozen_candidates.png",
+    "features/realized_winner_descriptions.png",
+    "combination/fixed_trees.png"
+  ],
+  "limitations": [
+    "native_tick_execution",
+    "same_EX5_binary_identity",
+    "costed_counterfactual_EA",
+    "cleanOOS",
+    "profitability",
+    "live_readiness"
+  ],
+  "check_details": [
+    {
+      "name": "vectorized_and_cell_audit",
+      "passed": true
+    },
+    {
+      "name": "feature_screen",
+      "passed": true
+    },
+    {
+      "name": "path_labels",
+      "passed": true
+    },
+    {
+      "name": "current_feature_audit",
+      "passed": true
+    },
+    {
+      "name": "combination_fixed_model",
+      "passed": true
+    },
+    {
+      "name": "combination_source",
+      "passed": true
+    },
+    {
+      "name": "frozen:config",
+      "passed": true
+    },
+    {
+      "name": "frozen:events",
+      "passed": true
+    },
+    {
+      "name": "frozen:lower_bars",
+      "passed": true
+    },
+    {
+      "name": "frozen:upper_bars",
+      "passed": true
+    },
+    {
+      "name": "screen_input:features.csv",
+      "passed": true
+    },
+    {
+      "name": "screen_input:labels_wide.csv",
+      "passed": true
+    },
+    {
+      "name": "screen_input:registry.csv",
+      "passed": true
+    },
+    {
+      "name": "doc:README.md",
+      "passed": true
+    },
+    {
+      "name": "link:README.md:multiyear/frozen_candidates.png",
+      "passed": true
+    },
+    {
+      "name": "link:README.md:COMBINATION_PLAN.md",
+      "passed": true
+    },
+    {
+      "name": "link:README.md:combination/all_predictions.csv",
+      "passed": true
+    },
+    {
+      "name": "link:README.md:combination/all_year_cells.csv",
+      "passed": true
+    },
+    {
+      "name": "link:README.md:combination/fixed_trees.png",
+      "passed": true
+    },
+    {
+      "name": "link:README.md:combination/audit.json",
+      "passed": true
+    },
+    {
+      "name": "link:README.md:PLAN.md",
+      "passed": true
+    },
+    {
+      "name": "link:README.md:inventory/manifest.json",
+      "passed": true
+    },
+    {
+      "name": "link:README.md:inventory/v180_2023_2024_freeze.json",
+      "passed": true
+    },
+    {
+      "name": "link:README.md:inventory/cohort_manifest.json",
+      "passed": true
+    },
+    {
+      "name": "link:README.md:paths/metadata.csv",
+      "passed": true
+    },
+    {
+      "name": "link:README.md:paths/barrier_labels.csv",
+      "passed": true
+    },
+    {
+      "name": "link:README.md:paths/summary.csv",
+      "passed": true
+    },
+    {
+      "name": "link:README.md:paths/audit.json",
+      "passed": true
+    },
+    {
+      "name": "link:README.md:multiyear/registry.csv",
+      "passed": true
+    },
+    {
+      "name": "link:README.md:multiyear/features_with_labels.csv",
+      "passed": true
+    },
+    {
+      "name": "link:README.md:multiyear/frozen_2020_cuts.json",
+      "passed": true
+    },
+    {
+      "name": "link:README.md:multiyear/availability_audit.csv",
+      "passed": true
+    },
+    {
+      "name": "link:README.md:multiyear/all_year_feature_cells.csv",
+      "passed": true
+    },
+    {
+      "name": "link:README.md:multiyear/selected_on_2020_only.csv",
+      "passed": true
+    },
+    {
+      "name": "link:README.md:multiyear/selected_frozen_year_checks.csv",
+      "passed": true
+    },
+    {
+      "name": "link:README.md:multiyear/candidate_decisions.csv",
+      "passed": true
+    },
+    {
+      "name": "link:README.md:multiyear/all_three_year_consistency.csv",
+      "passed": true
+    },
+    {
+      "name": "link:README.md:multiyear/selected_day_cluster_intervals.csv",
+      "passed": true
+    },
+    {
+      "name": "link:README.md:multiyear/screen_audit.json",
+      "passed": true
+    },
+    {
+      "name": "link:README.md:multiyear/verification.json",
+      "passed": true
+    },
+    {
+      "name": "link:README.md:COMBINATION_PLAN.md",
+      "passed": true
+    },
+    {
+      "name": "link:README.md:combination/all_year_cells.csv",
+      "passed": true
+    },
+    {
+      "name": "link:README.md:combination/decisions.csv",
+      "passed": true
+    },
+    {
+      "name": "link:README.md:combination/model_arrays.json",
+      "passed": true
+    },
+    {
+      "name": "link:README.md:features/all_fixed_and_native_category_cells.csv",
+      "passed": true
+    },
+    {
+      "name": "link:README.md:features/all_continuous_outcome_distributions.csv",
+      "passed": true
+    },
+    {
+      "name": "link:README.md:features/feature_registry.csv",
+      "passed": true
+    },
+    {
+      "name": "link:README.md:features/verification.json",
+      "passed": true
+    },
+    {
+      "name": "link:README.md:completion_audit.json",
+      "passed": true
+    },
+    {
+      "name": "link:README.md:artifact_manifest.json",
+      "passed": true
+    },
+    {
+      "name": "doc:PLAN.md",
+      "passed": true
+    },
+    {
+      "name": "doc:COMBINATION_PLAN.md",
+      "passed": true
+    },
+    {
+      "name": "doc:2026-10-28-wave33-winner-feature-research.md",
+      "passed": true
+    },
+    {
+      "name": "link:2026-10-28-wave33-winner-feature-research.md:../../reports/backtest/analysis/wave33_winner_features_20261027/README.md",
+      "passed": true
+    },
+    {
+      "name": "link:2026-10-28-wave33-winner-feature-research.md:../../reports/backtest/analysis/wave33_winner_features_20261027/multiyear/frozen_candidates.png",
+      "passed": true
+    },
+    {
+      "name": "link:2026-10-28-wave33-winner-feature-research.md:../../reports/backtest/analysis/wave33_winner_features_20261027/multiyear/verification.json",
+      "passed": true
+    },
+    {
+      "name": "link:2026-10-28-wave33-winner-feature-research.md:../../reports/backtest/analysis/wave33_winner_features_20261027/completion_audit.json",
+      "passed": true
+    },
+    {
+      "name": "doc:2026-10-28-wave33-winner-features-no-promotion.md",
+      "passed": true
+    },
+    {
+      "name": "link:2026-10-28-wave33-winner-features-no-promotion.md:../../reports/backtest/analysis/wave33_winner_features_20261027/README.md",
+      "passed": true
+    },
+    {
+      "name": "link:2026-10-28-wave33-winner-features-no-promotion.md:../../reports/backtest/analysis/wave33_winner_features_20261027/multiyear/all_year_feature_cells.csv",
+      "passed": true
+    },
+    {
+      "name": "link:2026-10-28-wave33-winner-features-no-promotion.md:../../reports/backtest/analysis/wave33_winner_features_20261027/multiyear/candidate_decisions.csv",
+      "passed": true
+    },
+    {
+      "name": "link:2026-10-28-wave33-winner-features-no-promotion.md:../../reports/backtest/analysis/wave33_winner_features_20261027/multiyear/verification.json",
+      "passed": true
+    },
+    {
+      "name": "doc:2026-10-28-winning-patterns-need-another-year.md",
+      "passed": true
+    },
+    {
+      "name": "link:2026-10-28-winning-patterns-need-another-year.md:../../reports/backtest/analysis/wave33_winner_features_20261027/README.md",
+      "passed": true
+    },
+    {
+      "name": "link:2026-10-28-winning-patterns-need-another-year.md:../../reports/backtest/analysis/wave33_winner_features_20261027/multiyear/frozen_candidates.png",
+      "passed": true
+    },
+    {
+      "name": "doc:2026-10-28-wave33-winner-features.md",
+      "passed": true
+    },
+    {
+      "name": "link:2026-10-28-wave33-winner-features.md:../../reports/backtest/analysis/wave33_winner_features_20261027/README.md",
+      "passed": true
+    },
+    {
+      "name": "link:2026-10-28-wave33-winner-features.md:../../reports/backtest/analysis/wave33_winner_features_20261027/multiyear/verification.json",
+      "passed": true
+    },
+    {
+      "name": "link:2026-10-28-wave33-winner-features.md:../../reports/backtest/analysis/wave33_winner_features_20261027/completion_audit.json",
+      "passed": true
+    },
+    {
+      "name": "syntax:winner_combination.py",
+      "passed": true
+    },
+    {
+      "name": "syntax:winner_complete.py",
+      "passed": true
+    },
+    {
+      "name": "syntax:winner_multiyear_features.py",
+      "passed": true
+    },
+    {
+      "name": "syntax:winner_screen.py",
+      "passed": true
+    },
+    {
+      "name": "syntax:winner_verify_render.py",
+      "passed": true
+    },
+    {
+      "name": "syntax:analyze_features.py",
+      "passed": true
+    },
+    {
+      "name": "syntax:verify_and_render.py",
+      "passed": true
+    },
+    {
+      "name": "syntax:build_inventory.py",
+      "passed": true
+    },
+    {
+      "name": "syntax:freeze_v180_multiyear.py",
+      "passed": true
+    },
+    {
+      "name": "syntax:build_path_labels.py",
+      "passed": true
+    },
+    {
+      "name": "prior_result:.company/qa/2026-10-27-wave33-regime-diagnosis.md",
+      "passed": true
+    },
+    {
+      "name": "prior_result:content/seeds/2026-10-27-losing-streak-vs-entry-phase.md",
+      "passed": true
+    },
+    {
+      "name": "prior_result:docs/devlog/2026-10-27-wave33-regime-diagnosis.md",
+      "passed": true
+    },
+    {
+      "name": "prior_result:knowledge/backtests/2026-10-27-wave33-regime-diagnosis.md",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/all_features.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/all_fixed_cells.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/all_fixed_contrasts.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/cases/case_01.png",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/cases/case_02.png",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/cases/case_03.png",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/cases/case_04.png",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/cases/case_05.png",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/cases/case_06.png",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/cases/case_07.png",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/cases/case_08.png",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/cases/case_09.png",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/cases/case_10.png",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/cases/case_11.png",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/cases/case_12.png",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/cases/case_13.png",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/cases/case_14.png",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/cases/case_15.png",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/cases/case_16.png",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/cases/index.html",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/cases/manifest.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/completion_audit.json",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/consolidation_audit.json",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/core/audit.json",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/core/availability_audit.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/core/definitions.json",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/core/features.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/core/fixed_cells.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/core/scale_outcome_diagnostic.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/diagnostic_overview.png",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/entries.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/aggregate_prefix_audit.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/all_cell_members.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/analyze_htf.py",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/audit.json",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/baseline.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/continuous_by_outcome.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/day_cluster_bootstrap.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/definitions.json",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/DEFINITIONS.md",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/descriptive_overlaps.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/entry_causal_audit.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/features.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/fixed_cells.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/fixed_contrasts.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/incomplete_h1.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/incomplete_h4.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/leave_one_day_out.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/measurement_audit.json",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/month_direction_standardized.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/README.md",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/sensitivity.py",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/htf/write_report.py",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/PLAN.md",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/README.md",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/render_audit.json",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/review/consolidation_independent_audit.json",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/review/consolidation_review.md",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/review/verify_consolidation.py",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/selected_diagnostic_contrasts.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/selected_overlap_cells.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/analyze.py",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/annual_clock_audit.json",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/annual_clock_cells.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/annual_clock_counterevidence.py",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/annual_inventory.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/annual_inventory.py",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/annual_inventory.stdout.json",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/annual_inventory_audit.json",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/audit.json",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/clock_contrasts.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/costs_and_risk.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/daily.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/day_cluster_intervals.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/entries_execution.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/episodes.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/event_census.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/final_audit.json",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/finalize.py",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/fixed_groups.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/losses_after_1r.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/monthly_direction.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/monthly_sampling.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/README.md",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/rejected_requests.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/rollover_cases.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/sequence_execution.png",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/sequence_nulls.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/sequence_nulls_adjusted.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/stop_fill_deviation.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/sequence/summary.json",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/source_manifest.json",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/structure/annual_extension/audit.json",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/structure/annual_extension/features.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/structure/annual_extension/fixed_cells.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/structure/annual_extension/README.md",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/structure/annual_h1_direction/audit.json",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/structure/annual_h1_direction/features.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/structure/annual_h1_direction/fixed_cells.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/structure/annual_h1_direction/README.md",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/structure/audit.json",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/structure/availability_audit.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/structure/continuous_summary.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/structure/definitions.md",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/structure/features.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/structure/fixed_cells.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/structure/README.md",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/structure/representative_cases.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/structure/representative_event_traces.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:reports/backtest/analysis/wave33_regime_diagnosis_20261027/structure/stability.csv",
+      "passed": true
+    },
+    {
+      "name": "prior_result:tools/wave33_visual/regime_annual_extension.py",
+      "passed": true
+    },
+    {
+      "name": "prior_result:tools/wave33_visual/regime_annual_h1_direction.py",
+      "passed": true
+    },
+    {
+      "name": "prior_result:tools/wave33_visual/regime_complete.py",
+      "passed": true
+    },
+    {
+      "name": "prior_result:tools/wave33_visual/regime_consolidate.py",
+      "passed": true
+    },
+    {
+      "name": "prior_result:tools/wave33_visual/regime_core.py",
+      "passed": true
+    },
+    {
+      "name": "prior_result:tools/wave33_visual/regime_prepare.py",
+      "passed": true
+    },
+    {
+      "name": "prior_result:tools/wave33_visual/regime_render.py",
+      "passed": true
+    },
+    {
+      "name": "prior_result:tools/wave33_visual/regime_structure.py",
+      "passed": true
+    },
+    {
+      "name": "no_three_year_positive_single_cell",
+      "passed": true
+    }
+  ]
+}

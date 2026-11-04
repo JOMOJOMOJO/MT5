@@ -1,0 +1,46 @@
+{
+  "status": "PASS_DIAGNOSTIC_NO_ADOPTION",
+  "entries": 1127,
+  "features_numeric": 93,
+  "features_categorical": 7,
+  "model": "DecisionTreeClassifier max_depth2 min_samples_leaf30 gini seed332028",
+  "label": "resolved_TP_vs_SL_only; probabilities conditional on resolution; test includes unresolved",
+  "train_year": 2020,
+  "validation_years": [
+    2023,
+    2024
+  ],
+  "different_version_supplement": 2025,
+  "no_hyperparameter_search": true,
+  "serialized_tree_walk_checks": 3381,
+  "decisions": [
+    {
+      "rr": 1,
+      "both_year_n_ge20": true,
+      "both_year_lower_above_gross_be": false,
+      "both_year_realized_mean_positive": false
+    },
+    {
+      "rr": 2,
+      "both_year_n_ge20": true,
+      "both_year_lower_above_gross_be": false,
+      "both_year_realized_mean_positive": false
+    },
+    {
+      "rr": 3,
+      "both_year_n_ge20": true,
+      "both_year_lower_above_gross_be": false,
+      "both_year_realized_mean_positive": false
+    }
+  ],
+  "source_sha256": "6f1377903df23d488ff4a4b6b627b7908c8676c20e0ef26a2c8a3bc34eb145c8",
+  "limitations": [
+    "additionalexplorationafterunivariatevalidationinspection",
+    "samearchiveandcensoringquoteEX5limits",
+    "gross_p_proxy_not_actual_net_probability",
+    "train-selected_leaves_not_reselected_in_validation",
+    "feature_importance_not_causation"
+  ],
+  "no_EA_changes": true,
+  "no_MT5_launch": true
+}

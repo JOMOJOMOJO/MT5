@@ -1,0 +1,19 @@
+{
+  "status": "PASS_WITH_MEASUREMENT_AND_EXPLORATORY_LIMITS",
+  "checks": 31552,
+  "failures": [],
+  "independent_vectorized_barrier_comparisons": 5187,
+  "all_cell_recounts": 14328,
+  "2023_2024_decimal_cash_r_rows": 674,
+  "quote_basis": "Bid assumed; historical SYMBOL_CHART_MODE not logged. Ask and perminute spread not saved",
+  "not_passed": [
+    "native_tick_execution",
+    "same_EX5_binary_identity",
+    "costed_counterfactual_EA",
+    "cleanOOS",
+    "profitability",
+    "live_readiness"
+  ],
+  "no_EA_changes": true,
+  "no_MT5_launch": true
+}

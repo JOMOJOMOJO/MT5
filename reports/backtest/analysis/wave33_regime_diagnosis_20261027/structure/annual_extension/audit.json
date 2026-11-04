@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "count": 353,
+  "unique_fill_exit_order": 353,
+  "entry_year": 2020,
+  "version": "1.80",
+  "symbol": "XAUUSD+",
+  "upper_tf": "PERIOD_M5",
+  "lower_tf": "PERIOD_M1",
+  "policy": "ONE fixed flag: ORDER.wave1_revision > 0; no new thresholds",
+  "total_net_r": -27.298437233077728,
+  "total_net_cash": -1254.35,
+  "native_cash_r_matches": 353,
+  "peak_and_extension_known_before_order": 353,
+  "inputs": {
+    "reports\\backtest\\runs\\wave33_v180_2020\\20261023_164915_831ff154\\v180_b_both\\config.csv": "cc54848255b9f6ad0ebb443b196451cd10ecdb2ae26323c4c2bd4b37f232a68c",
+    "reports\\backtest\\runs\\wave33_v180_2020\\20261023_164915_831ff154\\v180_b_both\\events.csv": "a95db0f65dda76e40f6b8881d066160b3575cad86410e4b750c859957d9d6457",
+    "reports\\backtest\\runs\\wave33_v180_2020\\analysis\\integrity\\native_positions.csv": "6804150193e75df1a0b32032f90e419b965cb45e1082e5cfb753f78dd2a87f57",
+    "reports\\backtest\\runs\\wave33_v180_2020\\analysis\\integrity\\native_integrity.json": "5f1f5f08853f80e64da86edfc672b114380e76d1947f2387ac80ce9370d798fd"
+  },
+  "tick_quality": "0% real ticks; EVERY_TICK_GENERATION; see archived native_integrity.json",
+  "exit_difference": "v1.80 fixed RR1 TP extended toward W1 endpoint; opposite-W1 profit exit. Not v1.92 half1R/stepSL/24h.",
+  "generalization": "Archived, previously examined cohort; neither pristine OOS nor pooled with 2025."
+}

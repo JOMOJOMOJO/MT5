@@ -1,0 +1,146 @@
+{
+  "h1_ema_against": {
+    "column": "flag_h1_ema_against",
+    "source": "h1_ema20_alignment",
+    "definition": "H1 EMA20/50 against entry; >=50 complete H1 bars",
+    "available_at": "ORDER time, causal source known_at; same-run native pivots event serial < ORDER"
+  },
+  "h4_ema_against": {
+    "column": "flag_h4_ema_against",
+    "source": "h4_ema20_alignment",
+    "definition": "H4 EMA20/50 against entry; >=50 complete H4 bars",
+    "available_at": "ORDER time, causal source known_at; same-run native pivots event serial < ORDER"
+  },
+  "h1_slope3_against": {
+    "column": "flag_h1_slope3_against",
+    "source": "h1_ema20_slope3_atr",
+    "definition": "EMA20[-1]-EMA20[-4], entry-direction, <0",
+    "available_at": "ORDER time, causal source known_at; same-run native pivots event serial < ORDER"
+  },
+  "h4_slope3_against": {
+    "column": "flag_h4_slope3_against",
+    "source": "h4_ema20_slope3_atr",
+    "definition": "H4 EMA20[-1]-EMA20[-4], entry-direction, <0",
+    "available_at": "ORDER time, causal source known_at; same-run native pivots event serial < ORDER"
+  },
+  "h1_native_er12_low": {
+    "column": "flag_h1_native_er12_low",
+    "source": "h1_native_er12",
+    "definition": "Native H1 13 closes, ER12<=0.25; exact logged window",
+    "available_at": "ORDER time, causal source known_at; same-run native pivots event serial < ORDER"
+  },
+  "h1_native_momentum3_against": {
+    "column": "flag_h1_native_momentum3_against",
+    "source": "h1_native_momentum3_signed",
+    "definition": "Native last closed H1 close minus 3 bars earlier, entry-direction, <0",
+    "available_at": "ORDER time, causal source known_at; same-run native pivots event serial < ORDER"
+  },
+  "h1_last_body_against": {
+    "column": "flag_h1_last_body_against",
+    "source": "h1_body_signed",
+    "definition": "Latest complete H1 body opposite entry",
+    "available_at": "ORDER time, causal source known_at; same-run native pivots event serial < ORDER"
+  },
+  "h4_last_body_against": {
+    "column": "flag_h4_last_body_against",
+    "source": "h4_body_signed",
+    "definition": "Latest complete H4 body opposite entry",
+    "available_at": "ORDER time, causal source known_at; same-run native pivots event serial < ORDER"
+  },
+  "h1_rejection_wick50": {
+    "column": "flag_h1_rejection_wick50",
+    "source": "h1_entry_facing_wick_ratio",
+    "definition": "LONG upper wick / range >=0.5; SHORT lower wick",
+    "available_at": "ORDER time, causal source known_at; same-run native pivots event serial < ORDER"
+  },
+  "h4_rejection_wick50": {
+    "column": "flag_h4_rejection_wick50",
+    "source": "h4_entry_facing_wick_ratio",
+    "definition": "LONG upper wick / range >=0.5; SHORT lower wick",
+    "available_at": "ORDER time, causal source known_at; same-run native pivots event serial < ORDER"
+  },
+  "h1_vol_expansion15": {
+    "column": "flag_h1_vol_expansion15",
+    "source": "h1_atr14_to_atr50",
+    "definition": "SMA(TR,14)/SMA(TR,50)>=1.5; not Wilder ATR",
+    "available_at": "ORDER time, causal source known_at; same-run native pivots event serial < ORDER"
+  },
+  "h4_vol_expansion15": {
+    "column": "flag_h4_vol_expansion15",
+    "source": "h4_atr14_to_atr50",
+    "definition": "H4 SMA(TR,14)/SMA(TR,50)>=1.5; not Wilder ATR",
+    "available_at": "ORDER time, causal source known_at; same-run native pivots event serial < ORDER"
+  },
+  "h1_outer_quartile24": {
+    "column": "flag_h1_outer_quartile24",
+    "source": "h1_directional_position24",
+    "definition": "Order planned entry in directional outer quartile of last24 complete H1 range",
+    "available_at": "ORDER time, causal source known_at; same-run native pivots event serial < ORDER"
+  },
+  "h4_outer_quartile24": {
+    "column": "flag_h4_outer_quartile24",
+    "source": "h4_directional_position24",
+    "definition": "Order planned entry in directional outer quartile of last24 complete H4 range",
+    "available_at": "ORDER time, causal source known_at; same-run native pivots event serial < ORDER"
+  },
+  "h1_stretched1atr": {
+    "column": "flag_h1_stretched1atr",
+    "source": "h1_close_to_ema20_atr",
+    "definition": "Order planned entry >=1 SMA(TR,14) beyond EMA20 in entry direction",
+    "available_at": "ORDER time, causal source known_at; same-run native pivots event serial < ORDER"
+  },
+  "h1_native_structure_against": {
+    "column": "flag_h1_native_structure_against",
+    "source": "h1_native_log_structure",
+    "definition": "Existing ORDER H1 structure; available only with >=2 known highs and lows in original run",
+    "available_at": "ORDER time, causal source known_at; same-run native pivots event serial < ORDER"
+  },
+  "h1_native_structure_range": {
+    "column": "flag_h1_native_structure_range",
+    "source": "h1_native_log_structure",
+    "definition": "Existing ORDER H1 RANGE; cold startup kept missing",
+    "available_at": "ORDER time, causal source known_at; same-run native pivots event serial < ORDER"
+  },
+  "h1_context_structure_against": {
+    "column": "flag_h1_context_structure_against",
+    "source": "h1_context_structure_alignment",
+    "definition": "Last2 native archived known H1 highs/lows both oppose; prior-run history may be included",
+    "available_at": "ORDER time, causal source known_at; same-run native pivots event serial < ORDER"
+  },
+  "h4_context_structure_against": {
+    "column": "flag_h4_context_structure_against",
+    "source": "h4_context_structure_alignment",
+    "definition": "Last2 complete-aggregate H4 strict left/right2 pivots both oppose",
+    "available_at": "ORDER time, causal source known_at; same-run native pivots event serial < ORDER"
+  },
+  "h1_known_obstacle_inside1r": {
+    "column": "flag_h1_known_obstacle_inside1r",
+    "source": "h1_context_obstacle_inside1r",
+    "definition": "Nearest known native archived H1 high/low ahead <=1 planned risk R; requires >=2 highs/lows",
+    "available_at": "ORDER time, causal source known_at; same-run native pivots event serial < ORDER"
+  },
+  "h4_known_obstacle_inside1r": {
+    "column": "flag_h4_known_obstacle_inside1r",
+    "source": "h4_context_obstacle_inside1r",
+    "definition": "Nearest known complete-aggregate H4 pivot ahead <=1 planned R; requires >=2 highs/lows",
+    "available_at": "ORDER time, causal source known_at; same-run native pivots event serial < ORDER"
+  },
+  "h1_prior_retest5pct": {
+    "column": "flag_h1_prior_retest5pct",
+    "source": "h1_context_prior_retest5pct",
+    "definition": "Prior H1 pivot source before W1 origin within0.05*W1span of W1 peak",
+    "available_at": "ORDER time, causal source known_at; same-run native pivots event serial < ORDER"
+  },
+  "h4_prior_retest5pct": {
+    "column": "flag_h4_prior_retest5pct",
+    "source": "h4_context_prior_retest5pct",
+    "definition": "Prior H4 strict pivot source before W1 origin within0.05*W1span of W1 peak",
+    "available_at": "ORDER time, causal source known_at; same-run native pivots event serial < ORDER"
+  },
+  "ea_obstacle_inside1r": {
+    "column": "flag_ea_obstacle_inside1r",
+    "source": "ea_nearest_obstacle_r_planned",
+    "definition": "Original EA nearest obstacle (multiTF/W1) ahead within planned1R; actual logged candidate only",
+    "available_at": "ORDER time, causal source known_at; same-run native pivots event serial < ORDER"
+  }
+}

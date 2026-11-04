@@ -1,0 +1,253 @@
+{
+  "entries": 100,
+  "flag_count": 47,
+  "columns": 417,
+  "source_entry_days": 53,
+  "source_hashes": {
+    "htf": "ad246739b6aeff163e19519457bf74ed1d979c3d14a474f0addc189e2e704d28",
+    "structure": "37e57742ac649ee4d397f76726e8f12d65c393d1debc39624ae7cecd4dbe533a",
+    "core": "7504b923d350612c4db1d8e51d8780317ee6cc77bf606c8199460a2353cf12b7"
+  },
+  "eligible_calibration_flags": 38,
+  "all_coefficient_checks_pass": true,
+  "permutations": 20000,
+  "day_bootstraps": 5000,
+  "seed": 332027,
+  "assumptions": [
+    "withinmonth+sideR exchangeability breaks day/holding dependence",
+    "dayresampling does not preserve longerregime persistence",
+    "Holm47 covers currentfamily only, not prior featuremining or allcontinuousvisualexploration",
+    "postscreen jointcells are overlapping fixedentry descriptions; noEAbranching/resizing replay",
+    "No claims of causal effects or cleanOOS, no EA adoption"
+  ],
+  "audit": [
+    {
+      "flag": "htf__flag_h1_ema_against",
+      "weighted_coefficient_vs_dummy_ols_pass": true,
+      "n_valid": 98,
+      "null_draws": 20000
+    },
+    {
+      "flag": "htf__flag_h4_ema_against",
+      "weighted_coefficient_vs_dummy_ols_pass": true,
+      "n_valid": 88,
+      "null_draws": 20000
+    },
+    {
+      "flag": "htf__flag_h1_slope3_against",
+      "weighted_coefficient_vs_dummy_ols_pass": true,
+      "n_valid": 98,
+      "null_draws": 20000
+    },
+    {
+      "flag": "htf__flag_h4_slope3_against",
+      "weighted_coefficient_vs_dummy_ols_pass": true,
+      "n_valid": 94,
+      "null_draws": 20000
+    },
+    {
+      "flag": "htf__flag_h1_native_er12_low",
+      "weighted_coefficient_vs_dummy_ols_pass": true,
+      "n_valid": 100,
+      "null_draws": 20000
+    },
+    {
+      "flag": "htf__flag_h1_native_momentum3_against",
+      "weighted_coefficient_vs_dummy_ols_pass": true,
+      "n_valid": 100,
+      "null_draws": 20000
+    },
+    {
+      "flag": "htf__flag_h1_last_body_against",
+      "weighted_coefficient_vs_dummy_ols_pass": true,
+      "n_valid": 100,
+      "null_draws": 20000
+    },
+    {
+      "flag": "htf__flag_h4_last_body_against",
+      "weighted_coefficient_vs_dummy_ols_pass": true,
+      "n_valid": 100,
+      "null_draws": 20000
+    },
+    {
+      "flag": "htf__flag_h1_rejection_wick50",
+      "weighted_coefficient_vs_dummy_ols_pass": true,
+      "n_valid": 100,
+      "null_draws": 20000
+    },
+    {
+      "flag": "htf__flag_h4_rejection_wick50",
+      "weighted_coefficient_vs_dummy_ols_pass": true,
+      "n_valid": 100,
+      "null_draws": 20000
+    },
+    {
+      "flag": "htf__flag_h1_outer_quartile24",
+      "weighted_coefficient_vs_dummy_ols_pass": true,
+      "n_valid": 98,
+      "null_draws": 20000
+    },
+    {
+      "flag": "htf__flag_h4_outer_quartile24",
+      "weighted_coefficient_vs_dummy_ols_pass": true,
+      "n_valid": 94,
+      "null_draws": 20000
+    },
+    {
+      "flag": "htf__flag_h1_stretched1atr",
+      "weighted_coefficient_vs_dummy_ols_pass": true,
+      "n_valid": 98,
+      "null_draws": 20000
+    },
+    {
+      "flag": "htf__flag_h1_native_structure_against",
+      "weighted_coefficient_vs_dummy_ols_pass": true,
+      "n_valid": 98,
+      "null_draws": 20000
+    },
+    {
+      "flag": "htf__flag_h1_native_structure_range",
+      "weighted_coefficient_vs_dummy_ols_pass": true,
+      "n_valid": 98,
+      "null_draws": 20000
+    },
+    {
+      "flag": "htf__flag_h1_context_structure_against",
+      "weighted_coefficient_vs_dummy_ols_pass": true,
+      "n_valid": 99,
+      "null_draws": 20000
+    },
+    {
+      "flag": "htf__flag_h4_context_structure_against",
+      "weighted_coefficient_vs_dummy_ols_pass": true,
+      "n_valid": 91,
+      "null_draws": 20000
+    },
+    {
+      "flag": "htf__flag_h1_known_obstacle_inside1r",
+      "weighted_coefficient_vs_dummy_ols_pass": true,
+      "n_valid": 99,
+      "null_draws": 20000
+    },
+    {
+      "flag": "htf__flag_h4_known_obstacle_inside1r",
+      "weighted_coefficient_vs_dummy_ols_pass": true,
+      "n_valid": 91,
+      "null_draws": 20000
+    },
+    {
+      "flag": "htf__flag_h1_prior_retest5pct",
+      "weighted_coefficient_vs_dummy_ols_pass": true,
+      "n_valid": 99,
+      "null_draws": 20000
+    },
+    {
+      "flag": "htf__flag_h4_prior_retest5pct",
+      "weighted_coefficient_vs_dummy_ols_pass": true,
+      "n_valid": 97,
+      "null_draws": 20000
+    },
+    {
+      "flag": "structure__flag_wave1_choppy",
+      "weighted_coefficient_vs_dummy_ols_pass": true,
+      "n_valid": 88,
+      "null_draws": 20000
+    },
+    {
+      "flag": "structure__flag_pre_countertrend_at_least_half",
+      "weighted_coefficient_vs_dummy_ols_pass": true,
+      "n_valid": 92,
+      "null_draws": 20000
+    },
+    {
+      "flag": "structure__flag_wave1_larger_than_preleg",
+      "weighted_coefficient_vs_dummy_ols_pass": true,
+      "n_valid": 92,
+      "null_draws": 20000
+    },
+    {
+      "flag": "structure__flag_wave1_breaks_pre8_outer",
+      "weighted_coefficient_vs_dummy_ols_pass": true,
+      "n_valid": 92,
+      "null_draws": 20000
+    },
+    {
+      "flag": "structure__flag_wave1_extended",
+      "weighted_coefficient_vs_dummy_ols_pass": true,
+      "n_valid": 100,
+      "null_draws": 20000
+    },
+    {
+      "flag": "structure__flag_wave2_older_than_wave1",
+      "weighted_coefficient_vs_dummy_ols_pass": true,
+      "n_valid": 100,
+      "null_draws": 20000
+    },
+    {
+      "flag": "structure__flag_wave2_extreme_deeper_618",
+      "weighted_coefficient_vs_dummy_ols_pass": true,
+      "n_valid": 100,
+      "null_draws": 20000
+    },
+    {
+      "flag": "structure__flag_previous_opposite_shared_anchor",
+      "weighted_coefficient_vs_dummy_ols_pass": true,
+      "n_valid": 100,
+      "null_draws": 20000
+    },
+    {
+      "flag": "core__flag_entry_progress_gt075",
+      "weighted_coefficient_vs_dummy_ols_pass": true,
+      "n_valid": 100,
+      "null_draws": 20000
+    },
+    {
+      "flag": "core__flag_wave1_room_lt1r",
+      "weighted_coefficient_vs_dummy_ols_pass": true,
+      "n_valid": 100,
+      "null_draws": 20000
+    },
+    {
+      "flag": "core__flag_risk_atr_gt4",
+      "weighted_coefficient_vs_dummy_ols_pass": true,
+      "n_valid": 100,
+      "null_draws": 20000
+    },
+    {
+      "flag": "core__flag_body_ratio_lt05",
+      "weighted_coefficient_vs_dummy_ols_pass": true,
+      "n_valid": 100,
+      "null_draws": 20000
+    },
+    {
+      "flag": "core__flag_body_atr_ge1",
+      "weighted_coefficient_vs_dummy_ols_pass": true,
+      "n_valid": 100,
+      "null_draws": 20000
+    },
+    {
+      "flag": "core__flag_pre15_low_er",
+      "weighted_coefficient_vs_dummy_ols_pass": true,
+      "n_valid": 99,
+      "null_draws": 20000
+    },
+    {
+      "flag": "core__flag_pre60_low_er",
+      "weighted_coefficient_vs_dummy_ols_pass": true,
+      "n_valid": 94,
+      "null_draws": 20000
+    },
+    {
+      "flag": "core__flag_pre15_momentum_against",
+      "weighted_coefficient_vs_dummy_ols_pass": true,
+      "n_valid": 99,
+      "null_draws": 20000
+    },
+    {
+      "flag": "core__flag_wave1_smaller_pre60_range",
+      "weighted_coefficient_vs_dummy_ols_pass": true,
+      "n_valid": 94,
+      "null_draws": 20000
+    }
+  ]
+}

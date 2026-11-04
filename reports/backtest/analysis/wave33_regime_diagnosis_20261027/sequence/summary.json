@@ -1,0 +1,86 @@
+{
+  "seed": 3320261027,
+  "repetitions": 20000,
+  "all": {
+    "n": 100,
+    "wins": 39,
+    "losses": 61,
+    "flats": 0,
+    "sum_r": -18.48964524964223,
+    "mean_r": -0.18489645249642234,
+    "median_r": -1.0172260361047547,
+    "win_rate": 0.39,
+    "mean_win_r": 1.054989798188401,
+    "mean_loss_r": -0.9776106127703261,
+    "breakeven_winrate": 0.4809654703893381,
+    "pf_r": 0.6899492143811908,
+    "net_cash": -826.58,
+    "pf_cash": 0.6929950973109493,
+    "active_days": 53
+  },
+  "monthly_joint_null": [
+    {
+      "model": "iid_pooled",
+      "all_three_months_negative_probability": 0.59045,
+      "repetitions": 20000,
+      "caution": "current empirical payoff distribution held fixed; not a positive-edge null"
+    },
+    {
+      "model": "iid_direction_conditioned",
+      "all_three_months_negative_probability": 0.59175,
+      "repetitions": 20000,
+      "caution": "current empirical payoff distribution held fixed; not a positive-edge null"
+    }
+  ],
+  "monthly_direction_conditioned_heterogeneity": {
+    "method": "within_direction_return_permutation",
+    "statistic": "sum n_month*(mean_month-mean_all)^2",
+    "observed": 2.2831395502879217,
+    "null_median": 1.5978656701679028,
+    "p_upper": 0.36683165841707915,
+    "repetitions": 20000,
+    "caution": "not proof of no regimes; only three months with sparse dependent entries"
+  },
+  "explicit_costs": {
+    "price_profit_cash": -687.8299999999999,
+    "commission_cash": -112.67999999999999,
+    "swap_cash": -26.070000000000007,
+    "fee_cash": 0.0,
+    "gross_price_r": -15.468739286756136,
+    "explicit_cost_r": -3.0209059628861064,
+    "net_r": -18.489645249642233,
+    "price_positive_net_negative": 0
+  },
+  "stop_execution": {
+    "sl_deals": 93,
+    "original_r_deviation": -1.1899100855142244,
+    "adverse_n": 77
+  },
+  "entry_execution": {
+    "order_to_fill_adverse_nonzero": 0,
+    "max_seconds": 0.0
+  },
+  "risk": {
+    "max_actual_to_budget_ratio": 0.9973223480947477,
+    "min_actual_to_budget_ratio": 0.7313064913722268,
+    "median_actual_to_budget_ratio": 0.9504858599702926,
+    "min_halfable_volume_n": 0
+  },
+  "outcomes": {
+    "partial_n": 41,
+    "loss_n": 61,
+    "loss_never_1r": 57,
+    "loss_after_1r": 4,
+    "final_sl_n": 93,
+    "final_sl_profitable_n": 32
+  },
+  "source_clock": "BROKER_SOURCE_TIME_UNVERIFIED_UTC",
+  "limitations": [
+    "January account restarts before February; no combined realized account PnL claim",
+    "Feb-Mar has20 substituted tick minutes; full tick tape unavailable",
+    "100 selected actual entries, only3 months, many descriptive comparisons",
+    "MFE, hold time, partial status and stop execution are post-entry outcomes, not allowed predictor inputs",
+    "Price-only profit still includes spread and fill execution; removing explicit fees is not a frictionless backtest",
+    "Monte Carlo uses observed outcomes; no claim of underlying independence or absence of regimes"
+  ]
+}

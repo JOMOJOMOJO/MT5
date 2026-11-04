@@ -62,6 +62,20 @@ reports/qa/wave33_*/** -text whitespace=trailing-space,space-before-tab,cr-at-eo
 /reports/backtest/runs/wave33_v185_prior_2020/20261026_164002_b8936809/v185_b_prior_on/events.csv filter=lfs diff=lfs merge=lfs -text
 /reports/backtest/runs/wave33_v185_prior_2020/compatibility/previous_off/context.csv filter=lfs diff=lfs merge=lfs -text
 /reports/backtest/runs/wave33_v185_prior_2020/compatibility/previous_off/events.csv filter=lfs diff=lfs merge=lfs -text
+/reports/backtest/analysis/wave33_winner_features_20261027/inventory/frozen_v180_2023_2024/events.csv filter=lfs diff=lfs merge=lfs -text
+/reports/backtest/analysis/wave33_winner_features_20261027/inventory/frozen_v180_2023_2024/lower_bars.csv filter=lfs diff=lfs merge=lfs -text
+/reports/backtest/runs/wave33_h1_breakout_wait_2025/20261029_050414_UTC_c2978fbf/on/source/w33h1wait_20261029_050414_UTC_c2978fbf_on_context.csv filter=lfs diff=lfs merge=lfs -text
+/reports/backtest/runs/wave33_h1_breakout_wait_2025/20261029_050414_UTC_c2978fbf/on/source/w33h1wait_20261029_050414_UTC_c2978fbf_on_events.csv filter=lfs diff=lfs merge=lfs -text
+/reports/backtest/runs/wave33_h1_breakout_wait_2025/20261029_050414_UTC_c2978fbf/off/source/w33h1wait_20261029_050414_UTC_c2978fbf_off_context.csv filter=lfs diff=lfs merge=lfs -text
+/reports/backtest/runs/wave33_h1_breakout_wait_2025/20261029_050414_UTC_c2978fbf/off/source/w33h1wait_20261029_050414_UTC_c2978fbf_off_events.csv filter=lfs diff=lfs merge=lfs -text
+/reports/backtest/runs/wave33_opposite_conflict_2025/20261031_035821_UTC_83f4aca4/on/source/w33conflict_20261031_035821_UTC_83f4aca4_on_context.csv filter=lfs diff=lfs merge=lfs -text
+/reports/backtest/runs/wave33_opposite_conflict_2025/20261031_035821_UTC_83f4aca4/on/source/w33conflict_20261031_035821_UTC_83f4aca4_on_events.csv filter=lfs diff=lfs merge=lfs -text
+/reports/backtest/runs/wave33_opposite_conflict_2025/20261031_035821_UTC_83f4aca4/off/source/w33conflict_20261031_035821_UTC_83f4aca4_off_context.csv filter=lfs diff=lfs merge=lfs -text
+/reports/backtest/runs/wave33_opposite_conflict_2025/20261031_035821_UTC_83f4aca4/off/source/w33conflict_20261031_035821_UTC_83f4aca4_off_events.csv filter=lfs diff=lfs merge=lfs -text
+/reports/optimization/wave33_rr_2025/20261031_092044_UTC_bcc2fa24/rr1_0/source/w33rr_20261031_092044_6c5b35_XAUUSD+_998E35BB95A6B7C9_0_context.csv filter=lfs diff=lfs merge=lfs -text
+/reports/optimization/wave33_rr_2025/20261031_092044_UTC_bcc2fa24/rr1_0/source/w33rr_20261031_092044_6c5b35_XAUUSD+_998E35BB95A6B7C9_0_events.csv filter=lfs diff=lfs merge=lfs -text
+/reports/optimization/wave33_rr_2025/20261031_092044_UTC_bcc2fa24/rr1_2/source/w33rr_20261031_092044_6c5b35_XAUUSD+_4676D77F239EA881_0_context.csv filter=lfs diff=lfs merge=lfs -text
+/reports/optimization/wave33_rr_2025/20261031_092044_UTC_bcc2fa24/rr1_2/source/w33rr_20261031_092044_6c5b35_XAUUSD+_4676D77F239EA881_0_events.csv filter=lfs diff=lfs merge=lfs -text
 
 # Preserve recorded tester configuration formatting.
 reports/backtest/wave33-v1*-orders-visual.ini whitespace=-blank-at-eof
