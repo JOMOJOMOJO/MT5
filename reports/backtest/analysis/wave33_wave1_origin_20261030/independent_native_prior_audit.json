@@ -1,0 +1,34 @@
+{
+  "status": "PASS_NATIVE_PRIOR_PREFIX",
+  "checks": {
+    "all356": true,
+    "source_before_start": true,
+    "source_known_before_order": true,
+    "anchors_known_by_order": true,
+    "last_source_close_available": true,
+    "entry_filter_all_off": true,
+    "native_R_reconciles": true,
+    "frozen_sources_match_manifest": true,
+    "lifecycle_same356": true,
+    "lifecycle_independent_events_and_width_match": true
+  },
+  "scope": "current2025 fixed1R OFF356",
+  "only_native_logged_flags": true,
+  "new_rule_tested": false,
+  "native_or_tester_started": false,
+  "source_hashes": {
+    "reports/backtest/runs/wave33_h1_breakout_wait_2025/20261029_050414_UTC_c2978fbf/off/source/w33h1wait_20261029_050414_UTC_c2978fbf_off_events.csv": "00164bdc67c1d17b6247e18df293f87bafb9356d91cbec6d001517bef615ba79",
+    "reports/backtest/runs/wave33_h1_breakout_wait_2025/20261029_050414_UTC_c2978fbf/off/source/w33h1wait_20261029_050414_UTC_c2978fbf_off_context.csv": "a1abbdb6aaadfc2d8ef87056862c2dda31106d90f6cb04103170a9df62b5721b",
+    "reports/backtest/runs/wave33_h1_breakout_wait_2025/20261029_050414_UTC_c2978fbf/off/source/w33h1wait_20261029_050414_UTC_c2978fbf_off_chop.csv": "ab66106ea193e73b7e1da51eb440d6f3fac7c1998713318f667d2ed6de9ae41c",
+    "reports/backtest/runs/wave33_h1_breakout_wait_2025/20261029_050414_UTC_c2978fbf/off/source/w33h1wait_20261029_050414_UTC_c2978fbf_off_upper_bars.csv": "9bbb056b53afe693057a9480ba580f1658106c72036f29ea12352ab20dc4b8af",
+    "reports/backtest/runs/wave33_h1_breakout_wait_2025/20261029_050414_UTC_c2978fbf/off/source/w33h1wait_20261029_050414_UTC_c2978fbf_off_lower_bars.csv": "70316f83d4630e5cf3452816a2143e0bd888045c7037899cc37cf4b255d87f1a"
+  },
+  "blocked_minus_clear_meanR_week_cluster_95": [
+    -0.3033349247803715,
+    0.13145911103940414
+  ],
+  "bootstrap_weeks": 53,
+  "bootstrap_reps": 10000,
+  "seed": 10302026,
+  "note": "BLOCKED is observation, not an entry veto; M15/H1 not M5. Existing 2025 is not fresh OOS."
+}

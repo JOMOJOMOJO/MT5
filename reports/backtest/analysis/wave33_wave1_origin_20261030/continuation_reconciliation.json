@@ -1,0 +1,31 @@
+{
+  "status": "PASS_SEPARATE_CONTINUATION_RECONCILIATION",
+  "source_entries": 1383,
+  "primary_labels": 2766,
+  "all_models_labels": 4190,
+  "checks": {
+    "denominator": 1,
+    "unique_target_pair": 1,
+    "same_original_entries": 1,
+    "target_formula": 4190,
+    "target_r_formula": 4190,
+    "ahead_flag": 4190,
+    "target_known_before_order": 4190,
+    "fixed_features_copied": 29330,
+    "summary_state_count": 16896,
+    "summary_bounds": 8448,
+    "summary_distance": 4224,
+    "separate_raw_m1_path_replay": 109,
+    "source_hash_unchanged": 9
+  },
+  "total_checks": 75779,
+  "raw_path_replay_samples": 109,
+  "differences": [],
+  "native_or_tester_started": false,
+  "scope": "All fixed target/feature copies, all summary state counts/bounds/distances; deterministic raw M1 replay subset",
+  "limitations": [
+    "Not native tick or Ask-path execution",
+    "Subset path replay is not all-path independent reproduction",
+    "Exploratory labels added after fixed-feature results; no causal or promotion claim"
+  ]
+}

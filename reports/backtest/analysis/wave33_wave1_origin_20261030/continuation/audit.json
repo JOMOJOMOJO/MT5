@@ -1,0 +1,61 @@
+{
+  "status": "PASS_EXPLORATORY_SAVED_BAR_CONTINUATION_LABELS",
+  "entries": 1383,
+  "primary_labels": 2766,
+  "all_models_labels": 4190,
+  "targets": [
+    "W1_PEAK",
+    "W1_PLUS_HALF_SPAN"
+  ],
+  "max_hours": 24,
+  "original_files_unchanged": true,
+  "native_or_tester_started": false,
+  "existing_pure_label_selftests": 10,
+  "extra_variable_target_selftests": 10,
+  "target_nesting_invariant": true,
+  "all_summary_partitions_reconcile": true,
+  "old_prepare_or_main_called": false,
+  "availability_checks": 1383,
+  "source_hashes": {
+    "reports/backtest/analysis/wave33_wave1_origin_20261030/structure/features.csv": "05d12bfd11834ffd03ff529caa851245c878fcedfa3372d5a5dc1f8b3dbd8f54",
+    "reports/backtest/analysis/wave33_winner_features_20261027/paths/metadata.csv": "23561530e24e4a6fd9e51f691916ce65b85f716584bc2116b8280fe2d4ed4eb9",
+    "reports/backtest/analysis/wave33_winner_features_20261027/paths/build_path_labels.py": "fe1c696d309f9f9f7fe74c26f7bdeb83bcdb4be1114aaf8b9e3731f751f38ac1",
+    "reports/backtest/runs/wave33_h1_breakout_wait_2025/20261029_050414_UTC_c2978fbf/analysis/positions.csv": "9bd7b9b3ed23ac609c9bea9e5a158e1a2c34524ce1df55a25df0c78f9bfd1da7",
+    "reports/backtest/runs/wave33_h1_breakout_wait_2025/20261029_050414_UTC_c2978fbf/off/source/w33h1wait_20261029_050414_UTC_c2978fbf_off_events.csv": "00164bdc67c1d17b6247e18df293f87bafb9356d91cbec6d001517bef615ba79",
+    "reports/backtest/runs/wave33_h1_breakout_wait_2025/20261029_050414_UTC_c2978fbf/off/source/w33h1wait_20261029_050414_UTC_c2978fbf_off_config.csv": "3dd4b21d0277751f2e237c4e14a041ed8b48a203a13709d653e033b05dee6dbe",
+    "reports/backtest/runs/wave33_h1_breakout_wait_2025/20261029_050414_UTC_c2978fbf/off/source/w33h1wait_20261029_050414_UTC_c2978fbf_off_lower_bars.csv": "70316f83d4630e5cf3452816a2143e0bd888045c7037899cc37cf4b255d87f1a",
+    "reports/backtest/runs/wave33_v180_2020/20261023_164915_831ff154/v180_b_both/lower_bars.csv": "9478f6c4511de29ed75af74fc4f160cf1bd2b3fb38b17d9a9ceb065390de2b4d",
+    "reports/backtest/analysis/wave33_winner_features_20261027/inventory/frozen_v180_2023_2024/lower_bars.csv": "9fe2ecbb6a8b9ea98d497993910e65f2164eed6f2c17ff4978eaceee1e6f48e9"
+  },
+  "bar_ranges": {
+    "native_v198_2025": {
+      "first": "2024-12-31 23:57:00",
+      "last": "2025-12-31 23:56:00",
+      "rows": 353655,
+      "duplicate_overlap": 0
+    },
+    "archive_2020_v180B": {
+      "first": "2019-12-31 23:58:00",
+      "last": "2020-12-31 23:56:00",
+      "rows": 355233,
+      "duplicate_overlap": 0
+    },
+    "archive_2023_2024_v180B": {
+      "first": "2022-12-30 23:56:00",
+      "last": "2024-12-30 23:56:00",
+      "rows": 706658,
+      "duplicate_overlap": 0
+    }
+  },
+  "primary_status_counts": "{('archive_v180', 2020, 'W1_PEAK', 'CENSORED'): 11, ('archive_v180', 2020, 'W1_PEAK', 'CONFIRMED_LOSS'): 172, ('archive_v180', 2020, 'W1_PEAK', 'CONFIRMED_WIN'): 170, ('archive_v180', 2020, 'W1_PLUS_HALF_SPAN', 'CENSORED'): 26, ('archive_v180', 2020, 'W1_PLUS_HALF_SPAN', 'CONFIRMED_LOSS'): 243, ('archive_v180', 2020, 'W1_PLUS_HALF_SPAN', 'CONFIRMED_WIN'): 84, ('archive_v180', 2023, 'W1_PEAK', 'CENSORED'): 25, ('archive_v180', 2023, 'W1_PEAK', 'CONFIRMED_LOSS'): 140, ('archive_v180', 2023, 'W1_PEAK', 'CONFIRMED_WIN'): 136, ('archive_v180', 2023, 'W1_PLUS_HALF_SPAN', 'CENSORED'): 45, ('archive_v180', 2023, 'W1_PLUS_HALF_SPAN', 'CONFIRMED_LOSS'): 190, ('archive_v180', 2023, 'W1_PLUS_HALF_SPAN', 'CONFIRMED_WIN'): 66, ('archive_v180', 2024, 'W1_PEAK', 'CENSORED'): 19, ('archive_v180', 2024, 'W1_PEAK', 'CONFIRMED_LOSS'): 171, ('archive_v180', 2024, 'W1_PEAK', 'CONFIRMED_WIN'): 183, ('archive_v180', 2024, 'W1_PLUS_HALF_SPAN', 'CENSORED'): 44, ('archive_v180', 2024, 'W1_PLUS_HALF_SPAN', 'CONFIRMED_LOSS'): 225, ('archive_v180', 2024, 'W1_PLUS_HALF_SPAN', 'CONFIRMED_WIN'): 104, ('native_v198_2025', 2025, 'W1_PEAK', 'AMBIGUOUS'): 2, ('native_v198_2025', 2025, 'W1_PEAK', 'CENSORED'): 13, ('native_v198_2025', 2025, 'W1_PEAK', 'CONFIRMED_LOSS'): 171, ('native_v198_2025', 2025, 'W1_PEAK', 'CONFIRMED_WIN'): 170, ('native_v198_2025', 2025, 'W1_PLUS_HALF_SPAN', 'CENSORED'): 33, ('native_v198_2025', 2025, 'W1_PLUS_HALF_SPAN', 'CONFIRMED_LOSS'): 253, ('native_v198_2025', 2025, 'W1_PLUS_HALF_SPAN', 'CONFIRMED_WIN'): 70}",
+  "limitations": [
+    "Post-result exploratory labels, not a re-test or promotion of the six fixed features",
+    "Variable target-R differs by shape/extension and mechanically changes reach probability",
+    "Already-beyond-at-entry remains separate and never counts as a new target hit",
+    "M1 OHLC interval ambiguity, partial entry/deadline bars, gaps/session closure censored",
+    "Native 24h label observation is not actual weekend49h time-close policy",
+    "SHORT fixed entry-spread Ask proxy; zero-spread sensitivity separate; no native tick proof",
+    "No net-profit, fee/swap, same-Elliott-wave3 or causal-improvement claim",
+    "Previously examined years are not fresh OOS"
+  ]
+}

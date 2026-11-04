@@ -1,0 +1,46 @@
+{
+  "positions": 356,
+  "position_ids_unique": true,
+  "setup_ids_unique": true,
+  "orders": 357,
+  "orders_matching_positions": 356,
+  "pivots": 117473,
+  "pivot_tf_counts": {
+    "PERIOD_M1": 90944,
+    "PERIOD_M5": 18733,
+    "PERIOD_M15": 6253,
+    "PERIOD_H1": 1543
+  },
+  "event_tf": {
+    "PERIOD_M5": 160888
+  },
+  "upper_bars": {
+    "n": 70844,
+    "first": "2024.12.31 23:55:00",
+    "last": "2025.12.31 23:50:00",
+    "first_known": "2025.01.02 01:00:02"
+  },
+  "lower_bars": {
+    "n": 353655,
+    "first": "2024.12.31 23:57:00",
+    "last": "2025.12.31 23:56:00",
+    "first_known": "2025.01.02 01:00:02"
+  },
+  "prior_order_rows": 357,
+  "prior_position_rows": 356,
+  "prior_status": {
+    "CLEAR": 250,
+    "BLOCKED": 107
+  },
+  "prior_tf": {
+    "PERIOD_M15": 275,
+    "PERIOD_H1": 82
+  },
+  "chop_order_rows": 357,
+  "chop_position_rows": 356,
+  "chop_status": {
+    "CHOPPY": 238,
+    "CLEAN": 68,
+    "UNAVAILABLE": 51
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "archive_2020_v180B": {
+    "events": "reports/backtest/runs/wave33_v180_2020/20261023_164915_831ff154/v180_b_both/events.csv",
+    "lower_bars": "reports/backtest/runs/wave33_v180_2020/20261023_164915_831ff154/v180_b_both/lower_bars.csv",
+    "upper_bars": "reports/backtest/runs/wave33_v180_2020/20261023_164915_831ff154/v180_b_both/upper_bars.csv",
+    "orders": 353,
+    "years": [
+      2020
+    ],
+    "same_ex5_proven": false,
+    "exit": "W1-target-extension plus opposite-W1-positive-exit; different from current fixed1R",
+    "ticks": "generated; native real tick0%"
+  },
+  "archive_2023_2024_v180B": {
+    "config": "reports/backtest/analysis/wave33_winner_features_20261027/inventory/frozen_v180_2023_2024/config.csv",
+    "events": "reports/backtest/analysis/wave33_winner_features_20261027/inventory/frozen_v180_2023_2024/events.csv",
+    "lower_bars": "reports/backtest/analysis/wave33_winner_features_20261027/inventory/frozen_v180_2023_2024/lower_bars.csv",
+    "upper_bars": "reports/backtest/analysis/wave33_winner_features_20261027/inventory/frozen_v180_2023_2024/upper_bars.csv",
+    "orders": 674,
+    "year_counts": {
+      "2023": 301,
+      "2024": 373
+    },
+    "same_ex5_proven": false,
+    "exit": "same configured v180 family; not current fixed1R",
+    "ticks": "native contemporaneous quality report unverified"
+  },
+  "current_2025_v192": {
+    "source_manifest": "reports/backtest/analysis/wave33_regime_diagnosis_20261027/source_manifest.json",
+    "orders": 100,
+    "months": "2025Jan-Mar; two independent starting accounts",
+    "exit": "half1R_stepSL_24h; not current fixed1R",
+    "ticks": "FebMar has fallback minutes"
+  },
+  "feature_source": "ORDER snapshot before quote/order; never EXIT anchors",
+  "preorigin_source": "first WAVE1_BREAK event cutoff, normalized prior8 M5 pivots; 8 NA among100",
+  "new_shape_materials": [
+    "events have PIVOT_CONFIRMED tf/time/price/known and WAVE1 lifecycle",
+    "ORDER anchors and revision are common across archived years",
+    "double-top shape, mature continuation leg and exact initial-to-final growth not in all-year common features; reconstruct events required"
+  ]
+}

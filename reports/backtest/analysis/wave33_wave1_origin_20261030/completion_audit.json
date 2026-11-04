@@ -1,0 +1,33 @@
+{
+  "status": "COMPLETE_OFFLINE_RESEARCH_WITH_DATA_LIMITATIONS",
+  "decision": "NO_FILTER_OR_WAVE1_DEFINITION_CHANGE_ADOPTED",
+  "native_or_tester_started": false,
+  "ea_modified": false,
+  "protected_existing_assets_verified": 124,
+  "documents_checked": 10,
+  "local_links_verified": 90,
+  "research_artifact_hashes": 58,
+  "population": {
+    "current_native": 356,
+    "archive_separate": 1027,
+    "total_feature_rows": 1383
+  },
+  "audits": {
+    "structure/audit.json": "PASS_CAUSAL_PREFIX_AND_FIXED_FEATURES",
+    "lifecycle/audit.json": "PASS_CAUSAL_LIFECYCLE_AUDIT",
+    "independent_structural_audit.json": "PASS_INDEPENDENT_RAW_STRUCTURAL_RECONSTRUCTION",
+    "independent_native_prior_audit.json": "PASS_NATIVE_PRIOR_PREFIX",
+    "independent_summary_audit.json": "PASS_INDEPENDENT_SUMMARY_CHECKS",
+    "independent_native_target_geometry.json": "PASS_NATIVE_REQUEST_TP_PRICE_CHECK",
+    "continuation/audit.json": "PASS_EXPLORATORY_SAVED_BAR_CONTINUATION_LABELS",
+    "continuation_reconciliation.json": "PASS_SEPARATE_CONTINUATION_RECONCILIATION"
+  },
+  "root_structural_field_checks": 54341,
+  "continuation_field_checks": 75779,
+  "next_ea_or_test_started": false,
+  "limitations": [
+    "Different-version exits and saved-OHLC reach proxies remain separate",
+    "Previously examined years; no fresh OOS",
+    "No filter intervention, replacement entries, or counterfactual equity curve"
+  ]
+}

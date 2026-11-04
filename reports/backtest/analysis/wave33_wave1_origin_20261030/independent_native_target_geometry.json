@@ -1,0 +1,50 @@
+{
+  "status": "PASS_NATIVE_REQUEST_TP_PRICE_CHECK",
+  "rows": [
+    {
+      "definition": "TP_W1_ENDPOINT",
+      "state": "TARGET_NO_FARTHER_THAN_LEVEL",
+      "n": 173,
+      "wins": 88,
+      "net_r": -1.6795624030994372
+    },
+    {
+      "definition": "TP_W1_ENDPOINT",
+      "state": "TARGET_BEYOND_LEVEL",
+      "n": 183,
+      "wins": 86,
+      "net_r": -13.851382854052247
+    },
+    {
+      "definition": "TP_W1_ENDPOINT",
+      "state": "MISSING",
+      "n": 0,
+      "wins": 0,
+      "net_r": 0.0
+    },
+    {
+      "definition": "TP_PRE_W1_OUTER_LEVEL",
+      "state": "TARGET_NO_FARTHER_THAN_LEVEL",
+      "n": 185,
+      "wins": 99,
+      "net_r": 8.447067225881828
+    },
+    {
+      "definition": "TP_PRE_W1_OUTER_LEVEL",
+      "state": "TARGET_BEYOND_LEVEL",
+      "n": 145,
+      "wins": 66,
+      "net_r": -15.922398664587899
+    },
+    {
+      "definition": "TP_PRE_W1_OUTER_LEVEL",
+      "state": "MISSING",
+      "n": 26,
+      "wins": 9,
+      "net_r": -8.055613818445611
+    }
+  ],
+  "differences": [],
+  "native_started": false,
+  "note": "Native request TP vs actual ORDER W1 peak and fixed prior outer price, inclusive of same-price boundary. Posthoc mechanism, not filter evidence."
+}

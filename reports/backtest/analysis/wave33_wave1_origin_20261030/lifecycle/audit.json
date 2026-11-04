@@ -1,0 +1,88 @@
+{
+  "status": "PASS_CAUSAL_LIFECYCLE_AUDIT",
+  "n": 356,
+  "baseline": {
+    "n": 356,
+    "wins": 174,
+    "losses": 182,
+    "net_r": -15.530945257151682,
+    "mean_r": -0.04362625072233619,
+    "win_rate": 0.4887640449438202,
+    "net_cash": -791.9300000000001,
+    "pf_r": 0.917788055310847
+  },
+  "extended": {
+    "n": 81,
+    "wins": 37,
+    "losses": 44,
+    "net_r": -9.352426335628493,
+    "mean_r": -0.1154620535262777,
+    "win_rate": 0.4567901234567901,
+    "net_cash": -471.42999999999995,
+    "pf_r": 0.7982845757201622
+  },
+  "not_extended": {
+    "n": 275,
+    "wins": 137,
+    "losses": 138,
+    "net_r": -6.17851892152319,
+    "mean_r": -0.0224673415328116,
+    "win_rate": 0.49818181818181817,
+    "net_cash": -320.49999999999994,
+    "pf_r": 0.95665688563881
+  },
+  "revision_counts": {
+    "0": 275,
+    "1": 40,
+    "2": 15,
+    "3": 14,
+    "4": 5,
+    "5": 5,
+    "6": 2
+  },
+  "origin_and_break_invariant": 356,
+  "h1_snapshot_changed": 47,
+  "extended_width_multiple": {
+    "count": 81.0,
+    "mean": 1.614083249990475,
+    "std": 0.6769240437902002,
+    "min": 1.0153896529142044,
+    "25%": 1.1703488372092945,
+    "50%": 1.3444316877152684,
+    "75%": 1.7127599775154503,
+    "max": 4.100980392156929
+  },
+  "extended_observed_duration_multiple": {
+    "count": 81.0,
+    "mean": 2.934056225586726,
+    "std": 2.146480945236489,
+    "min": 1.2857142857142858,
+    "25%": 1.6666666666666667,
+    "50%": 2.25,
+    "75%": 3.272727272727273,
+    "max": 15.75
+  },
+  "intervening_candidate_examples": 9,
+  "extended_w2_beyond_first_peak": 17,
+  "source_rows": 160888,
+  "event_sequence": "0-based ordinal of data records in raw CSV; never wall-clock alone",
+  "source_hashes": {
+    "reports/backtest/runs/wave33_h1_breakout_wait_2025/20261029_050414_UTC_c2978fbf/analysis/positions.csv": "9bd7b9b3ed23ac609c9bea9e5a158e1a2c34524ce1df55a25df0c78f9bfd1da7",
+    "reports/backtest/runs/wave33_h1_breakout_wait_2025/20261029_050414_UTC_c2978fbf/off/source/w33h1wait_20261029_050414_UTC_c2978fbf_off_events.csv": "00164bdc67c1d17b6247e18df293f87bafb9356d91cbec6d001517bef615ba79",
+    "reports/backtest/runs/wave33_h1_breakout_wait_2025/20261029_050414_UTC_c2978fbf/off/source/w33h1wait_20261029_050414_UTC_c2978fbf_off_upper_bars.csv": "9bbb056b53afe693057a9480ba580f1658106c72036f29ea12352ab20dc4b8af",
+    "mql/Include/Wave33Visual/Engine.mqh": "3fb6956a2253f071eb455d60ac90ce152dab8f46c35955a5f36e5b22018a0fc8",
+    "mql/Include/Wave33Visual/Types.mqh": "bc72c41867b6746a3192467320ee5ee998cf4eef5e6705109b1c06befeab48f4"
+  },
+  "tested_engine_matches_current_engine": true,
+  "analysis_script_sha256": "c07be66d050176a33c73139a0b7880c5a6db005eb2563c47ad5a0da6f3579f86",
+  "no_ea_or_tester_launch": true,
+  "no_ea_source_change": true,
+  "scope": "Descriptive current frozen OFF356; no intervention, no filter adoption, single previously examined 2025 gold year",
+  "limitations": [
+    "Native fills include prior documented tick replacement/mismatch and weekend holding limitations",
+    "Extension associates with regime, time, price span, stop distance; cannot identify causal effect of disabling extension",
+    "An observed span equivalent to >=1 hour does not prove an Elliott wave degree",
+    "Retained original origin/break are deliberate engine design, not automatically stale or a software bug",
+    "Old2020 and current2025 exits differ; do not pool cohorts"
+  ]
+}

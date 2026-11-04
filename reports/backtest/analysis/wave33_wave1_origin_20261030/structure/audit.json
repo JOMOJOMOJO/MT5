@@ -1,0 +1,57 @@
+{
+  "status": "PASS_CAUSAL_PREFIX_AND_FIXED_FEATURES",
+  "n": 1383,
+  "cohorts": [
+    {
+      "cohort": "native_v198_2025",
+      "n": 356,
+      "raw_events": 160888,
+      "m5_pivots": 18733,
+      "status": "PASS_RAW_ORDER_KNOWN_PREFIX"
+    },
+    {
+      "cohort": "archive2020",
+      "n": 353,
+      "raw_events": 155045,
+      "m5_pivots": 19121,
+      "status": "PASS_RAW_ORDER_KNOWN_PREFIX"
+    },
+    {
+      "cohort": "archive2023_2024",
+      "n": 674,
+      "raw_events": 306093,
+      "m5_pivots": 37062,
+      "status": "PASS_RAW_ORDER_KNOWN_PREFIX"
+    }
+  ],
+  "features": [
+    "retest_prior_outer",
+    "breaks_prior_outer",
+    "prior_mature",
+    "w1_twice_prior_leg",
+    "origin_inside_prior_range",
+    "w1_ge4h"
+  ],
+  "source_hashes": {
+    "reports\\backtest\\runs\\wave33_h1_breakout_wait_2025\\20261029_050414_UTC_c2978fbf\\analysis\\positions.csv": "9bd7b9b3ed23ac609c9bea9e5a158e1a2c34524ce1df55a25df0c78f9bfd1da7",
+    "reports\\backtest\\analysis\\wave33_winner_features_20261027\\paths\\labels_wide.csv": "a5e1a66a9f6da64576e5697a69114e67175c08e86cabcad37ff6fdc68ef33d98",
+    "reports\\backtest\\runs\\wave33_h1_breakout_wait_2025\\20261029_050414_UTC_c2978fbf\\off\\source\\w33h1wait_20261029_050414_UTC_c2978fbf_off_events.csv": "00164bdc67c1d17b6247e18df293f87bafb9356d91cbec6d001517bef615ba79",
+    "reports\\backtest\\runs\\wave33_h1_breakout_wait_2025\\20261029_050414_UTC_c2978fbf\\off\\source\\w33h1wait_20261029_050414_UTC_c2978fbf_off_upper_bars.csv": "9bbb056b53afe693057a9480ba580f1658106c72036f29ea12352ab20dc4b8af",
+    "reports\\backtest\\runs\\wave33_v180_2020\\20261023_164915_831ff154\\v180_b_both\\events.csv": "a95db0f65dda76e40f6b8881d066160b3575cad86410e4b750c859957d9d6457",
+    "reports\\backtest\\runs\\wave33_v180_2020\\20261023_164915_831ff154\\v180_b_both\\upper_bars.csv": "80ffebc010aa1f9fbe3194454106034bbd0fba7e7b898e3740985abbb9058418",
+    "reports\\backtest\\analysis\\wave33_winner_features_20261027\\inventory\\frozen_v180_2023_2024\\events.csv": "8e85833c79c61dbb17182cf5ead08ef467abaa61fdbd9e75f86d42c1604b92b6",
+    "reports\\backtest\\analysis\\wave33_winner_features_20261027\\inventory\\frozen_v180_2023_2024\\upper_bars.csv": "93886f1d750f2f1197562ca9b03b4bbf3874ebb1efa47280122de14ba9106580"
+  },
+  "sources_unchanged": true,
+  "native_or_tester_started": false,
+  "geometry_invariants": 14,
+  "missing_by_dataset": "{('archive_v180', 2020, 'AVAILABLE'): 304, ('archive_v180', 2020, 'INSUFFICIENT_OR_AMBIGUOUS'): 49, ('archive_v180', 2023, 'AVAILABLE'): 271, ('archive_v180', 2023, 'INSUFFICIENT_OR_AMBIGUOUS'): 30, ('archive_v180', 2024, 'AVAILABLE'): 342, ('archive_v180', 2024, 'INSUFFICIENT_OR_AMBIGUOUS'): 31, ('native_v198_2025', 2025, 'AVAILABLE'): 330, ('native_v198_2025', 2025, 'INSUFFICIENT_OR_AMBIGUOUS'): 26}",
+  "limitations": [
+    "first-candidate-known prefix is not necessarily known at wave1 source start",
+    "same-bar high/low ambiguity resets prehistory",
+    "previously examined data; no untouched OOS",
+    "archive exits differ; proxy RR1 labels have uncertainty and fixed-Ask limitations",
+    "geometric near-level shape is not completed double top/bottom",
+    "six fixed diagnostic comparisons plus month/side/cross views are exploratory; no threshold tuning or promotion"
+  ]
+}

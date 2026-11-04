@@ -1,0 +1,27 @@
+{
+  "status": "PASS_EXISTING_FEATURE_REUSE_ONLY",
+  "original_files_unchanged": true,
+  "native_or_tester_started": false,
+  "new_features_selected_from_outcomes": false,
+  "entries": 1127,
+  "archived_entries": 1027,
+  "current_v192_auxiliary": 100,
+  "feature_cells": 60,
+  "preorigin_cells": 27,
+  "current_preorigin_na": 8,
+  "source_hashes": {
+    "reports/backtest/analysis/wave33_winner_features_20261027/multiyear/features.csv": "0936a87692405559fddf7de6bb13f4e7c425c1a7530a0feb540480379a386eb6",
+    "reports/backtest/analysis/wave33_winner_features_20261027/paths/labels_wide.csv": "a5e1a66a9f6da64576e5697a69114e67175c08e86cabcad37ff6fdc68ef33d98",
+    "reports/backtest/analysis/wave33_winner_features_20261027/paths/metadata.csv": "23561530e24e4a6fd9e51f691916ce65b85f716584bc2116b8280fe2d4ed4eb9",
+    "reports/backtest/analysis/wave33_winner_features_20261027/multiyear/frozen_2020_cuts.json": "335b234a2d604ab6273e5d75342e415cb2b9e8cb36ad9e21c6e2f5b9241dc3ee",
+    "reports/backtest/analysis/wave33_regime_diagnosis_20261027/structure/features.csv": "37e57742ac649ee4d397f76726e8f12d65c393d1debc39624ae7cecd4dbe533a",
+    "reports/backtest/analysis/wave33_winner_features_20261027/inventory/cohort_manifest.json": "b4b8a817706799fcc5ffa1258c8f330aa440aa9bd223f503c083473ad933b3ba"
+  },
+  "limitations": [
+    "RR1 is saved M1 barrier proxy; short Ask not saved; unknowns retained",
+    "Current v192 actual exits are not fixed1R; archived source/EX5/ticks differ",
+    "Previously examined years are not fresh OOS",
+    "Duration is not a direct measure of mature Elliott wave count",
+    "No new double-top classifier or mature-leg result in this subtask"
+  ]
+}
