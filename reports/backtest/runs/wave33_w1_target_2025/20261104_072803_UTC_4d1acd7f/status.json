@@ -1,0 +1,104 @@
+{
+  "status": "LAUNCHED_AWAIT_USER_RESUME",
+  "batch": "20261104_072803_UTC_4d1acd7f",
+  "output": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\backtest\\runs\\wave33_w1_target_2025\\20261104_072803_UTC_4d1acd7f",
+  "tag": "w33w1_20261104_072803_7a31c9",
+  "job": {
+    "runtime": "D:\\CodexMT5Wave33W1Target\\20261104_072803_UTC_4d1acd7f",
+    "ini": "D:\\CodexMT5Wave33W1Target\\20261104_072803_UTC_4d1acd7f\\w33w1_20261104_072803_7a31c9.ini",
+    "ini_sha256": "6babd7586ff6fd14629e068ee2495ca28a08f4735e3f7202e7b5f5f72e0fba48",
+    "port": 39780,
+    "artifact_sha256": {
+      "MQL5/Profiles/Tester/w33w1_20261104_072803_7a31c9.set": "2df50e6338549caa2f6bce0530bbf84a74583e2171651c38df55358728d36bb2",
+      "metatester64.exe": "5033d9d45d669cebd735e8a6be20b54d74b75274f885c9a0e48e52d872104efb",
+      "terminal64.exe": "8b13c3119f29a4de564ef12d633b62dc54d652c538c10c232067ef01b8518d4d",
+      "MQL5/Experts/Wave33Wave1TargetDiagnostic.ex5": "8b2ce214b2382ed3edb7a0b909083a585319d81247ebdaabb999fa86dfdfc5b0"
+    },
+    "cache_sha256": {
+      "ticks/202505.tkc": "2905d10ab21746be065b601eae3e5633c5a410a043665041b6183fdf740fdeb0",
+      "ticks/202412.tkc": "061d86faf8a3988d3e5c514fc300a597c634068f645c14a61120bef52f052b69",
+      "ticks/202512.tkc": "72ccaaa486423213f74025ce1e3ea3a914fe0fffd5a0a0573ddcec27340e248a",
+      "ticks/202506.tkc": "234a4f24e1de402de663f8cd391ea4a7411d66c6dfee5f140e001287fe02c2be",
+      "ticks/202508.tkc": "66029e064f0c1e4bfee3968aa716ef2aeec76fe2ad1d2935ac20d48634652598",
+      "history/2025.hcc": "584754f9e222a589806b75c7d88a1e2eb62ffb991dd099fdc4743199dfc110ed",
+      "ticks/202501.tkc": "0a5d540bc9b5b7a85e311024cc0b0dacb26b76ca7fa1839f38289d122e11caca",
+      "ticks/202504.tkc": "af3d52e09b5bc50a5936008e71b7b446fce42081d1c00957da5887b82951f439",
+      "ticks/202509.tkc": "5410414cb37d0b938afdf2f85b7f093a35f94f166cbd64d9f49fd241c9108dcf",
+      "ticks/202510.tkc": "80eb16ae381b3dc040972b71ba8996bdd99028446828950277c789f9b246e7c8",
+      "ticks/202511.tkc": "a6a702ac8b7365070c8bcf11abef29e3aa81e2e5f42e2b14b0f9c59f343e626f",
+      "ticks/202507.tkc": "b6664f9d9b3de21136d45655e73ccf557d10b874d1790dcdaace546cc0b61003",
+      "history/2024.hcc": "976eb972f9e6d9093a78ec97affc8dade9da100f6db4807dee97ed740774e7df",
+      "ticks/202502.tkc": "afbcf6757791cda0893578bfb9f35e01be58dc76e7e64b7e0d6367b2b8f22960",
+      "ticks/202503.tkc": "771363d1b5f245ab84059dfdf18cd8c676b34e3b1972db9b4d83922c48935440"
+    },
+    "symbols_sha256": "d810ec3827aef40b3f380b6d8f53ed2da34ffc4094c0e027a17f8ec2cff16830",
+    "inputs": {
+      "InpRunTag": "w33w1_20261104_072803_7a31c9",
+      "InpCohortFile": "w33w1_20261104_072803_7a31c9_cohort.csv",
+      "InpMaxHoldHours": "24.0"
+    }
+  },
+  "optimization": 0,
+  "expected_modes": [
+    "rr1",
+    "w1"
+  ],
+  "orders_sent": 0,
+  "date_from": "2025.01.01",
+  "date_to": "2026.01.01",
+  "symbol": "XAUUSD+",
+  "chart_tf": "M1",
+  "requested_tick_model": 4,
+  "source_server": "Bybit-Live",
+  "source_data_root": "D:\\CodexMT5Wave33H1Wait\\20261029_050414_UTC_c2978fbf\\off",
+  "reference_rr_batch": "20261031_092044_UTC_bcc2fa24",
+  "expected_observed_ticks": 71083382,
+  "expected_last_valid_tick_msc": 1767225479740,
+  "preflight_reference_audit": {
+    "basis": "FROZEN_PRE_V200_DATABASE_FILES_STATUS_AND_ORIGINAL_AUDIT_JSON",
+    "reference_audit_file": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\backtest\\runs\\wave33_opposite_conflict_2025\\20261031_035821_UTC_83f4aca4\\symbol_snapshot_audit.json",
+    "reference_audit_sha256": "2aa61431e8e49fd0573e064850bafa11dc384e2f906435e5d65b904150b4ba12",
+    "source_database_files": [
+      {
+        "name": "\\symbols-4830866.dat",
+        "sha256": "3aee137d63904fc7a9f5229067243c84a59b902625cf14ea3d7e2851007948a3"
+      },
+      {
+        "name": "\\symbols-8349437.dat",
+        "sha256": "8372a2c85157acaeba5a6a8f170b24462612f65ea1424e2e4ee804e73022e986"
+      }
+    ],
+    "frozen_database_files": [
+      {
+        "name": "\\symbols-4830866.dat",
+        "sha256": "3aee137d63904fc7a9f5229067243c84a59b902625cf14ea3d7e2851007948a3",
+        "bytes": 307200,
+        "modified_at_utc": "2026-10-28T13:58:52.1572143Z"
+      },
+      {
+        "name": "\\symbols-8349437.dat",
+        "sha256": "8372a2c85157acaeba5a6a8f170b24462612f65ea1424e2e4ee804e73022e986",
+        "bytes": 110592,
+        "modified_at_utc": "2025-08-15T10:27:36.8194695Z"
+      }
+    ],
+    "current_source_full_tree_sha256": "d810ec3827aef40b3f380b6d8f53ed2da34ffc4094c0e027a17f8ec2cff16830",
+    "postrun_policy": "Completed runtime databases may mutate; not used as historical identity or assumed contract-neutral",
+    "native_contract_equivalence": "PENDING_DIAGNOSTIC_INIT_CONFIG"
+  },
+  "cohort": {
+    "source": "reports/qa/w33_w1_target_20261102/cohort.csv",
+    "file_common_name": "w33w1_20261104_072803_7a31c9_cohort.csv",
+    "file_common_path": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\Common\\Files\\w33w1_20261104_072803_7a31c9_cohort.csv",
+    "sha256": "384cbf818fa1a457700af27b9a48ce0bf73f55d816b1df409ed6fc40d1ad9323",
+    "rows": 347
+  },
+  "deployment_sha256": "e443b12a673a25f719fb2c35e91cac002fb900914fe311447eed47536fa197da",
+  "native_performance": "DIAGNOSTIC_NOT_RUN",
+  "stop_after_launch": true,
+  "auto_analysis": false,
+  "decision": "FIXED347_QUOTE_PATH_DIAGNOSTIC_NOT_NATIVE_ORDER_PNL_NOT_OOS_OR_PROMOTION",
+  "observer_scope": "observed Bid/Ask quote paths with historical cost proxy; broker/session/swap equivalence unproved",
+  "process_id": 25640,
+  "launched_at_utc": "2026-11-04T07:29:31.7862206Z"
+}

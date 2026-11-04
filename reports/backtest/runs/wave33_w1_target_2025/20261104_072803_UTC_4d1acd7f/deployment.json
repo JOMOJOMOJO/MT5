@@ -1,0 +1,45 @@
+{
+  "recorded_at_utc": "2026-11-04T07:27:46.844802+00:00",
+  "qa_status": "BUILD_STATIC_PASS_NATIVE_PENDING",
+  "version": "2.02",
+  "target": "mql/Experts/Wave33Wave1TargetDiagnostic.ex5",
+  "modes": [
+    "RR1_BASELINE",
+    "W1_TARGET"
+  ],
+  "orders_sent_by_design": 0,
+  "cohort_rows": 347,
+  "static_checks": 48,
+  "pure_checks_compiled": {
+    "reward": 54,
+    "wave1": 59
+  },
+  "native_tests_executed": false,
+  "native_or_tester_launched": false,
+  "files_sha256": {
+    "docs/validation/wave33-wave1-target-diagnostic-v202.md": "6324dcf71a6f88a8d2a2da0a152ede408565d4bf405f6d0914b84203c829d6db",
+    "mql/Experts/Wave33Wave1TargetDiagnostic.ex5": "8b2ce214b2382ed3edb7a0b909083a585319d81247ebdaabb999fa86dfdfc5b0",
+    "mql/Experts/Wave33Wave1TargetDiagnostic.mq5": "90226fd215eb991b6f54c76c9bc714e0f1a4e8ad0aa46af1b1f4018faaaf4e48",
+    "mql/Include/Wave33Visual/FixedEntryWave1Observer.mqh": "1a505930393b723eac8fb3824b234576a7966c59460c4a3e9610ac393bfa03e4",
+    "mql/Include/Wave33Visual/FixedEntryWave1ObserverTests.mqh": "558b9a0f56f14e0ed1ce4ce0dff0db8f392073191224d302dcde0dc7f135bc4b",
+    "mql/Include/Wave33Visual/RewardRatio.mqh": "d7bdb64f7dfedf04ba15a612be3cf72122add86d255d7022065e415b9024f87f",
+    "mql/Include/Wave33Visual/RewardRatioTests.mqh": "a74de3cfe6fefe48e249b5fe2509bd8400d138541e42c415b8bc431693f49ebc",
+    "mql/Scripts/Wave33Wave1TargetDiagnosticTests.ex5": "1d5d017c6b1e2bb4a4f5834d945aafee67b121105d58037dbd36d8eedc116bb0",
+    "mql/Scripts/Wave33Wave1TargetDiagnosticTests.mq5": "abb14c5b7c7b2aef5a50c27f4b46bb0462d68deb6ffef582048af6cea5a4c6e2",
+    "presets/wave33/Wave33Wave1Target_v202_DIAG.set": "aeb0f3d55abe288d2c97511260881da97effa2be5d9d0586c6ebcd1d2769fcd2",
+    "reports/backtest/runs/wave33_w1_target_2025/collect_results.ps1": "b5b5730a8993888fb7ac52e96a6fe46bd5404627889473ebc9de0819ac3478fc",
+    "reports/backtest/runs/wave33_w1_target_2025/launch.ps1": "0ad6f2986dbeac00b78f2ff6b225feeb8acdd2870474cec60ebc31abca1e4d16",
+    "reports/backtest/runs/wave33_w1_target_2025/PLAN.md": "0e4ae5b588399ae67e7db1ed631a1231df7bfddffac09e5f830049eef9bc5fc2",
+    "reports/backtest/runs/wave33_w1_target_2025/prepare.ps1": "a50d7c88725590751004384acf5dae828aac1040223108ef73f2c27092053042",
+    "reports/qa/w33_w1_target_20261102/build/ea_compile.log": "7d59d9d73a10b885bcda1577749756f62b50c775dd2b408e2dcb02be86d65b8b",
+    "reports/qa/w33_w1_target_20261102/build/ea_compile_final.log": "4eccee7a3d9a7a2b6f5c0532192f011ed61b72308aceacab6bc6bdc3cfb4bf40",
+    "reports/qa/w33_w1_target_20261102/build/pure_tests_compile.log": "b7bba59dfda6766c98181dacb293e8a8f09eaacd954a509e29b1f73e55cf62d2",
+    "reports/qa/w33_w1_target_20261102/cohort.csv": "384cbf818fa1a457700af27b9a48ce0bf73f55d816b1df409ed6fc40d1ad9323",
+    "reports/qa/w33_w1_target_20261102/cohort_metadata.json": "6378e120b61f502e02e4760355508c51e3ba01e8ec7a03104e1511739944d53c",
+    "reports/qa/w33_w1_target_20261102/independent_review.md": "e1fecde88465f695ca57fc22f0b3d199766c5f8cc1fd414f6037e6ce0ce60bb1",
+    "reports/qa/w33_w1_target_20261102/protected_before.json": "c952e477e688dde5b9fd9177faf86f1502951a9a7277c380daf6077ff4cf80e0",
+    "reports/qa/w33_w1_target_20261102/static_checks.json": "54ca81fb30da0355cea7ae1e580f9217f494cdef99a71e3bc5d7c7be13d6ee3c",
+    "tools/wave33_w1_target/prepare_cohort.py": "6cf555bbf63918ca813efb1539ca949080cbe7adbd3b5e2afe9c52d183581912",
+    "tools/wave33_w1_target/qa.py": "ce6037e106e68d6845b24ded11da6856d82f4beddb1019fac32ae8d15e0c89b0"
+  }
+}

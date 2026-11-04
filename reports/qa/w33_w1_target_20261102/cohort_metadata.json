@@ -1,0 +1,51 @@
+{
+  "scope": "FROZEN347_PAIRED_QUOTE_PATH_NOT_BROKER_ORDERS",
+  "rows": 347,
+  "columns": [
+    "cohort_id",
+    "entry_msc",
+    "entry_price",
+    "sl_price",
+    "volume",
+    "initial_risk_money",
+    "direction",
+    "commission",
+    "swap",
+    "fee",
+    "native_exit_msc",
+    "native_exit_price",
+    "native_exit_reason",
+    "native_net_cash",
+    "native_net_r",
+    "wave1_peak_price",
+    "wave1_peak_known_msc",
+    "signal_known_msc",
+    "spread_points",
+    "extra_buffer_points",
+    "source_point",
+    "source_tick_size",
+    "source_digits"
+  ],
+  "source_positions": "reports/optimization/wave33_rr_2025/20261031_092044_UTC_bcc2fa24/analysis/positions_rr1_0.csv",
+  "source_events": "reports/optimization/wave33_rr_2025/20261031_092044_UTC_bcc2fa24/rr1_0/source/w33rr_20261031_092044_6c5b35_XAUUSD+_998E35BB95A6B7C9_0_events.csv",
+  "source_sha256": {
+    "reports/optimization/wave33_rr_2025/20261031_092044_UTC_bcc2fa24/analysis/positions_rr1_0.csv": "2e8feae9687b8f28d7ddc80930a0a7e6da82b30bb7ad98ef567306f4825cd3da",
+    "reports/optimization/wave33_rr_2025/20261031_092044_UTC_bcc2fa24/rr1_0/source/w33rr_20261031_092044_6c5b35_XAUUSD+_998E35BB95A6B7C9_0_events.csv": "ae7c77896f5085afcfc231d251c427dd0cf8fbd6924e67c88f34bae278869369"
+  },
+  "cohort_sha256": "384cbf818fa1a457700af27b9a48ce0bf73f55d816b1df409ed6fc40d1ad9323",
+  "entry_known_checks": {
+    "wave1_peak_price_same_signal_order_fill": true,
+    "spread_points_same_signal_order_fill": true,
+    "known_peak_before_signal_before_fill": true,
+    "all_peak_fixed": true
+  },
+  "symbol": "XAUUSD+",
+  "point": 0.01,
+  "tick_size": 0.01,
+  "digits": 2,
+  "buffer_policy": "max(original extra10points,ORDER spread,1tick); round insideW1",
+  "native_reference": "priorRR1,347 actual entries; old known4 quote/native residuals remain qualification",
+  "price_and_cost_scope": "quote prices plus historical-cost proxy; changed swap/fee not reestimated",
+  "EA_trading_policy_changed": false,
+  "tester_launched": false
+}

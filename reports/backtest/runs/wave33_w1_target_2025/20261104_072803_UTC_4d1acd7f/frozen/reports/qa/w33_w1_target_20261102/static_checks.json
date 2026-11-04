@@ -1,0 +1,213 @@
+{
+  "recorded_at_utc": "2026-11-04T07:27:46.844802+00:00",
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "exactly three diagnostic inputs",
+      "passed": true
+    },
+    {
+      "name": "single tester pass restricted to source symbol/timeframe",
+      "passed": true
+    },
+    {
+      "name": "24h fixed",
+      "passed": true
+    },
+    {
+      "name": "pure tests gate Init",
+      "passed": true
+    },
+    {
+      "name": "59 W1 synthetic checks declared without loops",
+      "passed": true
+    },
+    {
+      "name": "control source and mode0",
+      "passed": true
+    },
+    {
+      "name": "alternative same source and mode1",
+      "passed": true
+    },
+    {
+      "name": "identical tick supplied to both",
+      "passed": true
+    },
+    {
+      "name": "partial Init and Deinit cleanup",
+      "passed": true
+    },
+    {
+      "name": "no order submission or Engine",
+      "passed": true
+    },
+    {
+      "name": "source known before signal before actual entry",
+      "passed": true
+    },
+    {
+      "name": "price buffer fixed to original entry inputs",
+      "passed": true
+    },
+    {
+      "name": "inside rounding by direction",
+      "passed": true
+    },
+    {
+      "name": "RR1 helper shared",
+      "passed": true
+    },
+    {
+      "name": "mode1 uses W1 fixed price",
+      "passed": true
+    },
+    {
+      "name": "group uses rounded targets half-tick",
+      "passed": true
+    },
+    {
+      "name": "unplaceable rows explicit",
+      "passed": true
+    },
+    {
+      "name": "unstarted and active censored rows explicit",
+      "passed": true
+    },
+    {
+      "name": "native point/tick/digits checked",
+      "passed": true
+    },
+    {
+      "name": "changed costs not claimed native",
+      "passed": true
+    },
+    {
+      "name": "numeric metadata keys unique",
+      "passed": true
+    },
+    {
+      "name": "62-column observer schema",
+      "passed": true
+    },
+    {
+      "name": "summary key cohort_rows",
+      "passed": true
+    },
+    {
+      "name": "summary key started",
+      "passed": true
+    },
+    {
+      "name": "summary key closed",
+      "passed": true
+    },
+    {
+      "name": "summary key unstarted_censored",
+      "passed": true
+    },
+    {
+      "name": "summary key active_censored",
+      "passed": true
+    },
+    {
+      "name": "summary key target_unplaceable",
+      "passed": true
+    },
+    {
+      "name": "summary key observed_ticks",
+      "passed": true
+    },
+    {
+      "name": "summary key first_valid_tick_msc",
+      "passed": true
+    },
+    {
+      "name": "summary key last_valid_tick_msc",
+      "passed": true
+    },
+    {
+      "name": "summary key orders_sent_by_observer",
+      "passed": true
+    },
+    {
+      "name": "all347 inputs retained sorted and unique",
+      "passed": true
+    },
+    {
+      "name": "23-column input",
+      "passed": true
+    },
+    {
+      "name": "cohort hash frozen",
+      "passed": true
+    },
+    {
+      "name": "SIGNAL ORDER FILL source join verified",
+      "passed": true
+    },
+    {
+      "name": "all known boundaries causal",
+      "passed": true
+    },
+    {
+      "name": "original risk geometry",
+      "passed": true
+    },
+    {
+      "name": "original native cash R reconcile",
+      "passed": true
+    },
+    {
+      "name": "independent input group156/190/1",
+      "passed": true
+    },
+    {
+      "name": "all W1 targets positive-direction",
+      "passed": true
+    },
+    {
+      "name": "all target margins inside W1",
+      "passed": true
+    },
+    {
+      "name": "140 previous assets unchanged",
+      "passed": true
+    },
+    {
+      "name": "fresh clean compile ea_compile_final.log",
+      "passed": true
+    },
+    {
+      "name": "fresh clean compile pure_tests_compile.log",
+      "passed": true
+    },
+    {
+      "name": "runner available prepare.ps1",
+      "passed": true
+    },
+    {
+      "name": "runner available launch.ps1",
+      "passed": true
+    },
+    {
+      "name": "runner available collect_results.ps1",
+      "passed": true
+    }
+  ],
+  "checks_count": 48,
+  "changed_old_assets": [],
+  "old_assets_unchanged": 140,
+  "input_groups": {
+    "extend": 156,
+    "shorten": 190,
+    "same": 1
+  },
+  "pure_checks_compiled": {
+    "reward": 54,
+    "wave1": 59
+  },
+  "native_tests_executed": false,
+  "native_or_tester_launched": false,
+  "performance_verified": false
+}

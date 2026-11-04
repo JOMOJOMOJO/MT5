@@ -1,0 +1,19 @@
+{
+  "scope": "ENTRY_GEOMETRY_ONLY_NO_OUTCOME_MINING_NO_NEW_BACKTEST",
+  "positions": 347,
+  "target": "W1peak-direction*max(originalInpTPWave1BufferPoints10*point.01,knownentryspread,onetick.01); inside tickround",
+  "extend_over1R": 156,
+  "cap_below1R": 190,
+  "equal1R": 1,
+  "invalid_nonpositive_target_rr": 0,
+  "rr_min": 0.21383647798755448,
+  "rr_median": 0.9212121212120594,
+  "rr_max": 7.415966386555737,
+  "r_below_half": 70,
+  "r_above2": 54,
+  "later_entry_known_note": "peak frozen at originalsignal; actualweightedfill used; geometry nothistoricalwinrate forecast",
+  "source_positions": "reports/optimization/wave33_rr_2025/20261031_092044_UTC_bcc2fa24/analysis/positions_rr1_0.csv",
+  "source_positions_sha256": "2e8feae9687b8f28d7ddc80930a0a7e6da82b30bb7ad98ef567306f4825cd3da",
+  "EA_changed": false,
+  "tester_started": false
+}

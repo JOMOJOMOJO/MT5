@@ -1,0 +1,32 @@
+{
+  "basis": "FROZEN_PRE_V200_DATABASE_FILES_STATUS_AND_ORIGINAL_AUDIT_JSON",
+  "reference_audit_file": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\backtest\\runs\\wave33_opposite_conflict_2025\\20261031_035821_UTC_83f4aca4\\symbol_snapshot_audit.json",
+  "reference_audit_sha256": "2aa61431e8e49fd0573e064850bafa11dc384e2f906435e5d65b904150b4ba12",
+  "source_database_files": [
+    {
+      "name": "\\symbols-4830866.dat",
+      "sha256": "3aee137d63904fc7a9f5229067243c84a59b902625cf14ea3d7e2851007948a3"
+    },
+    {
+      "name": "\\symbols-8349437.dat",
+      "sha256": "8372a2c85157acaeba5a6a8f170b24462612f65ea1424e2e4ee804e73022e986"
+    }
+  ],
+  "frozen_database_files": [
+    {
+      "name": "\\symbols-4830866.dat",
+      "sha256": "3aee137d63904fc7a9f5229067243c84a59b902625cf14ea3d7e2851007948a3",
+      "bytes": 307200,
+      "modified_at_utc": "2026-10-28T13:58:52.1572143Z"
+    },
+    {
+      "name": "\\symbols-8349437.dat",
+      "sha256": "8372a2c85157acaeba5a6a8f170b24462612f65ea1424e2e4ee804e73022e986",
+      "bytes": 110592,
+      "modified_at_utc": "2025-08-15T10:27:36.8194695Z"
+    }
+  ],
+  "current_source_full_tree_sha256": "d810ec3827aef40b3f380b6d8f53ed2da34ffc4094c0e027a17f8ec2cff16830",
+  "postrun_policy": "Completed runtime databases may mutate; not used as historical identity or assumed contract-neutral",
+  "native_contract_equivalence": "PENDING_DIAGNOSTIC_INIT_CONFIG"
+}
