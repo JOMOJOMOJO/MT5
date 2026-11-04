@@ -1,0 +1,173 @@
+{
+  "off": {
+    "n": 356,
+    "wins": 174,
+    "losses": 182,
+    "flat": 0,
+    "win_rate": 0.4887640449438202,
+    "net_cash": -791.9299999999998,
+    "net_r": -15.530945257151682,
+    "mean_r": -0.04362625072233619,
+    "pf_cash": 0.8928413885303088,
+    "pf_r": 0.917788055310847,
+    "max_loss_streak": 8,
+    "max_win_streak": 6,
+    "initial_risk_money_mean": 38.606460674157304,
+    "hold_hours_mean": 0.8279467017790263,
+    "over24h": 2,
+    "signal_count": 482,
+    "request_orders": 357,
+    "native_html": {
+      "Total Net Profit:": "-791.93",
+      "Gross Profit:": "6 721.75",
+      "Balance Drawdown Maximal:": "1 422.44 (28.45%)",
+      "Equity Drawdown Maximal:": "1 459.22 (29.02%)",
+      "Gross Loss:": "-7 513.68",
+      "Profit Factor:": "0.89",
+      "Total Trades:": "356"
+    },
+    "wait_events": {
+      "ENTRY_GATE": 358
+    },
+    "wait_csv_repaired_rows": 0,
+    "costs": {
+      "price_profit": -484.10999999999996,
+      "commission": -268.5,
+      "swap": -39.32000000000001,
+      "fee": 0.0
+    }
+  },
+  "on": {
+    "n": 341,
+    "wins": 166,
+    "losses": 175,
+    "flat": 0,
+    "win_rate": 0.4868035190615836,
+    "net_cash": -785.6800000000001,
+    "net_r": -16.19786011934567,
+    "mean_r": -0.047501056068462374,
+    "pf_cash": 0.8870201433386635,
+    "pf_r": 0.9107526899865472,
+    "max_loss_streak": 7,
+    "max_win_streak": 6,
+    "initial_risk_money_mean": 37.83475073313783,
+    "hold_hours_mean": 0.8577053071032908,
+    "over24h": 2,
+    "signal_count": 483,
+    "request_orders": 342,
+    "native_html": {
+      "Total Net Profit:": "-785.68",
+      "Gross Profit:": "6 284.40",
+      "Balance Drawdown Maximal:": "1 547.02 (30.94%)",
+      "Equity Drawdown Maximal:": "1 603.14 (31.88%)",
+      "Gross Loss:": "-7 070.08",
+      "Profit Factor:": "0.89",
+      "Total Trades:": "341"
+    },
+    "wait_events": {
+      "ENTRY_GATE": 330,
+      "WAIT_ARM": 28,
+      "WAIT_CANCEL": 15,
+      "WAIT_RELEASE": 13
+    },
+    "wait_csv_repaired_rows": 13,
+    "costs": {
+      "price_profit": -498.44000000000005,
+      "commission": -252.48,
+      "swap": -34.760000000000005,
+      "fee": 0.0
+    }
+  },
+  "comparison": {
+    "delta_cash": 6.249999999999773,
+    "delta_r": -0.6669148621939875,
+    "original_off_positions": 356,
+    "net_r_per_original_off_position": {
+      "off": -0.04362625072233619,
+      "on": -0.04549960707681368
+    },
+    "delta_r_per_original_off_position": -0.0018733563544774906,
+    "weekly_cluster_bootstrap_95_delta_r_per_off_opportunity": [
+      -0.04501021283876952,
+      0.038014332173347334
+    ],
+    "weekly_clusters": 53,
+    "bootstrap_reps": 20000,
+    "inference": "SINGLE_FROZEN_COMPARISON;PREVIOUSLY_EXAMINED2025;NO_UNTOUCHED_OOS;WEEK_DEPENDENCE_MAY_REMAIN",
+    "attribution": [
+      {
+        "category": "REMOVED_OFF_POSITION",
+        "n": 15,
+        "off_r": -15.526673437141831,
+        "on_r": 0.0,
+        "delta_r": 15.526673437141831,
+        "delta_cash": 573.62,
+        "off_wins": 0,
+        "on_wins": 0,
+        "raw_ids_same_n": 0,
+        "wait_armed_n": 15
+      },
+      {
+        "category": "RETAINED_DELAYED_OR_CHANGED_ENTRY",
+        "n": 13,
+        "off_r": 11.142396452772166,
+        "on_r": -5.050985933100545,
+        "delta_r": -16.19338238587271,
+        "delta_cash": -589.79,
+        "off_wins": 12,
+        "on_wins": 4,
+        "raw_ids_same_n": 13,
+        "wait_armed_n": 13
+      },
+      {
+        "category": "RETAINED_SAME_ENTRY",
+        "n": 328,
+        "off_r": -11.146668272782021,
+        "on_r": -11.146874186245128,
+        "delta_r": -0.00020591346311102376,
+        "delta_cash": 22.42,
+        "off_wins": 162,
+        "on_wins": 162,
+        "raw_ids_same_n": 328,
+        "wait_armed_n": 0
+      }
+    ],
+    "wait_cancellations": {
+      "H1_WAIT_INITIAL_SL_TOUCHED": 10,
+      "H1_WAIT_EXPIRED": 5
+    },
+    "delayed_effect": {
+      "n": 13,
+      "original_sl_unchanged_all": true,
+      "wins_to_losses": 8,
+      "losses_to_wins": 0,
+      "risk_width_ratio_min": 1.228187919463031,
+      "risk_width_ratio_median": 1.7857142857142525,
+      "risk_width_ratio_mean": 1.8747748195409868,
+      "risk_width_ratio_max": 2.8596112311014954,
+      "wait_minutes_median": 8.000316666666667,
+      "wait_minutes_max": 49.00031666666666,
+      "off_already_closed_before_on_entry": 2
+    },
+    "candidate_denominators": {
+      "off_signals": 482,
+      "on_signals": 483,
+      "semantic_signal_overlap": 482,
+      "off_signal_only": 0,
+      "on_signal_only": 1,
+      "per_original_off_signal_r": {
+        "off": -0.03222187812687071,
+        "on": -0.033605518919804296
+      }
+    }
+  },
+  "decision": "DO_NOT_PROMOTE_H1_WAIT;NET_R_AND_EXPECTANCY_NOT_IMPROVED",
+  "limitations": [
+    "Model4 tick replacement/mismatch warnings retained in data_quality_warnings.json",
+    "Prior-examined single symbol/year; no pristine OOS or multiasset evidence",
+    "Two identical weekend positions per arm exceed24h until first executable market close; no weekend early exit in frozen policy",
+    "CSV wait reason delimiter repaired deterministically only inreader; raw sources unchanged",
+    "Cash includes changing account equity/volume rounding; R normalizes original price risk but has execution/cost exposure",
+    "M1 chart paths cannot independently certify intraminute tick crossing/fill sequencing"
+  ]
+}

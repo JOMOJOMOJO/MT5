@@ -1,0 +1,96 @@
+{
+  "method": "Independent raw-deal positions joined by unique raw setup_id; no root statistics read.",
+  "status": "PASS_DECOMPOSITION",
+  "checks": {
+    "on_ids_subset_off": true,
+    "no_added_positions": true,
+    "decomposition_closes_r": true,
+    "decomposition_closes_cash": true,
+    "all_delayed_later": true,
+    "all_delayed_original_sl_same": true,
+    "all_delayed_1r_target_shift_equals_twice_entry_shift": true
+  },
+  "groups": [
+    {
+      "category": "delayed",
+      "n": 13,
+      "off_wins": 12,
+      "on_wins": 4,
+      "off_r": 11.142396452772166,
+      "on_r": -5.050985933100544,
+      "delta_r": -16.19338238587271,
+      "off_cash": 424.08,
+      "on_cash": -165.71,
+      "delta_cash": -589.79
+    },
+    {
+      "category": "removed",
+      "n": 15,
+      "off_wins": 0,
+      "on_wins": 0,
+      "off_r": -15.526673437141836,
+      "on_r": 0.0,
+      "delta_r": 15.526673437141836,
+      "off_cash": -573.62,
+      "on_cash": 0.0,
+      "delta_cash": 573.62
+    },
+    {
+      "category": "same_entry",
+      "n": 328,
+      "off_wins": 162,
+      "on_wins": 162,
+      "off_r": -11.146668272782016,
+      "on_r": -11.146874186245126,
+      "delta_r": -0.00020591346311102376,
+      "off_cash": -642.3899999999999,
+      "on_cash": -619.9699999999999,
+      "delta_cash": 22.419999999999998
+    }
+  ],
+  "removed_ids": [
+    "W33_XAUUSD+_5_1_LONG_1737389100_71",
+    "W33_XAUUSD+_5_1_LONG_1738932900_145",
+    "W33_XAUUSD+_5_1_LONG_1741645200_269",
+    "W33_XAUUSD+_5_1_LONG_1744822500_438",
+    "W33_XAUUSD+_5_1_LONG_1755597900_893",
+    "W33_XAUUSD+_5_1_LONG_1760470500_1091",
+    "W33_XAUUSD+_5_1_LONG_1761750600_1151",
+    "W33_XAUUSD+_5_1_LONG_1761921600_1162",
+    "W33_XAUUSD+_5_1_LONG_1762496400_1185",
+    "W33_XAUUSD+_5_1_LONG_1766121900_1335",
+    "W33_XAUUSD+_5_1_SHORT_1744740000_431",
+    "W33_XAUUSD+_5_1_SHORT_1745274300_449",
+    "W33_XAUUSD+_5_1_SHORT_1746510000_513",
+    "W33_XAUUSD+_5_1_SHORT_1748280300_590",
+    "W33_XAUUSD+_5_1_SHORT_1757454000_959"
+  ],
+  "added_ids": [],
+  "delayed": {
+    "count": 13,
+    "off_wins": 12,
+    "off_losses": 1,
+    "on_wins": 4,
+    "on_losses": 9,
+    "wins_to_losses": 8,
+    "losses_to_wins": 0,
+    "off_exit_before_on_entry_count": 2,
+    "off_tp_before_on_entry_count": 2,
+    "risk_width_ratio_min": 1.228187919463031,
+    "risk_width_ratio_q25": 1.6268882175225365,
+    "risk_width_ratio_median": 1.7857142857141597,
+    "risk_width_ratio_mean": 1.8747748195409457,
+    "risk_width_ratio_q75": 1.88475836431244,
+    "risk_width_ratio_max": 2.8596112311012147,
+    "risk_width_increased_count": 13,
+    "delay_minutes_min": 0.99975,
+    "delay_minutes_median": 8.000083333333333,
+    "delay_minutes_max": 48.99916666666667
+  },
+  "delta_r": -0.6669148621939875,
+  "limits": [
+    "Removed trades and prior TP timing are hindsight attribution, not observable entry predictions.",
+    "Raw ID subset alone does not prove semantic identity; root separately checks candidate anchors.",
+    "Delayed entries change stop width, TP, volume, fees and compound sizing; their results cannot be treated as simple winner/loser removal."
+  ]
+}

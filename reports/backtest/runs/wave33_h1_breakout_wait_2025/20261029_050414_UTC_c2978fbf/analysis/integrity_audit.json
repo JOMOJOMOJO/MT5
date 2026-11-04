@@ -1,0 +1,217 @@
+{
+  "status": "PASS_WITH_DATA_AND_QUOTE_LIMITATIONS",
+  "errors": [],
+  "checks": {
+    "collected_state": 1,
+    "deployment_manifest_immutable": 1,
+    "collected_manifest_sha": 40,
+    "frozen_source_sha": 65,
+    "frozen_ea_version": 1,
+    "frozen_active_policy_includes": 1,
+    "only_input_policy_delta": 1,
+    "input_wait_off_on": 1,
+    "runtime_prepared_postrun_identity": 8,
+    "native_normal_end": 2,
+    "native_63_selftests": 2,
+    "inherited_selftests_no_failures": 2,
+    "equal_reported_ticks_bars": 2,
+    "actual_report_config_agent_build": 2,
+    "actual_ea_version": 2,
+    "actual_wait_config_matches_inputs": 2,
+    "html_report_build": 2,
+    "html_wait_flag": 2,
+    "wait_parse_35_fields": 744,
+    "wait_parse_row_conservation": 2,
+    "wait_parse_enabled_type": 2,
+    "wait_parse_direction_type": 2,
+    "bar_sequence_unique_sorted": 4,
+    "bar_known_not_before_close": 4,
+    "yearend_bar_reached": 4,
+    "bar_valid_ohlc": 4,
+    "native_snapshot_source_points_verified": 2,
+    "native_snapshot_source_point_flags": 2,
+    "native_source_point_causality": 2,
+    "off_on_equal_complete_bar_bytes_and_known_clocks": 2,
+    "off_on_equal_all_native_htf_line_snapshots": 1,
+    "off_never_waits": 1,
+    "original_risk_formula": 716,
+    "entry_has_prior_all_line_bundle": 716,
+    "logged_line_projection": 640,
+    "nearest_all_native_h1_geometry_selected": 716,
+    "off_reason_wait_off": 358,
+    "on_rule_threshold_and_wait_decision": 358,
+    "on_rule_logged_reason": 358,
+    "wait_exactly_one_arm_one_terminal": 28,
+    "frozen_60min_deadline": 28,
+    "wait_geometry_sl_risk_w1_frozen": 28,
+    "wait_terminal_after_arm": 28,
+    "wait_source_known_before_arm": 28,
+    "wait_source_not_backdated": 28,
+    "wait_real_ab_vs_shifted_geometry": 28,
+    "wait_source_real_m1_hour_extreme": 62,
+    "wait_source_strict_two_left_two_right_pivot": 58,
+    "wait_source_pivot_confirmation_observed_clock": 58,
+    "expiry_not_early": 5,
+    "wait_arm_event_ledger_consistent": 28,
+    "no_engine_terminal_or_revised_candidate_during_wait": 28,
+    "cancelled_wait_never_ordered_or_filled": 15,
+    "cancel_terminal_reason_event_consistent": 15,
+    "stop_cancel_precedes_expiry": 10,
+    "long_stop_cancel_bid_minute_corroboration": 8,
+    "release_full_m1_contiguous_strict_cross": 13,
+    "release_full_new_bar_and_before_expiry": 13,
+    "release_at_observed_cross_availability": 13,
+    "release_tested_bid_close_matches_source": 13,
+    "release_first_qualifying_complete_close": 13,
+    "release_next_bid_still_beyond_line": 13,
+    "release_entry_quote_side_consistent": 13,
+    "release_not_at_initial_sl_on_observable_side": 13,
+    "released_wait_exactly_one_order_at_release": 13,
+    "released_wait_actual_fill_after_release": 13,
+    "released_order_initial_sl_frozen": 13,
+    "release_quote_equals_submitted_entry": 13,
+    "released_trade_sl_remained_frozen_to_exit": 13,
+    "wait_channel_valid_abc": 6,
+    "wait_c_known_before_arm": 6,
+    "wait_c_exact_parallel_width": 6
+  },
+  "check_count": 5445,
+  "waits_armed": 28,
+  "released": 13,
+  "cancelled": 15,
+  "unresolved_waits": 0,
+  "reader_repaired_records": 13,
+  "reader_skipped_records": 0,
+  "inputs": {
+    "count": 77,
+    "deltas": {
+      "InpH1BreakoutWait": [
+        "false",
+        "true"
+      ],
+      "InpRunTag": [
+        "w33h1wait_20261029_050414_UTC_c2978fbf_off",
+        "w33h1wait_20261029_050414_UTC_c2978fbf_on"
+      ]
+    }
+  },
+  "provenance": {
+    "frozen_sources_checked": 65,
+    "runtime": [
+      {
+        "arm": "off",
+        "runtime_files": {
+          "metatester64.exe": {
+            "prepared_sha256": "5033d9d45d669cebd735e8a6be20b54d74b75274f885c9a0e48e52d872104efb",
+            "postrun_sha256": "5033d9d45d669cebd735e8a6be20b54d74b75274f885c9a0e48e52d872104efb",
+            "equal": true
+          },
+          "terminal64.exe": {
+            "prepared_sha256": "8b13c3119f29a4de564ef12d633b62dc54d652c538c10c232067ef01b8518d4d",
+            "postrun_sha256": "8b13c3119f29a4de564ef12d633b62dc54d652c538c10c232067ef01b8518d4d",
+            "equal": true
+          },
+          "MQL5/Experts/Wave33H1BreakoutWaitVerifier.ex5": {
+            "prepared_sha256": "e32ccfb98a759e3e2faa01fdbb0fac685e4ecd3aabb01c1a15726ec29fba4951",
+            "postrun_sha256": "e32ccfb98a759e3e2faa01fdbb0fac685e4ecd3aabb01c1a15726ec29fba4951",
+            "equal": true
+          },
+          "MQL5/Profiles/Tester/w33h1wait_20261029_050414_UTC_c2978fbf_off.set": {
+            "prepared_sha256": "8e6c74310bf8f3c2f1f5e020bda1e8e8a834756a27e65e38bf198146520c6bc9",
+            "postrun_sha256": "8e6c74310bf8f3c2f1f5e020bda1e8e8a834756a27e65e38bf198146520c6bc9",
+            "equal": true
+          }
+        },
+        "actual_agent_build": "6230",
+        "config_terminal_build": "6230",
+        "html_builds": [
+          "6230"
+        ]
+      },
+      {
+        "arm": "on",
+        "runtime_files": {
+          "metatester64.exe": {
+            "prepared_sha256": "5033d9d45d669cebd735e8a6be20b54d74b75274f885c9a0e48e52d872104efb",
+            "postrun_sha256": "5033d9d45d669cebd735e8a6be20b54d74b75274f885c9a0e48e52d872104efb",
+            "equal": true
+          },
+          "MQL5/Profiles/Tester/w33h1wait_20261029_050414_UTC_c2978fbf_on.set": {
+            "prepared_sha256": "8e2f51640074a8a60d874a54a1f061191fe130bdd92a99df6a805f8d4fc816be",
+            "postrun_sha256": "8e2f51640074a8a60d874a54a1f061191fe130bdd92a99df6a805f8d4fc816be",
+            "equal": true
+          },
+          "terminal64.exe": {
+            "prepared_sha256": "8b13c3119f29a4de564ef12d633b62dc54d652c538c10c232067ef01b8518d4d",
+            "postrun_sha256": "8b13c3119f29a4de564ef12d633b62dc54d652c538c10c232067ef01b8518d4d",
+            "equal": true
+          },
+          "MQL5/Experts/Wave33H1BreakoutWaitVerifier.ex5": {
+            "prepared_sha256": "e32ccfb98a759e3e2faa01fdbb0fac685e4ecd3aabb01c1a15726ec29fba4951",
+            "postrun_sha256": "e32ccfb98a759e3e2faa01fdbb0fac685e4ecd3aabb01c1a15726ec29fba4951",
+            "equal": true
+          }
+        },
+        "actual_agent_build": "6230",
+        "config_terminal_build": "6230",
+        "html_builds": [
+          "6230"
+        ]
+      }
+    ],
+    "source_manifest_files_checked": 40,
+    "deployment_status_is_preparation_snapshot": "BUILD_STATIC_PASS_NATIVE_PENDING",
+    "legacy_config_version_field": "version=1.0 is ledger schema; ea_version=1.98 is executable strategy identity"
+  },
+  "normal_end": [
+    {
+      "arm": "off",
+      "native_completed": true,
+      "date_from": "2025.01.01",
+      "date_to": "2026.01.01",
+      "lower_bars_reach": "2025.12.31",
+      "h1_wait_checks": 63,
+      "h1_wait_failures": 0,
+      "inherited_summary_failures": 0,
+      "requested_model": 4,
+      "real_tick_purity": "NOT_CERTIFIED_REQUIRES_HISTORY_AND_EQUAL_BAR_AUDIT",
+      "source_logs": [
+        {
+          "file": "20261029.log",
+          "sha256": "b421e171499d67ad0856e0a82e6f345352aef4971d975ee095ce45e884e129a6"
+        }
+      ]
+    },
+    {
+      "arm": "on",
+      "native_completed": true,
+      "date_from": "2025.01.01",
+      "date_to": "2026.01.01",
+      "lower_bars_reach": "2025.12.31",
+      "h1_wait_checks": 63,
+      "h1_wait_failures": 0,
+      "inherited_summary_failures": 0,
+      "requested_model": 4,
+      "real_tick_purity": "NOT_CERTIFIED_REQUIRES_HISTORY_AND_EQUAL_BAR_AUDIT",
+      "source_logs": [
+        {
+          "file": "20261029.log",
+          "sha256": "6d927e180e6d9eb5c6d6697f282fc387c4f4c7d92c4e94ae9f69c3b244ce4d25"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Same saved M1/M5 bytes and native line snapshots establish equal observed history and source clocks; they do not validate broker-clock UTC mapping.",
+    "Six generated fallback minutes on 2025-03-27 and 14 mismatched minute bars (1466 tick-price mismatches) prevent a pure-real-tick certificate.",
+    "Wait release Bid at a minute opening is recoverable from the next M1 open; the exact Ask, spread tick path, and intraminute cancellation timing were not logged.",
+    "Source A/B/C are independently corroborated by complete 60-M1 native-price aggregates where available; observer CopyRates checks cover native snapshot sources, not a separately saved full H1 candle stream.",
+    "Nearest geometry is recovered from complete native LINE_AVAILABLE bundles; exact same-family distance ties cannot be ordered by raw ID from the display hash and are accepted only among exact geometric ties.",
+    "The prepared deployment document intentionally retains NATIVE_PENDING; native_completion and agent journals are the post-run evidence.",
+    "The ledger version=1.0 schema and an obsolete inherited H1-efficiency input comment do not change the v1.98 frozen executable policy; ea_version and active includes identify it.",
+    "Engineering integrity is separate from profitability, OOS, multi-symbol robustness, or live readiness. No tester was launched and no EA/source evidence was changed by this audit."
+  ],
+  "source_files_immutable": true,
+  "no_tester_launch": true,
+  "script_sha256": "00e3eae9f86c861bbff4061d88b7dc740cb77f421ec006a7b662844a91a0fc97"
+}

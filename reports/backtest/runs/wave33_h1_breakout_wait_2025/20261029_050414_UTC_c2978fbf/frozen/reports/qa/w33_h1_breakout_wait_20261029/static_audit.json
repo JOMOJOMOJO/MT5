@@ -1,0 +1,25 @@
+{
+  "status": "PASS_STATIC_NATIVE_PENDING",
+  "parameters": {
+    "A": {
+      "input_n": 77,
+      "changed_inputs": [
+        "InpH1BreakoutWait",
+        "InpRunTag"
+      ]
+    },
+    "B": {
+      "input_n": 77,
+      "changed_inputs": [
+        "InpH1BreakoutWait",
+        "InpRunTag"
+      ]
+    }
+  },
+  "existing_files_unchanged": 396,
+  "future_entry_at_cross_close": false,
+  "wait_signal_does_not_draw_entry": true,
+  "actual_fill_TP_reconciliation": true,
+  "native_tests_not_yet_executed": true,
+  "native_comparison_not_yet_started": true
+}

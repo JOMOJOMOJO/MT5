@@ -1,0 +1,1673 @@
+{
+  "study": "frozen2025_v198_h1_wait_off_on",
+  "method": "independent raw deals grouped by original position; profit+commission+swap+fee; original weighted fill-to-SL monetary R",
+  "status": "PASS_ACCOUNTING_WITH_DATA_LIMITATIONS",
+  "arms": [
+    {
+      "arm": "off",
+      "metrics": {
+        "positions": 356,
+        "wins": 174,
+        "losses": 182,
+        "breakeven": 0,
+        "win_rate": 0.4887640449438202,
+        "net_cash": -791.9299999999998,
+        "gross_profit": 6598.33,
+        "gross_loss": -7390.26,
+        "profit_factor_cash": 0.8928413885303088,
+        "net_r": -15.530945257151682,
+        "mean_r": -0.04362625072233619,
+        "gross_win_r": 173.3825431157956,
+        "gross_loss_r": -188.9134883729473,
+        "profit_factor_r": 0.917788055310847,
+        "longest_loss_streak_close_order": 8,
+        "closed_position_r_drawdown": 33.33660994929483,
+        "closed_position_cash_drawdown": 1421.8399999999992,
+        "closed_position_cash_drawdown_pct": 28.436799999999984,
+        "profit": -484.10999999999996,
+        "commission": -268.5,
+        "swap": -39.32000000000001,
+        "fee": 0.0,
+        "max_hold_hours": 49.166962777777776,
+        "raw_deal_balance_drawdown": 1422.4399999999996,
+        "raw_deal_balance_drawdown_pct": 28.44879999999999
+      },
+      "checks": {
+        "unique_deal_ticket": true,
+        "only_in_out_no_reverse": true,
+        "all_positions_closed_volume_reconciled": true,
+        "all_position_net_cash_and_r_match_exit_ledger": true,
+        "no_partial_exit_ledger": true,
+        "one_entry_and_exit_deal_per_position": true,
+        "every_fill_risk_has_original_sl_100oz_contract": true,
+        "every_position_has_1r_tp_confirmed": true,
+        "original_sl_preserved": true,
+        "html_net_profit_matches_raw_deals": true,
+        "html_gross_profit_matches_positive_deal_cash": true,
+        "html_gross_loss_matches_negative_deal_cash": true,
+        "html_trade_count_matches_positions": true,
+        "html_profit_factor_rounding_matches": true,
+        "html_balance_drawdown_matches_raw_deal_curve": true,
+        "one_daytrade_risk_freeze_per_position": true,
+        "24h_deadlines_from_first_fill": true,
+        "partial_log_has_no_execution": true
+      },
+      "status": "PASS_POSITION_ACCOUNTING",
+      "html_totals": {
+        "総損益:": "-791.93",
+        "総利益:": "6 721.75",
+        "総損失:": "-7 513.68",
+        "プロフィットファクター:": "0.89",
+        "期待利得:": "-2.22",
+        "取引数:": "356",
+        "残高最大ドローダウン:": "1 422.44 (28.45%)",
+        "証拠金最大ドローダウン:": "1 459.22 (29.02%)",
+        "残高相対ドローダウン:": "28.45% (1 422.44)",
+        "証拠金相対ドローダウン:": "29.02% (1 459.22)"
+      },
+      "html_deal_sign_reconciliation": {
+        "positive_deal_cash": 6721.75,
+        "negative_deal_cash": -7513.679999999999,
+        "profit_factor_deal_sign": 0.8946015800513198,
+        "native_minus_position_gross_profit": 123.42000000000007,
+        "native_minus_position_gross_loss": -123.41999999999916
+      },
+      "exit_reason_counts": {
+        "DEAL_REASON_SL": 181,
+        "DEAL_REASON_TP": 173,
+        "TIME_LIMIT_24H": 2
+      },
+      "event_counts_relevant": {
+        "FILL": 356,
+        "FIXED_1R_TP_CONFIRMED": 356,
+        "EXIT": 356,
+        "DAYTRADE_CLOSE_REQUEST": 58,
+        "DAYTRADE_CLOSE_REJECTED": 56,
+        "DAYTRADE_CLOSE_ACCEPTED": 2
+      },
+      "entry_partial_log_rows": 0,
+      "time_exit": {
+        "at_or_after_24h_positions": 2,
+        "time_exit_reason_positions": 2,
+        "forced_test_end_positions": 0,
+        "unclosed_positions": 0,
+        "time_close_request_events": 58,
+        "time_close_rejected_events": 56,
+        "time_close_accepted_events": 2,
+        "over_24h_details": [
+          {
+            "position_id": 58,
+            "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+            "entry_at": "2025-01-31 23:51:00.015000",
+            "exit_at": "2025-02-03 01:01:01.018000",
+            "exit_reason": "TIME_LIMIT_24H",
+            "hold_hours": 49.16694527777778,
+            "net_cash": 3.8199999999999994,
+            "realized_r": 0.09121298949379177,
+            "first_time_close_request_msc": 1738544403050.0,
+            "deadline_msc": 1738453860015
+          },
+          {
+            "position_id": 612,
+            "setup_id": "W33_XAUUSD+_5_1_LONG_1762556100_1189",
+            "entry_at": "2025-11-07 23:51:00.056000",
+            "exit_at": "2025-11-10 01:01:01.122000",
+            "exit_reason": "TIME_LIMIT_24H",
+            "hold_hours": 49.166962777777776,
+            "net_cash": -25.35,
+            "realized_r": -0.7156973461321288,
+            "first_time_close_request_msc": 1762736404716.0,
+            "deadline_msc": 1762645860056
+          }
+        ],
+        "close_request_reasons": [
+          {
+            "at": "2025.02.03 01:00:03",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:03",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:05",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:05",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:07",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:07",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:09",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:09",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:11",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:11",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:13",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:13",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:15",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:15",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:17",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:17",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:19",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:19",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:21",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:21",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:23",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:23",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:25",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:25",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:27",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:27",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:29",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:29",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:31",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:31",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:33",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:33",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:35",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:35",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:37",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:37",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:39",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:39",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:41",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:41",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:43",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:43",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:45",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:45",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:47",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:47",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:49",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:49",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:51",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:51",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:53",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:53",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:55",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:55",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:57",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:57",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:59",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:59",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:01:01",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:01:01",
+            "position_id": 58,
+            "event": "DAYTRADE_CLOSE_ACCEPTED",
+            "reason": "Request executed"
+          },
+          {
+            "at": "2025.11.10 01:00:04",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:04",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:06",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:06",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:08",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:08",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:10",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:10",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:13",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:13",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:15",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:15",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:17",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:17",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:19",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:19",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:21",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:21",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:23",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:23",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:26",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:26",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:28",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:28",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:30",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:30",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:33",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:33",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:35",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:35",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:37",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:37",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:39",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:39",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:41",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:41",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:43",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:43",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:45",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:45",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:47",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:47",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:49",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:49",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:51",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:51",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:53",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:53",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:55",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:55",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:57",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:57",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:59",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:59",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:01:01",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:01:01",
+            "position_id": 612,
+            "event": "DAYTRADE_CLOSE_ACCEPTED",
+            "reason": "Request executed"
+          }
+        ]
+      },
+      "maximum_abs_exit_r_error": 4.98008301264008e-11,
+      "maximum_abs_tp_price_error": 1.8189894035458565e-12,
+      "issues": [],
+      "source_sha256": {
+        "off/source/w33h1wait_20261029_050414_UTC_c2978fbf_off_raw_deals.csv": "5db1ad0f7c943baa6978a9ad136f37b536dd469e6f2c65385f942eaa3263ba97",
+        "off/source/w33h1wait_20261029_050414_UTC_c2978fbf_off_events.csv": "00164bdc67c1d17b6247e18df293f87bafb9356d91cbec6d001517bef615ba79",
+        "off/source/w33h1wait_20261029_050414_UTC_c2978fbf_off_daytrade.csv": "dba68b637c05ecfe79e3a0aae99cb4170f1a9b8bb03aa35bf98bc141fb32e3c9",
+        "off/source/w33h1wait_20261029_050414_UTC_c2978fbf_off_partial.csv": "6bfc5fc2b1bcbe18fded327ee40b29eab06e3d011a156f321a26bbb655af1c68",
+        "off/source/w33h1wait_20261029_050414_UTC_c2978fbf_off_h1_breakout_wait.csv": "988cae95104bea5d2d632a41915f65e129912d48aee815a3f7b6184d84a9803e",
+        "off/source/w33h1wait_20261029_050414_UTC_c2978fbf_off.htm": "1a7df9a6f87c08450f48e0d30bb71e1eaffaf3da20d5ec28881f78e1cc21ddb2"
+      }
+    },
+    {
+      "arm": "on",
+      "metrics": {
+        "positions": 341,
+        "wins": 166,
+        "losses": 175,
+        "breakeven": 0,
+        "win_rate": 0.4868035190615836,
+        "net_cash": -785.6800000000001,
+        "gross_profit": 6168.4800000000005,
+        "gross_loss": -6954.16,
+        "profit_factor_cash": 0.8870201433386635,
+        "net_r": -16.19786011934567,
+        "mean_r": -0.047501056068462374,
+        "gross_win_r": 165.29623888379638,
+        "gross_loss_r": -181.49409900314208,
+        "profit_factor_r": 0.9107526899865472,
+        "longest_loss_streak_close_order": 7,
+        "closed_position_r_drawdown": 37.723976768990475,
+        "closed_position_cash_drawdown": 1546.3599999999997,
+        "closed_position_cash_drawdown_pct": 30.927199999999992,
+        "profit": -498.44000000000005,
+        "commission": -252.48,
+        "swap": -34.760000000000005,
+        "fee": 0.0,
+        "max_hold_hours": 49.166962777777776,
+        "raw_deal_balance_drawdown": 1547.0199999999995,
+        "raw_deal_balance_drawdown_pct": 30.94039999999999
+      },
+      "checks": {
+        "unique_deal_ticket": true,
+        "only_in_out_no_reverse": true,
+        "all_positions_closed_volume_reconciled": true,
+        "all_position_net_cash_and_r_match_exit_ledger": true,
+        "no_partial_exit_ledger": true,
+        "one_entry_and_exit_deal_per_position": true,
+        "every_fill_risk_has_original_sl_100oz_contract": true,
+        "every_position_has_1r_tp_confirmed": true,
+        "original_sl_preserved": true,
+        "html_net_profit_matches_raw_deals": true,
+        "html_gross_profit_matches_positive_deal_cash": true,
+        "html_gross_loss_matches_negative_deal_cash": true,
+        "html_trade_count_matches_positions": true,
+        "html_profit_factor_rounding_matches": true,
+        "html_balance_drawdown_matches_raw_deal_curve": true,
+        "one_daytrade_risk_freeze_per_position": true,
+        "24h_deadlines_from_first_fill": true,
+        "partial_log_has_no_execution": true
+      },
+      "status": "PASS_POSITION_ACCOUNTING",
+      "html_totals": {
+        "総損益:": "-785.68",
+        "総利益:": "6 284.40",
+        "総損失:": "-7 070.08",
+        "プロフィットファクター:": "0.89",
+        "期待利得:": "-2.30",
+        "取引数:": "341",
+        "残高最大ドローダウン:": "1 547.02 (30.94%)",
+        "証拠金最大ドローダウン:": "1 603.14 (31.88%)",
+        "残高相対ドローダウン:": "30.94% (1 547.02)",
+        "証拠金相対ドローダウン:": "31.88% (1 603.14)"
+      },
+      "html_deal_sign_reconciliation": {
+        "positive_deal_cash": 6284.4,
+        "negative_deal_cash": -7070.08,
+        "profit_factor_deal_sign": 0.8888725445822395,
+        "native_minus_position_gross_profit": 115.91999999999916,
+        "native_minus_position_gross_loss": -115.92000000000007
+      },
+      "exit_reason_counts": {
+        "DEAL_REASON_SL": 174,
+        "DEAL_REASON_TP": 165,
+        "TIME_LIMIT_24H": 2
+      },
+      "event_counts_relevant": {
+        "FILL": 341,
+        "FIXED_1R_TP_CONFIRMED": 341,
+        "EXIT": 341,
+        "DAYTRADE_CLOSE_REQUEST": 58,
+        "DAYTRADE_CLOSE_REJECTED": 56,
+        "FILL_ROOM_DRIFT": 13,
+        "DAYTRADE_CLOSE_ACCEPTED": 2
+      },
+      "entry_partial_log_rows": 0,
+      "time_exit": {
+        "at_or_after_24h_positions": 2,
+        "time_exit_reason_positions": 2,
+        "forced_test_end_positions": 0,
+        "unclosed_positions": 0,
+        "time_close_request_events": 58,
+        "time_close_rejected_events": 56,
+        "time_close_accepted_events": 2,
+        "over_24h_details": [
+          {
+            "position_id": 56,
+            "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+            "entry_at": "2025-01-31 23:51:00.015000",
+            "exit_at": "2025-02-03 01:01:01.018000",
+            "exit_reason": "TIME_LIMIT_24H",
+            "hold_hours": 49.16694527777778,
+            "net_cash": 3.8199999999999994,
+            "realized_r": 0.09121298949379177,
+            "first_time_close_request_msc": 1738544403050.0,
+            "deadline_msc": 1738453860015
+          },
+          {
+            "position_id": 584,
+            "setup_id": "W33_XAUUSD+_5_1_LONG_1762556100_1189",
+            "entry_at": "2025-11-07 23:51:00.056000",
+            "exit_at": "2025-11-10 01:01:01.122000",
+            "exit_reason": "TIME_LIMIT_24H",
+            "hold_hours": 49.166962777777776,
+            "net_cash": -25.35,
+            "realized_r": -0.7156973461321288,
+            "first_time_close_request_msc": 1762736404716.0,
+            "deadline_msc": 1762645860056
+          }
+        ],
+        "close_request_reasons": [
+          {
+            "at": "2025.02.03 01:00:03",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:03",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:05",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:05",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:07",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:07",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:09",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:09",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:11",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:11",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:13",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:13",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:15",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:15",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:17",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:17",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:19",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:19",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:21",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:21",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:23",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:23",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:25",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:25",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:27",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:27",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:29",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:29",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:31",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:31",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:33",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:33",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:35",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:35",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:37",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:37",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:39",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:39",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:41",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:41",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:43",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:43",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:45",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:45",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:47",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:47",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:49",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:49",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:51",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:51",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:53",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:53",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:55",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:55",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:57",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:57",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:00:59",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:00:59",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.02.03 01:01:01",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.02.03 01:01:01",
+            "position_id": 56,
+            "event": "DAYTRADE_CLOSE_ACCEPTED",
+            "reason": "Request executed"
+          },
+          {
+            "at": "2025.11.10 01:00:04",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:04",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:06",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:06",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:08",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:08",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:10",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:10",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:13",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:13",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:15",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:15",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:17",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:17",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:19",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:19",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:21",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:21",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:23",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:23",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:26",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:26",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:28",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:28",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:30",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:30",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:33",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:33",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:35",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:35",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:37",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:37",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:39",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:39",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:41",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:41",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:43",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:43",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:45",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:45",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:47",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:47",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:49",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:49",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:51",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:51",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:53",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:53",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:55",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:55",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:57",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:57",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:00:59",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:00:59",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REJECTED",
+            "reason": "Market closed"
+          },
+          {
+            "at": "2025.11.10 01:01:01",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_REQUEST",
+            "reason": "TIME_LIMIT_24H"
+          },
+          {
+            "at": "2025.11.10 01:01:01",
+            "position_id": 584,
+            "event": "DAYTRADE_CLOSE_ACCEPTED",
+            "reason": "Request executed"
+          }
+        ]
+      },
+      "maximum_abs_exit_r_error": 4.992795066272038e-11,
+      "maximum_abs_tp_price_error": 1.8189894035458565e-12,
+      "issues": [],
+      "source_sha256": {
+        "on/source/w33h1wait_20261029_050414_UTC_c2978fbf_on_raw_deals.csv": "019334b0e45b18516b26e4682c62ca1d0141502ba54c0493f65a5d4a00ac5c96",
+        "on/source/w33h1wait_20261029_050414_UTC_c2978fbf_on_events.csv": "03285e5770b76730c8cd5704df4befc62105423a12fe71d4e1c82db1b517a23c",
+        "on/source/w33h1wait_20261029_050414_UTC_c2978fbf_on_daytrade.csv": "8ab9ee37f9a3e582a40fa6607a0b78b9fa86833b75ecee36ede6a2083f42af92",
+        "on/source/w33h1wait_20261029_050414_UTC_c2978fbf_on_partial.csv": "6bfc5fc2b1bcbe18fded327ee40b29eab06e3d011a156f321a26bbb655af1c68",
+        "on/source/w33h1wait_20261029_050414_UTC_c2978fbf_on_h1_breakout_wait.csv": "85be79f1d7c37cde9076da899391afc1cd2127bd01ed7b58030d383dcc6a0ddc",
+        "on/source/w33h1wait_20261029_050414_UTC_c2978fbf_on.htm": "fef58f1c6fa11e5776fc9854c6daa33195f841eec56ee246d787c3bb33be58d3"
+      }
+    }
+  ],
+  "limits": [
+    "Accounting pass is separate from profitability, data quality, OOS or live readiness.",
+    "Model4 includes generated ticks for 6 missing minutes and 1466 price mismatches across 14 minute bars; see batch data_quality_warnings.json.",
+    "Net realised R includes fees, swap and fill slippage, so price TP=1R is not net cash=1R.",
+    "Native HTML gross totals/PF sign each deal separately; position-level gross totals/PF allocate entry commission to its eventual complete position. Net total is identical.",
+    "Balance drawdown calculated after completed positions excludes entry commission timing, concurrent open P&L and intratrade equity. Native HTML equity DD is retained separately.",
+    "Elapsed 24h can expire outside executable sessions; rejected requests and first executable exits are retained, not silently truncated.",
+    "2025 reused data, one symbol, current entry policy; not pristine holdout or universal-currency evidence."
+  ]
+}

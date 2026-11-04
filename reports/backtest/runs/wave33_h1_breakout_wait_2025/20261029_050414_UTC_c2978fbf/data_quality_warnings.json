@@ -1,0 +1,62 @@
+[
+  {
+    "arm": "off",
+    "status": "REQUIRES_POST_RUN_AUDIT",
+    "journal_line": "CS\t0\t14:06:59.195\tTester\tXAUUSD+,M1 (Bybit-Live): generating based on real ticks"
+  },
+  {
+    "arm": "off",
+    "status": "REQUIRES_POST_RUN_AUDIT",
+    "journal_line": "CS\t3\t14:07:00.537\tTicks\tXAUUSD+ : 2025.02.27 23:59 - 169 tick prices mismatch for 5 minute bars"
+  },
+  {
+    "arm": "off",
+    "status": "REQUIRES_POST_RUN_AUDIT",
+    "journal_line": "CS\t3\t14:07:00.892\tTicks\tXAUUSD+ : 2025.03.27 23:59 - real ticks absent for 6 minutes out of 1378 total minute bars within a day"
+  },
+  {
+    "arm": "off",
+    "status": "REQUIRES_POST_RUN_AUDIT",
+    "journal_line": "CS\t3\t14:07:00.892\tTicks\tXAUUSD+ : 2025.03.27 23:59 - 1297 tick prices mismatch for 9 minute bars"
+  },
+  {
+    "arm": "off",
+    "status": "REQUIRES_POST_RUN_AUDIT",
+    "journal_line": "CS\t3\t14:07:09.329\tTicks\tXAUUSD+ : 2025.01.01 00:00 - 2026.01.01 00:00  real ticks absent for 6 minutes of 353655 total minute bars, every tick generation used"
+  },
+  {
+    "arm": "off",
+    "status": "REQUIRES_POST_RUN_AUDIT",
+    "journal_line": "CS\t0\t14:25:54.326\tTester\tXAUUSD+,M1: 71083382 ticks, 353655 bars generated. Environment synchronized in 0:00:16.092. Test passed in 0:18:55.285 (including ticks preprocessing 0:00:09.546)."
+  },
+  {
+    "arm": "on",
+    "status": "REQUIRES_POST_RUN_AUDIT",
+    "journal_line": "CS\t0\t14:06:58.775\tTester\tXAUUSD+,M1 (Bybit-Live): generating based on real ticks"
+  },
+  {
+    "arm": "on",
+    "status": "REQUIRES_POST_RUN_AUDIT",
+    "journal_line": "CS\t3\t14:07:00.269\tTicks\tXAUUSD+ : 2025.02.27 23:59 - 169 tick prices mismatch for 5 minute bars"
+  },
+  {
+    "arm": "on",
+    "status": "REQUIRES_POST_RUN_AUDIT",
+    "journal_line": "CS\t3\t14:07:00.633\tTicks\tXAUUSD+ : 2025.03.27 23:59 - real ticks absent for 6 minutes out of 1378 total minute bars within a day"
+  },
+  {
+    "arm": "on",
+    "status": "REQUIRES_POST_RUN_AUDIT",
+    "journal_line": "CS\t3\t14:07:00.633\tTicks\tXAUUSD+ : 2025.03.27 23:59 - 1297 tick prices mismatch for 9 minute bars"
+  },
+  {
+    "arm": "on",
+    "status": "REQUIRES_POST_RUN_AUDIT",
+    "journal_line": "CS\t3\t14:07:09.339\tTicks\tXAUUSD+ : 2025.01.01 00:00 - 2026.01.01 00:00  real ticks absent for 6 minutes of 353655 total minute bars, every tick generation used"
+  },
+  {
+    "arm": "on",
+    "status": "REQUIRES_POST_RUN_AUDIT",
+    "journal_line": "CS\t0\t14:25:50.067\tTester\tXAUUSD+,M1: 71083382 ticks, 353655 bars generated. Environment synchronized in 0:00:15.222. Test passed in 0:18:51.973 (including ticks preprocessing 0:00:09.797)."
+  }
+]

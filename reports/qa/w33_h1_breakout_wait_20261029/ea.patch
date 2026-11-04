@@ -1,0 +1,323 @@
+--- mql/Experts/Wave33HTFChannelSnapshotVerifier.mq5
++++ mql\Experts\Wave33H1BreakoutWaitVerifier.mq5
+@@ -1,6 +1,6 @@
+ #property strict
+-#property version "1.97"
+-#property description "Wave33 W2 static HTF focus and paired channel boundaries; native A/B/C provenance; v192 trading baseline."
++#property version "1.98"
++#property description "Wave33 native H1 near-W1 breakout wait; full fixed1R, original SL, 24h; tester only."
+ #include "../Include/Wave33Visual/Engine.mqh"
+ #include "../Include/Wave33Visual/ChopDisplay.mqh"
+ #include "../Include/Wave33Visual/Ledger.mqh"
+@@ -20,6 +20,8 @@
+ #include "../Include/Wave33Visual/HTFChannelSelectionTests.mqh"
+ #include "../Include/Wave33Visual/HTFBreakoutPolicyTests.mqh"
+ #include "../Include/Wave33Visual/HTFStructureCoreTests.mqh"
++
++#include "../Include/Wave33Visual/H1BreakoutWaitTests.mqh"
+ 
+ enum W33Pattern {M15_M5=0,M5_M1=1};
+ enum W33ObstacleMode {DISPLAY_ONLY=0,SKIP_IF_BLOCKED=1,CAP_TP=2};
+@@ -46,7 +48,9 @@
+ input bool InpHTFBreakMarkers=true;
+ input int InpHTFBreakHistory=4; // Most recent marker groups, not a winner/loser selection.
+ 
+-input W33Pattern InpPattern=M15_M5;
++input bool InpH1BreakoutWait=true; // ON/OFF is the only A/B policy difference.
++input int InpH1WaitMinutes=60; // Frozen experiment: maximum 60 elapsed minutes.
++input W33Pattern InpPattern=M5_M1;
+ input bool InpSkipH1LowEfficiency=false; // Only changed policy: closed native H1 ER12 <= 0.25.
+ input W33TriggerMode InpTriggerMode=W33_PIVOT_BREAK;
+ input int InpSwingLeft=2;
+@@ -62,9 +66,9 @@
+ input double InpMinWave1RoomR=0.25; // ①終点まで残す最小余地（SL幅=1R、0で比較用OFF）
+ input int InpTimeoutUpperBars=96;
+ input W33ObstacleMode InpObstacleMode=DISPLAY_ONLY;
+-input double InpRewardR=1.0; // 診断用RR参照値。このEAの実注文に固定TPは設定しない。
+-input bool InpExtendTPToWave1=true; // 診断用①TP参照。実際の発注TPは常に0。
+-input bool InpScaleOut=true; // true: +InpPartialAtRで初回約定数量の半分を利確。直後はSLを動かさない。
++input double InpRewardR=1.0; // This isolated experiment requires full-position 1R.
++input bool InpExtendTPToWave1=false; // Must remain false for this experiment.
++input bool InpScaleOut=false; // Must remain false for full-position RR1.
+ input double InpTPWave1BufferPoints=10.0; // ①手前の追加余裕（ポイント。実際はスプレッド・1ティック以上）
+ input double InpRiskPercent=1.0;
+ input double InpSLExtraPoints=10.0;
+@@ -72,9 +76,9 @@
+ input bool InpAllowTesterBatchRuns=true; // 全銘柄一括テストなど、最適化扱いのテスター実行を許可
+ input bool InpCancelConnectedOpposite=true; // ①終点から逆方向①候補が出たら、古い未発注候補を終了
+ input bool InpSkipBothConnectedWave1=true; // 両方が未発注なら、接続する逆①の古い側・新しい側を両方見送る（優先）。
+-input bool InpExitOnOppositeWave1=true; // 保有後に逆方向の青い①が確定したら、推定コスト込み損益がプラスの最初のティックで決済
++input bool InpExitOnOppositeWave1=false; // 保有後に逆方向の青い①が確定したら、推定コスト込み損益がプラスの最初のティックで決済
+ input bool InpAuditOppositeExitTicks=false; // 決済待ち全ティックの監査CSV（検証用）
+-input ulong InpMagic=3322261032;
++input ulong InpMagic=3322261029;
+ input uint InpDeviationPoints=20;
+ input bool InpDraw=true;
+ input bool InpShowInfoPanel=false; // 左下の小さな凡例を表示
+@@ -84,7 +88,7 @@
+ input bool InpKeepObjects=true;
+ input bool InpScreenshots=false;
+ input int InpScreenshotLimit=12;
+-input string InpRunTag="wave33_htf_channel_snapshot_v197";
++input string InpRunTag="wave33_h1_breakout_wait_v198";
+ input bool InpChopDiagnostic=true; // 往復指標を記録。除外ON時はfalseでも必要な観測を継続する。
+ input bool InpSkipChoppyWave1=false; // true: ①内部の逆行合計/①値幅が0.5以上なら未発注シグナルを見送る。
+ input bool InpChopLabels=true; // Compact labels at knowledge availability, no panel.
+@@ -94,14 +98,14 @@
+ // Manual important zones intentionally remain outside the automatic signal engine.
+ input string InpManualLevels=""; // Semicolon-separated prices, display from attach time only.
+ 
+-// Fixed initial R; exact-half partial first, then step SL on the remainder.
+-input double InpPartialAtR=1.0; // Exact half at fixed initial R; no W1 target adjustment.
+-input bool InpStepSL=true; // After half confirmed: +1.5R -> SL+1R; then 0.5R steps.
++// Legacy execution-adapter inputs retained for schema compatibility; partial and step SL are forbidden here.
++input double InpPartialAtR=1.0; // Inactive: full-position fixed1R experiment.
++input bool InpStepSL=false; // Must remain false: original SL never trails.
+ input double InpStepStartR=1.5;
+ input double InpStepSizeR=0.5;
+ input double InpStepLagR=0.5;
+ input double InpMaxHoldHours=24.0; // elapsed hours from FIRST actual fill; 0<hours<=24
+-input bool InpCloseBeforeWeekend=true;
++input bool InpCloseBeforeWeekend=false;
+ input int InpWeekendBufferMinutes=5; // close before the final session preceding a >=24h scheduled gap
+ 
+ W33DayTradeConfig g_day_config;
+@@ -129,6 +133,11 @@
+ struct W33Execution
+   {
+    W33Setup setup;
++   W33H1WaitState h1_wait;
++   bool h1_delayed_entry;
++   double fixed_tp_confirmed;
++   datetime fixed_tp_next_retry;
++   string fixed_tp_wait_reason;
+    ulong position_id;
+    double initial_risk_money;
+    double net_cash;
+@@ -164,6 +173,7 @@
+ #include "../Include/Wave33Visual/DayTradePartialExecution.mqh"
+ #include "../Include/Wave33Visual/DayTradePartialStops.mqh"
+ #include "../Include/Wave33Visual/H1EfficiencyExecution.mqh"
++#include "../Include/Wave33Visual/H1BreakoutWaitExecution.mqh"
+ 
+ bool TesterExecutionContext()
+   {
+@@ -171,7 +181,7 @@
+   }
+ string RunInputHash()
+   {
+-   string value="1.92|"+EnumToString(InpPattern)+"|"+EnumToString(InpTriggerMode);
++   string value="1.98_FULL_FIXED_1R|"+EnumToString(InpPattern)+"|"+EnumToString(InpTriggerMode);
+    value+="|"+(string)InpSwingLeft+"|"+(string)InpSwingRight+"|"+DoubleToString(InpFibMin,16)+"|"+DoubleToString(InpFibMax,16);
+    value+="|"+(string)InpRequireFibTouch+"|"+(string)InpExtendWave1BeforeFib+"|"+(string)InpRejectDeepFib+"|"+(string)InpRejectDeepFibClose;
+    value+="|"+(string)InpStrictWaveLifecycle+"|"+EnumToString(InpLowerRecognition)+"|"+DoubleToString(InpMinWave1RoomR,16);
+@@ -186,7 +196,7 @@
+    value+="|"+(string)InpSkipBothConnectedWave1+"|"+(string)InpReadableLabels;
+    value+="|"+(string)InpScaleOut+"|EXACT_HALF_FIXED_INITIAL_R_V1|"+DoubleToString(InpPartialAtR,16);
+    value+="|"+(string)InpStepSL+"|"+DoubleToString(InpStepStartR,16)+"|"+DoubleToString(InpStepSizeR,16)+"|"+DoubleToString(InpStepLagR,16);
+-   value+="|"+DoubleToString(InpMaxHoldHours,16)+"|"+(string)InpCloseBeforeWeekend+"|"+(string)InpWeekendBufferMinutes+"|NO_FIXED_TP";
++   value+="|"+DoubleToString(InpMaxHoldHours,16)+"|"+(string)InpCloseBeforeWeekend+"|"+(string)InpWeekendBufferMinutes+"|FULL_FIXED_1R_ORIGINAL_SL_24H";
+    value+="|"+(string)InpSkipH1LowEfficiency+"|NATIVE_H1_CLOSED_ER12_025_V1|NA_ALLOW|GAP_OBSERVED";
+    value+="|HTF_OBSERVATION_V1|"+(string)InpHTFStructure+"|"+EnumToString(InpHTFContext1)+"|"+EnumToString(InpHTFContext2);
+    value+="|"+(string)InpHTFSwingLeft+"|"+(string)InpHTFSwingRight+"|"+(string)InpHTFHistoryBars+"|"+(string)InpHTFForwardChartBars;
+@@ -196,6 +206,7 @@
+    value+="|WAVE1_FROZEN_STATIC_V1|"+(string)InpHTFWaveSnapshotHistory+"|"+(string)InpHTFVerifySourcePoints;
+    value+="|WAVE_SNAPSHOT_MOMENT_V2|"+(string)InpHTFCaptureMoment;
+    value+="|CHANNEL_PAIR_VIEW_V1|"+(string)InpHTFChannelPairs;
++   value+="|"+W33_H1_BREAKOUT_WAIT_VERSION+"|"+(string)InpH1BreakoutWait+"|"+(string)InpH1WaitMinutes;
+    return W33Hash(value);
+   }
+ 
+@@ -242,7 +253,9 @@
+   {
+    g_chop.Event(e); // Observe exactly this published prefix; the entry policy runs separately.
+    g_prior.Event(e);
+-   g_ledger.Write(e);g_htf.WaveEvent(e);g_display.Event(e);DayTradeHideTarget(e.setup);
++   g_ledger.Write(e);g_htf.WaveEvent(e);
++   W33Event drawing=e;if(e.event_type=="SIGNAL")drawing.setup.entry_status="SIGNAL_RISK_REJECTED";
++   g_display.Event(drawing);DayTradeHideTarget(e.setup); // ENTRY only at native ORDER/FILL, never while merely waiting.
+    if(e.setup.setup_id!="")g_last=e.setup;
+    if(e.reason_kind=="EXCLUSION")g_lastReason=e.reason;
+   }
+@@ -404,17 +417,11 @@
+    if(s.wave2_extreme_price<=0 || risk<=0){why="INVALID_STRUCTURAL_SL";return false;}
+    s.tp_price=PriceRound(s.entry_price+s.direction*risk*InpRewardR,s.direction);
+    s.tp_rr_price=s.tp_price;
+-   W33Wave1TargetResult target=W33ExtendTargetToWave1(InpExtendTPToWave1 || InpScaleOut,s.direction,s.entry_price,s.tp_rr_price,
+-      s.wave1_peak_fixed,s.wave1_peak_price,_Point,SymbolInfoDouble(_Symbol,SYMBOL_TRADE_TICK_SIZE),_Digits,
+-      s.spread_points,InpTPWave1BufferPoints);
+-   s.tp_price=target.final_tp;s.tp_wave1_target_price=target.desired_target;
+-   s.tp_wave1_buffer_points=target.effective_buffer_points;s.tp_extended_to_wave1=target.applied;
+-   s.tp_adjustment_reason=target.reason;
++   s.tp_extended_to_wave1=false;s.tp_wave1_target_price=0;
++   s.tp_adjustment_reason="FULL_FIXED_1R_ORIGINAL_SL";
+    Obstacle(s);
+    bool roomAllowed=W33CheckWave1Room(s,InpMinWave1RoomR);
+-   // This separate EA has no final fixed TP. Legacy targets remain
+-   // available only as reference diagnostics; no target caps the broker order.
+-   s.tp_price=0;s.actual_rr=0;s.tp_extended_to_wave1=false;s.tp_adjustment_reason="DAYTRADE_NO_FIXED_TP";
++   s.actual_rr=s.direction*(s.tp_price-s.entry_price)/risk;
+    if(!roomAllowed){why="WAVE1_ROOM_TOO_SMALL";return false;}
+    double reference=s.direction>0?tick.bid:tick.ask;
+    if(s.direction*(reference-s.sl_price)<minDist){why="BROKER_STOPS_OR_FREEZE_LEVEL";return false;}
+@@ -515,6 +522,11 @@
+       if(!g_engine.FinishUnordered(s.setup_id,TimeCurrent(),s.skip_reason))Emit(s,"H1_ER_FINISH_REJECTED","OBSERVATION","unsubmitted lane release failed; no order attempted");
+       Screenshot(s,"SKIP");return;
+      }
++   EvaluateH1Wait(n,s);
++  }
++void SubmitFixedOrder(const int n,W33Setup &s)
++  {
++   string reason="";
+    if(!InpEnableTesterOrders)
+      {s.entry_status="DIAGNOSTIC_ONLY";Emit(s,"ORDER_DISABLED","OBSERVATION","tester orders disabled");g_records[n].setup=s;Screenshot(s,"SIGNAL");return;}
+    if(!TesterExecutionContext())reason="TESTER_ONLY_ORDER_GUARD";
+@@ -525,6 +537,8 @@
+      {s.skip_reason=reason;s.entry_status="SKIPPED";Emit(s,"SKIP","EXCLUSION",reason);g_records[n].setup=s;
+       if(reason=="WEEKEND_ENTRY_GUARD")g_engine.FinishUnordered(s.setup_id,TimeCurrent(),reason);
+       Screenshot(s,"SKIP");return;}
++   if(!RefreshFixedEntry(n,s,reason))
++     {s.entry_status="SKIPPED";s.skip_reason=reason;g_records[n].setup=s;Emit(s,"SKIP","EXCLUSION",reason);g_engine.FinishUnordered(s.setup_id,TimeCurrent(),reason);return;}
+    ENUM_ORDER_TYPE type=s.direction>0?ORDER_TYPE_BUY:ORDER_TYPE_SELL;
+    double loss=0;
+    if(!OrderCalcProfit(type,_Symbol,1.0,s.entry_price,s.sl_price,loss) || loss>=0)
+@@ -553,8 +567,15 @@
+    if(!OrderCheck(request,check))
+      {s.entry_status="SKIPPED";s.skip_reason="ORDER_CHECK "+IntegerToString((int)check.retcode)+" "+check.comment;
+       Emit(s,"SKIP","EXCLUSION",s.skip_reason);g_records[n].setup=s;return;}
++   if(g_records[n].h1_delayed_entry)
++     {
++      MqlTick final_tick;
++      if(!SymbolInfoTick(_Symbol,final_tick) || !H1WaitFinalGate(n,final_tick,reason))
++        {if(reason=="")reason="H1_WAIT_NO_FINAL_QUOTE";s.entry_status="SKIPPED";s.skip_reason=reason;g_records[n].setup=s;
++         H1WaitLog(n,"WAIT_FINAL_SUBMISSION_REJECTED",reason);Emit(s,"SKIP","EXCLUSION",reason);g_engine.FinishUnordered(s.setup_id,TimeCurrent(),reason);return;}
++     }
+    bool marked=g_engine.MarkOrderSubmitted(s.setup_id,true,TimeCurrent());
+-   if(!marked && (InpCancelConnectedOpposite || InpSkipBothConnectedWave1))
++   if(!marked)
+      {
+       s.entry_status="SKIPPED";s.skip_reason="SETUP_NOT_ACTIVE_AT_ORDER_SEND";
+       Emit(s,"SKIP","EXCLUSION",s.skip_reason);g_records[n].setup=s;return;
+@@ -612,12 +633,12 @@
+   {
+    if(!InpShowInfoPanel)return; // Avoid building a hidden panel every second.
+    W33Setup a,b;g_engine.GetActive(1,a);g_engine.GetActive(-1,b);
+-   string text="Wave33 v1 | "+_Symbol+" "+EnumToString(g_upper)+" x "+EnumToString(g_lower)+" | orders="+(InpEnableTesterOrders?"TESTER ON":"OFF")+"\n";
++   string text="Wave33 v1.98 full1R | "+_Symbol+" "+EnumToString(g_upper)+" x "+EnumToString(g_lower)+" | orders="+(InpEnableTesterOrders?"TESTER ON":"OFF")+"\n";
+    text+="LONG "+W33StateName(a.state)+" "+a.setup_id+"\nSHORT "+W33StateName(b.state)+" "+b.setup_id+"\n";
+    text+="Last "+g_last.setup_id+" | "+g_last.entry_status+"\nW1 "+W33Time(g_last.wave1_start_time)+" @"+DoubleToString(g_last.wave1_start_price,_Digits)+" -> "+DoubleToString(g_last.wave1_peak_price,_Digits)+"\n";
+    text+="Peak located "+W33Time(g_last.wave1_peak_time)+" | known "+W33Time(g_last.wave1_peak_known_at)+"\n";
+    text+="Fib "+DoubleToString(g_last.retracement_ratio*100,1)+"% | trigger "+DoubleToString(g_last.trigger_line_price,_Digits)+"\n";
+-   text+="Initial risk "+DoubleToString(g_last.risk_points,1)+" pt | half "+DoubleToString(InpPartialAtR,1)+"R, SL step "+DoubleToString(InpStepSizeR,1)+"R | hold "+DoubleToString(InpMaxHoldHours,1)+"h | W1 room "+DoubleToString(g_last.wave1_room_r,2)+"R\n";
++   text+="Initial risk "+DoubleToString(g_last.risk_points,1)+" pt | full TP 1R / original SL | hold "+DoubleToString(InpMaxHoldHours,1)+"h | W1 room "+DoubleToString(g_last.wave1_room_r,2)+"R\n";
+    text+="Candidate "+W33Time(g_last.candidate_detected_at)+"\nSignal "+W33Time(g_last.signal_at)+" | known "+W33Time(g_last.signal_known_at)+"\n";
+    text+="Order "+W33Time(g_last.order_sent_at)+" | fill "+W33Time(g_last.fill_at)+"\nH1 "+g_last.h1_direction+"\nLast skip "+g_lastReason;
+    g_display.Panel(text);
+@@ -627,7 +648,7 @@
+    int file=FileOpen(g_tag+"_config.csv",FILE_WRITE|FILE_CSV|FILE_ANSI|FILE_COMMON, ';',CP_UTF8);
+    if(file==INVALID_HANDLE){Print("Wave33 INIT_CONFIG_OPEN_FAILED symbol=",_Symbol," tag=",g_tag," error=",GetLastError());return false;}
+    FileWrite(file,"parameter","value");
+-   FileWrite(file,"version","1.0");FileWrite(file,"ea_version","1.97");FileWrite(file,"symbol",_Symbol);FileWrite(file,"upper_tf",EnumToString(g_upper));FileWrite(file,"lower_tf",EnumToString(g_lower));
++   FileWrite(file,"version","1.0");FileWrite(file,"ea_version","1.98");FileWrite(file,"symbol",_Symbol);FileWrite(file,"upper_tf",EnumToString(g_upper));FileWrite(file,"lower_tf",EnumToString(g_lower));
+    FileWrite(file,"resolved_run_tag",g_tag);
+    FileWrite(file,"chop_diagnostic",InpChopDiagnostic);FileWrite(file,"chop_labels",InpChopLabels);
+    FileWrite(file,"skip_choppy_wave1",InpSkipChoppyWave1);
+@@ -668,10 +689,16 @@
+    FileWrite(file,"cancel_connected_opposite",InpCancelConnectedOpposite);
+    FileWrite(file,"skip_both_connected_wave1",InpSkipBothConnectedWave1);
+    FileWrite(file,"connected_pair_policy","both ON overrides old-only flag; existing shared-endpoint predicate; both unordered only; invalidate each once and release both lanes; no future evidence");
+-   FileWrite(file,"connected_pair_position_policy","submitted/open prior trade protected; reverse candidate continues; existing post-fill opposite confirmation profit exit unchanged");
++   FileWrite(file,"connected_pair_position_policy","submitted/open prior trade protected; reverse candidate continues; post-fill opposite exit OFF in fixed1R comparison");
+    FileWrite(file,"connected_opposite_policy","new accepted opposite W1_BREAK shares the old fixed endpoint; strictly older unsubmitted candidate only; submitted/open positions preserved");
+    FileWrite(file,"extend_tp_to_wave1",InpExtendTPToWave1);FileWrite(file,"tp_wave1_buffer_points",InpTPWave1BufferPoints);
+-   FileWrite(file,"daytrade_mode","HALF_AT_FIXED_R_THEN_STEP_SL");
++   FileWrite(file,"h1_breakout_wait",InpH1BreakoutWait);FileWrite(file,"h1_wait_minutes",InpH1WaitMinutes);
++   FileWrite(file,"h1_wait_rule","nearest ahead native H1 geometry <=1 original plannedR AND line at original entry decision within0.25R W1 endpoint; freeze A/B/C; full new M1 Bid close crossing; next quote, frozen original SL, fresh sizing and 1R target");
++   FileWrite(file,"h1_wait_source","native H1 closed256 bars; strict2/2 pivots; first snapshot known at bootstrap; later bar observed at current tick; H4 remains diagnostic only");
++   FileWrite(file,"h1_wait_cancel","max60 elapsed minutes; executable originalSL touch; engine inactive/revision/origin/timeout/connected-pair; no additional post-signal Fib-close filter");
++   FileWrite(file,"h1_wait_room","original minW1room check only; deliberate delayed breakout must not be vetoed by reapplying W1 room on release");
++   FileWrite(file,"h1_wait_missing","ALLOW_UNAVAILABLE; no fabricated numeric zero or line; OFF still logs gate selection");
++   FileWrite(file,"daytrade_mode","FULL_FIXED_1R_ORIGINAL_SL_24H");
+    FileWrite(file,"partial_at_r",InpPartialAtR);
+    FileWrite(file,"skip_h1_low_efficiency",InpSkipH1LowEfficiency);FileWrite(file,"h1_er_definition","NATIVE_H1_CLOSED_ER12_025_V1");
+    FileWrite(file,"h1_er_lookback",12);FileWrite(file,"h1_er_close_count",13);FileWrite(file,"h1_er_threshold",0.25);
+@@ -682,12 +709,12 @@
+    FileWrite(file,"h1_er_numerical_edge","ER<=0.25+1e-12; numerical boundary only; no threshold optimization");
+    FileWrite(file,"step_sl",InpStepSL);FileWrite(file,"step_start_r",InpStepStartR);FileWrite(file,"step_size_r",InpStepSizeR);FileWrite(file,"step_lag_r",InpStepLagR);
+    FileWrite(file,"max_hold_hours",InpMaxHoldHours);FileWrite(file,"close_before_weekend",InpCloseBeforeWeekend);FileWrite(file,"weekend_buffer_minutes",InpWeekendBufferMinutes);
+-   FileWrite(file,"time_exit_policy","FIRST actual fill millisecond + elapsed hours; first executable tick; weekly session gap >=24h closes before session end; holidays may be unavailable");
+-   FileWrite(file,"fixed_tp","NONE; legacy RR/W1 targets diagnostic only");
+-   FileWrite(file,"scale_out",InpScaleOut);FileWrite(file,"scale_out_policy","exact half actual settled entry volume at fixed initial R; no BE on partial; step SL starts later; final TP none; confirmed unique deals only");
+-   FileWrite(file,"scale_out_small_volume","round risk-sized opening volume DOWN to even valid step count; skip if impossible; if actual partial entry cannot split exactly log unavailable, no full-close fallback");
+-   FileWrite(file,"scale_out_break_even","NO automatic BE; original SL retained at half; after confirmed half, start_r/step_r/lag_r govern SL; immutable initial full-volume monetary R");
+-   FileWrite(file,"tp_wave1_policy","REFERENCE_ONLY; no fixed TP is sent; intended_rr/legacy W1 reference are not executable exit targets");
++   FileWrite(file,"time_exit_policy","FIRST actual fill millisecond +24 elapsed hours, first executable tick; no weekend early exit in this experiment");
++   FileWrite(file,"fixed_tp","FULL_VOLUME_1R_FROM_ACTUAL_FILL; broker request TP first, reconcile after settled fill; rounded away to tick");
++   FileWrite(file,"scale_out",InpScaleOut);FileWrite(file,"scale_out_policy","DISABLED_BY_INIT_GUARD; full-position fixed1R only");
++   FileWrite(file,"scale_out_small_volume","NORMAL_RISK_VOLUME_DOWN; no even-half sizing requirement");
++   FileWrite(file,"scale_out_break_even","NO_PARTIAL_NO_BE_NO_STEP; original SL immutable");
++   FileWrite(file,"tp_wave1_policy","DISABLED; no W1 target extension in this fixed comparison");
+    FileWrite(file,"risk_percent",InpRiskPercent);FileWrite(file,"sl_extra_points",InpSLExtraPoints);FileWrite(file,"tester_orders",InpEnableTesterOrders);
+    FileWrite(file,"exit_on_opposite_wave1",InpExitOnOppositeWave1);FileWrite(file,"audit_opposite_exit_ticks",InpAuditOppositeExitTicks);
+    FileWrite(file,"opposite_exit_trigger","WAVE1_PEAK_CONFIRMED known after actual fill; same upper/lower pair; sticky first opposite source");
+@@ -734,6 +761,11 @@
+   {
+    if(MQLInfoInteger(MQL_TESTER) && W33HTFRunChannelSelectionTests()!=0)
+      {Print("INIT_HTF_CHANNEL_SELECTION_TEST_FAILED");return INIT_FAILED;}
++   if(MQLInfoInteger(MQL_TESTER) && W33H1RunBreakoutWaitTests()!=0)
++     {Print("INIT_H1_BREAKOUT_WAIT_TEST_FAILED");return INIT_FAILED;}
++   if(InpScaleOut || InpStepSL || InpExtendTPToWave1 || InpExitOnOppositeWave1 || InpCloseBeforeWeekend ||
++      MathAbs(InpRewardR-1.0)>1e-12 || InpH1WaitMinutes!=60 || MathAbs(InpMaxHoldHours-24.0)>1e-12)
++     {Print("Fixed RR1 experiment requires full 1R, original SL, no partial/trail/W1 extension/opposite/weekend exit, 24h, wait60.");return INIT_PARAMETERS_INCORRECT;}
+    if(InpHTFCaptureMoment!=W33_HTF_W1_CONFIRMED && InpHTFCaptureMoment!=W33_HTF_W2_REVERSAL_CONFIRMED)
+      {Print("Wave33 HTF invalid capture moment");return INIT_PARAMETERS_INCORRECT;}
+    if(MQLInfoInteger(MQL_TESTER) && W33HTFRunSnapshotTimingTests()!=0)
+@@ -811,7 +843,7 @@
+      {Print("Wave33 INIT_CONTEXT_CSV_OPEN_FAILED tag=",g_tag," error=",GetLastError());g_chop.Close();g_ledger.Close();return INIT_FAILED;}
+    if(!ScaleOutOpen()){Print("Wave33 INIT_SCALEOUT_OR_RAW_DEALS_OPEN_FAILED tag=",g_tag," error=",GetLastError());return INIT_FAILED;}
+    if(!DayTradeOpen())return INIT_FAILED;
+-   if(!H1EfficiencyOpen())return INIT_FAILED;
++   if(!H1EfficiencyOpen() || !H1WaitOpen())return INIT_FAILED;
+    g_display.SetFrames(g_upper,g_lower);
+    g_display.ConfigureVisuals(InpShowInfoPanel,InpDiagnosticLabels,InpShowSwingPaths);g_display.SetTriggerMode(InpTriggerMode);
+    string levels[];int count=StringSplit(InpManualLevels,';',levels);
+@@ -830,8 +862,8 @@
+   }
+ void OnTick()
+   {
+-   if(!g_ready)return;g_htf.Update(TimeCurrent());g_tick_order++;ReconcileDayPartials();DayTradeReconcile();ManageDayTradeTimeExits();
+-   FeedClosed();ManageOppositeExits();ManageDayPartials();ManageDayTradeStops();
++   if(!g_ready)return;UpdateH1WaitSource();g_htf.Update(TimeCurrent());g_tick_order++;DayTradeReconcile();ManageDayTradeTimeExits();
++   FeedClosed();ProcessH1Waits();ReconcileFixed1R();
+    static datetime last=0;if(last!=TimeCurrent()){last=TimeCurrent();Panel();if(InpReadableLabels)g_display.Layout(g_htf.TakeLayoutDirty());}
+   }
+ void OnChartEvent(const int id,const long &lparam,const double &dparam,const string &sparam)
+@@ -873,7 +905,7 @@
+       long fillMSC=(long)HistoryDealGetInteger(trans.deal,DEAL_TIME_MSC);
+       if(g_records[index].day_first_fill_msc==0 || fillMSC<g_records[index].day_first_fill_msc)g_records[index].day_first_fill_msc=fillMSC;
+       s.fill_at=(datetime)(g_records[index].day_first_fill_msc/1000);s.risk_points=MathAbs(s.entry_price-s.sl_price)/_Point;s.entry_status="FILLED";s.state=POSITION_TRACKING;
+-      s.actual_rr=0; // No fixed TP in this EA.
++      s.actual_rr=s.risk_points>0?s.direction*(s.tp_price-s.entry_price)/(s.risk_points*_Point):0; // Request TP drift; native confirmation reconciles to fill R.
+       // A fill may differ from the checked executable quote. Record the actual
+       // room without pretending an already-filled order was rejected.
+       bool preOrderRejected=s.wave1_room_rejected;
+@@ -901,6 +933,8 @@
+           StringFind(HistoryOrderGetString(dealOrder,ORDER_COMMENT),"W33_OPPOSITE_W1_PROFIT")==0))
+          g_records[index].close_order_ticket=dealOrder;
+       bool oppositeDeal=g_records[index].close_order_ticket>0 && dealOrder==g_records[index].close_order_ticket;
++      if(StringFind(HistoryDealGetString(trans.deal,DEAL_COMMENT),"W33_FIXED_1R_FILL_DRIFT")==0)
++        {g_records[index].day_close_reason="FIXED_1R_TP_FILL_DRIFT";DayTradeRegisterClose(index,dealOrder);}
+       bool dayDeal=DayTradeAccountCloseDeal(index,trans.deal,dealOrder);
+       s.exit_reason=dayDeal?g_records[index].day_close_reason:(oppositeDeal?"OPPOSITE_WAVE1_PROFIT":(scaleDeal?"DAY_PARTIAL_TP1":s.exit_deal_reason));
+       s.realized_r=g_records[index].initial_risk_money>0?g_records[index].net_cash/g_records[index].initial_risk_money:0;
+@@ -921,7 +955,9 @@
+   }
+ void OnDeinit(const int reason)
+   {
+-   g_htf.Close(InpKeepObjects);
++   for(int i=0;i<ArraySize(g_records);i++)if(g_records[i].h1_wait.active)
++      H1WaitLog(i,"WAIT_TEST_END_CENSORED","tester/EA stopped before a wait decision");
++   H1WaitClose();g_htf.Close(InpKeepObjects);
+    if(!g_ready)
+      {
+       H1EfficiencyClose();DayTradeClose();ScaleOutCloseFiles();

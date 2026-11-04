@@ -1,0 +1,38 @@
+[
+  {
+    "arm": "off",
+    "native_completed": true,
+    "date_from": "2025.01.01",
+    "date_to": "2026.01.01",
+    "lower_bars_reach": "2025.12.31",
+    "h1_wait_checks": 63,
+    "h1_wait_failures": 0,
+    "inherited_summary_failures": 0,
+    "requested_model": 4,
+    "real_tick_purity": "NOT_CERTIFIED_REQUIRES_HISTORY_AND_EQUAL_BAR_AUDIT",
+    "source_logs": [
+      {
+        "file": "20261029.log",
+        "sha256": "b421e171499d67ad0856e0a82e6f345352aef4971d975ee095ce45e884e129a6"
+      }
+    ]
+  },
+  {
+    "arm": "on",
+    "native_completed": true,
+    "date_from": "2025.01.01",
+    "date_to": "2026.01.01",
+    "lower_bars_reach": "2025.12.31",
+    "h1_wait_checks": 63,
+    "h1_wait_failures": 0,
+    "inherited_summary_failures": 0,
+    "requested_model": 4,
+    "real_tick_purity": "NOT_CERTIFIED_REQUIRES_HISTORY_AND_EQUAL_BAR_AUDIT",
+    "source_logs": [
+      {
+        "file": "20261029.log",
+        "sha256": "6d927e180e6d9eb5c6d6697f282fc387c4f4c7d92c4e94ae9f69c3b244ce4d25"
+      }
+    ]
+  }
+]
