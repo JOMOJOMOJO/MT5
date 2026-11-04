@@ -1,0 +1,25 @@
+{
+  "scope": "BOUNDED_ADVICE_MATH_NOT_EXIT_BACKTEST",
+  "source": "reports/backtest/runs/wave33_opposite_conflict_2025/20261031_035821_UTC_83f4aca4/analysis/positions_on.csv",
+  "source_sha256": "709560581586f6090df6c52cdbd534259f250cd0d93180f23ef9820b3ecd32d2",
+  "positions": 347,
+  "win_rate": 0.49279538904899134,
+  "average_net_win_r": 0.9967285080855457,
+  "average_net_loss_magnitude_r": 1.0368008506338862,
+  "mean_net_r": -0.03468695916119787,
+  "mean_explicit_commission_swap_fee_r": 0.020818789646275343,
+  "break_even_average_net_win_r_if_win_rate_and_average_loss_unchanged": 1.0671166649799064,
+  "required_average_net_win_increment_r": 0.07038815689436073,
+  "iid_atleast_one8_loss_run_probability": 0.5275366646874987,
+  "iid_definition": "exact finite-state recursion,347 independent trials,fitted constant win probability171/347; not a model of actual month/regime/serial dependence",
+  "gross_binary_tp1p2_break_even_win_rate": 0.45454545454545453,
+  "proposed_single_change": "Fixed current347 entry times/prices and originalSL/24h; fullTP1R versus1.2R; no SLmove/partial/oppositeexit; NOT_EXECUTED",
+  "not_established": [
+    "TP1.2R keeps current win rate",
+    "SLnarrowing preserves win rate",
+    "Positive expectancy under changed exits",
+    "Eight losses or January poor performance are purely random"
+  ],
+  "ea_or_settings_changed": false,
+  "tester_launched": false
+}
