@@ -1,0 +1,158 @@
+{
+  "line_id": "34503E62B0595B98",
+  "config": {
+    "ea_version": "1.94",
+    "symbol": "USDJPY",
+    "upper_tf": "PERIOD_M15",
+    "lower_tf": "PERIOD_M5",
+    "resolved_run_tag": "wave33_htf_breakout_v194_1735689600_397439578",
+    "htf_structure": "true",
+    "htf_tf1": "PERIOD_H1",
+    "htf_tf2": "PERIOD_H4",
+    "htf_swing_left": "2",
+    "htf_swing_right": "2",
+    "htf_labels": "true",
+    "htf_source_links": "false",
+    "htf_focus_view": "true",
+    "htf_chart_breaks": "true"
+  },
+  "source_captures": {
+    "config": {
+      "absolute_path": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\Common\\Files\\wave33_htf_breakout_v194_1735689600_397439578_config.csv",
+      "captured_at_utc": "2026-10-28T09:11:56.289250+00:00",
+      "captured_size_bytes": 8740,
+      "captured_sha256": "d34ee4ddf3fb2c1391144697a4116186782ed8232a0f2665ed1acdf22460caa8",
+      "before": {
+        "size_bytes": 8740,
+        "mtime_ns": 1793177648649272300,
+        "mtime_utc": "2026-10-28T08:54:08.649272+00:00"
+      },
+      "after": {
+        "size_bytes": 8740,
+        "mtime_ns": 1793177648649272300,
+        "mtime_utc": "2026-10-28T08:54:08.649272+00:00"
+      },
+      "stat_unchanged_during_capture": true,
+      "warning": "Source may change after capture; retained extracts are the fixed evidence."
+    },
+    "htf": {
+      "absolute_path": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\Common\\Files\\wave33_htf_breakout_v194_1735689600_397439578_htf_structure.csv",
+      "captured_at_utc": "2026-10-28T09:11:56.319834+00:00",
+      "captured_size_bytes": 1021425,
+      "captured_sha256": "c116da1803cc3d296bd304d44958698ae3c7f4b7fd65574772e385b44b4cc95e",
+      "before": {
+        "size_bytes": 1021425,
+        "mtime_ns": 1793178688069025800,
+        "mtime_utc": "2026-10-28T09:11:28.069026+00:00"
+      },
+      "after": {
+        "size_bytes": 1021425,
+        "mtime_ns": 1793178688069025800,
+        "mtime_utc": "2026-10-28T09:11:28.069026+00:00"
+      },
+      "stat_unchanged_during_capture": true,
+      "warning": "Source may change after capture; retained extracts are the fixed evidence."
+    },
+    "m15": {
+      "absolute_path": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\Common\\Files\\wave33_htf_breakout_v194_1735689600_397439578_upper_bars.csv",
+      "captured_at_utc": "2026-10-28T09:11:56.330026+00:00",
+      "captured_size_bytes": 153932,
+      "captured_sha256": "881f4bc650da824e6f71749cf6ae43293b4919757b8722bc77a0a3e22bd8c848",
+      "before": {
+        "size_bytes": 153932,
+        "mtime_ns": 1793178689982294900,
+        "mtime_utc": "2026-10-28T09:11:29.982295+00:00"
+      },
+      "after": {
+        "size_bytes": 153932,
+        "mtime_ns": 1793178689982294900,
+        "mtime_utc": "2026-10-28T09:11:29.982295+00:00"
+      },
+      "stat_unchanged_during_capture": true,
+      "warning": "Source may change after capture; retained extracts are the fixed evidence."
+    }
+  },
+  "selected_htf_physical_rows": [
+    1523,
+    1526,
+    1528
+  ],
+  "pivot_checks": [
+    {
+      "pivot_at": "2025.01.13 15:00:00",
+      "price": "156.911",
+      "strict_low_pass": true,
+      "neighbours": [
+        {
+          "at": "2025.01.13 13:00:00",
+          "low": "157.2210000000"
+        },
+        {
+          "at": "2025.01.13 14:00:00",
+          "low": "156.9250000000"
+        },
+        {
+          "at": "2025.01.13 16:00:00",
+          "low": "157.1040000000"
+        },
+        {
+          "at": "2025.01.13 17:00:00",
+          "low": "157.3100000000"
+        }
+      ]
+    },
+    {
+      "pivot_at": "2025.01.13 20:00:00",
+      "price": "157.295",
+      "strict_low_pass": true,
+      "neighbours": [
+        {
+          "at": "2025.01.13 18:00:00",
+          "low": "157.4640000000"
+        },
+        {
+          "at": "2025.01.13 19:00:00",
+          "low": "157.3070000000"
+        },
+        {
+          "at": "2025.01.13 21:00:00",
+          "low": "157.4810000000"
+        },
+        {
+          "at": "2025.01.13 22:00:00",
+          "low": "157.6080000000"
+        }
+      ]
+    }
+  ],
+  "geometry": {
+    "formula": "156.911 + (157.295 - 156.911) * (at - 2025.01.13 15:00:00 seconds) / 18000",
+    "price_change_per_hour": "0.0768",
+    "calculations": [
+      {
+        "at": "2025.01.13 23:00:00",
+        "elapsed_seconds_from_point1": "28800",
+        "line_price": "157.5254",
+        "matches_logged_price": true
+      },
+      {
+        "at": "2025.01.13 23:41:00",
+        "elapsed_seconds_from_point1": "31260",
+        "line_price": "157.57788",
+        "matches_logged_price": true
+      },
+      {
+        "at": "2025.01.14 00:00:00",
+        "elapsed_seconds_from_point1": "32400",
+        "line_price": "157.6022",
+        "matches_logged_price": true
+      }
+    ]
+  },
+  "limits": [
+    "M15 aggregation verifies recorded low values; a separate native H1 OHLC export was not available.",
+    "M1 down-cross event is retained from the source log; prior M1 close/tick path was not independently replayed.",
+    "v1.94 detail has unquoted semicolons; normalization of selected rows is explicit and raw excerpts are retained.",
+    "Source logs may still change; evidence is the fixed small extracts, not the later mutable originals."
+  ]
+}

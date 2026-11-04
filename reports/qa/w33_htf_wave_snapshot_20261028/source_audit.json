@@ -1,0 +1,78 @@
+{
+  "status": "STATIC_BUILD_CSV_PASS",
+  "checks": {
+    "old_versions_preserved": {
+      "pass": true,
+      "count": 44,
+      "changed": []
+    },
+    "trade_plan_unchanged": {
+      "pass": true
+    },
+    "trade_signal_unchanged": {
+      "pass": true
+    },
+    "trade_closed_bar_feed_unchanged": {
+      "pass": true
+    },
+    "trade_opposite_exits_unchanged": {
+      "pass": true
+    },
+    "blue_wave1_publication_hook": {
+      "pass": true
+    },
+    "static_only_display": {
+      "pass": true
+    },
+    "frozen_known_time_lifecycle_horizon": {
+      "pass": true
+    },
+    "native_source_price_and_bar_time_audit": {
+      "pass": true
+    },
+    "parallel_not_fake_market_pivots": {
+      "pass": true
+    },
+    "display_no_orders": {
+      "pass": true
+    },
+    "csv_schema_counts": {
+      "pass": true,
+      "counts": {
+        "m_file": [
+          29,
+          29
+        ],
+        "m_points_file": [
+          15,
+          15
+        ]
+      }
+    },
+    "csv_roundtrip_offline": {
+      "pass": true,
+      "synthetic_vectors": 7,
+      "real_records": 3,
+      "scope": "same escaping algorithm and real old payloads; not native MQL runtime execution"
+    },
+    "frozen_provenance_manifest": {
+      "pass": true,
+      "files": 9
+    },
+    "preset_A": {
+      "pass": true
+    },
+    "preset_B": {
+      "pass": true
+    },
+    "fresh_compile": {
+      "pass": true,
+      "result": "Result: 0 errors, 0 warnings, 15472 ms elapsed, cpu='X64 Regular'"
+    }
+  },
+  "binary_sha256": "40eec02e060b7288a7a24fe4fa02d3a146f51108b05174517ada8ecffde4e849",
+  "native_runtime_executed": false,
+  "native_visual_review": "PENDING",
+  "performance_benchmark": "NOT_MEASURED",
+  "trade_parity": "NOT_EXECUTED"
+}

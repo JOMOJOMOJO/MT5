@@ -1,0 +1,91 @@
+{
+  "method": "FIXED_H1_CHANNEL_LOCATION_ARCHIVE_REPLAY",
+  "native_terminal_started": false,
+  "sources_before": {
+    "reports/backtest/analysis/wave33_winner_features_20261027/paths/metadata.csv": {
+      "path": "reports/backtest/analysis/wave33_winner_features_20261027/paths/metadata.csv",
+      "bytes": 445814,
+      "sha256": "23561530e24e4a6fd9e51f691916ce65b85f716584bc2116b8280fe2d4ed4eb9"
+    },
+    "reports/backtest/analysis/wave33_winner_features_20261027/inventory/cohort_manifest.json": {
+      "path": "reports/backtest/analysis/wave33_winner_features_20261027/inventory/cohort_manifest.json",
+      "bytes": 1084,
+      "sha256": "b4b8a817706799fcc5ffa1258c8f330aa440aa9bd223f503c083473ad933b3ba"
+    },
+    "tools/wave33_visual/htf_channel_replay.py": {
+      "path": "tools/wave33_visual/htf_channel_replay.py",
+      "bytes": 23461,
+      "sha256": "41544776cb42f23c08704271daabb29ae012d7c9fe15b733b326b08d8300d4e0"
+    },
+    "mql/Include/Wave33Visual/HTFStructureCore.mqh": {
+      "path": "mql/Include/Wave33Visual/HTFStructureCore.mqh",
+      "bytes": 10006,
+      "sha256": "0f8d4e78454a70e6405d5adb9b222b9c23620d620a3e2fe13cb464f64e5e72ea"
+    },
+    "reports/backtest/runs/wave33_v180_2020/20261023_164915_831ff154/v180_b_both/lower_bars.csv": {
+      "path": "reports/backtest/runs/wave33_v180_2020/20261023_164915_831ff154/v180_b_both/lower_bars.csv",
+      "bytes": 50798378,
+      "sha256": "9478f6c4511de29ed75af74fc4f160cf1bd2b3fb38b17d9a9ceb065390de2b4d"
+    },
+    "reports/backtest/analysis/wave33_winner_features_20261027/inventory/frozen_v180_2023_2024/lower_bars.csv": {
+      "path": "reports/backtest/analysis/wave33_winner_features_20261027/inventory/frozen_v180_2023_2024/lower_bars.csv",
+      "bytes": 101052153,
+      "sha256": "9fe2ecbb6a8b9ea98d497993910e65f2164eed6f2c17ff4978eaceee1e6f48e9"
+    }
+  },
+  "sources_after": {
+    "reports/backtest/analysis/wave33_winner_features_20261027/paths/metadata.csv": {
+      "path": "reports/backtest/analysis/wave33_winner_features_20261027/paths/metadata.csv",
+      "bytes": 445814,
+      "sha256": "23561530e24e4a6fd9e51f691916ce65b85f716584bc2116b8280fe2d4ed4eb9"
+    },
+    "reports/backtest/analysis/wave33_winner_features_20261027/inventory/cohort_manifest.json": {
+      "path": "reports/backtest/analysis/wave33_winner_features_20261027/inventory/cohort_manifest.json",
+      "bytes": 1084,
+      "sha256": "b4b8a817706799fcc5ffa1258c8f330aa440aa9bd223f503c083473ad933b3ba"
+    },
+    "tools/wave33_visual/htf_channel_replay.py": {
+      "path": "tools/wave33_visual/htf_channel_replay.py",
+      "bytes": 23461,
+      "sha256": "41544776cb42f23c08704271daabb29ae012d7c9fe15b733b326b08d8300d4e0"
+    },
+    "mql/Include/Wave33Visual/HTFStructureCore.mqh": {
+      "path": "mql/Include/Wave33Visual/HTFStructureCore.mqh",
+      "bytes": 10006,
+      "sha256": "0f8d4e78454a70e6405d5adb9b222b9c23620d620a3e2fe13cb464f64e5e72ea"
+    },
+    "reports/backtest/runs/wave33_v180_2020/20261023_164915_831ff154/v180_b_both/lower_bars.csv": {
+      "path": "reports/backtest/runs/wave33_v180_2020/20261023_164915_831ff154/v180_b_both/lower_bars.csv",
+      "bytes": 50798378,
+      "sha256": "9478f6c4511de29ed75af74fc4f160cf1bd2b3fb38b17d9a9ceb065390de2b4d"
+    },
+    "reports/backtest/analysis/wave33_winner_features_20261027/inventory/frozen_v180_2023_2024/lower_bars.csv": {
+      "path": "reports/backtest/analysis/wave33_winner_features_20261027/inventory/frozen_v180_2023_2024/lower_bars.csv",
+      "bytes": 101052153,
+      "sha256": "9fe2ecbb6a8b9ea98d497993910e65f2164eed6f2c17ff4978eaceee1e6f48e9"
+    }
+  },
+  "sources_unchanged": true,
+  "previous_core_imported_unchanged": "tools/wave33_visual/htf_channel_replay.py",
+  "metadata_rows": 1127,
+  "archived_positions_replayed": 1027,
+  "existing_2025_positions_not_replayed": 100,
+  "fixed_parameters": {
+    "source_tf": "PERIOD_H1",
+    "pivot_left": 2,
+    "pivot_right": 2,
+    "history_bars": 256,
+    "complete_m1_per_h1": 60
+  },
+  "classification": "inside includes both boundaries; favorableoutside=LONG above/SHORT below; adverseoutside=opposite; unavailable retains denominator",
+  "geometry_cutoff": "order_at; every constituent source close/known and every line/anchor known <= order_at",
+  "level_and_price_reference": "Geometry extrapolated to recorded fill_msc; actual fill entry/risk are retrospective diagnosis, not order-time-known execution values",
+  "source_clock": "Broker clock unverified; epoch arithmetic does not certify UTC timezone",
+  "limitations": [
+    "All archived fill timestamps have seconds-only precision; no subsecond sequencing claim.",
+    "2020 archive uses generated ticks (0 percent real). 2023/24 native tick quality and contemporaneous EX5 identity unverified.",
+    "Archive v1.80 exit differs from current v1.92; actual realized-R comparisons cannot be treated as one unchanged-exit validation.",
+    "Pure core mirror uses strict complete exported M1 buckets, not native H1 candles; partial-session hours and unavailable warm-up are not imputed.",
+    "No new filters, thresholds, entry exclusions, MetaTrader execution, or exit simulations are introduced."
+  ]
+}

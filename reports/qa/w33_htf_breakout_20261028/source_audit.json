@@ -1,0 +1,77 @@
+{
+  "status": "STATIC_BUILD_PASS",
+  "checks": {
+    "preserved_sources_binaries_presets": {
+      "pass": true,
+      "count": 36,
+      "changed": []
+    },
+    "trade_plan_unchanged": {
+      "pass": true
+    },
+    "signal_handling_unchanged": {
+      "pass": true
+    },
+    "source_crossing_semantics_unchanged": {
+      "pass": true
+    },
+    "source_retest_unchanged": {
+      "pass": true
+    },
+    "signal_snapshot_unchanged": {
+      "pass": true
+    },
+    "chart_cross_before_htf_publication": {
+      "pass": true
+    },
+    "bootstrap_gaps_and_causal_availability": {
+      "pass": true
+    },
+    "view_never_orders_or_queries_history": {
+      "pass": true
+    },
+    "frozen_bounded_visuals": {
+      "pass": true
+    },
+    "shared_label_layout_dirtied": {
+      "pass": true
+    },
+    "csv_29_columns_and_tf_separation": {
+      "pass": true,
+      "field_counts": [
+        29,
+        29
+      ]
+    },
+    "preset_A": {
+      "pass": true
+    },
+    "preset_B": {
+      "pass": true
+    },
+    "compile_ea": {
+      "pass": true,
+      "result": "Result: 0 errors, 0 warnings, 15078 ms elapsed, cpu='X64 Regular'"
+    },
+    "compile_policy": {
+      "pass": true,
+      "result": "Result: 0 errors, 0 warnings, 712 ms elapsed, cpu='X64 Regular'"
+    }
+  },
+  "binaries": {
+    "mql/Experts/Wave33HTFBreakoutVerifier.ex5": {
+      "sha256": "2b379c810fc475f7ef8541126d8b28b82461305c72eef5982bd20e0aed03a1e9",
+      "bytes": 546320
+    },
+    "mql/Scripts/tests/Wave33HTFBreakoutPolicyTests.ex5": {
+      "sha256": "9c7ac6887c514578c81675151e875ecc0873683bcab733be33be3d079e8a1bfb",
+      "bytes": 15858
+    }
+  },
+  "shared_synthetic_checks": 43,
+  "native_tests_executed": false,
+  "native_visual_review": "PENDING",
+  "mt5_or_ea_started": false,
+  "trade_parity": "NOT_EXECUTED",
+  "preview": "Synthetic schematic only; not an MT5 screenshot or market/trade evidence."
+}

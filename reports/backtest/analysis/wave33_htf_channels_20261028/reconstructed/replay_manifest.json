@@ -1,0 +1,125 @@
+{
+  "method": "OFFLINE_COMPLETE_BUCKET_CORE_REPLAY",
+  "native_terminal_started": false,
+  "core_source": "mql/Include/Wave33Visual/HTFStructureCore.mqh",
+  "core_checks": {
+    "offline_synthetic_checks": "PASS",
+    "native_MQL_tests_executed": false
+  },
+  "native_crosscheck": {
+    "input": {
+      "htf_structure": {
+        "path": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\Common\\Files\\wave33_htf_wave_snapshot_v195_htf_structure.csv",
+        "sha256": "1772805253b7bc7c30cdd6cd27e0cc47088b2d7dd4dac7861a01c59544b68563",
+        "bytes": 2321828,
+        "rows": 4806
+      },
+      "lower_bars": {
+        "path": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\Common\\Files\\wave33_htf_wave_snapshot_v195_lower_bars.csv",
+        "sha256": "52fc395dcf7c2b2529130b24a915707b103a2141109362b23b1d929f270ac06f",
+        "bytes": 2424443,
+        "rows": 17568
+      }
+    },
+    "coverage": [
+      {
+        "source_tf": "PERIOD_H1",
+        "complete_source_bars": 1463,
+        "observed_source_buckets": 1465,
+        "dropped_incomplete_source_buckets": 2,
+        "first_complete_at": "2025.01.02 00:00:00",
+        "last_complete_at": "2025.03.27 22:00:00"
+      },
+      {
+        "source_tf": "PERIOD_H4",
+        "complete_source_bars": 365,
+        "observed_source_buckets": 367,
+        "dropped_incomplete_source_buckets": 2,
+        "first_complete_at": "2025.01.02 00:00:00",
+        "last_complete_at": "2025.03.27 16:00:00"
+      }
+    ],
+    "comparison_counts": {
+      "MATCH_GEOMETRY": 262,
+      "DIFFERENT_AVAILABLE_HISTORY_OR_GEOMETRY": 1,
+      "NATIVE_SOURCES_BEFORE_EXPORTED_WARMUP": 3
+    },
+    "native_line_rows": 266,
+    "geometry_match_max_price_error": 4.831690603168681e-13,
+    "availability_matches": 262,
+    "interpretation": "Geometry agreement where complete exported coverage permits; unavailable pre-start/native partial-session bars are not fabricated. Differences are not automatically port defects."
+  },
+  "xau_reconstruction": {
+    "features_input": {
+      "path": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\backtest\\analysis\\wave33_regime_diagnosis_20261027\\all_features.csv",
+      "sha256": "02ffb4c29f8f3c8fd8f0d555e35cbb5de29dd3329af4cb8db39564a1af59e438",
+      "bytes": 560013,
+      "rows": 100
+    },
+    "source_manifest": "reports\\backtest\\analysis\\wave33_regime_diagnosis_20261027\\source_manifest.json",
+    "input": {
+      "native_jan": {
+        "lower_bars": {
+          "path": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\backtest\\runs\\wave33_h1er_2025jan\\20261027_005658_UTC_0796b021\\off\\source\\w33h1_20261027_005658_UTC_0796b021_off_lower_bars.csv",
+          "sha256": "a29cbb37bfc67c5ce768fda2c6515c6ff72dfd0cac96c0c666ce99449c696aeb",
+          "bytes": 4313368,
+          "rows": 30163
+        },
+        "source_clock": "BROKER_SOURCE_TIME_UNVERIFIED_UTC",
+        "tick_limit": "Jan reported pure real-ticks; Feb-Mar6absent+14discardedminutes generated with identicalarms; full tickstream not exported",
+        "source_timeframe": "PERIOD_M1",
+        "PERIOD_H1": {
+          "complete_source_bars": 482,
+          "observed_source_buckets": 505,
+          "dropped_incomplete_source_buckets": 23,
+          "first_complete_at": "2025.01.02 01:00:00",
+          "last_complete_at": "2025.01.31 22:00:00"
+        },
+        "PERIOD_H4": {
+          "complete_source_bars": 88,
+          "observed_source_buckets": 133,
+          "dropped_incomplete_source_buckets": 45,
+          "first_complete_at": "2025.01.02 04:00:00",
+          "last_complete_at": "2025.01.31 16:00:00"
+        }
+      },
+      "native_febmar": {
+        "lower_bars": {
+          "path": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\backtest\\runs\\wave33_h1er_2025febmar\\20261027_013515_UTC_d6dba4c3\\off\\source\\w33h1fm_20261027_013515_UTC_d6dba4c3_off_lower_bars.csv",
+          "sha256": "6db817e26e27affa18288dc84028df757c82af5ad623c30cad4e907caff772e1",
+          "bytes": 8054820,
+          "rows": 56327
+        },
+        "source_clock": "BROKER_SOURCE_TIME_UNVERIFIED_UTC",
+        "tick_limit": "Jan reported pure real-ticks; Feb-Mar6absent+14discardedminutes generated with identicalarms; full tickstream not exported",
+        "source_timeframe": "PERIOD_M1",
+        "PERIOD_H1": {
+          "complete_source_bars": 900,
+          "observed_source_buckets": 942,
+          "dropped_incomplete_source_buckets": 42,
+          "first_complete_at": "2025.02.03 01:00:00",
+          "last_complete_at": "2025.03.31 22:00:00"
+        },
+        "PERIOD_H4": {
+          "complete_source_bars": 164,
+          "observed_source_buckets": 247,
+          "dropped_incomplete_source_buckets": 83,
+          "first_complete_at": "2025.02.03 04:00:00",
+          "last_complete_at": "2025.03.31 16:00:00"
+        }
+      }
+    },
+    "positions": 100,
+    "net_r": -18.48964524964223,
+    "net_cash": -826.58,
+    "entry_line_rows": 991,
+    "causality": "All aggregate constituent closes/known_at <= fill second; strict complete buckets; 2-left/2-right pivots; 256-source-bar retention; fixed entry geometry; no native HTF history supplied.",
+    "limitations": [
+      "Exported warm-up is short; unavailable entry contexts stay in denominator.",
+      "Missing session bars are not imputed. This differs from native partial-source candles.",
+      "Broker source clock is unverified; epoch is arithmetic, not a claim of UTC origin.",
+      "Jan and Feb-Mar use separate accounts and replay warm-up; neither is out of sample.",
+      "The existing 100-position sample is not pooled with the unrelated USDJPY 17 positions."
+    ]
+  }
+}

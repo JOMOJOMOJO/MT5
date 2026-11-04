@@ -1,0 +1,152 @@
+--- Wave33HTFBreakoutVerifier.mq5
++++ Wave33HTFWaveSnapshotVerifier.mq5
+@@ -1,6 +1,6 @@
+ #property strict
+-#property version "1.94"
+-#property description "Wave33 readable chart/source closed break markers; observation only; v192 trading baseline."
++#property version "1.95"
++#property description "Wave33 static HTF snapshots at blue W1; native A/B provenance; v192 trading baseline."
+ #include "../Include/Wave33Visual/Engine.mqh"
+ #include "../Include/Wave33Visual/ChopDisplay.mqh"
+ #include "../Include/Wave33Visual/Ledger.mqh"
+@@ -15,7 +15,7 @@
+ #include "../Include/Wave33Visual/DayTrade.mqh"
+ #include "../Include/Wave33Visual/DayTradePartial.mqh"
+ #include "../Include/Wave33Visual/H1EfficiencyTests.mqh"
+-#include "../Include/Wave33Visual/HTFStructureBreakObserver.mqh"
++#include "../Include/Wave33Visual/HTFWaveSnapshotObserver.mqh"
+ #include "../Include/Wave33Visual/HTFBreakoutPolicyTests.mqh"
+ #include "../Include/Wave33Visual/HTFStructureCoreTests.mqh"
+ 
+@@ -28,17 +28,19 @@
+ input int InpHTFSwingLeft=2;
+ input int InpHTFSwingRight=2;
+ input int InpHTFHistoryBars=256;
+-input int InpHTFForwardChartBars=12;
++input int InpHTFForwardChartBars=480;
+ input bool InpHTFDraw=true;
+ input bool InpHTFLabels=true; // Compact tooltips carry source/known times; avoid overlapping text.
+-input bool InpHTFSourceLinks=false; // Grey retrospective source connectors, not historical active lines.
++input bool InpHTFSourceLinks=true; // Grey retrospective source connectors, not historical active lines.
+ input bool InpHTFKeepHistory=false; // Show current context lines; CSV retains every observation.
+ input double InpHTFTouchPoints=0.0;
+ input int InpHTFRetestBars=12;
++input int InpHTFWaveSnapshotHistory=3;
++input bool InpHTFVerifySourcePoints=true; // Check actual native source candles only at capture.
+ input bool InpHTFFocusView=true; // Nearest diagonal per source TF; all lines still logged.
+ input bool InpHTFChartBreaks=true; // Closed chart crossings are provisional observations only.
+ input bool InpHTFBreakMarkers=true;
+-input int InpHTFBreakHistory=8; // Most recent marker groups, not a winner/loser selection.
++input int InpHTFBreakHistory=4; // Most recent marker groups, not a winner/loser selection.
+ 
+ input W33Pattern InpPattern=M15_M5;
+ input bool InpSkipH1LowEfficiency=false; // Only changed policy: closed native H1 ER12 <= 0.25.
+@@ -68,17 +70,17 @@
+ input bool InpSkipBothConnectedWave1=true; // 両方が未発注なら、接続する逆①の古い側・新しい側を両方見送る（優先）。
+ input bool InpExitOnOppositeWave1=true; // 保有後に逆方向の青い①が確定したら、推定コスト込み損益がプラスの最初のティックで決済
+ input bool InpAuditOppositeExitTicks=false; // 決済待ち全ティックの監査CSV（検証用）
+-input ulong InpMagic=3322261029;
++input ulong InpMagic=3322261030;
+ input uint InpDeviationPoints=20;
+ input bool InpDraw=true;
+ input bool InpShowInfoPanel=false; // 左下の小さな凡例を表示
+ input bool InpDiagnosticLabels=false; // 詳細なスイング・診断文字を表示
+ input bool InpShowSwingPaths=true; // 確定した山谷を破線で結ぶ
+-input bool InpReadableLabels=true; // ラベルを短くして間隔を空け、元の判断位置へ有限引出線を表示。
++input bool InpReadableLabels=false; // ラベルを短くして間隔を空け、元の判断位置へ有限引出線を表示。
+ input bool InpKeepObjects=true;
+ input bool InpScreenshots=false;
+ input int InpScreenshotLimit=12;
+-input string InpRunTag="wave33_htf_breakout_v194";
++input string InpRunTag="wave33_htf_wave_snapshot_v195";
+ input bool InpChopDiagnostic=true; // 往復指標を記録。除外ON時はfalseでも必要な観測を継続する。
+ input bool InpSkipChoppyWave1=false; // true: ①内部の逆行合計/①値幅が0.5以上なら未発注シグナルを見送る。
+ input bool InpChopLabels=true; // Compact labels at knowledge availability, no panel.
+@@ -103,7 +105,7 @@
+ datetime g_session_cache_at=0;long g_weekend_end_msc=0;
+ CWave33ChopObserver g_chop;
+ CWave33PriorContext g_prior;
+-CWave33HTFBreakObserver g_htf;
++CWave33HTFWaveObserver g_htf;
+ CWave33Engine g_engine;
+ CWave33ChopDisplay g_display;
+ CWave33Ledger g_ledger;
+@@ -187,6 +189,7 @@
+    value+="|"+(string)InpHTFDraw+"|"+(string)InpHTFLabels+"|"+(string)InpHTFSourceLinks+"|"+(string)InpHTFKeepHistory;
+    value+="|"+DoubleToString(InpHTFTouchPoints,16)+"|"+(string)InpHTFRetestBars;
+    value+="|HTF_BREAK_VIEW_V1|"+(string)InpHTFFocusView+"|"+(string)InpHTFChartBreaks+"|"+(string)InpHTFBreakMarkers+"|"+(string)InpHTFBreakHistory;
++   value+="|WAVE1_FROZEN_STATIC_V1|"+(string)InpHTFWaveSnapshotHistory+"|"+(string)InpHTFVerifySourcePoints;
+    return W33Hash(value);
+   }
+ 
+@@ -233,7 +236,7 @@
+   {
+    g_chop.Event(e); // Observe exactly this published prefix; the entry policy runs separately.
+    g_prior.Event(e);
+-   g_ledger.Write(e);g_display.Event(e);DayTradeHideTarget(e.setup);
++   g_ledger.Write(e);g_htf.WaveEvent(e);g_display.Event(e);DayTradeHideTarget(e.setup);
+    if(e.setup.setup_id!="")g_last=e.setup;
+    if(e.reason_kind=="EXCLUSION")g_lastReason=e.reason;
+   }
+@@ -601,6 +604,7 @@
+   }
+ void Panel()
+   {
++   if(!InpShowInfoPanel)return; // Avoid building a hidden panel every second.
+    W33Setup a,b;g_engine.GetActive(1,a);g_engine.GetActive(-1,b);
+    string text="Wave33 v1 | "+_Symbol+" "+EnumToString(g_upper)+" x "+EnumToString(g_lower)+" | orders="+(InpEnableTesterOrders?"TESTER ON":"OFF")+"\n";
+    text+="LONG "+W33StateName(a.state)+" "+a.setup_id+"\nSHORT "+W33StateName(b.state)+" "+b.setup_id+"\n";
+@@ -617,7 +621,7 @@
+    int file=FileOpen(g_tag+"_config.csv",FILE_WRITE|FILE_CSV|FILE_ANSI|FILE_COMMON, ';',CP_UTF8);
+    if(file==INVALID_HANDLE){Print("Wave33 INIT_CONFIG_OPEN_FAILED symbol=",_Symbol," tag=",g_tag," error=",GetLastError());return false;}
+    FileWrite(file,"parameter","value");
+-   FileWrite(file,"version","1.0");FileWrite(file,"ea_version","1.94");FileWrite(file,"symbol",_Symbol);FileWrite(file,"upper_tf",EnumToString(g_upper));FileWrite(file,"lower_tf",EnumToString(g_lower));
++   FileWrite(file,"version","1.0");FileWrite(file,"ea_version","1.95");FileWrite(file,"symbol",_Symbol);FileWrite(file,"upper_tf",EnumToString(g_upper));FileWrite(file,"lower_tf",EnumToString(g_lower));
+    FileWrite(file,"resolved_run_tag",g_tag);
+    FileWrite(file,"chop_diagnostic",InpChopDiagnostic);FileWrite(file,"chop_labels",InpChopLabels);
+    FileWrite(file,"skip_choppy_wave1",InpSkipChoppyWave1);
+@@ -703,7 +707,11 @@
+    FileWrite(file,"htf_focus_view",InpHTFFocusView);FileWrite(file,"htf_chart_breaks",InpHTFChartBreaks);
+    FileWrite(file,"htf_break_markers",InpHTFBreakMarkers);FileWrite(file,"htf_break_history",InpHTFBreakHistory);
+    FileWrite(file,"htf_chart_break_policy","closed chart candle before HTF update; line known before chart candle; no bootstrap/gap replay; chart marker does not confirm source TF");
+-   FileWrite(file,"htf_marker_policy","known-at arrow, frozen finite line; group same source/stage/time/direction; retain latest N groups; chronological CSV remains complete");
++   FileWrite(file,"htf_marker_policy","only frozen Wave1 lines; latest snapshot per direction; stop on setup end or fixed display horizon; no entry filter");
++   FileWrite(file,"htf_wave_snapshot_history",InpHTFWaveSnapshotHistory);FileWrite(file,"htf_verify_source_points",InpHTFVerifySourcePoints);
++   FileWrite(file,"htf_capture_events","WAVE1_PEAK_CONFIRMED or WAVE1_EXTENDED_CONFIRMED; same publication as blue W1; snapshot immutable");
++   FileWrite(file,"htf_static_display","source A/B dates and prices; grey retrospective connector; solid effective line from snapshot; no per-chart-bar redraw");
++   FileWrite(file,"htf_csv_schema","v195: 29 columns with explicit CSV quoting; source point audit in separate 15-column CSV");
+    FileWrite(file,"stops_level",SymbolInfoInteger(_Symbol,SYMBOL_TRADE_STOPS_LEVEL));FileWrite(file,"freeze_level",SymbolInfoInteger(_Symbol,SYMBOL_TRADE_FREEZE_LEVEL));
+    FileClose(file);return true;
+   }
+@@ -712,7 +720,8 @@
+    if(InpHTFStructure && (InpHTFContext1==InpHTFContext2 || InpHTFContext1==PERIOD_CURRENT || InpHTFContext2==PERIOD_CURRENT ||
+       InpHTFContext1==PERIOD_MN1 || InpHTFContext2==PERIOD_MN1 ||
+       InpHTFSwingLeft<1 || InpHTFSwingRight<1 || InpHTFHistoryBars<InpHTFSwingLeft+InpHTFSwingRight+3 || InpHTFHistoryBars>2000 ||
+-      InpHTFForwardChartBars<1 || InpHTFForwardChartBars>100 || InpHTFRetestBars<1 || InpHTFRetestBars>200 ||
++      InpHTFForwardChartBars<1 || InpHTFForwardChartBars>10000 ||
++      InpHTFWaveSnapshotHistory<1 || InpHTFWaveSnapshotHistory>100 || InpHTFRetestBars<1 || InpHTFRetestBars>200 ||
+       InpHTFBreakHistory<1 || InpHTFBreakHistory>64 ||
+       !MathIsValidNumber(InpHTFTouchPoints) || InpHTFTouchPoints<0))
+      {Print("Wave33 HTF invalid observation parameters");return INIT_PARAMETERS_INCORRECT;}
+@@ -773,7 +782,7 @@
+    g_display.ConfigureReadability(InpReadableLabels);
+    if(!g_htf.Open(g_tag,g_prefix,InpHTFStructure,g_effective_draw && InpHTFDraw,InpHTFContext1,InpHTFContext2,
+       InpHTFSwingLeft,InpHTFSwingRight,InpHTFHistoryBars,InpHTFForwardChartBars,InpHTFTouchPoints,InpHTFRetestBars,
+-      InpHTFLabels,InpHTFSourceLinks,InpHTFKeepHistory,InpHTFFocusView,InpHTFChartBreaks,InpHTFBreakMarkers,InpHTFBreakHistory))
++      InpHTFLabels,InpHTFSourceLinks,InpHTFKeepHistory,InpHTFFocusView,InpHTFChartBreaks,InpHTFBreakMarkers,InpHTFBreakHistory,InpHTFWaveSnapshotHistory,InpHTFVerifySourcePoints))
+      {Print("INIT_HTF_OBSERVER_OPEN_FAILED");return INIT_FAILED;}
+    if(!g_chop.Open(g_tag,g_prefix,g_lower,InpChopDiagnostic,g_effective_draw && InpChopLabels,InpSkipChoppyWave1))
+      {Print("Wave33 INIT_CHOP_CSV_OPEN_FAILED tag=",g_tag," error=",GetLastError());g_ledger.Close();return INIT_FAILED;}
+@@ -802,10 +811,10 @@
+   {
+    if(!g_ready)return;g_htf.Update(TimeCurrent());g_tick_order++;ReconcileDayPartials();DayTradeReconcile();ManageDayTradeTimeExits();
+    FeedClosed();ManageOppositeExits();ManageDayPartials();ManageDayTradeStops();
+-   static datetime last=0;if(last!=TimeCurrent()){last=TimeCurrent();Panel();g_display.Layout(g_htf.TakeLayoutDirty());}
++   static datetime last=0;if(last!=TimeCurrent()){last=TimeCurrent();Panel();if(InpReadableLabels)g_display.Layout(g_htf.TakeLayoutDirty());}
+   }
+ void OnChartEvent(const int id,const long &lparam,const double &dparam,const string &sparam)
+-  {if(g_ready && id==CHARTEVENT_CHART_CHANGE)g_display.Layout(true);}
++  {if(g_ready && InpReadableLabels && id==CHARTEVENT_CHART_CHANGE)g_display.Layout(true);}
+ void OnTradeTransaction(const MqlTradeTransaction &trans,const MqlTradeRequest &request,const MqlTradeResult &result)
+   {
+    if(g_ready && trans.type==TRADE_TRANSACTION_REQUEST && request.magic==InpMagic && request.symbol==_Symbol)

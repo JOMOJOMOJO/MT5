@@ -1,0 +1,74 @@
+{
+  "status": "PASS_GEOMETRY_AND_ACCOUNTING_WITH_DATA_LIMITATIONS",
+  "native_started": false,
+  "positions_checked_against_metadata": 1027,
+  "all_line_rows_availability_checked": 5441,
+  "independent_sample": {
+    "n": 30,
+    "wins": 15,
+    "losses": 15,
+    "selection": "SHA256 deterministic 10 per year, 5 wins/5 losses with side balance; verification only, not representative effect estimate",
+    "regions": {
+      "inside": 11,
+      "adverseoutside": 7,
+      "unavailable": 6,
+      "favorableoutside": 6
+    },
+    "source_m1_constituents_checked_with_repeat": 464400,
+    "max_geometry_price_error": 4.547473508864641e-13,
+    "prefix_invariant": true
+  },
+  "source_sha_checks": 6,
+  "raw_aggregation": [
+    {
+      "cohort": "archive_2020_v180B",
+      "m1_rows": 355233,
+      "complete_hours": 5665,
+      "dropped_hours": 264
+    },
+    {
+      "cohort": "archive_2023_2024_v180B",
+      "m1_rows": 706658,
+      "complete_hours": 11264,
+      "dropped_hours": 543
+    }
+  ],
+  "group_counts": {
+    "adverseoutside": {
+      "2020": 61,
+      "2023": 42,
+      "2024": 49
+    },
+    "favorableoutside": {
+      "2020": 81,
+      "2023": 66,
+      "2024": 84
+    },
+    "inside": {
+      "2020": 100,
+      "2023": 82,
+      "2024": 102
+    },
+    "unavailable": {
+      "2020": 111,
+      "2023": 111,
+      "2024": 138
+    }
+  },
+  "statistics_checks": {
+    "actual_group_rows_recomputed": 28,
+    "attribution_year_rows_recomputed": 4,
+    "barrier_group_rows_recomputed": 112,
+    "primary_label_rows": 2254,
+    "barrier_actual_crosswalk_rows_recomputed": 80,
+    "all_candidate_denominators_keep_censor_and_ambiguity": true,
+    "2024_flat_positions": 1,
+    "same_exit_native_comparison_not_claimed": true
+  },
+  "not_established": [
+    "Native H1 candle parity for these archives",
+    "Current v1.92/v1.97 strategy return improvement",
+    "Pristine out-of-sample performance",
+    "Archive 2023/2024 contemporaneous EX5 identity or real tick quality"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "offline_core_checks": {
+    "offline_synthetic_checks": "PASS",
+    "native_MQL_tests_executed": false
+  },
+  "cohorts": {
+    "archive_2020_v180B": {
+      "positions": 353,
+      "line_rows": 1896,
+      "category_counts": {
+        "favorableoutside": 81,
+        "inside": 100,
+        "unavailable": 111,
+        "adverseoutside": 61
+      },
+      "line_or_anchor_known_after_order_violations": 0,
+      "source_closed_or_known_after_order_violations": 0,
+      "fills_later_than_order_second": 0,
+      "max_order_to_fill_seconds": 0.0,
+      "category_changes_from_order_to_fill_line_extrapolation": 0,
+      "full_history_positions": 341,
+      "seconds_only_fill_positions": 353,
+      "geometry_replayed_across_year_boundary_without_reset": false,
+      "aggregation": {
+        "m1_rows": 355233,
+        "m1_first_bar": "2019.12.31 23:58:00",
+        "m1_last_bar": "2020.12.31 23:56:00",
+        "observed_h1_buckets": 5929,
+        "complete_h1_bars": 5665,
+        "dropped_incomplete_h1_buckets": 264,
+        "dropped_incomplete_m1_rows": 15333,
+        "first_complete_h1_bar": "2020.01.02 01:00:00",
+        "last_complete_h1_bar": "2020.12.31 22:00:00",
+        "max_aggregate_known_delay_seconds": 190800,
+        "h1_bars_with_delayed_availability": 8,
+        "aggregation_policy": "60 unique minute-aligned consecutive M1; all closed and known; no partial hour or imputation"
+      }
+    },
+    "archive_2023_2024_v180B": {
+      "positions": 674,
+      "line_rows": 3545,
+      "category_counts": {
+        "unavailable": 249,
+        "inside": 184,
+        "favorableoutside": 150,
+        "adverseoutside": 91
+      },
+      "line_or_anchor_known_after_order_violations": 0,
+      "source_closed_or_known_after_order_violations": 0,
+      "fills_later_than_order_second": 514,
+      "max_order_to_fill_seconds": 18.0,
+      "category_changes_from_order_to_fill_line_extrapolation": 0,
+      "full_history_positions": 658,
+      "seconds_only_fill_positions": 674,
+      "geometry_replayed_across_year_boundary_without_reset": true,
+      "aggregation": {
+        "m1_rows": 706658,
+        "m1_first_bar": "2022.12.30 23:56:00",
+        "m1_last_bar": "2024.12.30 23:56:00",
+        "observed_h1_buckets": 11807,
+        "complete_h1_bars": 11264,
+        "dropped_incomplete_h1_buckets": 543,
+        "dropped_incomplete_m1_rows": 30818,
+        "first_complete_h1_bar": "2023.01.03 01:00:00",
+        "last_complete_h1_bar": "2024.12.30 22:00:00",
+        "max_aggregate_known_delay_seconds": 60,
+        "h1_bars_with_delayed_availability": 8,
+        "aggregation_policy": "60 unique minute-aligned consecutive M1; all closed and known; no partial hour or imputation"
+      }
+    }
+  },
+  "all_sources_unchanged": true,
+  "positions": 1027,
+  "feature_rows_unique": true,
+  "all_cohort_positions_retained_including_unavailable": true,
+  "native_MQL_or_tester_executed": false
+}

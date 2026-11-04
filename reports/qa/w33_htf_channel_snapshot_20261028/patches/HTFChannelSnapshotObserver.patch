@@ -1,0 +1,133 @@
+--- mql/Include/Wave33Visual/HTFWave2SnapshotObserver.mqh
++++ mql/Include/Wave33Visual/HTFChannelSnapshotObserver.mqh
+@@ -1,10 +1,11 @@
+-#ifndef WAVE33_HTF_WAVE2_SNAPSHOT_OBSERVER_MQH
+-#define WAVE33_HTF_WAVE2_SNAPSHOT_OBSERVER_MQH
++#ifndef WAVE33_HTF_CHANNEL_SNAPSHOT_OBSERVER_MQH
++#define WAVE33_HTF_CHANNEL_SNAPSHOT_OBSERVER_MQH
+ #include "HTFStructureCore.mqh"
+ #include "Types.mqh"
+ #include "HTFBreakoutPolicy.mqh"
+ #include "HTFBreakoutDisplay.mqh"
+-#include "HTFWave2SnapshotDisplay.mqh"
++#include "HTFChannelSnapshotDisplay.mqh"
++#include "HTFChannelSelection.mqh"
+ #include "CSVCell.mqh"
+ #include "HTFSnapshotTiming.mqh"
+ 
+@@ -31,7 +32,7 @@
+    bool active;
+   };
+ 
+-class CWave33HTFWave2Observer
++class CWave33HTFChannelObserver
+   {
+ private:
+    CWave33HTFCore m_core[2];
+@@ -45,9 +46,9 @@
+    datetime m_chart_open_seen;
+    W33HTFWatch m_watches[];
+    CWave33HTFBreakDisplay m_break_view;
+-   bool m_focus,m_chart_breaks,m_layout_dirty;
++   bool m_focus,m_chart_breaks,m_layout_dirty,m_channel_pairs;
+    datetime m_chart_seen_open,m_chart_last_closed;
+-   CWave33HTFWave2SnapshotDisplay m_wave_view;
++   CWave33HTFChannelSnapshotDisplay m_wave_view;
+    W33HTFFrozenLine m_frozen[];
+    W33HTFSnapshotLane m_snapshot_lanes[2];
+    bool m_verify_sources;
+@@ -116,20 +117,6 @@
+       bool third=true;if(line.third_time>0)third=VerifyPoint(setup,line,at,"C",line.third_time,line.third_price,line.third_known_at,!high);
+       return first && second && third;
+      }
+-   int FocusIndex(const W33HTFLine &lines[],const double reference,const datetime at) const
+-     {
+-      int chosen=-1,best_priority=3;double nearest=DBL_MAX;
+-      for(int i=0;i<ArraySize(lines);i++)
+-        {
+-         double level=0;if(lines[i].known_at>at || !W33HTFLineValue(lines[i],at,level))continue;
+-         int priority=W33HTFVisualPriority(lines[i].kind);double distance=MathAbs(level-reference);
+-         bool diagonal=priority<2,previous_diagonal=best_priority<2;
+-         if(chosen<0 || (diagonal && !previous_diagonal) || (diagonal==previous_diagonal &&
+-            (distance<nearest-_Point*0.1 || (MathAbs(distance-nearest)<=_Point*0.1 && priority<best_priority))))
+-           {chosen=i;nearest=distance;best_priority=priority;}
+-        }
+-      return chosen;
+-     }
+    void ObserveFrozenSource(const int frame,const W33HTFBar &bar)
+      {
+       for(int i=0;i<ArraySize(m_frozen);i++)
+@@ -249,12 +236,12 @@
+         }
+      }
+ public:
+-   CWave33HTFWave2Observer(){m_file=INVALID_HANDLE;m_points_file=INVALID_HANDLE;m_enabled=false;m_draw=false;m_dirty=false;}
++   CWave33HTFChannelObserver(){m_file=INVALID_HANDLE;m_points_file=INVALID_HANDLE;m_enabled=false;m_draw=false;m_dirty=false;}
+    bool Open(const string tag,const string prefix,const bool enabled,const bool draw,const ENUM_TIMEFRAMES first,
+              const ENUM_TIMEFRAMES second,const int left,const int right,const int history,const int extend,
+              const double touch_points,const int retest_bars,const bool labels,const bool sources,const bool keep_history,
+              const bool focus,const bool chart_breaks,const bool markers,const int break_history,const int snapshot_history,const bool verify_sources,
+-             const W33HTFSnapshotMoment capture_moment)
++             const W33HTFSnapshotMoment capture_moment,const bool channel_pairs)
+      {
+       m_enabled=enabled;m_tag=tag;m_prefix=prefix+"HTF_";m_draw=draw && enabled;m_dirty=false;
+       m_tf[0]=first;m_tf[1]=second;m_history=history;m_extend=extend;m_touch=touch_points*_Point;
+@@ -262,7 +249,7 @@
+       m_focus=focus;m_chart_breaks=chart_breaks;m_layout_dirty=false;m_chart_seen_open=0;m_chart_last_closed=0;
+       m_break_view.Configure(m_prefix,m_draw && markers,focus,break_history);
+       m_verify_sources=verify_sources;ArrayResize(m_frozen,0);for(int lane=0;lane<2;lane++)ZeroMemory(m_snapshot_lanes[lane]);
+-      m_capture_moment=capture_moment;
++      m_capture_moment=capture_moment;m_channel_pairs=channel_pairs;
+       m_wave_view.Configure(prefix,m_draw,labels,sources,snapshot_history,extend,W33HTFSnapshotStageLabel(capture_moment));
+       ArrayInitialize(m_last,0);ArrayInitialize(m_last_closed,0);ArrayInitialize(m_previous_close,0);
+       ArrayInitialize(m_open_seen,0);ArrayInitialize(m_primed,false);ArrayResize(m_watches,0);
+@@ -313,27 +300,41 @@
+       int chart_seconds=PeriodSeconds((ENUM_TIMEFRAMES)_Period);if(chart_seconds<=0)chart_seconds=60;
+       for(int frame=0;frame<2;frame++)
+         {
+-         W33HTFLine lines[];m_core[frame].Lines(lines);int chosen=FocusIndex(lines,reference,at);
+-         if(chosen<0)
++         W33HTFLine lines[];m_core[frame].Lines(lines);int selected[],nearest=-1,merged=-1;
++         int selected_count=W33HTFSelectChannelSnapshot(lines,reference,at,_Point,m_focus,m_channel_pairs,selected,nearest,merged);
++         if(selected_count==0)
+            {
+             W33HTFLine blank;ZeroMemory(blank);blank.tf=m_tf[frame];
+             Write(stage+"_LINES_UNAVAILABLE",blank,at,m_last_closed[frame],setup.setup_id,reference,0,0,"UNAVAILABLE","no confirmed geometry at selected snapshot event");continue;
+            }
+-         for(int i=0;i<ArraySize(lines);i++)
+-           {
+-            W33HTFLine line=lines[i];if(line.known_at>at || (m_focus && i!=chosen))continue;
++         // Verify every selected source before drawing. A failed native
++         // channel side cannot leave a misleading single-sided channel.
++         bool verified[];ArrayResize(verified,selected_count);bool pair_failed=false,pair_selected=false;
++         for(int pick=0;pick<selected_count;pick++)
++           {
++            int i=selected[pick];verified[pick]=VerifySources(setup,lines[i],at);
++            if(StringFind(lines[i].kind,"CHANNEL_")==0 && !verified[pick])pair_failed=true;
++            for(int other=0;other<selected_count;other++)
++               if(W33HTFChannelPair(lines[i],lines[selected[other]],at,_Point))pair_selected=true;
++           }
++         for(int pick=0;pick<selected_count;pick++)
++           {
++            int i=selected[pick];W33HTFLine line=lines[i];if(line.known_at>at)continue;
+             double level=0;if(!W33HTFLineValue(line,at,level))continue;
+-            if(!VerifySources(setup,line,at))
+-              {Write(stage+"_LINE_SOURCE_UNAVAILABLE",line,at,m_last_closed[frame],setup.setup_id,reference,level,risk,"UNAVAILABLE","native source point audit failed; line not drawn; no entry filter");continue;}
++            if(!verified[pick] || (m_focus && m_channel_pairs && pair_failed && StringFind(line.kind,"CHANNEL_")==0))
++              {Write(stage+"_LINE_SOURCE_UNAVAILABLE",line,at,m_last_closed[frame],setup.setup_id,reference,level,risk,"UNAVAILABLE","native source point audit failed or paired boundary unavailable; line not drawn; no entry filter");continue;}
+             int n=ArraySize(m_frozen);ArrayResize(m_frozen,n+1);
+             m_frozen[n].line=line;m_frozen[n].setup_id=setup.setup_id;m_frozen[n].revision=setup.wave1_revision;
+             m_frozen[n].direction=setup.direction;m_frozen[n].frame=frame;m_frozen[n].captured_at=at;
+             m_frozen[n].expires=(datetime)((long)at+(long)m_extend*chart_seconds);
+             string detail=FrozenDetail(m_frozen[n])+" capture_event="+event.event_type+" focus_reference="+reference_kind+
+                " wave2_extreme_at="+T(setup.wave2_extreme_time)+" wave2_known_at="+T(setup.wave2_extreme_known_at)+" wave2_price="+N(setup.wave2_extreme_price);
++            string focus_alias=i==merged?lines[nearest].id:"";
++            detail+=" channel_pairs="+(m_channel_pairs?"ON":"OFF")+" selected_count="+IntegerToString(selected_count)+
++               " focus_line_id="+(nearest>=0?Key(lines[nearest]):"")+" merged_focus_line_id="+(focus_alias!=""?W33Hash(focus_alias):"");
+             if(risk>0)detail+=" direction="+IntegerToString(setup.direction)+" trade_room_r="+N(setup.direction*(level-reference)/risk);
+             Write(stage+"_LINE_SNAPSHOT",line,at,m_last_closed[frame],setup.setup_id,reference,level,risk,wave2?"FROZEN_AT_WAVE2_REVERSAL":"FROZEN_AT_WAVE1",detail);
+-            m_wave_view.Capture(setup,line,at);
++            m_wave_view.Capture(setup,line,at,focus_alias,pair_selected && !pair_failed);
+            }
+         }
+       if(m_file!=INVALID_HANDLE && m_dirty){FileFlush(m_file);m_dirty=false;}

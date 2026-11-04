@@ -1,0 +1,148 @@
+--- Wave33H1EfficiencyVerifier.mq5
++++ Wave33HTFStructureVerifier.mq5
+@@ -1,6 +1,6 @@
+ #property strict
+-#property version "1.92"
+-#property description "Wave33 H1 ER12 fixed comparison; v191 partial/step/24h exits; tester orders only."
++#property version "1.93"
++#property description "Wave33 upper horizontal/trend/channel observer; v192 trading baseline; tester-only orders."
+ #include "../Include/Wave33Visual/Engine.mqh"
+ #include "../Include/Wave33Visual/ChopDisplay.mqh"
+ #include "../Include/Wave33Visual/Ledger.mqh"
+@@ -15,9 +15,26 @@
+ #include "../Include/Wave33Visual/DayTrade.mqh"
+ #include "../Include/Wave33Visual/DayTradePartial.mqh"
+ #include "../Include/Wave33Visual/H1EfficiencyTests.mqh"
++#include "../Include/Wave33Visual/HTFStructureObserver.mqh"
++#include "../Include/Wave33Visual/HTFStructureCoreTests.mqh"
+ 
+ enum W33Pattern {M15_M5=0,M5_M1=1};
+ enum W33ObstacleMode {DISPLAY_ONLY=0,SKIP_IF_BLOCKED=1,CAP_TP=2};
++// Upper structure observation only; no entry/exit veto is introduced.
++input bool InpHTFStructure=true;
++input ENUM_TIMEFRAMES InpHTFContext1=PERIOD_H1;
++input ENUM_TIMEFRAMES InpHTFContext2=PERIOD_H4;
++input int InpHTFSwingLeft=2;
++input int InpHTFSwingRight=2;
++input int InpHTFHistoryBars=256;
++input int InpHTFForwardChartBars=12;
++input bool InpHTFDraw=true;
++input bool InpHTFLabels=false; // Compact tooltips carry source/known times; avoid overlapping text.
++input bool InpHTFSourceLinks=true; // Grey retrospective source connectors, not historical active lines.
++input bool InpHTFKeepHistory=false; // Show current context lines; CSV retains every observation.
++input double InpHTFTouchPoints=0.0;
++input int InpHTFRetestBars=12;
++
+ input W33Pattern InpPattern=M15_M5;
+ input bool InpSkipH1LowEfficiency=false; // Only changed policy: closed native H1 ER12 <= 0.25.
+ input W33TriggerMode InpTriggerMode=W33_PIVOT_BREAK;
+@@ -46,7 +63,7 @@
+ input bool InpSkipBothConnectedWave1=true; // 両方が未発注なら、接続する逆①の古い側・新しい側を両方見送る（優先）。
+ input bool InpExitOnOppositeWave1=true; // 保有後に逆方向の青い①が確定したら、推定コスト込み損益がプラスの最初のティックで決済
+ input bool InpAuditOppositeExitTicks=false; // 決済待ち全ティックの監査CSV（検証用）
+-input ulong InpMagic=3322261027;
++input ulong InpMagic=3322261028;
+ input uint InpDeviationPoints=20;
+ input bool InpDraw=true;
+ input bool InpShowInfoPanel=false; // 左下の小さな凡例を表示
+@@ -56,7 +73,7 @@
+ input bool InpKeepObjects=true;
+ input bool InpScreenshots=false;
+ input int InpScreenshotLimit=12;
+-input string InpRunTag="wave33_h1er_v192";
++input string InpRunTag="wave33_htf_structure_v193";
+ input bool InpChopDiagnostic=true; // 往復指標を記録。除外ON時はfalseでも必要な観測を継続する。
+ input bool InpSkipChoppyWave1=false; // true: ①内部の逆行合計/①値幅が0.5以上なら未発注シグナルを見送る。
+ input bool InpChopLabels=true; // Compact labels at knowledge availability, no panel.
+@@ -81,6 +98,7 @@
+ datetime g_session_cache_at=0;long g_weekend_end_msc=0;
+ CWave33ChopObserver g_chop;
+ CWave33PriorContext g_prior;
++CWave33HTFObserver g_htf;
+ CWave33Engine g_engine;
+ CWave33ChopDisplay g_display;
+ CWave33Ledger g_ledger;
+@@ -159,6 +177,10 @@
+    value+="|"+(string)InpStepSL+"|"+DoubleToString(InpStepStartR,16)+"|"+DoubleToString(InpStepSizeR,16)+"|"+DoubleToString(InpStepLagR,16);
+    value+="|"+DoubleToString(InpMaxHoldHours,16)+"|"+(string)InpCloseBeforeWeekend+"|"+(string)InpWeekendBufferMinutes+"|NO_FIXED_TP";
+    value+="|"+(string)InpSkipH1LowEfficiency+"|NATIVE_H1_CLOSED_ER12_025_V1|NA_ALLOW|GAP_OBSERVED";
++   value+="|HTF_OBSERVATION_V1|"+(string)InpHTFStructure+"|"+EnumToString(InpHTFContext1)+"|"+EnumToString(InpHTFContext2);
++   value+="|"+(string)InpHTFSwingLeft+"|"+(string)InpHTFSwingRight+"|"+(string)InpHTFHistoryBars+"|"+(string)InpHTFForwardChartBars;
++   value+="|"+(string)InpHTFDraw+"|"+(string)InpHTFLabels+"|"+(string)InpHTFSourceLinks+"|"+(string)InpHTFKeepHistory;
++   value+="|"+DoubleToString(InpHTFTouchPoints,16)+"|"+(string)InpHTFRetestBars;
+    return W33Hash(value);
+   }
+ 
+@@ -404,6 +426,7 @@
+       atr/=(count-1);s.candle_body_ratio=span>0?body/span:0;s.candle_body_atr=atr>0?body/atr:0;
+      }
+    string reason="";bool valid=Plan(s,reason);
++   g_htf.Snapshot(s,TimeCurrent()); // Instrumentation only; result never gates Plan or orders.
+    // Use final TP and executable quote, but only already published pivots and
+    // accepted closed source-TF bars. Later events in this drain are unknown.
+    W33PriorContextResult context;g_prior.Evaluate(s,signal.at,context);
+@@ -588,7 +611,7 @@
+    int file=FileOpen(g_tag+"_config.csv",FILE_WRITE|FILE_CSV|FILE_ANSI|FILE_COMMON, ';',CP_UTF8);
+    if(file==INVALID_HANDLE){Print("Wave33 INIT_CONFIG_OPEN_FAILED symbol=",_Symbol," tag=",g_tag," error=",GetLastError());return false;}
+    FileWrite(file,"parameter","value");
+-   FileWrite(file,"version","1.0");FileWrite(file,"ea_version","1.92");FileWrite(file,"symbol",_Symbol);FileWrite(file,"upper_tf",EnumToString(g_upper));FileWrite(file,"lower_tf",EnumToString(g_lower));
++   FileWrite(file,"version","1.0");FileWrite(file,"ea_version","1.93");FileWrite(file,"symbol",_Symbol);FileWrite(file,"upper_tf",EnumToString(g_upper));FileWrite(file,"lower_tf",EnumToString(g_lower));
+    FileWrite(file,"resolved_run_tag",g_tag);
+    FileWrite(file,"chop_diagnostic",InpChopDiagnostic);FileWrite(file,"chop_labels",InpChopLabels);
+    FileWrite(file,"skip_choppy_wave1",InpSkipChoppyWave1);
+@@ -663,11 +686,27 @@
+    FileWrite(file,"account_currency",AccountInfoString(ACCOUNT_CURRENCY));FileWrite(file,"symbol_currency_profit",SymbolInfoString(_Symbol,SYMBOL_CURRENCY_PROFIT));
+    FileWrite(file,"symbol_calc_mode",SymbolInfoInteger(_Symbol,SYMBOL_TRADE_CALC_MODE));
+    FileWrite(file,"volume_min",SymbolInfoDouble(_Symbol,SYMBOL_VOLUME_MIN));FileWrite(file,"volume_step",SymbolInfoDouble(_Symbol,SYMBOL_VOLUME_STEP));FileWrite(file,"contract_size",SymbolInfoDouble(_Symbol,SYMBOL_TRADE_CONTRACT_SIZE));
++   FileWrite(file,"htf_structure",InpHTFStructure);FileWrite(file,"htf_tf1",EnumToString(InpHTFContext1));FileWrite(file,"htf_tf2",EnumToString(InpHTFContext2));
++   FileWrite(file,"htf_swing_left",InpHTFSwingLeft);FileWrite(file,"htf_swing_right",InpHTFSwingRight);FileWrite(file,"htf_history_bars",InpHTFHistoryBars);
++   FileWrite(file,"htf_touch_points",InpHTFTouchPoints);FileWrite(file,"htf_retest_bars",InpHTFRetestBars);FileWrite(file,"htf_forward_chart_bars",InpHTFForwardChartBars);
++   FileWrite(file,"htf_labels",InpHTFLabels);FileWrite(file,"htf_source_links",InpHTFSourceLinks);FileWrite(file,"htf_keep_history",InpHTFKeepHistory);
++   FileWrite(file,"htf_policy","OBSERVATION_ONLY; latest confirmed high/low horizontals; last2 same-side trend lines; one deterministic parallel channel; all source+availability logged");
++   FileWrite(file,"htf_availability","bootstrap source history available at first update only; no historical break replay; old lines tested before new pivot feed; line known before tested source candle");
++   FileWrite(file,"htf_retest_assumption","OHLC-envelope overlap with closes on breakout side; candidate only; unknown intrabar moving-line intersection");
++   FileWrite(file,"htf_display","coloured projection starts at availability; optional grey source connectors are retrospective evidence; finite endpoints and current lines by default");
+    FileWrite(file,"stops_level",SymbolInfoInteger(_Symbol,SYMBOL_TRADE_STOPS_LEVEL));FileWrite(file,"freeze_level",SymbolInfoInteger(_Symbol,SYMBOL_TRADE_FREEZE_LEVEL));
+    FileClose(file);return true;
+   }
+ int OnInit()
+   {
++   if(InpHTFStructure && (InpHTFContext1==InpHTFContext2 || InpHTFContext1==PERIOD_CURRENT || InpHTFContext2==PERIOD_CURRENT ||
++      InpHTFContext1==PERIOD_MN1 || InpHTFContext2==PERIOD_MN1 ||
++      InpHTFSwingLeft<1 || InpHTFSwingRight<1 || InpHTFHistoryBars<InpHTFSwingLeft+InpHTFSwingRight+3 || InpHTFHistoryBars>2000 ||
++      InpHTFForwardChartBars<1 || InpHTFForwardChartBars>100 || InpHTFRetestBars<1 || InpHTFRetestBars>200 ||
++      !MathIsValidNumber(InpHTFTouchPoints) || InpHTFTouchPoints<0))
++     {Print("Wave33 HTF invalid observation parameters");return INIT_PARAMETERS_INCORRECT;}
++   if(MQLInfoInteger(MQL_TESTER) && W33HTFRunCoreTests()!=0)
++     {Print("INIT_HTF_CORE_TEST_FAILED");return INIT_FAILED;}
+    if(InpSwingLeft<1 || InpSwingRight<1 || InpFibMin<=0 || InpFibMax<=InpFibMin || InpFibMax>=1 || InpRewardR<=0 || InpRiskPercent<=0 || InpRiskPercent>100 || InpTimeoutUpperBars<1 || InpSLExtraPoints<0 || InpMinWave1RoomR<0 || !MathIsValidNumber(InpTPWave1BufferPoints) || InpTPWave1BufferPoints<0 || !MathIsValidNumber(InpPriorContextBandFraction) || InpPriorContextBandFraction<0 || InpPriorContextBandFraction>1)
+      {Print("Wave33 INIT_PARAMETERS_INCORRECT: check swings, Fib, RR, risk, timeout and SL/room inputs.");return INIT_PARAMETERS_INCORRECT;}
+    g_day_config.enable_step=InpStepSL;g_day_config.start_r=InpStepStartR;g_day_config.step_r=InpStepSizeR;g_day_config.lag_r=InpStepLagR;g_day_config.max_hold_hours=InpMaxHoldHours;
+@@ -719,6 +758,10 @@
+    g_prefix="W33_"+W33Hash(g_tag)+"_"+IntegerToString((int)InpPattern)+"_";
+    g_display.Init(g_prefix,g_effective_draw);ZeroMemory(g_last);
+    g_display.ConfigureReadability(InpReadableLabels);
++   if(!g_htf.Open(g_tag,g_prefix,InpHTFStructure,g_effective_draw && InpHTFDraw,InpHTFContext1,InpHTFContext2,
++      InpHTFSwingLeft,InpHTFSwingRight,InpHTFHistoryBars,InpHTFForwardChartBars,InpHTFTouchPoints,InpHTFRetestBars,
++      InpHTFLabels,InpHTFSourceLinks,InpHTFKeepHistory))
++     {Print("INIT_HTF_OBSERVER_OPEN_FAILED");return INIT_FAILED;}
+    if(!g_chop.Open(g_tag,g_prefix,g_lower,InpChopDiagnostic,g_effective_draw && InpChopLabels,InpSkipChoppyWave1))
+      {Print("Wave33 INIT_CHOP_CSV_OPEN_FAILED tag=",g_tag," error=",GetLastError());g_ledger.Close();return INIT_FAILED;}
+    if(!g_prior.Open(g_tag,g_prefix,InpPriorContext,g_effective_draw,InpSkipPriorLevelRetest,InpPriorContextBandFraction))
+@@ -744,7 +787,7 @@
+   }
+ void OnTick()
+   {
+-   if(!g_ready)return;g_tick_order++;ReconcileDayPartials();DayTradeReconcile();ManageDayTradeTimeExits();
++   if(!g_ready)return;g_htf.Update(TimeCurrent());g_tick_order++;ReconcileDayPartials();DayTradeReconcile();ManageDayTradeTimeExits();
+    FeedClosed();ManageOppositeExits();ManageDayPartials();ManageDayTradeStops();
+    static datetime last=0;if(last!=TimeCurrent()){last=TimeCurrent();Panel();g_display.Layout();}
+   }
+@@ -835,6 +878,7 @@
+   }
+ void OnDeinit(const int reason)
+   {
++   g_htf.Close(InpKeepObjects);
+    if(!g_ready)
+      {
+       H1EfficiencyClose();DayTradeClose();ScaleOutCloseFiles();

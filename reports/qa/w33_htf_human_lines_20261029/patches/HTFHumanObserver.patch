@@ -1,0 +1,148 @@
+--- mql/Include/Wave33Visual/HTFChannelSnapshotObserver.mqh
++++ mql/Include/Wave33Visual/HTFHumanObserver.mqh
+@@ -1,10 +1,11 @@
+-#ifndef WAVE33_HTF_CHANNEL_SNAPSHOT_OBSERVER_MQH
+-#define WAVE33_HTF_CHANNEL_SNAPSHOT_OBSERVER_MQH
+-#include "HTFStructureCore.mqh"
++#ifndef WAVE33_HTF_HUMAN_OBSERVER_MQH
++#define WAVE33_HTF_HUMAN_OBSERVER_MQH
++#include "HTFHumanCore.mqh"
++#include "HTFHumanSelection.mqh"
+ #include "Types.mqh"
+ #include "HTFBreakoutPolicy.mqh"
+ #include "HTFBreakoutDisplay.mqh"
+-#include "HTFChannelSnapshotDisplay.mqh"
++#include "HTFHumanDisplay.mqh"
+ #include "HTFChannelSelection.mqh"
+ #include "CSVCell.mqh"
+ #include "HTFSnapshotTiming.mqh"
+@@ -23,6 +24,7 @@
+    string setup_id;
+    int revision,direction,frame;
+    datetime captured_at,expires;
++   string human_detail;
+   };
+ struct W33HTFSnapshotLane
+   {
+@@ -32,10 +34,10 @@
+    bool active;
+   };
+ 
+-class CWave33HTFChannelObserver
++class CWave33HTFHumanObserver
+   {
+ private:
+-   CWave33HTFCore m_core[2];
++   CWave33HTFHumanCore m_core[2];
+    ENUM_TIMEFRAMES m_tf[2];
+    datetime m_last[2],m_last_closed[2],m_open_seen[2];
+    double m_previous_close[2];
+@@ -48,7 +50,7 @@
+    CWave33HTFBreakDisplay m_break_view;
+    bool m_focus,m_chart_breaks,m_layout_dirty,m_channel_pairs;
+    datetime m_chart_seen_open,m_chart_last_closed;
+-   CWave33HTFChannelSnapshotDisplay m_wave_view;
++   CWave33HTFHumanDisplay m_wave_view;
+    W33HTFFrozenLine m_frozen[];
+    W33HTFSnapshotLane m_snapshot_lanes[2];
+    bool m_verify_sources;
+@@ -74,10 +76,11 @@
+       datetime source_last_closed=source_close;
+       if(chart_event)
+         {source_last_closed=0;for(int frame=0;frame<2;frame++)if(m_tf[frame]==line.tf)source_last_closed=m_last_closed[frame];}
++      string quality="";for(int frame=0;frame<2;frame++)if(m_tf[frame]==line.tf)quality=m_core[frame].Describe(line);
+       FileWrite(m_file,W33CSVCell(event),T(at),W33CSVCell(setup_id),EnumToString(line.tf),Key(line),W33CSVCell(line.kind),T(line.known_at),
+          T(line.t1),N(source1),T(line.origin1_known_at),T(line.t2),N(source2),T(line.origin2_known_at),
+          T(line.third_time),N(line.third_price),T(line.third_known_at),N(line.channel_width),line.channel_direction,
+-         N(line.p1),N(line.p2),T(source_last_closed),N(price),N(level),risk>0?N(distance):"NA",W33CSVCell(state),W33CSVCell(detail),
++         N(line.p1),N(line.p2),T(source_last_closed),N(price),N(level),risk>0?N(distance):"NA",W33CSVCell(state),W33CSVCell(detail+" | "+quality),
+          EnumToString(chart_event?(ENUM_TIMEFRAMES)_Period:line.tf),T(source_close),"OBSERVATION_ONLY");
+       m_dirty=true;
+      }
+@@ -90,7 +93,7 @@
+          m_snapshot_lanes[lane].revision==frozen.revision && frozen.captured_at<=bar.time && bar.closed_at<=frozen.expires;
+      }
+    string FrozenDetail(const W33HTFFrozenLine &frozen) const
+-     {return "snapshot_at="+T(frozen.captured_at)+" stage="+W33HTFSnapshotStageLabel(m_capture_moment)+" revision="+IntegerToString(frozen.revision)+" fixed_line_id="+Key(frozen.line)+" filter=OFF";}
++     {return "snapshot_at="+T(frozen.captured_at)+" stage="+W33HTFSnapshotStageLabel(m_capture_moment)+" revision="+IntegerToString(frozen.revision)+" fixed_line_id="+Key(frozen.line)+" filter=OFF | frozen_quality="+frozen.human_detail;}
+    bool VerifyPoint(const W33Setup &setup,const W33HTFLine &line,const datetime at,const string role,
+                     const datetime source_at,const double price,const datetime known_at,const bool high)
+      {
+@@ -236,7 +239,7 @@
+         }
+      }
+ public:
+-   CWave33HTFChannelObserver(){m_file=INVALID_HANDLE;m_points_file=INVALID_HANDLE;m_enabled=false;m_draw=false;m_dirty=false;}
++   CWave33HTFHumanObserver(){m_file=INVALID_HANDLE;m_points_file=INVALID_HANDLE;m_enabled=false;m_draw=false;m_dirty=false;}
+    bool Open(const string tag,const string prefix,const bool enabled,const bool draw,const ENUM_TIMEFRAMES first,
+              const ENUM_TIMEFRAMES second,const int left,const int right,const int history,const int extend,
+              const double touch_points,const int retest_bars,const bool labels,const bool sources,const bool keep_history,
+@@ -249,7 +252,8 @@
+       m_focus=focus;m_chart_breaks=chart_breaks;m_layout_dirty=false;m_chart_seen_open=0;m_chart_last_closed=0;
+       m_break_view.Configure(m_prefix,m_draw && markers,focus,break_history);
+       m_verify_sources=verify_sources;ArrayResize(m_frozen,0);for(int lane=0;lane<2;lane++)ZeroMemory(m_snapshot_lanes[lane]);
+-      m_capture_moment=capture_moment;m_channel_pairs=channel_pairs;
++      if(capture_moment!=W33_HTF_W2_REVERSAL_CONFIRMED)return false;
++      m_capture_moment=W33_HTF_W2_REVERSAL_CONFIRMED;m_channel_pairs=channel_pairs;
+       m_wave_view.Configure(prefix,m_draw,labels,sources,snapshot_history,extend,W33HTFSnapshotStageLabel(capture_moment));
+       ArrayInitialize(m_last,0);ArrayInitialize(m_last_closed,0);ArrayInitialize(m_previous_close,0);
+       ArrayInitialize(m_open_seen,0);ArrayInitialize(m_primed,false);ArrayResize(m_watches,0);
+@@ -259,7 +263,7 @@
+          first==second || first==PERIOD_CURRENT || second==PERIOD_CURRENT || first==PERIOD_MN1 || second==PERIOD_MN1 || history<left+right+3 || history>2000 ||
+          extend<1 || extend>10000 || snapshot_history<1 || snapshot_history>100 || retest_bars<1 || retest_bars>200 || break_history<1 || break_history>64 ||
+          !MathIsValidNumber(touch_points) || touch_points<0)return false;
+-      for(int i=0;i<2;i++)if(!m_core[i].Configure(m_tf[i],left,right,history))return false;
++      for(int i=0;i<2;i++)if(!m_core[i].Configure(m_tf[i],left,right,history,MathMax(_Point,SymbolInfoDouble(_Symbol,SYMBOL_TRADE_TICK_SIZE))))return false;
+       m_file=FileOpen(tag+"_htf_structure.csv",FILE_WRITE|FILE_CSV|FILE_ANSI|FILE_COMMON|FILE_SHARE_READ,';',CP_UTF8);
+       if(m_file==INVALID_HANDLE)return false;
+       m_points_file=FileOpen(tag+"_htf_source_points.csv",FILE_WRITE|FILE_CSV|FILE_ANSI|FILE_COMMON|FILE_SHARE_READ,';',CP_UTF8);
+@@ -275,7 +279,7 @@
+      {
+       if(!m_enabled || event.setup.setup_id=="" || (event.setup.direction!=1 && event.setup.direction!=-1))return;
+       int lane=event.setup.direction>0?0:1;
+-      bool capture=W33HTFShouldCapture(m_capture_moment,event);
++      bool capture=event.event_type=="SIGNAL" && W33HTFShouldCapture(W33_HTF_W2_REVERSAL_CONFIRMED,event);
+       if(!capture)
+         {
+          if(m_snapshot_lanes[lane].setup_id==event.setup.setup_id && m_snapshot_lanes[lane].active &&
+@@ -300,8 +304,8 @@
+       int chart_seconds=PeriodSeconds((ENUM_TIMEFRAMES)_Period);if(chart_seconds<=0)chart_seconds=60;
+       for(int frame=0;frame<2;frame++)
+         {
+-         W33HTFLine lines[];m_core[frame].Lines(lines);int selected[],nearest=-1,merged=-1;
+-         int selected_count=W33HTFSelectChannelSnapshot(lines,reference,at,_Point,m_focus,m_channel_pairs,selected,nearest,merged);
++         W33HTFLine lines[];m_core[frame].Lines(lines);int selected[];string aliases[];
++         int selected_count=W33HTFSelectHumanSnapshot(lines,at,_Point,m_focus,m_channel_pairs,selected,aliases);
+          if(selected_count==0)
+            {
+             W33HTFLine blank;ZeroMemory(blank);blank.tf=m_tf[frame];
+@@ -326,15 +330,17 @@
+             int n=ArraySize(m_frozen);ArrayResize(m_frozen,n+1);
+             m_frozen[n].line=line;m_frozen[n].setup_id=setup.setup_id;m_frozen[n].revision=setup.wave1_revision;
+             m_frozen[n].direction=setup.direction;m_frozen[n].frame=frame;m_frozen[n].captured_at=at;
++            m_frozen[n].human_detail=m_core[frame].Describe(line);
+             m_frozen[n].expires=(datetime)((long)at+(long)m_extend*chart_seconds);
+             string detail=FrozenDetail(m_frozen[n])+" capture_event="+event.event_type+" focus_reference="+reference_kind+
+                " wave2_extreme_at="+T(setup.wave2_extreme_time)+" wave2_known_at="+T(setup.wave2_extreme_known_at)+" wave2_price="+N(setup.wave2_extreme_price);
+-            string focus_alias=i==merged?lines[nearest].id:"";
++            string focus_alias=aliases[pick];
+             detail+=" channel_pairs="+(m_channel_pairs?"ON":"OFF")+" selected_count="+IntegerToString(selected_count)+
+-               " focus_line_id="+(nearest>=0?Key(lines[nearest]):"")+" merged_focus_line_id="+(focus_alias!=""?W33Hash(focus_alias):"");
++               " focus_policy=SUPPORT_AND_RESISTANCE_PLUS_CHANNEL merged_focus_line_id="+(focus_alias!=""?W33Hash(focus_alias):"");
+             if(risk>0)detail+=" direction="+IntegerToString(setup.direction)+" trade_room_r="+N(setup.direction*(level-reference)/risk);
+             Write(stage+"_LINE_SNAPSHOT",line,at,m_last_closed[frame],setup.setup_id,reference,level,risk,wave2?"FROZEN_AT_WAVE2_REVERSAL":"FROZEN_AT_WAVE1",detail);
+-            m_wave_view.Capture(setup,line,at,focus_alias,pair_selected && !pair_failed);
++            W33HTFHumanQuality quality;ZeroMemory(quality);m_core[frame].Quality(line,quality);
++            m_wave_view.Capture(setup,line,at,focus_alias,pair_selected && !pair_failed,quality.touches,quality.broken_at,m_core[frame].Describe(line));
+            }
+         }
+       if(m_file!=INVALID_HANDLE && m_dirty){FileFlush(m_file);m_dirty=false;}
+@@ -373,7 +379,7 @@
+             if(signature!=m_signature[frame])
+               {
+                for(int j=0;j<ArraySize(lines);j++)
+-                 {double level=0;if(W33HTFLineValue(lines[j],now,level))Write("LINE_AVAILABLE",lines[j],now,m_last_closed[frame],"",m_previous_close[frame],level,0,"KNOWN","latest confirmed pivot construction; no replayed break signals");}
++                 {double level=0;if(W33HTFLineValue(lines[j],now,level))Write("LINE_AVAILABLE",lines[j],now,m_last_closed[frame],"",m_previous_close[frame],level,0,"KNOWN","human exterior line construction; no replayed break signals");}
+                m_signature[frame]=signature;
+               }
+             if(!was_primed)Empty("BOOTSTRAP_COMPLETE",now,frame,"historical pivots available now; no historical crossing replay");

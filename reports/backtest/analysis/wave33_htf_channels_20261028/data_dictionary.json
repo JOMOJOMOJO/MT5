@@ -1,0 +1,13 @@
+{
+  "trade_ledger": "One row per original native position, partial exits aggregated; monetary accounting and all status flags.",
+  "entry_lines": "One row per entry-known HTF line, including horizontal lines for traceability; geometry uses offset channel coordinates.",
+  "entry_summary": "One position × source TF; fixed entry features only. near_ahead_0_05r / near_behind_0_05r mean 0 to 0.5R (historic field spelling).",
+  "entry_hypothesis_summary": "All fixed entry feature groups; count positions once per TF, H1/H4 once overall.",
+  "line_paths": "One diagonal line × position; before-exit events and primary/secondary landmark statuses.",
+  "line_path_events": "Only side-change/contact rows, evaluated_tf separates M5 from complete reconstructed H1/H4.",
+  "path_position": "Position × TF × TREND/CHANNEL, any boundary event across family; channel counts once.",
+  "path_summary": "All postentry groups; m30_* is primary descriptive landmark, early exits explicitly separate.",
+  "geometry_checks": "Signal as-of age and fill slippage; future anchors are fail-fast checks.",
+  "raw_deal_accounting": "Original raw rows with original position ID; traceable cash components.",
+  "month_summary": "Original positions grouped by entry month; no double-counting partial exits."
+}

@@ -1,0 +1,64 @@
+{
+  "recorded_at_utc": "2026-10-29T11:36:50.987992+00:00",
+  "status": "BUILD_STATIC_OFFLINE_PASS_NATIVE_PENDING",
+  "version": "1.99",
+  "target": "mql/Experts/Wave33HTFHumanLinesVerifier.ex5",
+  "old_version": "v198 OFF fixed1R",
+  "existing_files_unchanged": 110,
+  "capture_moment": "W2_SIGNAL_ONLY;W1_setting_rejected",
+  "new_trade_filters": false,
+  "h1_wait": "false_required",
+  "order_paths": "16 principal functions text-identical to v198; native parity not run",
+  "native_or_tester_launched": false,
+  "native_policy_tests": {
+    "count": 45,
+    "compiled": true,
+    "executed": false
+  },
+  "offline_static_checks": 42,
+  "offline_reference": "saved native H1/H4; current tolerance geometry; not per-Feed MQL registry replay",
+  "compile": {
+    "ea_compile_final.log": {
+      "sha256": "69f406f10fee0db6fb630578390689a5d08cbaffb5af7df8b1ffb7cf314f6b41",
+      "result": "0 errors, 0 warnings"
+    },
+    "core_tests_compile.log": {
+      "sha256": "4d2c379672cd892e2450a925490048a140fa542fbda0c396639c291ff3fdf80b",
+      "result": "0 errors, 0 warnings"
+    }
+  },
+  "native_visual": "NOT_RUN",
+  "profitability": "NOT_TESTED;observation_only",
+  "local_document_links_verified": 28,
+  "known_limitations": [
+    "2/2 pivots,12-point window,default5-bar spacing and .05TR14 are fixed implementation choices, not unique human rules",
+    "strict24h closure can be exceeded in weekend closure; baseline unchanged",
+    "pivot timestamps are candle opens; intrabar extreme times unknown",
+    "parallel touch/broken quality is inherited from base",
+    "bootstrap simultaneous observations cannot fabricate independent third-touch recognition"
+  ],
+  "files_sha256": {
+    "mql/Experts/Wave33HTFHumanLinesVerifier.mq5": "d00d273352a6b758ba7e276097f1c4f749e36625db66d6bb99889360bd5761c4",
+    "mql/Experts/Wave33HTFHumanLinesVerifier.ex5": "c6488687c18f9f24d4251bc203036bc961862bd0912338fe14e3533635bd7b19",
+    "mql/Include/Wave33Visual/HTFHumanCore.mqh": "231774530220deab822a6864d3d1efe829578d0dad313b730ae72e7c8f6fc96d",
+    "mql/Include/Wave33Visual/HTFHumanCoreTests.mqh": "856a97a612ab48e6a4deb27b9902260c43284f6dc5725c49b781228fed5e154f",
+    "mql/Include/Wave33Visual/HTFHumanObserver.mqh": "aa32ab0946f4db6305be605a27d78147c78f7e2e7b143f60b26f5dfc20e63aa8",
+    "mql/Include/Wave33Visual/HTFHumanDisplay.mqh": "9992209a309775771418f0c536ecd81f3355ebe92b56b63b707cd9e9c965730d",
+    "mql/Include/Wave33Visual/HTFHumanSelection.mqh": "86bbfe471293a815451483a036b90dbdad5fdd3cf2c02e3f33c7dbc77c5320a8",
+    "mql/Scripts/tests/Wave33HTFHumanCoreTests.mq5": "108ad36d28d713bce9bf435ff8453c7d2cffec92099c6d71390bfad5892eaec1",
+    "mql/Scripts/tests/Wave33HTFHumanCoreTests.ex5": "3e750f319d7dd151cf64d48d7746cc5ea998e5ff2748e768e9879d2c35c806ef",
+    "presets/wave33/Wave33HTFHumanLines_v199_A_VISUAL.set": "ced105d5e80e714e814602ff800da0dd728644e9e3046554b2664c6a4b7fd43f",
+    "presets/wave33/Wave33HTFHumanLines_v199_B_VISUAL.set": "ca03623b6b08452bb8d7c6ac798dd2bebfc49d1ac79e83cbcb2f4793d5c30930",
+    "tools/wave33_visual/prepare_htf_human_lines.py": "d1f2f5e965d960535cc521fadf36935c5a87922f52c9a5cac06c7f2d2c19532d",
+    "tools/wave33_visual/verify_htf_human_lines.py": "ab2e51a34a5bef19cd918bc044ba366d26df589f69413856299b9c2480a0a83c",
+    "tools/wave33_visual/render_htf_human_lines.py": "fb686e5b1236dc770931d63d75ce34ad4305155cdf39c7a1df868f88285736db"
+  },
+  "docs_sha256": {
+    "docs/validation/wave33-htf-human-lines-v199.md": "505fbf60e98f7471ebebaf2cf86b56fc4800100d3dc1afcb89cacbfa0a44c445",
+    ".company/qa/2026-10-29-wave33-htf-human-lines.md": "0140005a0593d2374b42820bdee71b24fbdfa4cf4f4db6b8b1447847dd8e9b69",
+    "docs/devlog/2026-10-29-wave33-htf-human-lines.md": "0c59920565cae3b99664095a87911d1e16a49808506b5d6d1a19f9b4527aeab7",
+    "knowledge/experiments/2026-10-29-wave33-htf-human-lines.md": "d6a357e84a9cea454fabaf3b17d597e210aa512a3bf830a6364802a3ac77ea52",
+    "content/seeds/2026-10-29-two-points-are-not-confirmed-resistance.md": "0c2f729b202733a4469529d94d93f81e39082bb3c4c2aa67903aa4adc4a4d70f",
+    "reports/qa/w33_htf_human_lines_20261029/independent_review.md": "1e3cac5bf2e1e2c57aa3af9cdd20cbfd9b56525b03226bf75ff6fe8cead82b9c"
+  }
+}

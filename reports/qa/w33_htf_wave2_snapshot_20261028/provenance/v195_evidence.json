@@ -1,0 +1,240 @@
+{
+  "source_captures": {
+    "config": {
+      "absolute_path": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\Common\\Files\\wave33_htf_wave_snapshot_v195_config.csv",
+      "captured_bytes": 9125,
+      "sha256": "5714230237f640630dc56a8d4db5953a3d7f0b478d329e0a99ccdab20463eb2e",
+      "captured_at_utc": "2026-10-28T09:57:17.195559+00:00",
+      "before_size": 9125,
+      "before_mtime_ns": 1793180293890458000,
+      "after_size": 9125,
+      "after_mtime_ns": 1793180293890458000,
+      "unchanged_during_capture": true
+    },
+    "events": {
+      "absolute_path": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\Common\\Files\\wave33_htf_wave_snapshot_v195_events.csv",
+      "captured_bytes": 11141704,
+      "sha256": "8b91a8bf90631b6b0b6949c5723b45d0c16d119688211978e6a590a9131506b4",
+      "captured_at_utc": "2026-10-28T09:57:17.247779+00:00",
+      "before_size": 11141704,
+      "before_mtime_ns": 1793181225211924400,
+      "after_size": 11141704,
+      "after_mtime_ns": 1793181225211924400,
+      "unchanged_during_capture": true
+    },
+    "raw_deals": {
+      "absolute_path": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\Common\\Files\\wave33_htf_wave_snapshot_v195_raw_deals.csv",
+      "captured_bytes": 8291,
+      "sha256": "41395afaa5ada7eb9acce373ca300c8b05835872f169a87cb90ef28a9b524e40",
+      "captured_at_utc": "2026-10-28T09:57:17.524459+00:00",
+      "before_size": 8291,
+      "before_mtime_ns": 1793181188538600000,
+      "after_size": 8291,
+      "after_mtime_ns": 1793181188538600000,
+      "unchanged_during_capture": true
+    },
+    "htf_structure": {
+      "absolute_path": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\Common\\Files\\wave33_htf_wave_snapshot_v195_htf_structure.csv",
+      "captured_bytes": 2321828,
+      "sha256": "1772805253b7bc7c30cdd6cd27e0cc47088b2d7dd4dac7861a01c59544b68563",
+      "captured_at_utc": "2026-10-28T09:57:17.536123+00:00",
+      "before_size": 2321828,
+      "before_mtime_ns": 1793181225093147700,
+      "after_size": 2321828,
+      "after_mtime_ns": 1793181225093147700,
+      "unchanged_during_capture": true
+    },
+    "htf_source_points": {
+      "absolute_path": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\Common\\Files\\wave33_htf_wave_snapshot_v195_htf_source_points.csv",
+      "captured_bytes": 118879,
+      "sha256": "fecaf08335809a4193c12ddc20ca55c79892d01be984df53d0227471975152a8",
+      "captured_at_utc": "2026-10-28T09:57:17.713165+00:00",
+      "before_size": 118879,
+      "before_mtime_ns": 1793181208495021200,
+      "after_size": 118879,
+      "after_mtime_ns": 1793181208495021200,
+      "unchanged_during_capture": true
+    }
+  },
+  "cases": {
+    "B641": {
+      "setup_id": "W33_USDJPY_15_5_SHORT_1737046800_20",
+      "screenshot_hash_matches": true,
+      "direction": "SHORT",
+      "signal_at": "2025.01.17 10:05:00",
+      "signal_entry_price": "155.4930000000",
+      "line_signal_price": "155.4445303030303030303030303",
+      "fill_at": "2025.01.17 10:05:00",
+      "fill_price": "155.4930000000",
+      "line_at_fill": "155.4445303030303030303030303",
+      "initial_sl": "155.7870000000",
+      "source_line": {
+        "line_id": "BCFA03C0CB1CE586",
+        "line_kind": "TREND_HIGH",
+        "source_tf": "PERIOD_H4",
+        "line_available_at": "2025.01.17 00:00:00",
+        "point1_at": "2025.01.14 16:00:00",
+        "point1_price": "158.196000000000",
+        "point1_known_at": "2025.01.15 04:00:00",
+        "point2_at": "2025.01.16 12:00:00",
+        "point2_price": "156.364000000000",
+        "point2_known_at": "2025.01.17 00:00:00"
+      },
+      "native_source_point_rows": [
+        121,
+        122
+      ],
+      "native_verification_recorded_at": [
+        "2025.01.17 23:45:00"
+      ],
+      "source_verification_limit": "Same-run CopyRates checks logged source OHLC; not an independently exported H4/H1 history. Later anchor check confirms past prices, not earlier availability by itself.",
+      "event_rows": [
+        1781,
+        1791,
+        1819,
+        1843,
+        1846,
+        1853,
+        1858,
+        1874,
+        1877,
+        1894,
+        1902,
+        1911,
+        1914,
+        1923,
+        1927,
+        1932,
+        1934,
+        1944
+      ],
+      "htf_rows": [
+        983,
+        1003,
+        1013,
+        1020,
+        1023,
+        1056
+      ],
+      "deal_rows": [
+        14,
+        15
+      ],
+      "w1_frozen_selection_may_differ_from_signal_context": true
+    },
+    "A54B": {
+      "setup_id": "W33_USDJPY_15_5_LONG_1737399600_23",
+      "screenshot_hash_matches": true,
+      "direction": "LONG",
+      "signal_at": "2025.01.20 20:25:00",
+      "signal_entry_price": "155.8830000000",
+      "line_signal_price": "155.8649024122807017543859649",
+      "fill_at": "2025.01.20 20:25:06",
+      "fill_price": "155.8840000000",
+      "line_at_fill": "155.8649184429824561403508772",
+      "initial_sl": "155.6160000000",
+      "source_line": {
+        "line_id": "95A5414C67E57932",
+        "line_kind": "TREND_LOW",
+        "source_tf": "PERIOD_H4",
+        "line_available_at": "2025.01.20 16:00:00",
+        "point1_at": "2025.01.17 00:00:00",
+        "point1_price": "154.976000000000",
+        "point1_known_at": "2025.01.17 12:00:00",
+        "point2_at": "2025.01.20 04:00:00",
+        "point2_price": "155.707000000000",
+        "point2_known_at": "2025.01.20 16:00:00"
+      },
+      "native_source_point_rows": [
+        133,
+        134
+      ],
+      "native_verification_recorded_at": [
+        "2025.01.20 20:00:00"
+      ],
+      "source_verification_limit": "Same-run CopyRates checks logged source OHLC; not an independently exported H4/H1 history. Later anchor check confirms past prices, not earlier availability by itself.",
+      "event_rows": [
+        2140,
+        2144,
+        2149,
+        2153,
+        2158,
+        2160,
+        2171
+      ],
+      "htf_rows": [
+        1095,
+        1112,
+        1113,
+        1124,
+        1128
+      ],
+      "deal_rows": [
+        16,
+        17
+      ],
+      "w1_frozen_selection_may_differ_from_signal_context": false
+    },
+    "C7878": {
+      "setup_id": "W33_USDJPY_15_5_LONG_1740644100_73",
+      "screenshot_hash_matches": true,
+      "direction": "LONG",
+      "signal_at": "2025.02.27 09:25:00",
+      "signal_entry_price": "149.3170000000",
+      "line_signal_price": "149.3049166666666666666666667",
+      "fill_at": "2025.02.27 09:25:12",
+      "fill_price": "149.3160000000",
+      "line_at_fill": "149.305140000000",
+      "initial_sl": "149.1850000000",
+      "source_line": {
+        "line_id": "21DE530DAB771F8D",
+        "line_kind": "TREND_LOW",
+        "source_tf": "PERIOD_H1",
+        "line_available_at": "2025.02.27 09:00:00",
+        "point1_at": "2025.02.27 01:00:00",
+        "point1_price": "148.741000000000",
+        "point1_known_at": "2025.02.27 04:00:00",
+        "point2_at": "2025.02.27 06:00:00",
+        "point2_price": "149.076000000000",
+        "point2_known_at": "2025.02.27 09:00:00"
+      },
+      "native_source_point_rows": [
+        369,
+        370
+      ],
+      "native_verification_recorded_at": [
+        "2025.02.27 09:15:00"
+      ],
+      "source_verification_limit": "Same-run CopyRates checks logged source OHLC; not an independently exported H4/H1 history. Later anchor check confirms past prices, not earlier availability by itself.",
+      "event_rows": [
+        6181,
+        6185,
+        6191,
+        6194,
+        6200,
+        6202,
+        6209
+      ],
+      "htf_rows": [
+        3205,
+        3208,
+        3210,
+        3214,
+        3225,
+        3227,
+        3244
+      ],
+      "deal_rows": [
+        31,
+        32
+      ],
+      "w1_frozen_selection_may_differ_from_signal_context": false
+    }
+  },
+  "limits": [
+    "No independent ticks replay or visual review performed.",
+    "Labels identify source type; high-source line can lie below current price after an upward break.",
+    "Brief chart closes across a line do not establish sustained breakout.",
+    "Selected examples cannot establish profitable exclusion rules."
+  ]
+}

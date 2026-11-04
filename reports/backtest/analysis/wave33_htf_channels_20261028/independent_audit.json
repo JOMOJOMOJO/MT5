@@ -1,0 +1,47 @@
+{
+  "status": "OFFLINE_CHECK_PASS",
+  "checks": {
+    "native_original_position_accounting": {
+      "pass": true,
+      "positions": 17,
+      "raw_deals": 38,
+      "net_cash": -445.89,
+      "max_error": 1.4210854715202004e-14,
+      "partial_positions": 4
+    },
+    "reconstructed_original_positions": {
+      "pass": true,
+      "n": 100,
+      "net_cash": -826.5799999999998
+    },
+    "frozen_geometry_and_channel_pair": {
+      "pass": true,
+      "line_rows": 991,
+      "max_price_error": 1.8189894035458565e-12,
+      "future_line_violations": 0,
+      "channel_pairs": 117
+    },
+    "balanced_30_position_path_recompute": {
+      "pass": true,
+      "positions": 30,
+      "nearest_tf_paths": 53,
+      "selection": "first15WIN+first15LOSS, no outcome-size selection"
+    },
+    "native_replay_comparison": {
+      "pass": true,
+      "matched": 262,
+      "rows": 266,
+      "sources_before_export": 3,
+      "first_source_bar_needs_unexported_left_context": 1,
+      "scope": "bounded reconstruction; not full native HTF history equivalence"
+    }
+  },
+  "entry_comparisons": 14,
+  "holm_significant_count": 0,
+  "native_runtime_executed": false,
+  "new_entry_filters_adopted": false,
+  "source_identity": {
+    "tools\\wave33_visual\\htf_channel_replay.py": "41544776cb42f23c08704271daabb29ae012d7c9fe15b733b326b08d8300d4e0",
+    "tools\\wave33_visual\\summarize_htf_channel_replay.py": "cb83a311733e2096ac120ad567ac64e7106d7e3fd8d9b763fda80d52b06a9bff"
+  }
+}

@@ -1,0 +1,60 @@
+--- HTFWaveSnapshotDisplay.mqh
++++ HTFWave2SnapshotDisplay.mqh
+@@ -1,15 +1,15 @@
+-#ifndef WAVE33_HTF_WAVE_SNAPSHOT_DISPLAY_MQH
+-#define WAVE33_HTF_WAVE_SNAPSHOT_DISPLAY_MQH
++#ifndef WAVE33_HTF_WAVE2_SNAPSHOT_DISPLAY_MQH
++#define WAVE33_HTF_WAVE2_SNAPSHOT_DISPLAY_MQH
+ #include "HTFStructureCore.mqh"
+ #include "Types.mqh"
+ 
+ // Display only. A setup/revision is an immutable observation snapshot. Source
+ // connectors are retrospective evidence; effective coloured segments never
+ // start before the caller's observation time. No tick/layout/history polling.
+-class CWave33HTFWaveSnapshotDisplay
++class CWave33HTFWave2SnapshotDisplay
+   {
+ private:
+-   string m_prefix,m_groups[],m_line_ids[];
++   string m_prefix,m_groups[],m_line_ids[],m_stage;
+    datetime m_group_at[];
+    bool m_enabled,m_labels,m_sources;
+    int m_history,m_forward,m_next_slot;
+@@ -121,7 +121,7 @@
+       double step=FixedRowStep(effective_price,source_a,source_b);
+       string caption=TF(line.tf)+" "+Kind(line);
+       if(line.channel_parallel)caption+=" (基線A/B・幅C)";
+-      caption+=" ["+short_setup+"] ①時点";
++      caption+=" ["+short_setup+"] "+m_stage;
+       string evidence_tip=tip+"\nFixed source summary, not a price level or trading boundary. Text spacing was fixed once at capture.";
+       Text(name+"T0",observed_at,effective_price+step*rows,caption,ink,ANCHOR_LEFT_LOWER,evidence_tip);
+       string base=channel?"基線":"";
+@@ -134,16 +134,16 @@
+               clrOrchid,ANCHOR_LEFT_LOWER,evidence_tip);
+      }
+ public:
+-   CWave33HTFWaveSnapshotDisplay()
++   CWave33HTFWave2SnapshotDisplay()
+      {m_enabled=false;m_labels=false;m_sources=false;m_history=1;m_forward=12;m_next_slot=0;}
+    void Configure(const string prefix,const bool enabled,const bool labels,const bool source_links,
+-                  const int history_count,const int forward_chart_bars)
++                  const int history_count,const int forward_chart_bars,const string stage)
+      {
+       if(m_prefix!="")ObjectsDeleteAll(0,m_prefix);
+       // Deliberately outside the EA's ordinary prefix so the shared dynamic
+       // label-layout manager cannot adopt or move these static source labels.
+       m_prefix="W33SRC_"+Hash(prefix)+"_";
+-      m_enabled=enabled;m_labels=labels;m_sources=source_links;
++      m_enabled=enabled;m_labels=labels;m_sources=source_links;m_stage=stage;
+       m_history=history_count;if(m_history<1)m_history=1;if(m_history>100)m_history=100;
+       m_forward=forward_chart_bars;if(m_forward<1)m_forward=1;if(m_forward>10000)m_forward=10000;
+       m_next_slot=0;
+@@ -181,7 +181,7 @@
+       string code=TF(line.tf)+" "+Kind(line);
+       string name=SlotPrefix(slot)+Hash(line.id);
+       string tip="setup_id="+setup.setup_id+"\nrevision="+IntegerToString(setup.wave1_revision)+
+-         "\nline_id="+line.id+"\n"+code+"\nsnapshot_observed_at="+T(observed_at)+
++         "\nline_id="+line.id+"\n"+code+"\nsnapshot_stage="+m_stage+"\nsnapshot_observed_at="+T(observed_at)+
+          "\nfixed_window_end="+T(end)+" (setup end may stop observation earlier)"+
+          "\nline_available_at="+T(line.known_at)+
+          "\nA="+T(line.t1)+" @"+P(source_a)+" known="+T(line.origin1_known_at)+

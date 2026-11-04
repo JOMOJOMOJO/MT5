@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "input_hashes": {
+    "reports/backtest/analysis/wave33_htf_channel_validation_20261028/entry_features.csv": "2b54c7ac53a4e747227fbbc73667e1b2e34749c8ad1dea749b66231ecbc60021",
+    "reports/backtest/analysis/wave33_winner_features_20261027/paths/metadata.csv": "23561530e24e4a6fd9e51f691916ce65b85f716584bc2116b8280fe2d4ed4eb9",
+    "reports/backtest/analysis/wave33_winner_features_20261027/paths/barrier_labels.csv": "d217a5a81066d9562affb1591152d520ada4e2bbcee2867dfe1326d0be123553",
+    "reports/backtest/analysis/wave33_winner_features_20261027/paths/labels_wide.csv": "a5e1a66a9f6da64576e5697a69114e67175c08e86cabcad37ff6fdc68ef33d98",
+    "reports/backtest/analysis/wave33_winner_features_20261027/paths/audit.json": "1697e8c29117fbe04e4e13e1714fce0a004c6d838e65b172c988ffcb4bd227b7",
+    "reports/backtest/analysis/wave33_htf_channels_20261028/reconstructed_features.csv": "a7cab8355336f00c9506e6aa17a3b868a9bf70013311b7a18fd52901fb310cab",
+    "tools/wave33_visual/channel_multiyear_statistics.py": "655d9628677b3cac118957265f807603034f8f757fe3d7d33aeb457c61406043"
+  },
+  "n_archival_entries": 1027,
+  "n_reused_discovery_entries": 100,
+  "primary_hypothesis": "H1 inside weaker than noninside available;operational exclusion inside retains unavailable",
+  "fixed_replication_gate": "all_2020_2023_2024_must_improve_same_exclusion_direction_with_coverage",
+  "historical_all_mean_r_changes_positive": false,
+  "historical_all_total_r_changes_positive": true,
+  "archive_exits": "v180_fixedRR1_extended_toward_W1_oppositeprofit",
+  "discovery_exits": "v192_half1R_stepSL_24h",
+  "cohorts_never_pooled": true,
+  "bootstraps": 2000,
+  "bootstrap_seed": 20261028,
+  "confidence": "Wilson win fractions;day-cluster CR1 t and percentile bootstrap actual-return contrast;not_causal",
+  "p_values": "one actual-return H1inside contrast per retrospective year;secondary Fisher descriptive;no filter promotion by p",
+  "label_bounds": "TP lower confirmedwins/all;upper includesTP-possible ambiguous andunknown-censored/all;timeout separate",
+  "price_cost_limits": "longBidOHLC;shortconstantentryspreadAskproxy;labels excludecommission_swap_gap_slippage;nativeactualNetRretainsoriginalaccounting",
+  "limitations": [
+    "accepted fills only;unfilled or otherwise skipped candidates unavailable",
+    "historical cohorts previously examined;not untouched prospective OOS",
+    "2020 generatedticks;2023/24EX5identityandtickqualityunverified",
+    "source-calendar coverage includesweekends;trade_dayscountsentrydaysonly",
+    "static removal attribution doesnotreconstructcapitalornewentryfeedback",
+    "actualvs1Rcrosswalkdoesnotidentifyanexitmechanism;pathlabelsignoresnativeexit"
+  ],
+  "no_mt5_launch": true,
+  "no_ea_changes": true
+}

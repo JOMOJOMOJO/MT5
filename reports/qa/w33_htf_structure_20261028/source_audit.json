@@ -1,0 +1,64 @@
+{
+  "status": "STATIC_BUILD_PASS",
+  "checks": {
+    "protected_hashes": {
+      "pass": true,
+      "count": 30,
+      "changed": []
+    },
+    "baseline_plan_unchanged": {
+      "pass": true
+    },
+    "observation_not_order_api": {
+      "pass": true
+    },
+    "void_snapshot_not_trade_gate": {
+      "pass": true
+    },
+    "observe_before_feed_closed_only": {
+      "pass": true
+    },
+    "finite_rays": {
+      "pass": true
+    },
+    "csv_header_data_count": {
+      "pass": true,
+      "field_counts": [
+        27,
+        27
+      ]
+    },
+    "channel_summary_uses_base_geometry": {
+      "pass": true
+    },
+    "preset_A": {
+      "pass": true
+    },
+    "preset_B": {
+      "pass": true
+    },
+    "compile_ea": {
+      "pass": true,
+      "result": "Result: 0 errors, 0 warnings, 15039 ms elapsed, cpu='X64 Regular'"
+    },
+    "compile_core_tests": {
+      "pass": true,
+      "result": "Result: 0 errors, 0 warnings, 1019 ms elapsed, cpu='X64 Regular'"
+    }
+  },
+  "binaries": {
+    "mql/Experts/Wave33HTFStructureVerifier.ex5": {
+      "sha256": "cbcc61e21bc4fde42401e6ce99a77b1b5961e44760b222ce7a8b9e42071eae57",
+      "bytes": 514302
+    },
+    "mql/Scripts/tests/Wave33HTFStructureTests.ex5": {
+      "sha256": "dc89d6967bc149ef0e96d8032304bc18d27443b9b9fe12386c2dec71c40e9e9c",
+      "bytes": 28852
+    }
+  },
+  "native_tests_executed": false,
+  "mt5_backtest_started": false,
+  "visual_review": "PENDING",
+  "baseline_trade_parity": "PENDING",
+  "limitation": "Source checks and compilation do not establish native fixture PASS, visual agreement, or trading performance."
+}

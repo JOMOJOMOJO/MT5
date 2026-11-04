@@ -1,0 +1,111 @@
+--- mql/Experts/Wave33HTFWave2SnapshotVerifier.mq5
++++ mql/Experts/Wave33HTFChannelSnapshotVerifier.mq5
+@@ -1,6 +1,6 @@
+ #property strict
+-#property version "1.96"
+-#property description "Wave33 static HTF snapshots at W2 reversal confirmation; native A/B provenance; v192 trading baseline."
++#property version "1.97"
++#property description "Wave33 W2 static HTF focus and paired channel boundaries; native A/B/C provenance; v192 trading baseline."
+ #include "../Include/Wave33Visual/Engine.mqh"
+ #include "../Include/Wave33Visual/ChopDisplay.mqh"
+ #include "../Include/Wave33Visual/Ledger.mqh"
+@@ -15,8 +15,9 @@
+ #include "../Include/Wave33Visual/DayTrade.mqh"
+ #include "../Include/Wave33Visual/DayTradePartial.mqh"
+ #include "../Include/Wave33Visual/H1EfficiencyTests.mqh"
+-#include "../Include/Wave33Visual/HTFWave2SnapshotObserver.mqh"
++#include "../Include/Wave33Visual/HTFChannelSnapshotObserver.mqh"
+ #include "../Include/Wave33Visual/HTFSnapshotTimingTests.mqh"
++#include "../Include/Wave33Visual/HTFChannelSelectionTests.mqh"
+ #include "../Include/Wave33Visual/HTFBreakoutPolicyTests.mqh"
+ #include "../Include/Wave33Visual/HTFStructureCoreTests.mqh"
+ 
+@@ -39,7 +40,8 @@
+ input int InpHTFRetestBars=12;
+ input int InpHTFWaveSnapshotHistory=3;
+ input bool InpHTFVerifySourcePoints=true; // Check actual native source candles only at capture.
+-input bool InpHTFFocusView=true; // Nearest diagonal per source TF; all lines still logged.
++input bool InpHTFFocusView=true; // Nearest diagonal plus confirmed channel pair; all context lines logged.
++input bool InpHTFChannelPairs=true; // Focus adds both channel boundaries; false retains the v196 focus selection.
+ input bool InpHTFChartBreaks=true; // Closed chart crossings are provisional observations only.
+ input bool InpHTFBreakMarkers=true;
+ input int InpHTFBreakHistory=4; // Most recent marker groups, not a winner/loser selection.
+@@ -72,7 +74,7 @@
+ input bool InpSkipBothConnectedWave1=true; // 両方が未発注なら、接続する逆①の古い側・新しい側を両方見送る（優先）。
+ input bool InpExitOnOppositeWave1=true; // 保有後に逆方向の青い①が確定したら、推定コスト込み損益がプラスの最初のティックで決済
+ input bool InpAuditOppositeExitTicks=false; // 決済待ち全ティックの監査CSV（検証用）
+-input ulong InpMagic=3322261031;
++input ulong InpMagic=3322261032;
+ input uint InpDeviationPoints=20;
+ input bool InpDraw=true;
+ input bool InpShowInfoPanel=false; // 左下の小さな凡例を表示
+@@ -82,7 +84,7 @@
+ input bool InpKeepObjects=true;
+ input bool InpScreenshots=false;
+ input int InpScreenshotLimit=12;
+-input string InpRunTag="wave33_htf_wave2_snapshot_v196";
++input string InpRunTag="wave33_htf_channel_snapshot_v197";
+ input bool InpChopDiagnostic=true; // 往復指標を記録。除外ON時はfalseでも必要な観測を継続する。
+ input bool InpSkipChoppyWave1=false; // true: ①内部の逆行合計/①値幅が0.5以上なら未発注シグナルを見送る。
+ input bool InpChopLabels=true; // Compact labels at knowledge availability, no panel.
+@@ -107,7 +109,7 @@
+ datetime g_session_cache_at=0;long g_weekend_end_msc=0;
+ CWave33ChopObserver g_chop;
+ CWave33PriorContext g_prior;
+-CWave33HTFWave2Observer g_htf;
++CWave33HTFChannelObserver g_htf;
+ CWave33Engine g_engine;
+ CWave33ChopDisplay g_display;
+ CWave33Ledger g_ledger;
+@@ -193,6 +195,7 @@
+    value+="|HTF_BREAK_VIEW_V1|"+(string)InpHTFFocusView+"|"+(string)InpHTFChartBreaks+"|"+(string)InpHTFBreakMarkers+"|"+(string)InpHTFBreakHistory;
+    value+="|WAVE1_FROZEN_STATIC_V1|"+(string)InpHTFWaveSnapshotHistory+"|"+(string)InpHTFVerifySourcePoints;
+    value+="|WAVE_SNAPSHOT_MOMENT_V2|"+(string)InpHTFCaptureMoment;
++   value+="|CHANNEL_PAIR_VIEW_V1|"+(string)InpHTFChannelPairs;
+    return W33Hash(value);
+   }
+ 
+@@ -624,7 +627,7 @@
+    int file=FileOpen(g_tag+"_config.csv",FILE_WRITE|FILE_CSV|FILE_ANSI|FILE_COMMON, ';',CP_UTF8);
+    if(file==INVALID_HANDLE){Print("Wave33 INIT_CONFIG_OPEN_FAILED symbol=",_Symbol," tag=",g_tag," error=",GetLastError());return false;}
+    FileWrite(file,"parameter","value");
+-   FileWrite(file,"version","1.0");FileWrite(file,"ea_version","1.96");FileWrite(file,"symbol",_Symbol);FileWrite(file,"upper_tf",EnumToString(g_upper));FileWrite(file,"lower_tf",EnumToString(g_lower));
++   FileWrite(file,"version","1.0");FileWrite(file,"ea_version","1.97");FileWrite(file,"symbol",_Symbol);FileWrite(file,"upper_tf",EnumToString(g_upper));FileWrite(file,"lower_tf",EnumToString(g_lower));
+    FileWrite(file,"resolved_run_tag",g_tag);
+    FileWrite(file,"chop_diagnostic",InpChopDiagnostic);FileWrite(file,"chop_labels",InpChopLabels);
+    FileWrite(file,"skip_choppy_wave1",InpSkipChoppyWave1);
+@@ -707,6 +710,9 @@
+    FileWrite(file,"htf_availability","bootstrap source history available at first update only; no historical break replay; old lines tested before new pivot feed; line known before tested source candle");
+    FileWrite(file,"htf_retest_assumption","OHLC-envelope overlap with closes on breakout side; candidate only; unknown intrabar moving-line intersection");
+    FileWrite(file,"htf_display","coloured projection starts at availability; optional grey source connectors are retrospective evidence; finite endpoints and current lines by default");
++   FileWrite(file,"htf_channel_pairs",InpHTFChannelPairs);
++   FileWrite(file,"htf_channel_pair_policy","focus: nearest diagonal plus matched BASE/PARALLEL; coincident focus merged as alias; at most 3/TF; no invented channel; full view unchanged");
++   FileWrite(file,"htf_channel_source_policy","real A/B base pivots, C opposite extreme; paired native checks before draw; static shared evidence once; no entry filter");
+    FileWrite(file,"htf_focus_view",InpHTFFocusView);FileWrite(file,"htf_chart_breaks",InpHTFChartBreaks);
+    FileWrite(file,"htf_break_markers",InpHTFBreakMarkers);FileWrite(file,"htf_break_history",InpHTFBreakHistory);
+    FileWrite(file,"htf_chart_break_policy","closed chart candle before HTF update; line known before chart candle; no bootstrap/gap replay; chart marker does not confirm source TF");
+@@ -720,12 +726,14 @@
+    FileWrite(file,"htf_focus_reference",InpHTFCaptureMoment==W33_HTF_W2_REVERSAL_CONFIRMED?
+       "signal entry reference; fallback W2 extreme if quote unavailable; all lines logged":"W1 peak; all lines logged");
+    FileWrite(file,"htf_static_display","source A/B dates and prices; grey retrospective connector; solid effective line from snapshot; no per-chart-bar redraw");
+-   FileWrite(file,"htf_csv_schema","v196: 29 columns with explicit CSV quoting; source point audit in separate 15-column CSV");
++   FileWrite(file,"htf_csv_schema","v197: 29 columns with explicit CSV quoting; source point audit in separate 15-column CSV");
+    FileWrite(file,"stops_level",SymbolInfoInteger(_Symbol,SYMBOL_TRADE_STOPS_LEVEL));FileWrite(file,"freeze_level",SymbolInfoInteger(_Symbol,SYMBOL_TRADE_FREEZE_LEVEL));
+    FileClose(file);return true;
+   }
+ int OnInit()
+   {
++   if(MQLInfoInteger(MQL_TESTER) && W33HTFRunChannelSelectionTests()!=0)
++     {Print("INIT_HTF_CHANNEL_SELECTION_TEST_FAILED");return INIT_FAILED;}
+    if(InpHTFCaptureMoment!=W33_HTF_W1_CONFIRMED && InpHTFCaptureMoment!=W33_HTF_W2_REVERSAL_CONFIRMED)
+      {Print("Wave33 HTF invalid capture moment");return INIT_PARAMETERS_INCORRECT;}
+    if(MQLInfoInteger(MQL_TESTER) && W33HTFRunSnapshotTimingTests()!=0)
+@@ -795,7 +803,7 @@
+    g_display.ConfigureReadability(InpReadableLabels);
+    if(!g_htf.Open(g_tag,g_prefix,InpHTFStructure,g_effective_draw && InpHTFDraw,InpHTFContext1,InpHTFContext2,
+       InpHTFSwingLeft,InpHTFSwingRight,InpHTFHistoryBars,InpHTFForwardChartBars,InpHTFTouchPoints,InpHTFRetestBars,
+-      InpHTFLabels,InpHTFSourceLinks,InpHTFKeepHistory,InpHTFFocusView,InpHTFChartBreaks,InpHTFBreakMarkers,InpHTFBreakHistory,InpHTFWaveSnapshotHistory,InpHTFVerifySourcePoints,InpHTFCaptureMoment))
++      InpHTFLabels,InpHTFSourceLinks,InpHTFKeepHistory,InpHTFFocusView,InpHTFChartBreaks,InpHTFBreakMarkers,InpHTFBreakHistory,InpHTFWaveSnapshotHistory,InpHTFVerifySourcePoints,InpHTFCaptureMoment,InpHTFChannelPairs))
+      {Print("INIT_HTF_OBSERVER_OPEN_FAILED");return INIT_FAILED;}
+    if(!g_chop.Open(g_tag,g_prefix,g_lower,InpChopDiagnostic,g_effective_draw && InpChopLabels,InpSkipChoppyWave1))
+      {Print("Wave33 INIT_CHOP_CSV_OPEN_FAILED tag=",g_tag," error=",GetLastError());g_ledger.Close();return INIT_FAILED;}

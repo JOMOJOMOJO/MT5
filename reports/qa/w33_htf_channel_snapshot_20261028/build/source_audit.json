@@ -1,0 +1,130 @@
+{
+  "status": "STATIC_BUILD_PASS",
+  "checks": {
+    "protected_old_files": {
+      "pass": true,
+      "count": 67,
+      "changed": []
+    },
+    "trade_plan_identical": {
+      "pass": true,
+      "baseline_sha256": "daaa5e23fa91583e0a772163f134306f8ef736c89d019fb00710fd1514bbb391",
+      "target_sha256": "daaa5e23fa91583e0a772163f134306f8ef736c89d019fb00710fd1514bbb391",
+      "scope": "exact source section; no native trade-parity replay"
+    },
+    "trade_handle_signal_identical": {
+      "pass": true,
+      "baseline_sha256": "bb13b061e5fc3eef249ccfaf45871e67e9b5d2ff3c72e8155380891c97c99aec",
+      "target_sha256": "bb13b061e5fc3eef249ccfaf45871e67e9b5d2ff3c72e8155380891c97c99aec",
+      "scope": "exact source section; no native trade-parity replay"
+    },
+    "trade_closed_bar_feed_identical": {
+      "pass": true,
+      "baseline_sha256": "66ece69529b7042b95977f5bd5f5e56e8dd627ed4c1db88db7fac3cc9f979fac",
+      "target_sha256": "66ece69529b7042b95977f5bd5f5e56e8dd627ed4c1db88db7fac3cc9f979fac",
+      "scope": "exact source section; no native trade-parity replay"
+    },
+    "trade_opposite_exits_identical": {
+      "pass": true,
+      "baseline_sha256": "bdd596fcd69214872fcb5867d64cd1be8a95c4bd35c54d70f52513eb013e01da",
+      "target_sha256": "bdd596fcd69214872fcb5867d64cd1be8a95c4bd35c54d70f52513eb013e01da",
+      "scope": "exact source section; no native trade-parity replay"
+    },
+    "all_signal_line_channel_context_preserved": {
+      "pass": true,
+      "scope": "SIGNAL_LINE_CONTEXT and SIGNAL_CHANNEL_CONTEXT retained for all lines regardless of focus"
+    },
+    "default_observation_only": {
+      "pass": true
+    },
+    "paired_selection_and_coincident_alias": {
+      "pass": true,
+      "scope": "at most nearest plus one valid matched pair; no channel manufactured; focus alias retained in detail"
+    },
+    "native_sources_verified_before_draw": {
+      "pass": true,
+      "scope": "source-point audit code wired, default ON; no v197 runtime source checks executed"
+    },
+    "static_source_and_shared_pair_evidence": {
+      "pass": true,
+      "scope": "fixed captions and common A/B/C evidence; no tick-driven layout; visual review pending"
+    },
+    "causal_signal_snapshot_and_prospective_breaks": {
+      "pass": true
+    },
+    "no_order_decisions_in_new_observation_code": {
+      "pass": true
+    },
+    "csv_29_15_preserved": {
+      "pass": true,
+      "counts": {
+        "m_file": [
+          29,
+          29
+        ],
+        "m_points_file": [
+          15,
+          15
+        ]
+      }
+    },
+    "preset_A": {
+      "pass": true,
+      "unknown_inputs": [],
+      "required": {
+        "InpPattern": "0",
+        "InpHTFChannelPairs": "true",
+        "InpHTFCaptureMoment": "1",
+        "InpHTFSourceLinks": "true",
+        "InpHTFVerifySourcePoints": "true",
+        "InpReadableLabels": "false",
+        "InpEnableTesterOrders": "false",
+        "InpMagic": "3322261032"
+      }
+    },
+    "preset_B": {
+      "pass": true,
+      "unknown_inputs": [],
+      "required": {
+        "InpPattern": "1",
+        "InpHTFChannelPairs": "true",
+        "InpHTFCaptureMoment": "1",
+        "InpHTFSourceLinks": "true",
+        "InpHTFVerifySourcePoints": "true",
+        "InpReadableLabels": "false",
+        "InpEnableTesterOrders": "false",
+        "InpMagic": "3322261032"
+      }
+    },
+    "synthetic_fixtures_wired": {
+      "pass": true,
+      "fixture_checks_in_source": 14,
+      "native_execution": false
+    },
+    "compile_ea": {
+      "pass": true,
+      "result": "Result: 0 errors, 0 warnings, 17429 ms elapsed, cpu='X64 Regular'",
+      "source": "mql/Experts/Wave33HTFChannelSnapshotVerifier.mq5",
+      "binary": "mql/Experts/Wave33HTFChannelSnapshotVerifier.ex5",
+      "binary_sha256": "95ba3da76999a2218d27edd506d9df280dee98622ca6ef3f1c3f402a2cc45426",
+      "fresh_for_sources": true,
+      "native_execution": false
+    },
+    "compile_selection_tests": {
+      "pass": true,
+      "result": "Result: 0 errors, 0 warnings, 635 ms elapsed, cpu='X64 Regular'",
+      "source": "mql/Scripts/tests/Wave33HTFChannelSelectionTests.mq5",
+      "binary": "mql/Scripts/tests/Wave33HTFChannelSelectionTests.ex5",
+      "binary_sha256": "d6320f499c6aeebdf1317df5a5bac7c6407fa617969e9cb6495dfedad422184b",
+      "fresh_for_sources": true,
+      "native_execution": false
+    }
+  },
+  "failed": [],
+  "mt5_backtest_started": false,
+  "native_runtime_executed": false,
+  "native_test_execution": "NOT_EXECUTED",
+  "visual_review": "PENDING",
+  "trade_parity_replay": "NOT_EXECUTED",
+  "profitability_or_filter_adoption": "NOT_CLAIMED"
+}

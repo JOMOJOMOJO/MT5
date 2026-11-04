@@ -1,0 +1,335 @@
+{
+  "selected_positions": 4,
+  "native_execution_started": false,
+  "selection": "Current2025 primary constant-entry-spread SHORT fixed1R CONFIRMED_WIN but actual_net_r<0",
+  "cash_totals": {
+    "price_profit_cash": -1.04,
+    "commission_cash": -4.92,
+    "swap_cash": 0.0,
+    "fee_cash": 0.0,
+    "net_cash": -5.96,
+    "net_r": -0.1290432133967823
+  },
+  "findings": "All four close exactly half near +1R, retain original SL on remainder, then stop with small adverse fill difference; commissions dominate small net losses but price P&L is also slightly negative.",
+  "causal_scope": "Existing chronological deal and management logs; retrospective attribution, no counterfactual exit implementation.",
+  "not_fee_only_exactly": true,
+  "interpretation": "Relabeling these four as price breakeven or barrier wins improves a reported win rate only; it does not improve native realized cash. Alternative full exit or SL changes need a fixed executable comparison including lost runners and costs.",
+  "source_rows": [
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/off/source/w33h1fm_20261027_013515_UTC_d6dba4c3_off_config.csv",
+      "sha256": "cabe8c5d59579b117990125f099fb018d5024d740338afa64778993646f8130b",
+      "bytes": 7433,
+      "source_kind": "config",
+      "account_currency": "USD",
+      "partial_at_r": "1.0",
+      "step_start_r": "1.5",
+      "step_size_r": "0.5",
+      "step_lag_r": "0.5"
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/off/source/w33h1fm_20261027_013515_UTC_d6dba4c3_off_raw_deals.csv",
+      "sha256": "1225715e1c5456de53eebc0149e5ef9be35f0d277a380e8bd00e65581f64716b",
+      "bytes": 38489,
+      "source_kind": "raw_deals",
+      "rows": 175,
+      "unescaped_reason_rows_reassembled": 0,
+      "selected_rows": 9
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/off/source/w33h1fm_20261027_013515_UTC_d6dba4c3_off_partial.csv",
+      "sha256": "148c8ed17885d69e37dbb30acf6509f21f080e0a8f817a9620c4dad953e506d1",
+      "bytes": 82888,
+      "source_kind": "partial",
+      "rows": 268,
+      "unescaped_reason_rows_reassembled": 153,
+      "selected_rows": 18
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/off/source/w33h1fm_20261027_013515_UTC_d6dba4c3_off_daytrade.csv",
+      "sha256": "386664ae55bbd8fe62d0fc9721a84c539ebff8223bcecb9cd9fa314abd3d1811",
+      "bytes": 120537,
+      "source_kind": "daytrade",
+      "rows": 365,
+      "unescaped_reason_rows_reassembled": 118,
+      "selected_rows": 9
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/off/source/w33h1fm_20261027_013515_UTC_d6dba4c3_off_events.csv",
+      "sha256": "26ac32a33c8e0bd9c6bbf892af3fb53aeeddca51a766466ca1d0808c678d57fd",
+      "bytes": 33024113,
+      "source_kind": "events",
+      "rows": 26914,
+      "unescaped_reason_rows_reassembled": 0,
+      "selected_rows": 12
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/analysis/positions.csv",
+      "sha256": "0890dfb04b770d99072153c68bdcd47e592fee16995def6a07329b8f72180218",
+      "bytes": 30078,
+      "source_kind": "positions",
+      "rows": 107,
+      "selected_rows": 3
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/off/source/w33h1_20261027_005658_UTC_0796b021_off_config.csv",
+      "sha256": "a5be37a4a7adcea92feba1b5029f173142dd507d64626fcc4de42462516c313b",
+      "bytes": 7431,
+      "source_kind": "config",
+      "account_currency": "USD",
+      "partial_at_r": "1.0",
+      "step_start_r": "1.5",
+      "step_size_r": "0.5",
+      "step_lag_r": "0.5"
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/off/source/w33h1_20261027_005658_UTC_0796b021_off_raw_deals.csv",
+      "sha256": "c4855001651cebc6abd38b1394882dc496c124677244301f7b81b1977458cf1e",
+      "bytes": 14442,
+      "source_kind": "raw_deals",
+      "rows": 66,
+      "unescaped_reason_rows_reassembled": 0,
+      "selected_rows": 3
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/off/source/w33h1_20261027_005658_UTC_0796b021_off_partial.csv",
+      "sha256": "a9fe45d8d4cf59460a8e126142b7db041b8f2345481bf8d6b87def4db2b46bf1",
+      "bytes": 22021,
+      "source_kind": "partial",
+      "rows": 69,
+      "unescaped_reason_rows_reassembled": 45,
+      "selected_rows": 6
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/off/source/w33h1_20261027_005658_UTC_0796b021_off_daytrade.csv",
+      "sha256": "d8a5c7549845ff60f6ff7ec0a6632328df639c846b37154b3056f9b53a51119c",
+      "bytes": 39888,
+      "source_kind": "daytrade",
+      "rows": 120,
+      "unescaped_reason_rows_reassembled": 42,
+      "selected_rows": 3
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/off/source/w33h1_20261027_005658_UTC_0796b021_off_events.csv",
+      "sha256": "9620f1ad06e4b4ce437d225453174c9021763fcb35c74a02b91374dda96ad060",
+      "bytes": 16881450,
+      "source_kind": "events",
+      "rows": 13965,
+      "unescaped_reason_rows_reassembled": 0,
+      "selected_rows": 4
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/analysis/positions.csv",
+      "sha256": "7c4bd894e2476c4972b94e4144bc57e25c7fe753c3e705fc534e5139142763cb",
+      "bytes": 12445,
+      "source_kind": "positions",
+      "rows": 45,
+      "selected_rows": 1
+    }
+  ],
+  "source_before": [
+    {
+      "path": "reports/backtest/analysis/wave33_winner_features_20261027/paths/barrier_labels.csv",
+      "sha256": "d217a5a81066d9562affb1591152d520ada4e2bbcee2867dfe1326d0be123553",
+      "bytes": 2503952
+    },
+    {
+      "path": "reports/backtest/analysis/wave33_winner_features_20261027/paths/metadata.csv",
+      "sha256": "23561530e24e4a6fd9e51f691916ce65b85f716584bc2116b8280fe2d4ed4eb9",
+      "bytes": 445814
+    },
+    {
+      "path": "reports/backtest/analysis/wave33_regime_diagnosis_20261027/source_manifest.json",
+      "sha256": "d1993c2712b8a8ff45181e7c206028e035f2d4530a101080a41d88c9c21b46ae",
+      "bytes": 7544
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/off/source/w33h1fm_20261027_013515_UTC_d6dba4c3_off_config.csv",
+      "sha256": "cabe8c5d59579b117990125f099fb018d5024d740338afa64778993646f8130b",
+      "bytes": 7433
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/off/source/w33h1fm_20261027_013515_UTC_d6dba4c3_off_raw_deals.csv",
+      "sha256": "1225715e1c5456de53eebc0149e5ef9be35f0d277a380e8bd00e65581f64716b",
+      "bytes": 38489
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/off/source/w33h1fm_20261027_013515_UTC_d6dba4c3_off_partial.csv",
+      "sha256": "148c8ed17885d69e37dbb30acf6509f21f080e0a8f817a9620c4dad953e506d1",
+      "bytes": 82888
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/off/source/w33h1fm_20261027_013515_UTC_d6dba4c3_off_daytrade.csv",
+      "sha256": "386664ae55bbd8fe62d0fc9721a84c539ebff8223bcecb9cd9fa314abd3d1811",
+      "bytes": 120537
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/off/source/w33h1fm_20261027_013515_UTC_d6dba4c3_off_events.csv",
+      "sha256": "26ac32a33c8e0bd9c6bbf892af3fb53aeeddca51a766466ca1d0808c678d57fd",
+      "bytes": 33024113
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/analysis/positions.csv",
+      "sha256": "0890dfb04b770d99072153c68bdcd47e592fee16995def6a07329b8f72180218",
+      "bytes": 30078
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/off/source/w33h1_20261027_005658_UTC_0796b021_off_config.csv",
+      "sha256": "a5be37a4a7adcea92feba1b5029f173142dd507d64626fcc4de42462516c313b",
+      "bytes": 7431
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/off/source/w33h1_20261027_005658_UTC_0796b021_off_raw_deals.csv",
+      "sha256": "c4855001651cebc6abd38b1394882dc496c124677244301f7b81b1977458cf1e",
+      "bytes": 14442
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/off/source/w33h1_20261027_005658_UTC_0796b021_off_partial.csv",
+      "sha256": "a9fe45d8d4cf59460a8e126142b7db041b8f2345481bf8d6b87def4db2b46bf1",
+      "bytes": 22021
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/off/source/w33h1_20261027_005658_UTC_0796b021_off_daytrade.csv",
+      "sha256": "d8a5c7549845ff60f6ff7ec0a6632328df639c846b37154b3056f9b53a51119c",
+      "bytes": 39888
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/off/source/w33h1_20261027_005658_UTC_0796b021_off_events.csv",
+      "sha256": "9620f1ad06e4b4ce437d225453174c9021763fcb35c74a02b91374dda96ad060",
+      "bytes": 16881450
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/analysis/positions.csv",
+      "sha256": "7c4bd894e2476c4972b94e4144bc57e25c7fe753c3e705fc534e5139142763cb",
+      "bytes": 12445
+    }
+  ],
+  "source_after": [
+    {
+      "path": "reports/backtest/analysis/wave33_winner_features_20261027/paths/barrier_labels.csv",
+      "sha256": "d217a5a81066d9562affb1591152d520ada4e2bbcee2867dfe1326d0be123553",
+      "bytes": 2503952
+    },
+    {
+      "path": "reports/backtest/analysis/wave33_winner_features_20261027/paths/metadata.csv",
+      "sha256": "23561530e24e4a6fd9e51f691916ce65b85f716584bc2116b8280fe2d4ed4eb9",
+      "bytes": 445814
+    },
+    {
+      "path": "reports/backtest/analysis/wave33_regime_diagnosis_20261027/source_manifest.json",
+      "sha256": "d1993c2712b8a8ff45181e7c206028e035f2d4530a101080a41d88c9c21b46ae",
+      "bytes": 7544
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/off/source/w33h1fm_20261027_013515_UTC_d6dba4c3_off_config.csv",
+      "sha256": "cabe8c5d59579b117990125f099fb018d5024d740338afa64778993646f8130b",
+      "bytes": 7433
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/off/source/w33h1fm_20261027_013515_UTC_d6dba4c3_off_raw_deals.csv",
+      "sha256": "1225715e1c5456de53eebc0149e5ef9be35f0d277a380e8bd00e65581f64716b",
+      "bytes": 38489
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/off/source/w33h1fm_20261027_013515_UTC_d6dba4c3_off_partial.csv",
+      "sha256": "148c8ed17885d69e37dbb30acf6509f21f080e0a8f817a9620c4dad953e506d1",
+      "bytes": 82888
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/off/source/w33h1fm_20261027_013515_UTC_d6dba4c3_off_daytrade.csv",
+      "sha256": "386664ae55bbd8fe62d0fc9721a84c539ebff8223bcecb9cd9fa314abd3d1811",
+      "bytes": 120537
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/off/source/w33h1fm_20261027_013515_UTC_d6dba4c3_off_events.csv",
+      "sha256": "26ac32a33c8e0bd9c6bbf892af3fb53aeeddca51a766466ca1d0808c678d57fd",
+      "bytes": 33024113
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025febmar/20261027_013515_UTC_d6dba4c3/analysis/positions.csv",
+      "sha256": "0890dfb04b770d99072153c68bdcd47e592fee16995def6a07329b8f72180218",
+      "bytes": 30078
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/off/source/w33h1_20261027_005658_UTC_0796b021_off_config.csv",
+      "sha256": "a5be37a4a7adcea92feba1b5029f173142dd507d64626fcc4de42462516c313b",
+      "bytes": 7431
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/off/source/w33h1_20261027_005658_UTC_0796b021_off_raw_deals.csv",
+      "sha256": "c4855001651cebc6abd38b1394882dc496c124677244301f7b81b1977458cf1e",
+      "bytes": 14442
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/off/source/w33h1_20261027_005658_UTC_0796b021_off_partial.csv",
+      "sha256": "a9fe45d8d4cf59460a8e126142b7db041b8f2345481bf8d6b87def4db2b46bf1",
+      "bytes": 22021
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/off/source/w33h1_20261027_005658_UTC_0796b021_off_daytrade.csv",
+      "sha256": "d8a5c7549845ff60f6ff7ec0a6632328df639c846b37154b3056f9b53a51119c",
+      "bytes": 39888
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/off/source/w33h1_20261027_005658_UTC_0796b021_off_events.csv",
+      "sha256": "9620f1ad06e4b4ce437d225453174c9021763fcb35c74a02b91374dda96ad060",
+      "bytes": 16881450
+    },
+    {
+      "path": "reports/backtest/runs/wave33_h1er_2025jan/20261027_005658_UTC_0796b021/analysis/positions.csv",
+      "sha256": "7c4bd894e2476c4972b94e4144bc57e25c7fe753c3e705fc534e5139142763cb",
+      "bytes": 12445
+    }
+  ],
+  "all_sources_unchanged": true,
+  "case_checks": [
+    {
+      "sample_id": "native_jan|W33_XAUUSD+_5_1_SHORT_1736341200_29",
+      "deal_rows": 3,
+      "partial_rows": 6,
+      "daytrade_rows": 3,
+      "execution_event_rows": 4,
+      "chronological_fill_sequence": true,
+      "exact_half_volume": true,
+      "no_step_sl_activation_before_1p5r": true,
+      "native_cash_and_r_reconciled": true
+    },
+    {
+      "sample_id": "native_febmar|W33_XAUUSD+_5_1_SHORT_1739524800_54",
+      "deal_rows": 3,
+      "partial_rows": 6,
+      "daytrade_rows": 3,
+      "execution_event_rows": 4,
+      "chronological_fill_sequence": true,
+      "exact_half_volume": true,
+      "no_step_sl_activation_before_1p5r": true,
+      "native_cash_and_r_reconciled": true
+    },
+    {
+      "sample_id": "native_febmar|W33_XAUUSD+_5_1_SHORT_1739847600_65",
+      "deal_rows": 3,
+      "partial_rows": 6,
+      "daytrade_rows": 3,
+      "execution_event_rows": 4,
+      "chronological_fill_sequence": true,
+      "exact_half_volume": true,
+      "no_step_sl_activation_before_1p5r": true,
+      "native_cash_and_r_reconciled": true
+    },
+    {
+      "sample_id": "native_febmar|W33_XAUUSD+_5_1_SHORT_1741655400_154",
+      "deal_rows": 3,
+      "partial_rows": 6,
+      "daytrade_rows": 3,
+      "execution_event_rows": 4,
+      "chronological_fill_sequence": true,
+      "exact_half_volume": true,
+      "no_step_sl_activation_before_1p5r": true,
+      "native_cash_and_r_reconciled": true
+    }
+  ],
+  "limitations": [
+    "Fixed1R short barrier uses constant entry-spread proxy; native raw deals are authoritative for actual P&L.",
+    "Original partial/daytrade CSV reason cells contain unescaped semicolons; only analysis copies reassemble excess columns inside reason, preserving numeric suffix and source physical row.",
+    "Broker clock/UTC mapping is unverified; ISO time strings are arithmetic formatting of supplied MT5 timestamps, not timezone verification."
+  ]
+}

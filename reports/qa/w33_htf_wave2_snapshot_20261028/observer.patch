@@ -1,0 +1,146 @@
+--- HTFWaveSnapshotObserver.mqh
++++ HTFWave2SnapshotObserver.mqh
+@@ -1,11 +1,12 @@
+-#ifndef WAVE33_HTF_WAVE_SNAPSHOT_OBSERVER_MQH
+-#define WAVE33_HTF_WAVE_SNAPSHOT_OBSERVER_MQH
++#ifndef WAVE33_HTF_WAVE2_SNAPSHOT_OBSERVER_MQH
++#define WAVE33_HTF_WAVE2_SNAPSHOT_OBSERVER_MQH
+ #include "HTFStructureCore.mqh"
+ #include "Types.mqh"
+ #include "HTFBreakoutPolicy.mqh"
+ #include "HTFBreakoutDisplay.mqh"
+-#include "HTFWaveSnapshotDisplay.mqh"
++#include "HTFWave2SnapshotDisplay.mqh"
+ #include "CSVCell.mqh"
++#include "HTFSnapshotTiming.mqh"
+ 
+ // Observation only: no calls to the entry engine, no order/filter decisions.
+ struct W33HTFWatch
+@@ -30,7 +31,7 @@
+    bool active;
+   };
+ 
+-class CWave33HTFWaveObserver
++class CWave33HTFWave2Observer
+   {
+ private:
+    CWave33HTFCore m_core[2];
+@@ -46,11 +47,12 @@
+    CWave33HTFBreakDisplay m_break_view;
+    bool m_focus,m_chart_breaks,m_layout_dirty;
+    datetime m_chart_seen_open,m_chart_last_closed;
+-   CWave33HTFWaveSnapshotDisplay m_wave_view;
++   CWave33HTFWave2SnapshotDisplay m_wave_view;
+    W33HTFFrozenLine m_frozen[];
+    W33HTFSnapshotLane m_snapshot_lanes[2];
+    bool m_verify_sources;
+    int m_points_file;
++   W33HTFSnapshotMoment m_capture_moment;
+ 
+    string T(const datetime at) const{return at>0?TimeToString(at,TIME_DATE|TIME_SECONDS):"";}
+    string N(const double value) const{return MathIsValidNumber(value)?DoubleToString(value,12):"NA";}
+@@ -87,7 +89,7 @@
+          m_snapshot_lanes[lane].revision==frozen.revision && frozen.captured_at<=bar.time && bar.closed_at<=frozen.expires;
+      }
+    string FrozenDetail(const W33HTFFrozenLine &frozen) const
+-     {return "snapshot_at="+T(frozen.captured_at)+" revision="+IntegerToString(frozen.revision)+" fixed_line_id="+Key(frozen.line)+" filter=OFF";}
++     {return "snapshot_at="+T(frozen.captured_at)+" stage="+W33HTFSnapshotStageLabel(m_capture_moment)+" revision="+IntegerToString(frozen.revision)+" fixed_line_id="+Key(frozen.line)+" filter=OFF";}
+    bool VerifyPoint(const W33Setup &setup,const W33HTFLine &line,const datetime at,const string role,
+                     const datetime source_at,const double price,const datetime known_at,const bool high)
+      {
+@@ -136,7 +138,8 @@
+          int direction=W33HTFClosedCross(frozen.line,bar,m_previous_close[frame],m_last_closed[frame],m_touch);
+          if(direction==0)continue;
+          double level=0;if(!W33HTFLineValue(frozen.line,bar.closed_at,level))continue;
+-         Write(direction>0?"WAVE1_SOURCE_CLOSE_BREAK_UP":"WAVE1_SOURCE_CLOSE_BREAK_DOWN",frozen.line,bar.known_at,bar.closed_at,
++         string stage=m_capture_moment==W33_HTF_W1_CONFIRMED?"WAVE1":"WAVE2";
++         Write(stage+(direction>0?"_SOURCE_CLOSE_BREAK_UP":"_SOURCE_CLOSE_BREAK_DOWN"),frozen.line,bar.known_at,bar.closed_at,
+             frozen.setup_id,bar.close,level,0,"FROZEN_SOURCE_CONFIRMED",FrozenDetail(frozen));
+          m_break_view.Event(frozen.line,bar,direction,true);
+         }
+@@ -246,11 +249,12 @@
+         }
+      }
+ public:
+-   CWave33HTFWaveObserver(){m_file=INVALID_HANDLE;m_points_file=INVALID_HANDLE;m_enabled=false;m_draw=false;m_dirty=false;}
++   CWave33HTFWave2Observer(){m_file=INVALID_HANDLE;m_points_file=INVALID_HANDLE;m_enabled=false;m_draw=false;m_dirty=false;}
+    bool Open(const string tag,const string prefix,const bool enabled,const bool draw,const ENUM_TIMEFRAMES first,
+              const ENUM_TIMEFRAMES second,const int left,const int right,const int history,const int extend,
+              const double touch_points,const int retest_bars,const bool labels,const bool sources,const bool keep_history,
+-             const bool focus,const bool chart_breaks,const bool markers,const int break_history,const int snapshot_history,const bool verify_sources)
++             const bool focus,const bool chart_breaks,const bool markers,const int break_history,const int snapshot_history,const bool verify_sources,
++             const W33HTFSnapshotMoment capture_moment)
+      {
+       m_enabled=enabled;m_tag=tag;m_prefix=prefix+"HTF_";m_draw=draw && enabled;m_dirty=false;
+       m_tf[0]=first;m_tf[1]=second;m_history=history;m_extend=extend;m_touch=touch_points*_Point;
+@@ -258,12 +262,14 @@
+       m_focus=focus;m_chart_breaks=chart_breaks;m_layout_dirty=false;m_chart_seen_open=0;m_chart_last_closed=0;
+       m_break_view.Configure(m_prefix,m_draw && markers,focus,break_history);
+       m_verify_sources=verify_sources;ArrayResize(m_frozen,0);for(int lane=0;lane<2;lane++)ZeroMemory(m_snapshot_lanes[lane]);
+-      m_wave_view.Configure(prefix,m_draw,labels,sources,snapshot_history,extend);
++      m_capture_moment=capture_moment;
++      m_wave_view.Configure(prefix,m_draw,labels,sources,snapshot_history,extend,W33HTFSnapshotStageLabel(capture_moment));
+       ArrayInitialize(m_last,0);ArrayInitialize(m_last_closed,0);ArrayInitialize(m_previous_close,0);
+       ArrayInitialize(m_open_seen,0);ArrayInitialize(m_primed,false);ArrayResize(m_watches,0);
+       m_chart_open_seen=0;for(int i=0;i<2;i++)m_signature[i]="";
+       if(!enabled)return true;
+-      if(first==second || first==PERIOD_CURRENT || second==PERIOD_CURRENT || first==PERIOD_MN1 || second==PERIOD_MN1 || history<left+right+3 || history>2000 ||
++      if((capture_moment!=W33_HTF_W1_CONFIRMED && capture_moment!=W33_HTF_W2_REVERSAL_CONFIRMED) ||
++         first==second || first==PERIOD_CURRENT || second==PERIOD_CURRENT || first==PERIOD_MN1 || second==PERIOD_MN1 || history<left+right+3 || history>2000 ||
+          extend<1 || extend>10000 || snapshot_history<1 || snapshot_history>100 || retest_bars<1 || retest_bars>200 || break_history<1 || break_history>64 ||
+          !MathIsValidNumber(touch_points) || touch_points<0)return false;
+       for(int i=0;i<2;i++)if(!m_core[i].Configure(m_tf[i],left,right,history))return false;
+@@ -282,11 +288,12 @@
+      {
+       if(!m_enabled || event.setup.setup_id=="" || (event.setup.direction!=1 && event.setup.direction!=-1))return;
+       int lane=event.setup.direction>0?0:1;
+-      bool capture=event.event_type=="WAVE1_PEAK_CONFIRMED" || event.event_type=="WAVE1_EXTENDED_CONFIRMED";
++      bool capture=W33HTFShouldCapture(m_capture_moment,event);
+       if(!capture)
+         {
+          if(m_snapshot_lanes[lane].setup_id==event.setup.setup_id && m_snapshot_lanes[lane].active &&
+-            (event.event_type=="INVALIDATE" || event.event_type=="SKIP" || event.event_type=="EXIT" || event.event_type=="TEST_END"))
++            (event.event_type=="INVALIDATE" || event.event_type=="SKIP" || event.event_type=="EXIT" || event.event_type=="TEST_END" ||
++             event.event_type=="WAVE1_EXTENSION_STARTED"))
+             m_snapshot_lanes[lane].active=false;
+          return;
+         }
+@@ -298,7 +305,11 @@
+       ArrayResize(m_frozen,keep);
+       m_snapshot_lanes[lane].setup_id=setup.setup_id;m_snapshot_lanes[lane].revision=setup.wave1_revision;
+       m_snapshot_lanes[lane].captured_at=at;m_snapshot_lanes[lane].active=true;
+-      double reference=setup.wave1_peak_price;
++      bool wave2=m_capture_moment==W33_HTF_W2_REVERSAL_CONFIRMED;
++      string stage=wave2?"WAVE2":"WAVE1";
++      double reference=wave2 && W33HTFValidPrice(setup.entry_price)?setup.entry_price:(wave2?setup.wave2_extreme_price:setup.wave1_peak_price);
++      string reference_kind=wave2?(W33HTFValidPrice(setup.entry_price)?"SIGNAL_ENTRY_REFERENCE":"WAVE2_EXTREME_FALLBACK"):"WAVE1_PEAK";
++      double risk=wave2 && setup.risk_points>0?setup.risk_points*_Point:0;
+       int chart_seconds=PeriodSeconds((ENUM_TIMEFRAMES)_Period);if(chart_seconds<=0)chart_seconds=60;
+       for(int frame=0;frame<2;frame++)
+         {
+@@ -306,19 +317,22 @@
+          if(chosen<0)
+            {
+             W33HTFLine blank;ZeroMemory(blank);blank.tf=m_tf[frame];
+-            Write("WAVE1_LINES_UNAVAILABLE",blank,at,m_last_closed[frame],setup.setup_id,reference,0,0,"UNAVAILABLE","no confirmed geometry at blue wave1 publication");continue;
++            Write(stage+"_LINES_UNAVAILABLE",blank,at,m_last_closed[frame],setup.setup_id,reference,0,0,"UNAVAILABLE","no confirmed geometry at selected snapshot event");continue;
+            }
+          for(int i=0;i<ArraySize(lines);i++)
+            {
+             W33HTFLine line=lines[i];if(line.known_at>at || (m_focus && i!=chosen))continue;
+             double level=0;if(!W33HTFLineValue(line,at,level))continue;
+             if(!VerifySources(setup,line,at))
+-              {Write("WAVE1_LINE_SOURCE_UNAVAILABLE",line,at,m_last_closed[frame],setup.setup_id,reference,level,0,"UNAVAILABLE","native source point audit failed; line not drawn; no entry filter");continue;}
++              {Write(stage+"_LINE_SOURCE_UNAVAILABLE",line,at,m_last_closed[frame],setup.setup_id,reference,level,risk,"UNAVAILABLE","native source point audit failed; line not drawn; no entry filter");continue;}
+             int n=ArraySize(m_frozen);ArrayResize(m_frozen,n+1);
+             m_frozen[n].line=line;m_frozen[n].setup_id=setup.setup_id;m_frozen[n].revision=setup.wave1_revision;
+             m_frozen[n].direction=setup.direction;m_frozen[n].frame=frame;m_frozen[n].captured_at=at;
+             m_frozen[n].expires=(datetime)((long)at+(long)m_extend*chart_seconds);
+-            Write("WAVE1_LINE_SNAPSHOT",line,at,m_last_closed[frame],setup.setup_id,reference,level,0,"FROZEN_AT_WAVE1",FrozenDetail(m_frozen[n]));
++            string detail=FrozenDetail(m_frozen[n])+" capture_event="+event.event_type+" focus_reference="+reference_kind+
++               " wave2_extreme_at="+T(setup.wave2_extreme_time)+" wave2_known_at="+T(setup.wave2_extreme_known_at)+" wave2_price="+N(setup.wave2_extreme_price);
++            if(risk>0)detail+=" direction="+IntegerToString(setup.direction)+" trade_room_r="+N(setup.direction*(level-reference)/risk);
++            Write(stage+"_LINE_SNAPSHOT",line,at,m_last_closed[frame],setup.setup_id,reference,level,risk,wave2?"FROZEN_AT_WAVE2_REVERSAL":"FROZEN_AT_WAVE1",detail);
+             m_wave_view.Capture(setup,line,at);
+            }
+         }

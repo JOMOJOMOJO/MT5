@@ -1,0 +1,44 @@
+[
+  {
+    "source_physical_row": 1523,
+    "event": "LINE_AVAILABLE",
+    "observed_at": "2025.01.13 23:00:00",
+    "expected_columns": 29,
+    "actual_split_columns": 30,
+    "extra_columns": 1,
+    "restored_detail": "latest confirmed pivot construction; no replayed break signals",
+    "normalized_tail": [
+      "PERIOD_H1",
+      "2025.01.13 23:00:00",
+      "OBSERVATION_ONLY"
+    ]
+  },
+  {
+    "source_physical_row": 1526,
+    "event": "CHART_CLOSE_BREAK_DOWN",
+    "observed_at": "2025.01.13 23:41:00",
+    "expected_columns": 29,
+    "actual_split_columns": 32,
+    "extra_columns": 3,
+    "restored_detail": "chart_tf=M1; closed chart crossing only; source TF not confirmed; no entry permission",
+    "normalized_tail": [
+      "PERIOD_M1",
+      "2025.01.13 23:41:00",
+      "OBSERVATION_ONLY"
+    ]
+  },
+  {
+    "source_physical_row": 1528,
+    "event": "CLOSE_BREAK_DOWN",
+    "observed_at": "2025.01.14 00:00:00",
+    "expected_columns": 29,
+    "actual_split_columns": 30,
+    "extra_columns": 1,
+    "restored_detail": "line existed before tested candle; closed-source candle crossing",
+    "normalized_tail": [
+      "PERIOD_H1",
+      "2025.01.14 00:00:00",
+      "OBSERVATION_ONLY"
+    ]
+  }
+]

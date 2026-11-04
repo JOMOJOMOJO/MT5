@@ -1,0 +1,129 @@
+--- mql/Experts/Wave33H1BreakoutWaitVerifier.mq5
++++ mql/Experts/Wave33HTFHumanLinesVerifier.mq5
+@@ -1,6 +1,6 @@
+ #property strict
+-#property version "1.98"
+-#property description "Wave33 native H1 near-W1 breakout wait; full fixed1R, original SL, 24h; tester only."
++#property version "1.99"
++#property description "Wave33 human-convention exterior HTF support/resistance and paired channels; W2-only static view; fixed-1R OFF baseline."
+ #include "../Include/Wave33Visual/Engine.mqh"
+ #include "../Include/Wave33Visual/ChopDisplay.mqh"
+ #include "../Include/Wave33Visual/Ledger.mqh"
+@@ -15,11 +15,12 @@
+ #include "../Include/Wave33Visual/DayTrade.mqh"
+ #include "../Include/Wave33Visual/DayTradePartial.mqh"
+ #include "../Include/Wave33Visual/H1EfficiencyTests.mqh"
+-#include "../Include/Wave33Visual/HTFChannelSnapshotObserver.mqh"
++#include "../Include/Wave33Visual/HTFHumanObserver.mqh"
+ #include "../Include/Wave33Visual/HTFSnapshotTimingTests.mqh"
+ #include "../Include/Wave33Visual/HTFChannelSelectionTests.mqh"
+ #include "../Include/Wave33Visual/HTFBreakoutPolicyTests.mqh"
+ #include "../Include/Wave33Visual/HTFStructureCoreTests.mqh"
++#include "../Include/Wave33Visual/HTFHumanCoreTests.mqh"
+ 
+ #include "../Include/Wave33Visual/H1BreakoutWaitTests.mqh"
+ 
+@@ -27,7 +28,7 @@
+ enum W33ObstacleMode {DISPLAY_ONLY=0,SKIP_IF_BLOCKED=1,CAP_TP=2};
+ // Upper structure observation only; no entry/exit veto is introduced.
+ input bool InpHTFStructure=true;
+-input W33HTFSnapshotMoment InpHTFCaptureMoment=W33_HTF_W2_REVERSAL_CONFIRMED; // ② reversal SIGNAL, never backdated to its extreme.
++input W33HTFSnapshotMoment InpHTFCaptureMoment=W33_HTF_W2_REVERSAL_CONFIRMED; // W2-only view: setting W1 is rejected, never backdated to its extreme.
+ input ENUM_TIMEFRAMES InpHTFContext1=PERIOD_H1;
+ input ENUM_TIMEFRAMES InpHTFContext2=PERIOD_H4;
+ input int InpHTFSwingLeft=2;
+@@ -42,13 +43,13 @@
+ input int InpHTFRetestBars=12;
+ input int InpHTFWaveSnapshotHistory=3;
+ input bool InpHTFVerifySourcePoints=true; // Check actual native source candles only at capture.
+-input bool InpHTFFocusView=true; // Nearest diagonal plus confirmed channel pair; all context lines logged.
++input bool InpHTFFocusView=true; // Exterior support and resistance plus channel; quality is explicit, no trade filter.
+ input bool InpHTFChannelPairs=true; // Focus adds both channel boundaries; false retains the v196 focus selection.
+ input bool InpHTFChartBreaks=true; // Closed chart crossings are provisional observations only.
+ input bool InpHTFBreakMarkers=true;
+ input int InpHTFBreakHistory=4; // Most recent marker groups, not a winner/loser selection.
+ 
+-input bool InpH1BreakoutWait=true; // ON/OFF is the only A/B policy difference.
++input bool InpH1BreakoutWait=false; // Human geometry is observation-only. This version rejects true.
+ input int InpH1WaitMinutes=60; // Frozen experiment: maximum 60 elapsed minutes.
+ input W33Pattern InpPattern=M5_M1;
+ input bool InpSkipH1LowEfficiency=false; // Only changed policy: closed native H1 ER12 <= 0.25.
+@@ -78,7 +79,7 @@
+ input bool InpSkipBothConnectedWave1=true; // 両方が未発注なら、接続する逆①の古い側・新しい側を両方見送る（優先）。
+ input bool InpExitOnOppositeWave1=false; // 保有後に逆方向の青い①が確定したら、推定コスト込み損益がプラスの最初のティックで決済
+ input bool InpAuditOppositeExitTicks=false; // 決済待ち全ティックの監査CSV（検証用）
+-input ulong InpMagic=3322261029;
++input ulong InpMagic=3322261033;
+ input uint InpDeviationPoints=20;
+ input bool InpDraw=true;
+ input bool InpShowInfoPanel=false; // 左下の小さな凡例を表示
+@@ -88,7 +89,7 @@
+ input bool InpKeepObjects=true;
+ input bool InpScreenshots=false;
+ input int InpScreenshotLimit=12;
+-input string InpRunTag="wave33_h1_breakout_wait_v198";
++input string InpRunTag="wave33_htf_human_lines_v199";
+ input bool InpChopDiagnostic=true; // 往復指標を記録。除外ON時はfalseでも必要な観測を継続する。
+ input bool InpSkipChoppyWave1=false; // true: ①内部の逆行合計/①値幅が0.5以上なら未発注シグナルを見送る。
+ input bool InpChopLabels=true; // Compact labels at knowledge availability, no panel.
+@@ -113,7 +114,7 @@
+ datetime g_session_cache_at=0;long g_weekend_end_msc=0;
+ CWave33ChopObserver g_chop;
+ CWave33PriorContext g_prior;
+-CWave33HTFChannelObserver g_htf;
++CWave33HTFHumanObserver g_htf;
+ CWave33Engine g_engine;
+ CWave33ChopDisplay g_display;
+ CWave33Ledger g_ledger;
+@@ -181,7 +182,7 @@
+   }
+ string RunInputHash()
+   {
+-   string value="1.98_FULL_FIXED_1R|"+EnumToString(InpPattern)+"|"+EnumToString(InpTriggerMode);
++   string value="1.99_HUMAN_HTF_VIEW_FIXED_1R|"+EnumToString(InpPattern)+"|"+EnumToString(InpTriggerMode);
+    value+="|"+(string)InpSwingLeft+"|"+(string)InpSwingRight+"|"+DoubleToString(InpFibMin,16)+"|"+DoubleToString(InpFibMax,16);
+    value+="|"+(string)InpRequireFibTouch+"|"+(string)InpExtendWave1BeforeFib+"|"+(string)InpRejectDeepFib+"|"+(string)InpRejectDeepFibClose;
+    value+="|"+(string)InpStrictWaveLifecycle+"|"+EnumToString(InpLowerRecognition)+"|"+DoubleToString(InpMinWave1RoomR,16);
+@@ -648,7 +649,7 @@
+    int file=FileOpen(g_tag+"_config.csv",FILE_WRITE|FILE_CSV|FILE_ANSI|FILE_COMMON, ';',CP_UTF8);
+    if(file==INVALID_HANDLE){Print("Wave33 INIT_CONFIG_OPEN_FAILED symbol=",_Symbol," tag=",g_tag," error=",GetLastError());return false;}
+    FileWrite(file,"parameter","value");
+-   FileWrite(file,"version","1.0");FileWrite(file,"ea_version","1.98");FileWrite(file,"symbol",_Symbol);FileWrite(file,"upper_tf",EnumToString(g_upper));FileWrite(file,"lower_tf",EnumToString(g_lower));
++   FileWrite(file,"version","1.0");FileWrite(file,"ea_version","1.99");FileWrite(file,"symbol",_Symbol);FileWrite(file,"upper_tf",EnumToString(g_upper));FileWrite(file,"lower_tf",EnumToString(g_lower));
+    FileWrite(file,"resolved_run_tag",g_tag);
+    FileWrite(file,"chop_diagnostic",InpChopDiagnostic);FileWrite(file,"chop_labels",InpChopLabels);
+    FileWrite(file,"skip_choppy_wave1",InpSkipChoppyWave1);
+@@ -733,12 +734,12 @@
+    FileWrite(file,"htf_swing_left",InpHTFSwingLeft);FileWrite(file,"htf_swing_right",InpHTFSwingRight);FileWrite(file,"htf_history_bars",InpHTFHistoryBars);
+    FileWrite(file,"htf_touch_points",InpHTFTouchPoints);FileWrite(file,"htf_retest_bars",InpHTFRetestBars);FileWrite(file,"htf_forward_chart_bars",InpHTFForwardChartBars);
+    FileWrite(file,"htf_labels",InpHTFLabels);FileWrite(file,"htf_source_links",InpHTFSourceLinks);FileWrite(file,"htf_keep_history",InpHTFKeepHistory);
+-   FileWrite(file,"htf_policy","OBSERVATION_ONLY; latest confirmed high/low horizontals; last2 same-side trend lines; one deterministic parallel channel; all source+availability logged");
++   FileWrite(file,"htf_policy","OBSERVATION_ONLY; confirmed rising-low support/falling-high resistance; exterior endpoint-body check; bounded12-pivot pairs; 2-point provisional or independent third touch; broken explicit; W2 only");
+    FileWrite(file,"htf_availability","bootstrap source history available at first update only; no historical break replay; old lines tested before new pivot feed; line known before tested source candle");
+    FileWrite(file,"htf_retest_assumption","OHLC-envelope overlap with closes on breakout side; candidate only; unknown intrabar moving-line intersection");
+    FileWrite(file,"htf_display","coloured projection starts at availability; optional grey source connectors are retrospective evidence; finite endpoints and current lines by default");
+    FileWrite(file,"htf_channel_pairs",InpHTFChannelPairs);
+-   FileWrite(file,"htf_channel_pair_policy","focus: nearest diagonal plus matched BASE/PARALLEL; coincident focus merged as alias; at most 3/TF; no invented channel; full view unchanged");
++   FileWrite(file,"htf_channel_pair_policy","focus: exterior support and resistance or horizontal fallback plus paired BASE/PARALLEL; same anchored geometry merged; channel quality describes BASE; no invented channel");
+    FileWrite(file,"htf_channel_source_policy","real A/B base pivots, C opposite extreme; paired native checks before draw; static shared evidence once; no entry filter");
+    FileWrite(file,"htf_focus_view",InpHTFFocusView);FileWrite(file,"htf_chart_breaks",InpHTFChartBreaks);
+    FileWrite(file,"htf_break_markers",InpHTFBreakMarkers);FileWrite(file,"htf_break_history",InpHTFBreakHistory);
+@@ -752,6 +753,7 @@
+       "WAVE1_PEAK_CONFIRMED or WAVE1_EXTENDED_CONFIRMED at actual event.at");
+    FileWrite(file,"htf_focus_reference",InpHTFCaptureMoment==W33_HTF_W2_REVERSAL_CONFIRMED?
+       "signal entry reference; fallback W2 extreme if quote unavailable; all lines logged":"W1 peak; all lines logged");
++   FileWrite(file,"htf_human_geometry","HUMAN_V1; ATR14=SMA(TR); tolerance=max(tick,0.05ATR14); min_anchor_bars=left+right+1; candidate_pivots=12; endpoints open@bar_time close@closed_at; touches assessed at snapshot; no future knowledge");
+    FileWrite(file,"htf_static_display","source A/B dates and prices; grey retrospective connector; solid effective line from snapshot; no per-chart-bar redraw");
+    FileWrite(file,"htf_csv_schema","v197: 29 columns with explicit CSV quoting; source point audit in separate 15-column CSV");
+    FileWrite(file,"stops_level",SymbolInfoInteger(_Symbol,SYMBOL_TRADE_STOPS_LEVEL));FileWrite(file,"freeze_level",SymbolInfoInteger(_Symbol,SYMBOL_TRADE_FREEZE_LEVEL));
+@@ -759,6 +761,10 @@
+   }
+ int OnInit()
+   {
++   if(InpHTFCaptureMoment!=W33_HTF_W2_REVERSAL_CONFIRMED || InpH1BreakoutWait)
++     {Print("v199 requires W2 capture=1 and H1BreakoutWait=false. Human geometry is observation only.");return INIT_PARAMETERS_INCORRECT;}
++   if(MQLInfoInteger(MQL_TESTER) && W33HTFRunHumanCoreTests()!=0)
++     {Print("INIT_HTF_HUMAN_CORE_TEST_FAILED");return INIT_FAILED;}
+    if(MQLInfoInteger(MQL_TESTER) && W33HTFRunChannelSelectionTests()!=0)
+      {Print("INIT_HTF_CHANNEL_SELECTION_TEST_FAILED");return INIT_FAILED;}
+    if(MQLInfoInteger(MQL_TESTER) && W33H1RunBreakoutWaitTests()!=0)
