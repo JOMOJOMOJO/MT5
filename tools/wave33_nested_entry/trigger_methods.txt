@@ -1,0 +1,47 @@
+   bool NestedPending(const int slot) const
+     {
+      return m_require_nested && m_nested_setup[slot]!="" &&
+             m_nested_setup[slot]==m_setup[slot].setup_id && !m_setup[slot].signal_emitted;
+     }
+   void TryNestedSignal(const int slot,const MqlRates &bar,const datetime knownAt)
+     {
+      int direction=m_setup[slot].direction;
+      if(direction*(bar.close-m_setup[slot].wave1_peak_price)>0)
+        {
+         Invalidate(slot,knownAt,"NESTED_WAVE1_REACHED_FIRST");
+         return;
+        }
+      int count=ArraySize(m_lower.pivots),first=count;
+      while(first>0 && m_lower.pivots[first-1].time>m_setup[slot].wave2_extreme_time) first--;
+      W33Pivot rebound,pullback;
+      ZeroMemory(rebound);ZeroMemory(pullback);
+      for(int j=first;j<count;j++)
+        {
+         W33Pivot pivot=m_lower.pivots[j];
+         if(pivot.known_at>bar.time) break;
+         // A single outside candle has no known intrabar high/low order.
+         if(j+1<count && m_lower.pivots[j+1].time==pivot.time) {j++;continue;}
+         bool directionalPeak=pivot.is_high==(direction>0);
+         if(rebound.time==0)
+           {
+            if(directionalPeak) rebound=pivot;
+            continue;
+           }
+         if(!directionalPeak && direction*(pivot.price-m_setup[slot].wave2_extreme_price)>0)
+           {pullback=pivot;break;}
+        }
+      if(pullback.time==0) return;
+      int n=ArraySize(m_lower.bars);
+      if(n==0 || direction*(m_lower.bars[n-1].close-rebound.price)>0 ||
+         direction*(bar.close-rebound.price)<=0) return;
+      string reason="rebound_at="+TimeToString(rebound.time,TIME_DATE|TIME_SECONDS)+
+                    "|rebound_known="+TimeToString(rebound.known_at,TIME_DATE|TIME_SECONDS)+
+                    "|rebound_price="+DoubleToString(rebound.price,10)+
+                    "|pullback_at="+TimeToString(pullback.time,TIME_DATE|TIME_SECONDS)+
+                    "|pullback_known="+TimeToString(pullback.known_at,TIME_DATE|TIME_SECONDS)+
+                    "|pullback_price="+DoubleToString(pullback.price,10)+
+                    "|cross_bar="+TimeToString(bar.time,TIME_DATE|TIME_SECONDS);
+      Emit(slot,"NESTED_M1_CONFIRMED",knownAt,"OBSERVATION",reason);
+      m_setup[slot].lower_entry_stage="NESTED_M1_REBREAK";
+      PublishSignal(slot,bar,knownAt,"NESTED_M1_REBREAK",rebound.price,pullback.known_at);
+     }

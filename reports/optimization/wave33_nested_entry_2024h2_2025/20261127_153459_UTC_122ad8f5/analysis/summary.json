@@ -1,0 +1,341 @@
+{
+  "year2025": {
+    "arms": {
+      "off": {
+        "n": 347,
+        "wins": 204,
+        "losses": 143,
+        "flat": 0,
+        "win_rate": 0.5878962536023055,
+        "net_cash": 272.51999999999987,
+        "net_r": 0.9220970532212043,
+        "mean_r": 0.002657340211012116,
+        "pf_cash": 1.0483359465346112,
+        "pf_r": 1.0062104846852744,
+        "max_loss_streak": 7,
+        "max_win_streak": 11,
+        "initial_risk_money_mean": 39.06265129682996,
+        "hold_hours_mean": 0.69948445325008,
+        "over24h": 2,
+        "signal_count": 472,
+        "request_orders": 348,
+        "native_html": {
+          "Total Net Profit:": "272.52",
+          "Total Trades:": "347"
+        },
+        "wait_events": {
+          "ENTRY_GATE": 348
+        },
+        "wait_csv_repaired_rows": 0,
+        "costs": {
+          "price_profit": 538.0699999999999,
+          "commission": -235.32,
+          "swap": -30.23,
+          "fee": 0.0
+        },
+        "nested_breakouts_checked": 0,
+        "equity_dd": 14.7692,
+        "native_pf": 1.047207,
+        "cost_fingerprint": "CEEDBCFEA9BBC11A",
+        "original_candidates": 472,
+        "prior_net_cash": 266.1100000000001,
+        "prior_deal_fields_equal": {
+          "time_msc": true,
+          "price": true,
+          "volume": false,
+          "profit": false,
+          "commission": false,
+          "swap": false,
+          "fee": true
+        }
+      },
+      "on": {
+        "n": 230,
+        "wins": 144,
+        "losses": 86,
+        "flat": 0,
+        "win_rate": 0.6260869565217392,
+        "net_cash": 826.3399999999999,
+        "net_r": 12.290078341995049,
+        "mean_r": 0.05343512322606543,
+        "pf_cash": 1.212074549719489,
+        "pf_r": 1.137244440155489,
+        "max_loss_streak": 4,
+        "max_win_streak": 10,
+        "initial_risk_money_mean": 45.23117391304348,
+        "hold_hours_mean": 0.43205076207729465,
+        "over24h": 0,
+        "signal_count": 304,
+        "request_orders": 231,
+        "native_html": {
+          "Total Net Profit:": "826.34",
+          "Total Trades:": "230"
+        },
+        "wait_events": {
+          "ENTRY_GATE": 231
+        },
+        "wait_csv_repaired_rows": 0,
+        "costs": {
+          "price_profit": 1021.74,
+          "commission": -167.57999999999998,
+          "swap": -27.82,
+          "fee": 0.0
+        },
+        "nested_breakouts_checked": 304,
+        "equity_dd": 7.6552,
+        "native_pf": 1.206758,
+        "cost_fingerprint": "CEEDBCFEA9BBC11A",
+        "original_candidates": 476
+      }
+    },
+    "same_bar_file_bytes": {
+      "lower_bars": true,
+      "upper_bars": true
+    },
+    "delta_cash": 553.82,
+    "attribution": {
+      "both_changed_entry_time": {
+        "n": 83,
+        "off_wins": 55,
+        "off_losses": 28,
+        "on_wins": 52,
+        "on_losses": 31,
+        "delta_cash": -272.42,
+        "delta_r": -8.190422110884677,
+        "on_terminal_reasons": {},
+        "on_skip_reasons": {},
+        "win_to_loss": 5,
+        "loss_to_win": 2,
+        "entry_delay_median_minutes": 10.000183333333334,
+        "original_sl_unchanged": 79,
+        "risk_width_ratio_median": 1.0687960687960034,
+        "tp_room_r_median_off": 0.9999999999997103,
+        "tp_room_r_median_on": 0.9382022471906911
+      },
+      "both_same_entry": {
+        "n": 146,
+        "off_wins": 91,
+        "off_losses": 55,
+        "on_wins": 91,
+        "on_losses": 55,
+        "delta_cash": 134.74,
+        "delta_r": 8.604228440844963e-16,
+        "on_terminal_reasons": {},
+        "on_skip_reasons": {},
+        "win_to_loss": 0,
+        "loss_to_win": 0
+      },
+      "off_only": {
+        "n": 118,
+        "off_wins": 58,
+        "off_losses": 60,
+        "on_wins": 0,
+        "on_losses": 0,
+        "delta_cash": 679.41,
+        "delta_r": 19.29935047486743,
+        "on_terminal_reasons": {
+          "NESTED_WAVE2_BROKEN": 73,
+          "NESTED_WAVE1_REACHED_FIRST": 27,
+          "FIB_CLOSE_TOO_DEEP": 6,
+          "CONNECTED_OPPOSITE_W1_BOTH": 1,
+          "TIMEOUT|NO_LOWER_REVERSAL": 1
+        },
+        "on_skip_reasons": {
+          "WAVE1_ROOM_TOO_SMALL": 9,
+          "W1_CAP_NOT_PROFITABLE_AT_ORDER": 1
+        },
+        "win_to_loss": 0,
+        "loss_to_win": 0
+      },
+      "on_only": {
+        "n": 1,
+        "off_wins": 0,
+        "off_losses": 0,
+        "on_wins": 1,
+        "on_losses": 0,
+        "delta_cash": 12.09,
+        "delta_r": 0.2590529247910863,
+        "on_terminal_reasons": {},
+        "on_skip_reasons": {},
+        "win_to_loss": 0,
+        "loss_to_win": 0
+      }
+    },
+    "config_changes": [
+      "cost_contract_shared_status",
+      "input_hash",
+      "resolved_run_tag",
+      "wait_for_nested_m1"
+    ],
+    "quality_observations": []
+  },
+  "year2024h2": {
+    "arms": {
+      "off": {
+        "n": 188,
+        "wins": 108,
+        "losses": 80,
+        "flat": 0,
+        "win_rate": 0.574468085106383,
+        "net_cash": -550.31,
+        "net_r": -16.97269408596121,
+        "mean_r": -0.09028028769128302,
+        "pf_cash": 0.8077459203957504,
+        "pf_r": 0.8034012899987892,
+        "max_loss_streak": 5,
+        "max_win_streak": 9,
+        "initial_risk_money_mean": 33.046436170212765,
+        "hold_hours_mean": 0.8345139908392436,
+        "over24h": 2,
+        "signal_count": 253,
+        "request_orders": 188,
+        "native_html": {
+          "Total Net Profit:": "-550.31",
+          "Total Trades:": "188"
+        },
+        "wait_events": {
+          "ENTRY_GATE": 191
+        },
+        "wait_csv_repaired_rows": 0,
+        "costs": {
+          "price_profit": -379.68999999999994,
+          "commission": -152.39999999999998,
+          "swap": -18.22,
+          "fee": 0.0
+        },
+        "nested_breakouts_checked": 0,
+        "equity_dd": 13.0087,
+        "native_pf": 0.813314,
+        "cost_fingerprint": "CEEDBCFEA9BBC11A",
+        "original_candidates": 253,
+        "prior_net_cash": -551.0,
+        "prior_deal_fields_equal": {
+          "time_msc": true,
+          "price": true,
+          "volume": true,
+          "profit": true,
+          "commission": true,
+          "swap": false,
+          "fee": true
+        }
+      },
+      "on": {
+        "n": 116,
+        "wins": 62,
+        "losses": 54,
+        "flat": 0,
+        "win_rate": 0.5344827586206896,
+        "net_cash": -660.49,
+        "net_r": -21.176998184567854,
+        "mean_r": -0.18256032917730908,
+        "pf_cash": 0.654427114671243,
+        "pf_r": 0.6377459547624023,
+        "max_loss_streak": 4,
+        "max_win_streak": 6,
+        "initial_risk_money_mean": 33.54672413793103,
+        "hold_hours_mean": 0.9565365708812261,
+        "over24h": 1,
+        "signal_count": 147,
+        "request_orders": 116,
+        "native_html": {
+          "Total Net Profit:": "-660.49",
+          "Total Trades:": "116"
+        },
+        "wait_events": {
+          "ENTRY_GATE": 118
+        },
+        "wait_csv_repaired_rows": 0,
+        "costs": {
+          "price_profit": -580.7400000000001,
+          "commission": -90.17999999999999,
+          "swap": 10.43,
+          "fee": 0.0
+        },
+        "nested_breakouts_checked": 147,
+        "equity_dd": 14.8835,
+        "native_pf": 0.662614,
+        "cost_fingerprint": "CEEDBCFEA9BBC11A",
+        "original_candidates": 254
+      }
+    },
+    "same_bar_file_bytes": {
+      "lower_bars": true,
+      "upper_bars": true
+    },
+    "delta_cash": -110.18,
+    "attribution": {
+      "both_changed_entry_time": {
+        "n": 36,
+        "off_wins": 20,
+        "off_losses": 16,
+        "on_wins": 17,
+        "on_losses": 19,
+        "delta_cash": -220.59,
+        "delta_r": -7.145290868011182,
+        "on_terminal_reasons": {},
+        "on_skip_reasons": {},
+        "win_to_loss": 3,
+        "loss_to_win": 0,
+        "entry_delay_median_minutes": 7.001958333333333,
+        "original_sl_unchanged": 25,
+        "risk_width_ratio_median": 0.9773956396821986,
+        "tp_room_r_median_off": 0.9999999999998124,
+        "tp_room_r_median_on": 0.9999999999999003
+      },
+      "both_same_entry": {
+        "n": 76,
+        "off_wins": 41,
+        "off_losses": 35,
+        "on_wins": 41,
+        "on_losses": 35,
+        "delta_cash": 3.48,
+        "delta_r": 0.00040952783659531367,
+        "on_terminal_reasons": {},
+        "on_skip_reasons": {},
+        "win_to_loss": 0,
+        "loss_to_win": 0
+      },
+      "off_only": {
+        "n": 76,
+        "off_wins": 47,
+        "off_losses": 29,
+        "on_wins": 0,
+        "on_losses": 0,
+        "delta_cash": 73.4,
+        "delta_r": 1.9431509934408677,
+        "on_terminal_reasons": {
+          "NESTED_WAVE1_REACHED_FIRST": 37,
+          "NESTED_WAVE2_BROKEN": 25,
+          "FIB_CLOSE_TOO_DEEP": 5,
+          "CONNECTED_OPPOSITE_W1_BOTH": 1
+        },
+        "on_skip_reasons": {
+          "WAVE1_ROOM_TOO_SMALL": 7,
+          "W1_CAP_NOT_PROFITABLE_AT_ORDER": 1
+        },
+        "win_to_loss": 0,
+        "loss_to_win": 0
+      },
+      "on_only": {
+        "n": 4,
+        "off_wins": 0,
+        "off_losses": 0,
+        "on_wins": 4,
+        "on_losses": 0,
+        "delta_cash": 33.53,
+        "delta_r": 0.9974262481270785,
+        "on_terminal_reasons": {},
+        "on_skip_reasons": {},
+        "win_to_loss": 0,
+        "loss_to_win": 0
+      }
+    },
+    "config_changes": [
+      "cost_contract_shared_status",
+      "input_hash",
+      "resolved_run_tag",
+      "wait_for_nested_m1"
+    ],
+    "quality_observations": []
+  }
+}

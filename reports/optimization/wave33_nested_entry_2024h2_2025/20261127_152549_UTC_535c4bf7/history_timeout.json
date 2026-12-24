@@ -1,0 +1,26 @@
+{
+  "batch": "20261127_152549_UTC_535c4bf7",
+  "status": "NO_PASSES_HISTORY_CHECK_TIMEOUT",
+  "windows": [
+    {
+      "id": "year2025",
+      "source_report_sha256": "871ec81c8d6e2cd12a6364f8ea46db3effa9529ee3967b9120f6a3a2c4780e37",
+      "source_tester_log_sha256": "18f773f783ac78eba0e68187ad19b016867ee57616e4b4f80d23ca1d8a5e8695",
+      "completed_passes": 0,
+      "observations": [
+        "XAUUSD+: history check timeout",
+        "XAUUSD+: no history data from 2025.01.01 00:00 to 2026.01.01 00:00"
+      ]
+    },
+    {
+      "id": "year2024h2",
+      "source_report_sha256": "ad7392c36e9c794e6fa25c01d5adc995fd4a97fa41565080509ac241416a5364",
+      "source_tester_log_sha256": "2a5b0338415580673c178fe1de9e149f187844738bcc80a511405898f205f1a3",
+      "completed_passes": 0,
+      "observations": [
+        "XAUUSD+: history check timeout",
+        "XAUUSD+: no history data from 2024.07.01 00:00 to 2025.01.03 00:00"
+      ]
+    }
+  ]
+}

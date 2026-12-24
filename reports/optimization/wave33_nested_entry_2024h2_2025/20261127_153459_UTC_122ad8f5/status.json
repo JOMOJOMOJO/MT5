@@ -1,0 +1,126 @@
+﻿{
+    "status":  "LAUNCHED_AWAIT_USER_RESUME",
+    "batch":  "20261127_153459_UTC_122ad8f5",
+    "jobs":  [
+                 {
+                     "id":  "year2025",
+                     "status":  "LAUNCHED_AWAIT_USER_RESUME",
+                     "output":  "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\optimization\\wave33_nested_entry_2024h2_2025\\20261127_153459_UTC_122ad8f5\\year2025",
+                     "runtime":  "D:\\CodexMT5Wave33Nested\\20261127_153459_UTC_122ad8f5\\year2025",
+                     "tag":  "w33ne_20261127_153459_122a_25",
+                     "ini":  "D:\\CodexMT5Wave33Nested\\20261127_153459_UTC_122ad8f5\\year2025\\w33ne_20261127_153459_122a_25.ini",
+                     "port":  40100,
+                     "start":  "2025.01.01",
+                     "end":  "2026.01.01",
+                     "entry_cutoff":  "2026.01.01 00:00:00",
+                     "expected_passes":  2,
+                     "files_sha256":  {
+                                          "w33ne_20261127_153459_122a_25.ini":  "4920aaaef8f2823878dfdf21ed111686035eaf79e1dc89eab9450e076b7169de",
+                                          "MQL5/Experts/Wave33NestedEntryVerifier.ex5":  "58910867c7bc6c6d7f505d1537879925296cb5ed24a2a6bb906bf2d29ce12749",
+                                          "MQL5/Profiles/Tester/w33ne_20261127_153459_122a_25.set":  "744960900bed84c8f802bb6c8ebde9f86008592c69942086e6a24c3f3af2c1cc"
+                                      },
+                     "cache_sha256":  {
+                                          "bases/Bybit-Live/history/XAUUSD+/2024.hcc":  "976eb972f9e6d9093a78ec97affc8dade9da100f6db4807dee97ed740774e7df",
+                                          "bases/Bybit-Live/history/XAUUSD+/2025.hcc":  "584754f9e222a589806b75c7d88a1e2eb62ffb991dd099fdc4743199dfc110ed",
+                                          "bases/Bybit-Live/ticks/XAUUSD+/202412.tkc":  "061d86faf8a3988d3e5c514fc300a597c634068f645c14a61120bef52f052b69",
+                                          "bases/Bybit-Live/ticks/XAUUSD+/202501.tkc":  "0a5d540bc9b5b7a85e311024cc0b0dacb26b76ca7fa1839f38289d122e11caca",
+                                          "bases/Bybit-Live/ticks/XAUUSD+/202502.tkc":  "afbcf6757791cda0893578bfb9f35e01be58dc76e7e64b7e0d6367b2b8f22960",
+                                          "bases/Bybit-Live/ticks/XAUUSD+/202503.tkc":  "771363d1b5f245ab84059dfdf18cd8c676b34e3b1972db9b4d83922c48935440",
+                                          "bases/Bybit-Live/ticks/XAUUSD+/202504.tkc":  "af3d52e09b5bc50a5936008e71b7b446fce42081d1c00957da5887b82951f439",
+                                          "bases/Bybit-Live/ticks/XAUUSD+/202505.tkc":  "2905d10ab21746be065b601eae3e5633c5a410a043665041b6183fdf740fdeb0",
+                                          "bases/Bybit-Live/ticks/XAUUSD+/202506.tkc":  "234a4f24e1de402de663f8cd391ea4a7411d66c6dfee5f140e001287fe02c2be",
+                                          "bases/Bybit-Live/ticks/XAUUSD+/202507.tkc":  "b6664f9d9b3de21136d45655e73ccf557d10b874d1790dcdaace546cc0b61003",
+                                          "bases/Bybit-Live/ticks/XAUUSD+/202508.tkc":  "66029e064f0c1e4bfee3968aa716ef2aeec76fe2ad1d2935ac20d48634652598",
+                                          "bases/Bybit-Live/ticks/XAUUSD+/202509.tkc":  "5410414cb37d0b938afdf2f85b7f093a35f94f166cbd64d9f49fd241c9108dcf",
+                                          "bases/Bybit-Live/ticks/XAUUSD+/202510.tkc":  "80eb16ae381b3dc040972b71ba8996bdd99028446828950277c789f9b246e7c8",
+                                          "bases/Bybit-Live/ticks/XAUUSD+/202511.tkc":  "a6a702ac8b7365070c8bcf11abef29e3aa81e2e5f42e2b14b0f9c59f343e626f",
+                                          "bases/Bybit-Live/ticks/XAUUSD+/202512.tkc":  "72ccaaa486423213f74025ce1e3ea3a914fe0fffd5a0a0573ddcec27340e248a",
+                                          "bases/Bybit-Live/history/XAUUSD+/2022.hcc":  "3b3e3cf1f4ced1c74112c42434ea5ebc9dfda27307bc2769b1a8c13268a77fdb",
+                                          "bases/Bybit-Live/history/XAUUSD+/2023.hcc":  "037921925bf488fac1f1251f2a9deb98db1f5afb025f1e788d26e9a72463904e"
+                                      },
+                     "warmup_added_sha256":  {
+                                                 "bases/Bybit-Live/history/XAUUSD+/2022.hcc":  "3b3e3cf1f4ced1c74112c42434ea5ebc9dfda27307bc2769b1a8c13268a77fdb",
+                                                 "bases/Bybit-Live/history/XAUUSD+/2023.hcc":  "037921925bf488fac1f1251f2a9deb98db1f5afb025f1e788d26e9a72463904e"
+                                             },
+                     "symbols_sha256":  {
+                                            "selected-ACCOUNT.dat":  "794731e7d41b1264335b68d9310d90c1ce111493865f1111429d51936764fab8",
+                                            "selected-ACCOUNT.dat":  "0baead35821222de71c45355a115f31aff1503cda347154c3323522cd36fb392",
+                                            "selected-ACCOUNT.dat":  "cab54b5f4c2869f70ee2aa0b3ed73b2f6ed5e6d4934af4b35b2ca0df73e48dcc",
+                                            "symbols-ACCOUNT.dat":  "3aee137d63904fc7a9f5229067243c84a59b902625cf14ea3d7e2851007948a3",
+                                            "symbols-ACCOUNT.dat":  "8372a2c85157acaeba5a6a8f170b24462612f65ea1424e2e4ee804e73022e986"
+                                        },
+                     "process_id":  15216
+                 },
+                 {
+                     "id":  "year2024h2",
+                     "status":  "LAUNCHED_AWAIT_USER_RESUME",
+                     "output":  "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\optimization\\wave33_nested_entry_2024h2_2025\\20261127_153459_UTC_122ad8f5\\year2024h2",
+                     "runtime":  "D:\\CodexMT5Wave33Nested\\20261127_153459_UTC_122ad8f5\\year2024h2",
+                     "tag":  "w33ne_20261127_153459_122a_24",
+                     "ini":  "D:\\CodexMT5Wave33Nested\\20261127_153459_UTC_122ad8f5\\year2024h2\\w33ne_20261127_153459_122a_24.ini",
+                     "port":  40110,
+                     "start":  "2024.07.01",
+                     "end":  "2025.01.03",
+                     "entry_cutoff":  "2025.01.01 00:00:00",
+                     "expected_passes":  2,
+                     "files_sha256":  {
+                                          "w33ne_20261127_153459_122a_24.ini":  "7880fd9bfeaae689a273fc002d74628eaf8197a70e5d1160ff0d4cef80173cfa",
+                                          "MQL5/Experts/Wave33NestedEntryVerifier.ex5":  "58910867c7bc6c6d7f505d1537879925296cb5ed24a2a6bb906bf2d29ce12749",
+                                          "MQL5/Profiles/Tester/w33ne_20261127_153459_122a_24.set":  "c7cf82c93fbf9265752cd7236c938e520f29170251e5affe22d088da7447bae7"
+                                      },
+                     "cache_sha256":  {
+                                          "bases/Bybit-Live/history/XAUUSD+/2023.hcc":  "b195c78210b4dbc392c4d5047c0fb47ec684ad6c5749c1bd97504191357f1cbc",
+                                          "bases/Bybit-Live/history/XAUUSD+/2024.hcc":  "976eb972f9e6d9093a78ec97affc8dade9da100f6db4807dee97ed740774e7df",
+                                          "bases/Bybit-Live/ticks/XAUUSD+/202406.tkc":  "fffbeac5b6fb5bb677fbc92017d0a18124c5cba9d3586b3101edecc330f22263",
+                                          "bases/Bybit-Live/ticks/XAUUSD+/202407.tkc":  "60d5e112261a67eefea736d3685ed54f689bd891defb2bea0f939e634c6d8a5b",
+                                          "bases/Bybit-Live/ticks/XAUUSD+/202408.tkc":  "f74d24e1821313fc94f5df4e8ef6067bcf32bd470b1ed0406250bd3a1c3d8cdf",
+                                          "bases/Bybit-Live/ticks/XAUUSD+/202409.tkc":  "4f02d53a1aac6e1e8c47bd0bf68c96bd5f62374eea730027c7bb6a96a2e70f6e",
+                                          "bases/Bybit-Live/ticks/XAUUSD+/202410.tkc":  "800c89ec5d6d3ea173b30a3973243f854f3d6bd4733e6800bdcca3775912561e",
+                                          "bases/Bybit-Live/ticks/XAUUSD+/202411.tkc":  "c7e44322c5a19e80993539de835f7aafd5434ab68803c24c860e9cb2da83fbc3",
+                                          "bases/Bybit-Live/ticks/XAUUSD+/202412.tkc":  "061d86faf8a3988d3e5c514fc300a597c634068f645c14a61120bef52f052b69",
+                                          "bases/Bybit-Live/history/XAUUSD+/2025.hcc":  "584754f9e222a589806b75c7d88a1e2eb62ffb991dd099fdc4743199dfc110ed",
+                                          "bases/Bybit-Live/ticks/XAUUSD+/202501.tkc":  "0a5d540bc9b5b7a85e311024cc0b0dacb26b76ca7fa1839f38289d122e11caca",
+                                          "bases/Bybit-Live/history/XAUUSD+/2021.hcc":  "dabbc03458e4de7898a755fb4a5b5ffdd3a1aa7d50fb6e02bd3c8dff7ab19c1d",
+                                          "bases/Bybit-Live/history/XAUUSD+/2022.hcc":  "592140e8f58fe10cd82934de2fd2e2e7c014e1f58da5a461d03c0bb04f22a624"
+                                      },
+                     "warmup_added_sha256":  {
+                                                 "bases/Bybit-Live/history/XAUUSD+/2021.hcc":  "dabbc03458e4de7898a755fb4a5b5ffdd3a1aa7d50fb6e02bd3c8dff7ab19c1d",
+                                                 "bases/Bybit-Live/history/XAUUSD+/2022.hcc":  "592140e8f58fe10cd82934de2fd2e2e7c014e1f58da5a461d03c0bb04f22a624"
+                                             },
+                     "symbols_sha256":  {
+                                            "selected-ACCOUNT.dat":  "794731e7d41b1264335b68d9310d90c1ce111493865f1111429d51936764fab8",
+                                            "selected-ACCOUNT.dat":  "0baead35821222de71c45355a115f31aff1503cda347154c3323522cd36fb392",
+                                            "selected-ACCOUNT.dat":  "cab54b5f4c2869f70ee2aa0b3ed73b2f6ed5e6d4934af4b35b2ca0df73e48dcc",
+                                            "symbols-ACCOUNT.dat":  "3aee137d63904fc7a9f5229067243c84a59b902625cf14ea3d7e2851007948a3",
+                                            "symbols-ACCOUNT.dat":  "8372a2c85157acaeba5a6a8f170b24462612f65ea1424e2e4ee804e73022e986"
+                                        },
+                     "process_id":  13740
+                 }
+             ],
+    "output":  "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\optimization\\wave33_nested_entry_2024h2_2025\\20261127_153459_UTC_122ad8f5",
+    "previous_off_reference":  "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\optimization\\wave33_protected_runner_2024h2_2025\\20261106_162903_UTC_a62f58f7",
+    "symbol":  "XAUUSD+",
+    "period":  "M5-\u003eM1",
+    "expected_passes":  4,
+    "single_changed_parameter":  "InpWaitForNestedM1",
+    "frozen_sha256":  {
+                          "mql/Experts/Wave33NestedEntryVerifier.ex5":  "58910867c7bc6c6d7f505d1537879925296cb5ed24a2a6bb906bf2d29ce12749",
+                          "mql/Experts/Wave33NestedEntryVerifier.mq5":  "b22acab673bd9e473b697e16f1a7b5e42baa6d5e97d6ab843e10ec0e7fbeaae8",
+                          "mql/Include/Wave33Visual/NestedEntryEngine.mqh":  "942a23b04a2fc040d6394d29a758d1060b8faa9ee9dfef9be62ec0116b8b30fc",
+                          "knowledge/experiments/2026-11-28-wave33-nested-m1-entry-plan.md":  "9772bbaeb1d714a7116398889c5884793f3577e415ca3d0c86147e549131f3a9",
+                          "reports/backtest/analysis/wave33_nested_entry_20261128/summary.json":  "0fb0519101e711b2fa8245145c63c7186edb98048a899306b5aeced9bfe3d8ce",
+                          "reports/qa/w33_nested_entry_20261128/compile.log":  "0fc502a32407b33efb2ef898eb80fbbbbca2768e2c6f8a0f7e959d14f763f160",
+                          "tools/wave33_nested_entry/build_source.py":  "f10c6f0e7110131bc146b89242ebeec91b72302c085f98701a91151e25816bfb",
+                          "tools/wave33_nested_entry/trigger_methods.txt":  "1cb86fb680876323a0f8f04b40957fa2eb15c8f6f448f1968e4544c6075d55f6",
+                          "tools/wave33_nested_entry/diagnose.py":  "4a056936f5110b3f2ab2077eba7b5bfaf7f3a4db509d4403c46fc958bcbefaee",
+                          "tools/wave33_nested_entry/prepare.py":  "fccff0557062b3e91c72fc03980d868037c5203d4eb140bdeffce8f2cfb2ce32"
+                      },
+    "compiler_errors":  0,
+    "compiler_warnings":  0,
+    "observed_source_hashes_unchanged":  77,
+    "native_off_parity":  "PENDING",
+    "existing_data_limits":  true,
+    "stop_after_launch":  true,
+    "retry_of":  "20261127_152549_UTC_535c4bf7",
+    "retry_change":  "Earlier M1 history from the last successful runtimes; normalize INI line endings"
+}
