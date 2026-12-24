@@ -1,0 +1,128 @@
+{
+  "year2025": {
+    "pure_real_tick_gate": "FAIL_NATIVE_REAL_TICKS_ABSENT_OR_DISCARDED",
+    "real_tick_absent_minutes": 6,
+    "total_minute_bars": 353655,
+    "real_tick_discarded_minutes": 14,
+    "volume_mismatch_bars": 5,
+    "price_mismatch_ticks": 1297,
+    "price_mismatch_bars": 14,
+    "last_prices_absent_bars_bid_used": 2741,
+    "discarded_minutes_fraction_of_period_bars": 3.958660276257935e-05,
+    "daily_issue_dates": [
+      "2025.02.27",
+      "2025.03.27"
+    ],
+    "deduplicated_period_evidence": [
+      {
+        "journal": "journal_01.log",
+        "line": 79,
+        "message": "XAUUSD+ : 2025.01.01 00:00 - 2026.01.01 00:00  real ticks absent for 6 minutes of 353655 total minute bars, every tick generation used"
+      },
+      {
+        "journal": "journal_01.log",
+        "line": 81,
+        "message": "XAUUSD+ : 2025.01.01 00:00 - 2026.01.01 00:00  real ticks discarded for 14 minutes of 353655 total minute bars, every tick generation used"
+      },
+      {
+        "journal": "journal_01.log",
+        "line": 83,
+        "message": "XAUUSD+ : 2025.01.01 00:00 - 2026.01.01 00:00  tick volumes not matched for 5 minute bars"
+      },
+      {
+        "journal": "journal_01.log",
+        "line": 85,
+        "message": "XAUUSD+ : 2025.01.01 00:00 - 2026.01.01 00:00  tick prices of 1297 ticks not matched for 14 minute bars"
+      },
+      {
+        "journal": "journal_01.log",
+        "line": 87,
+        "message": "XAUUSD+ : 2025.01.01 00:00 - 2026.01.01 00:00  last prices absent for 2741 minute bars, bid prices used"
+      }
+    ],
+    "journal_sha256": {
+      "journal_00.log": "567abfc89b060e936c0c5ed95eabfdca5ecddeeb718064413434d336d72dc858",
+      "journal_01.log": "4060ecc9322192a9659c399a49feea8c2c29dadd7fe9b2b4aab31d6a97d06691",
+      "journal_02.log": "199f660c61efcac20b2889afa1a09676fdd560a1e9f82b7ab6c6da58af9c8b49"
+    },
+    "counting_policy": "Use period summary once; do not add duplicate tester/core logs or daily cumulative tick counters.",
+    "bid_fallback_scope": "Missing Last prices with Bid used is separate from invalid/unavailable Bid/Ask quotes.",
+    "result_scope": "Cached/reconstructed quote-path description, not historical-market execution proof."
+  },
+  "year2024h2": {
+    "pure_real_tick_gate": "FAIL_NATIVE_REAL_TICKS_ABSENT_OR_DISCARDED",
+    "real_tick_absent_minutes": 3,
+    "total_minute_bars": 180916,
+    "real_tick_discarded_minutes": 29472,
+    "real_tick_discarded_whole_days": 9,
+    "volume_mismatch_bars": 1157,
+    "price_mismatch_ticks": 4113971,
+    "price_mismatch_bars": 29472,
+    "last_prices_absent_bars_bid_used": 1768,
+    "discarded_minutes_fraction_of_period_bars": 0.16290433129187026,
+    "daily_issue_dates": [
+      "2024.07.01",
+      "2024.07.02",
+      "2024.07.03",
+      "2024.07.04",
+      "2024.07.05",
+      "2024.07.08",
+      "2024.07.09",
+      "2024.07.10",
+      "2024.07.11",
+      "2024.07.12",
+      "2024.07.15",
+      "2024.07.16",
+      "2024.07.17",
+      "2024.07.18",
+      "2024.07.19",
+      "2024.07.22",
+      "2024.07.23",
+      "2024.07.24",
+      "2024.07.25",
+      "2024.07.26",
+      "2024.07.29",
+      "2024.07.30"
+    ],
+    "deduplicated_period_evidence": [
+      {
+        "journal": "journal_01.log",
+        "line": 161,
+        "message": "XAUUSD+ : 2024.07.01 00:00 - 2025.01.03 00:00  real ticks absent for 3 minutes of 180916 total minute bars, every tick generation used"
+      },
+      {
+        "journal": "journal_01.log",
+        "line": 163,
+        "message": "XAUUSD+ : 2024.07.01 00:00 - 2025.01.03 00:00  real ticks discarded for 29472 minutes of 180916 total minute bars, every tick generation used"
+      },
+      {
+        "journal": "journal_01.log",
+        "line": 165,
+        "message": "XAUUSD+ : 2024.07.01 00:00 - 2025.01.03 00:00  real ticks discarded for 9 whole days"
+      },
+      {
+        "journal": "journal_01.log",
+        "line": 167,
+        "message": "XAUUSD+ : 2024.07.01 00:00 - 2025.01.03 00:00  tick volumes not matched for 1157 minute bars"
+      },
+      {
+        "journal": "journal_01.log",
+        "line": 169,
+        "message": "XAUUSD+ : 2024.07.01 00:00 - 2025.01.03 00:00  tick prices of 4113971 ticks not matched for 29472 minute bars"
+      },
+      {
+        "journal": "journal_01.log",
+        "line": 171,
+        "message": "XAUUSD+ : 2024.07.01 00:00 - 2025.01.03 00:00  last prices absent for 1768 minute bars, bid prices used"
+      }
+    ],
+    "journal_sha256": {
+      "journal_00.log": "33202e753b879fa3c2cc6840af0ad9b79b78b48c4638a98154c60c68fc3d46a9",
+      "journal_01.log": "e24d2f0736445a3ad9b21a5dbe82ac9d56433fe42c59a69ee5ae1393ab71156e",
+      "journal_02.log": "45133dedad4349768cbdd22c7df83693d5528054169f56f0b9c087456ecc4cd8"
+    },
+    "counting_policy": "Use period summary once; do not add duplicate tester/core logs or daily cumulative tick counters.",
+    "bid_fallback_scope": "Missing Last prices with Bid used is separate from invalid/unavailable Bid/Ask quotes.",
+    "result_scope": "Cached/reconstructed quote-path description, not historical-market execution proof."
+  }
+}

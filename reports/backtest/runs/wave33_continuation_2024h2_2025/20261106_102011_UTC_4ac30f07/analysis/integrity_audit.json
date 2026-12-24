@@ -1,0 +1,701 @@
+{
+  "recorded_at_utc": "2026-11-06T14:15:16.517050+00:00",
+  "status": "PASS_WITH_PRICE_PATH_AND_DATA_LIMITATIONS",
+  "checks": 28606,
+  "check_families": {
+    "protected_current_assets": 203,
+    "frozen_artifact_hash": 25,
+    "current_artifact_hash": 25,
+    "frozen_deployment_hash": 1,
+    "row_denominators": 12,
+    "native_config": 8,
+    "output_quality": 10,
+    "native_completion": 12,
+    "no_native_orders": 4,
+    "original_fill_parity": 8025,
+    "causal_timing": 1605,
+    "bidask_geometry": 535,
+    "price_path_extrema": 1070,
+    "original_sl_endpoint": 467,
+    "native_probe": 1605,
+    "native_probe_ambiguity_label": 535,
+    "target_set": 535,
+    "target_output_shape": 3745,
+    "target_price_geometry": 3745,
+    "current_tp_target_link": 535,
+    "strict24h_boundary": 134,
+    "current_tp_first_hit": 311,
+    "post_tp_extrema": 1244,
+    "target_first_hit_timing": 1364,
+    "target_first_hit_geometry": 2728,
+    "native_tp_outside_strict_horizon": 1,
+    "no2026_payload": 52,
+    "runtime_cache_hash": 26,
+    "parent_cache_hash": 26,
+    "all535_unique_ids": 1,
+    "all26_runtime_caches": 1,
+    "archived_result_hash": 16
+  },
+  "errors": [],
+  "protected_assets_checked": 203,
+  "frozen_assets_checked": 25,
+  "runtime_caches_checked": 26,
+  "windows": {
+    "year2025": {
+      "rows": 347,
+      "target_rows": 2429,
+      "native_tests": 36,
+      "orders_sent": 0,
+      "summary": {
+        "schema": "CONTINUATION_STRICT_QUOTES_V1",
+        "source_csv": "w33ct_20261106_102011_4ac3_25_cohort.csv",
+        "cohort_rows": "347",
+        "started": "347",
+        "original_sl_endpoints": "304",
+        "exact_deadline_endpoints": "0",
+        "between_quotes_deadline_endpoints": "43",
+        "censored": "0",
+        "current_tp_crossed_within_horizon": "203",
+        "native_exit_unprobed": "0",
+        "same_fill_msc_quotes_excluded": "347",
+        "observed_ticks": "71083382",
+        "last_valid_msc": "1767225479740",
+        "invalid_quotes": "0",
+        "nonmonotonic_quotes": "0",
+        "csv_schema_errors": "0",
+        "target_rows": "2429",
+        "orders_sent_by_observer": "0",
+        "scope": "STRICTLY_AFTER_FILL_MSC_AND_AT_OR_BEFORE24H|ORIGINAL_SL_FIRST|QUOTE_ONLY_NO_NEW_EXIT_COSTS"
+      },
+      "path_outcomes": {
+        "ORIGINAL_SL_QUOTE_REACHED": 304,
+        "TIME_BOUNDARY_NEXT_QUOTE_EXCLUDED": 43
+      },
+      "native_exit_probe_exact_time_and_price": 347,
+      "native_data_quality": {
+        "pure_real_tick_gate": "FAIL_KNOWN_GENERATED_OR_DISCARDED_TICKS",
+        "period_reported_total_minute_bars": 353655,
+        "period_reported_absent_real_tick_minutes": 6,
+        "period_reported_discarded_real_tick_minutes": 14,
+        "period_reported_discarded_whole_days": 0,
+        "period_reported_tick_volume_mismatch_bars": 5,
+        "period_reported_tick_price_mismatch_ticks": 1297,
+        "period_reported_tick_price_mismatch_bars": 14,
+        "period_reported_last_prices_absent_bid_used_bars": 2741,
+        "generation_used_explicit": true,
+        "daily_warning_dates": [
+          "2025.02.27",
+          "2025.03.27"
+        ],
+        "unique_period_summary_lines": [
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2025/native/journal_01.log",
+            "line": 75,
+            "payload": "2025.03.27 23:59 - 1297 tick prices mismatch for 9 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2025/native/journal_01.log",
+            "line": 79,
+            "payload": "2025.01.01 00:00 - 2026.01.01 00:00  real ticks absent for 6 minutes of 353655 total minute bars, every tick generation used"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2025/native/journal_01.log",
+            "line": 81,
+            "payload": "2025.01.01 00:00 - 2026.01.01 00:00  real ticks discarded for 14 minutes of 353655 total minute bars, every tick generation used"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2025/native/journal_01.log",
+            "line": 83,
+            "payload": "2025.01.01 00:00 - 2026.01.01 00:00  tick volumes not matched for 5 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2025/native/journal_01.log",
+            "line": 85,
+            "payload": "2025.01.01 00:00 - 2026.01.01 00:00  tick prices of 1297 ticks not matched for 14 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2025/native/journal_01.log",
+            "line": 87,
+            "payload": "2025.01.01 00:00 - 2026.01.01 00:00  last prices absent for 2741 minute bars, bid prices used"
+          }
+        ],
+        "unique_daily_quality_lines": [
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2025/native/journal_01.log",
+            "line": 67,
+            "payload": "2025.02.27 23:59 - real ticks discarded for 5 minutes out of 1378 total minute bars within a day"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2025/native/journal_01.log",
+            "line": 69,
+            "payload": "2025.02.27 23:59 - 169 tick prices mismatch for 5 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2025/native/journal_01.log",
+            "line": 71,
+            "payload": "2025.03.27 23:59 - real ticks absent for 6 minutes out of 1378 total minute bars within a day"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2025/native/journal_01.log",
+            "line": 73,
+            "payload": "2025.03.27 23:59 - real ticks discarded for 9 minutes out of 1378 total minute bars within a day"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2025/native/journal_01.log",
+            "line": 75,
+            "payload": "2025.03.27 23:59 - 1297 tick prices mismatch for 9 minute bars"
+          }
+        ],
+        "period_counter_scope": "Values exactly as reported by native period summary; daily mismatch counters may be cumulative and are NOT summed. Tester/Core duplicate payloads deduplicated.",
+        "last_price_scope": "Bid fallback for absent Last is separate from absent/discarded real ticks; not automatically the same affected bars.",
+        "warning_list_scope": "Collector broad-regex warning rows are neither a complete quality inventory nor independent faults/trades; generated-based-on-real-ticks mode banner excluded."
+      },
+      "native_exit_probe_order": "same timestamp is not resolved intra-ms ordering",
+      "native_tp_not_hit_within_strict24h": [
+        {
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "entry_msc": "1738367460015",
+          "native_exit_msc": "1738544460538",
+          "deadline_msc": "1738453860015",
+          "path_outcome": "TIME_BOUNDARY_NEXT_QUOTE_EXCLUDED",
+          "native_net_cash": "4.130000000000"
+        }
+      ],
+      "activation_lag_min_ms": 5,
+      "activation_lag_max_ms": 9779,
+      "runtime_cache_sha256": {
+        "bases/Bybit-Live/history/XAUUSD+/2024.hcc": "976eb972f9e6d9093a78ec97affc8dade9da100f6db4807dee97ed740774e7df",
+        "bases/Bybit-Live/history/XAUUSD+/2025.hcc": "584754f9e222a589806b75c7d88a1e2eb62ffb991dd099fdc4743199dfc110ed",
+        "bases/Bybit-Live/ticks/XAUUSD+/202412.tkc": "061d86faf8a3988d3e5c514fc300a597c634068f645c14a61120bef52f052b69",
+        "bases/Bybit-Live/ticks/XAUUSD+/202501.tkc": "0a5d540bc9b5b7a85e311024cc0b0dacb26b76ca7fa1839f38289d122e11caca",
+        "bases/Bybit-Live/ticks/XAUUSD+/202502.tkc": "afbcf6757791cda0893578bfb9f35e01be58dc76e7e64b7e0d6367b2b8f22960",
+        "bases/Bybit-Live/ticks/XAUUSD+/202503.tkc": "771363d1b5f245ab84059dfdf18cd8c676b34e3b1972db9b4d83922c48935440",
+        "bases/Bybit-Live/ticks/XAUUSD+/202504.tkc": "af3d52e09b5bc50a5936008e71b7b446fce42081d1c00957da5887b82951f439",
+        "bases/Bybit-Live/ticks/XAUUSD+/202505.tkc": "2905d10ab21746be065b601eae3e5633c5a410a043665041b6183fdf740fdeb0",
+        "bases/Bybit-Live/ticks/XAUUSD+/202506.tkc": "234a4f24e1de402de663f8cd391ea4a7411d66c6dfee5f140e001287fe02c2be",
+        "bases/Bybit-Live/ticks/XAUUSD+/202507.tkc": "b6664f9d9b3de21136d45655e73ccf557d10b874d1790dcdaace546cc0b61003",
+        "bases/Bybit-Live/ticks/XAUUSD+/202508.tkc": "66029e064f0c1e4bfee3968aa716ef2aeec76fe2ad1d2935ac20d48634652598",
+        "bases/Bybit-Live/ticks/XAUUSD+/202509.tkc": "5410414cb37d0b938afdf2f85b7f093a35f94f166cbd64d9f49fd241c9108dcf",
+        "bases/Bybit-Live/ticks/XAUUSD+/202510.tkc": "80eb16ae381b3dc040972b71ba8996bdd99028446828950277c789f9b246e7c8",
+        "bases/Bybit-Live/ticks/XAUUSD+/202511.tkc": "a6a702ac8b7365070c8bcf11abef29e3aa81e2e5f42e2b14b0f9c59f343e626f",
+        "bases/Bybit-Live/ticks/XAUUSD+/202512.tkc": "72ccaaa486423213f74025ce1e3ea3a914fe0fffd5a0a0573ddcec27340e248a"
+      },
+      "parent_cache_sha256": {
+        "D:\\CodexMT5Wave33RelativeRisk\\20261105_141708_UTC_aa9bf4a6\\year2025\\bases\\Bybit-Live\\history\\XAUUSD+\\2024.hcc": "976eb972f9e6d9093a78ec97affc8dade9da100f6db4807dee97ed740774e7df",
+        "D:\\CodexMT5Wave33RelativeRisk\\20261105_141708_UTC_aa9bf4a6\\year2025\\bases\\Bybit-Live\\history\\XAUUSD+\\2025.hcc": "584754f9e222a589806b75c7d88a1e2eb62ffb991dd099fdc4743199dfc110ed",
+        "D:\\CodexMT5Wave33RelativeRisk\\20261105_141708_UTC_aa9bf4a6\\year2025\\bases\\Bybit-Live\\ticks\\XAUUSD+\\202412.tkc": "061d86faf8a3988d3e5c514fc300a597c634068f645c14a61120bef52f052b69",
+        "D:\\CodexMT5Wave33RelativeRisk\\20261105_141708_UTC_aa9bf4a6\\year2025\\bases\\Bybit-Live\\ticks\\XAUUSD+\\202501.tkc": "0a5d540bc9b5b7a85e311024cc0b0dacb26b76ca7fa1839f38289d122e11caca",
+        "D:\\CodexMT5Wave33RelativeRisk\\20261105_141708_UTC_aa9bf4a6\\year2025\\bases\\Bybit-Live\\ticks\\XAUUSD+\\202502.tkc": "afbcf6757791cda0893578bfb9f35e01be58dc76e7e64b7e0d6367b2b8f22960",
+        "D:\\CodexMT5Wave33RelativeRisk\\20261105_141708_UTC_aa9bf4a6\\year2025\\bases\\Bybit-Live\\ticks\\XAUUSD+\\202503.tkc": "771363d1b5f245ab84059dfdf18cd8c676b34e3b1972db9b4d83922c48935440",
+        "D:\\CodexMT5Wave33RelativeRisk\\20261105_141708_UTC_aa9bf4a6\\year2025\\bases\\Bybit-Live\\ticks\\XAUUSD+\\202504.tkc": "af3d52e09b5bc50a5936008e71b7b446fce42081d1c00957da5887b82951f439",
+        "D:\\CodexMT5Wave33RelativeRisk\\20261105_141708_UTC_aa9bf4a6\\year2025\\bases\\Bybit-Live\\ticks\\XAUUSD+\\202505.tkc": "2905d10ab21746be065b601eae3e5633c5a410a043665041b6183fdf740fdeb0",
+        "D:\\CodexMT5Wave33RelativeRisk\\20261105_141708_UTC_aa9bf4a6\\year2025\\bases\\Bybit-Live\\ticks\\XAUUSD+\\202506.tkc": "234a4f24e1de402de663f8cd391ea4a7411d66c6dfee5f140e001287fe02c2be",
+        "D:\\CodexMT5Wave33RelativeRisk\\20261105_141708_UTC_aa9bf4a6\\year2025\\bases\\Bybit-Live\\ticks\\XAUUSD+\\202507.tkc": "b6664f9d9b3de21136d45655e73ccf557d10b874d1790dcdaace546cc0b61003",
+        "D:\\CodexMT5Wave33RelativeRisk\\20261105_141708_UTC_aa9bf4a6\\year2025\\bases\\Bybit-Live\\ticks\\XAUUSD+\\202508.tkc": "66029e064f0c1e4bfee3968aa716ef2aeec76fe2ad1d2935ac20d48634652598",
+        "D:\\CodexMT5Wave33RelativeRisk\\20261105_141708_UTC_aa9bf4a6\\year2025\\bases\\Bybit-Live\\ticks\\XAUUSD+\\202509.tkc": "5410414cb37d0b938afdf2f85b7f093a35f94f166cbd64d9f49fd241c9108dcf",
+        "D:\\CodexMT5Wave33RelativeRisk\\20261105_141708_UTC_aa9bf4a6\\year2025\\bases\\Bybit-Live\\ticks\\XAUUSD+\\202510.tkc": "80eb16ae381b3dc040972b71ba8996bdd99028446828950277c789f9b246e7c8",
+        "D:\\CodexMT5Wave33RelativeRisk\\20261105_141708_UTC_aa9bf4a6\\year2025\\bases\\Bybit-Live\\ticks\\XAUUSD+\\202511.tkc": "a6a702ac8b7365070c8bcf11abef29e3aa81e2e5f42e2b14b0f9c59f343e626f",
+        "D:\\CodexMT5Wave33RelativeRisk\\20261105_141708_UTC_aa9bf4a6\\year2025\\bases\\Bybit-Live\\ticks\\XAUUSD+\\202512.tkc": "72ccaaa486423213f74025ce1e3ea3a914fe0fffd5a0a0573ddcec27340e248a"
+      }
+    },
+    "year2024h2": {
+      "rows": 188,
+      "target_rows": 1316,
+      "native_tests": 36,
+      "orders_sent": 0,
+      "summary": {
+        "schema": "CONTINUATION_STRICT_QUOTES_V1",
+        "source_csv": "w33ct_20261106_102011_4ac3_24_cohort.csv",
+        "cohort_rows": "188",
+        "started": "188",
+        "original_sl_endpoints": "163",
+        "exact_deadline_endpoints": "2",
+        "between_quotes_deadline_endpoints": "23",
+        "censored": "0",
+        "current_tp_crossed_within_horizon": "108",
+        "native_exit_unprobed": "0",
+        "same_fill_msc_quotes_excluded": "188",
+        "observed_ticks": "28388808",
+        "last_valid_msc": "1735862279421",
+        "invalid_quotes": "0",
+        "nonmonotonic_quotes": "0",
+        "csv_schema_errors": "0",
+        "target_rows": "1316",
+        "orders_sent_by_observer": "0",
+        "scope": "STRICTLY_AFTER_FILL_MSC_AND_AT_OR_BEFORE24H|ORIGINAL_SL_FIRST|QUOTE_ONLY_NO_NEW_EXIT_COSTS"
+      },
+      "path_outcomes": {
+        "ORIGINAL_SL_QUOTE_REACHED": 163,
+        "TIME_EXACT_QUOTE_24H": 2,
+        "TIME_BOUNDARY_NEXT_QUOTE_EXCLUDED": 23
+      },
+      "native_exit_probe_exact_time_and_price": 188,
+      "native_data_quality": {
+        "pure_real_tick_gate": "FAIL_KNOWN_GENERATED_OR_DISCARDED_TICKS",
+        "period_reported_total_minute_bars": 180916,
+        "period_reported_absent_real_tick_minutes": 3,
+        "period_reported_discarded_real_tick_minutes": 29472,
+        "period_reported_discarded_whole_days": 9,
+        "period_reported_tick_volume_mismatch_bars": 1157,
+        "period_reported_tick_price_mismatch_ticks": 4113971,
+        "period_reported_tick_price_mismatch_bars": 29472,
+        "period_reported_last_prices_absent_bid_used_bars": 1768,
+        "generation_used_explicit": true,
+        "daily_warning_dates": [
+          "2024.07.01",
+          "2024.07.02",
+          "2024.07.03",
+          "2024.07.04",
+          "2024.07.05",
+          "2024.07.08",
+          "2024.07.09",
+          "2024.07.10",
+          "2024.07.11",
+          "2024.07.12",
+          "2024.07.15",
+          "2024.07.16",
+          "2024.07.17",
+          "2024.07.18",
+          "2024.07.19",
+          "2024.07.22",
+          "2024.07.23",
+          "2024.07.24",
+          "2024.07.25",
+          "2024.07.26",
+          "2024.07.29",
+          "2024.07.30"
+        ],
+        "unique_period_summary_lines": [
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 69,
+            "payload": "2024.07.01 23:59 - 161342 tick prices mismatch for 1376 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 73,
+            "payload": "2024.07.02 23:59 - 314187 tick prices mismatch for 1377 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 79,
+            "payload": "2024.07.03 23:59 - 479345 tick prices mismatch for 1376 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 85,
+            "payload": "2024.07.04 23:59 - 566142 tick prices mismatch for 1154 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 89,
+            "payload": "2024.07.05 23:59 - 749016 tick prices mismatch for 1377 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 93,
+            "payload": "2024.07.08 23:59 - 917766 tick prices mismatch for 1376 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 97,
+            "payload": "2024.07.09 23:59 - 1082928 tick prices mismatch for 1376 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 101,
+            "payload": "2024.07.10 23:59 - 1228012 tick prices mismatch for 1376 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 105,
+            "payload": "2024.07.11 23:59 - 1416550 tick prices mismatch for 1378 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 109,
+            "payload": "2024.07.12 23:59 - 1595443 tick prices mismatch for 1376 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 113,
+            "payload": "2024.07.15 23:59 - 1785168 tick prices mismatch for 1376 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 117,
+            "payload": "2024.07.16 23:59 - 1986021 tick prices mismatch for 1376 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 121,
+            "payload": "2024.07.17 23:59 - 2230634 tick prices mismatch for 1378 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 125,
+            "payload": "2024.07.18 23:59 - 2444309 tick prices mismatch for 1378 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 129,
+            "payload": "2024.07.19 23:59 - 2666416 tick prices mismatch for 1376 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 133,
+            "payload": "2024.07.22 23:59 - 2862672 tick prices mismatch for 1378 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 137,
+            "payload": "2024.07.23 23:59 - 3060540 tick prices mismatch for 1378 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 141,
+            "payload": "2024.07.24 23:59 - 3273028 tick prices mismatch for 1377 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 145,
+            "payload": "2024.07.25 23:59 - 3567188 tick prices mismatch for 1377 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 149,
+            "payload": "2024.07.26 23:59 - 3784913 tick prices mismatch for 1377 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 153,
+            "payload": "2024.07.29 23:59 - 3997989 tick prices mismatch for 1378 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 157,
+            "payload": "2024.07.30 23:59 - 4113971 tick prices mismatch for 781 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 161,
+            "payload": "2024.07.01 00:00 - 2025.01.03 00:00  real ticks absent for 3 minutes of 180916 total minute bars, every tick generation used"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 163,
+            "payload": "2024.07.01 00:00 - 2025.01.03 00:00  real ticks discarded for 29472 minutes of 180916 total minute bars, every tick generation used"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 165,
+            "payload": "2024.07.01 00:00 - 2025.01.03 00:00  real ticks discarded for 9 whole days"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 167,
+            "payload": "2024.07.01 00:00 - 2025.01.03 00:00  tick volumes not matched for 1157 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 169,
+            "payload": "2024.07.01 00:00 - 2025.01.03 00:00  tick prices of 4113971 ticks not matched for 29472 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 171,
+            "payload": "2024.07.01 00:00 - 2025.01.03 00:00  last prices absent for 1768 minute bars, bid prices used"
+          }
+        ],
+        "unique_daily_quality_lines": [
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 67,
+            "payload": "2024.07.01 23:59 - real ticks discarded for 1376 minutes out of 1378 total minute bars within a day"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 69,
+            "payload": "2024.07.01 23:59 - 161342 tick prices mismatch for 1376 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 71,
+            "payload": "2024.07.02 23:59 - real ticks discarded for 1377 minutes out of 1378 total minute bars within a day"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 73,
+            "payload": "2024.07.02 23:59 - 314187 tick prices mismatch for 1377 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 75,
+            "payload": "2024.07.03 23:59 - real ticks absent for 2 minutes out of 1378 total minute bars within a day"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 77,
+            "payload": "2024.07.03 23:59 - real ticks discarded for 1376 minutes out of 1378 total minute bars within a day"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 79,
+            "payload": "2024.07.03 23:59 - 479345 tick prices mismatch for 1376 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 81,
+            "payload": "2024.07.04 23:59 - real ticks absent for 1 minutes out of 1155 total minute bars within a day"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 83,
+            "payload": "2024.07.04 23:59 - real ticks discarded for 1154 minutes out of 1155 total minute bars within a day"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 85,
+            "payload": "2024.07.04 23:59 - 566142 tick prices mismatch for 1154 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 87,
+            "payload": "2024.07.05 23:59 - all the real ticks discarded within a day"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 89,
+            "payload": "2024.07.05 23:59 - 749016 tick prices mismatch for 1377 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 91,
+            "payload": "2024.07.08 23:59 - real ticks discarded for 1376 minutes out of 1377 total minute bars within a day"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 93,
+            "payload": "2024.07.08 23:59 - 917766 tick prices mismatch for 1376 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 95,
+            "payload": "2024.07.09 23:59 - real ticks discarded for 1376 minutes out of 1378 total minute bars within a day"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 97,
+            "payload": "2024.07.09 23:59 - 1082928 tick prices mismatch for 1376 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 99,
+            "payload": "2024.07.10 23:59 - real ticks discarded for 1376 minutes out of 1377 total minute bars within a day"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 101,
+            "payload": "2024.07.10 23:59 - 1228012 tick prices mismatch for 1376 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 103,
+            "payload": "2024.07.11 23:59 - all the real ticks discarded within a day"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 105,
+            "payload": "2024.07.11 23:59 - 1416550 tick prices mismatch for 1378 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 107,
+            "payload": "2024.07.12 23:59 - all the real ticks discarded within a day"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 109,
+            "payload": "2024.07.12 23:59 - 1595443 tick prices mismatch for 1376 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 111,
+            "payload": "2024.07.15 23:59 - real ticks discarded for 1376 minutes out of 1378 total minute bars within a day"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 113,
+            "payload": "2024.07.15 23:59 - 1785168 tick prices mismatch for 1376 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 115,
+            "payload": "2024.07.16 23:59 - real ticks discarded for 1376 minutes out of 1378 total minute bars within a day"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 117,
+            "payload": "2024.07.16 23:59 - 1986021 tick prices mismatch for 1376 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 119,
+            "payload": "2024.07.17 23:59 - all the real ticks discarded within a day"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 121,
+            "payload": "2024.07.17 23:59 - 2230634 tick prices mismatch for 1378 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 123,
+            "payload": "2024.07.18 23:59 - all the real ticks discarded within a day"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 125,
+            "payload": "2024.07.18 23:59 - 2444309 tick prices mismatch for 1378 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 127,
+            "payload": "2024.07.19 23:59 - real ticks discarded for 1376 minutes out of 1377 total minute bars within a day"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 129,
+            "payload": "2024.07.19 23:59 - 2666416 tick prices mismatch for 1376 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 131,
+            "payload": "2024.07.22 23:59 - all the real ticks discarded within a day"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 133,
+            "payload": "2024.07.22 23:59 - 2862672 tick prices mismatch for 1378 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 135,
+            "payload": "2024.07.23 23:59 - all the real ticks discarded within a day"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 137,
+            "payload": "2024.07.23 23:59 - 3060540 tick prices mismatch for 1378 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 139,
+            "payload": "2024.07.24 23:59 - real ticks discarded for 1377 minutes out of 1378 total minute bars within a day"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 141,
+            "payload": "2024.07.24 23:59 - 3273028 tick prices mismatch for 1377 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 143,
+            "payload": "2024.07.25 23:59 - real ticks discarded for 1377 minutes out of 1378 total minute bars within a day"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 145,
+            "payload": "2024.07.25 23:59 - 3567188 tick prices mismatch for 1377 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 147,
+            "payload": "2024.07.26 23:59 - all the real ticks discarded within a day"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 149,
+            "payload": "2024.07.26 23:59 - 3784913 tick prices mismatch for 1377 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 151,
+            "payload": "2024.07.29 23:59 - all the real ticks discarded within a day"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 153,
+            "payload": "2024.07.29 23:59 - 3997989 tick prices mismatch for 1378 minute bars"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 155,
+            "payload": "2024.07.30 23:59 - real ticks discarded for 781 minutes out of 1378 total minute bars within a day"
+          },
+          {
+            "file": "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/native/journal_01.log",
+            "line": 157,
+            "payload": "2024.07.30 23:59 - 4113971 tick prices mismatch for 781 minute bars"
+          }
+        ],
+        "period_counter_scope": "Values exactly as reported by native period summary; daily mismatch counters may be cumulative and are NOT summed. Tester/Core duplicate payloads deduplicated.",
+        "last_price_scope": "Bid fallback for absent Last is separate from absent/discarded real ticks; not automatically the same affected bars.",
+        "warning_list_scope": "Collector broad-regex warning rows are neither a complete quality inventory nor independent faults/trades; generated-based-on-real-ticks mode banner excluded."
+      },
+      "native_exit_probe_order": "same timestamp is not resolved intra-ms ordering",
+      "native_tp_not_hit_within_strict24h": [],
+      "activation_lag_min_ms": 10,
+      "activation_lag_max_ms": 27293,
+      "runtime_cache_sha256": {
+        "bases/Bybit-Live/history/XAUUSD+/2023.hcc": "b195c78210b4dbc392c4d5047c0fb47ec684ad6c5749c1bd97504191357f1cbc",
+        "bases/Bybit-Live/history/XAUUSD+/2024.hcc": "976eb972f9e6d9093a78ec97affc8dade9da100f6db4807dee97ed740774e7df",
+        "bases/Bybit-Live/ticks/XAUUSD+/202406.tkc": "fffbeac5b6fb5bb677fbc92017d0a18124c5cba9d3586b3101edecc330f22263",
+        "bases/Bybit-Live/ticks/XAUUSD+/202407.tkc": "60d5e112261a67eefea736d3685ed54f689bd891defb2bea0f939e634c6d8a5b",
+        "bases/Bybit-Live/ticks/XAUUSD+/202408.tkc": "f74d24e1821313fc94f5df4e8ef6067bcf32bd470b1ed0406250bd3a1c3d8cdf",
+        "bases/Bybit-Live/ticks/XAUUSD+/202409.tkc": "4f02d53a1aac6e1e8c47bd0bf68c96bd5f62374eea730027c7bb6a96a2e70f6e",
+        "bases/Bybit-Live/ticks/XAUUSD+/202410.tkc": "800c89ec5d6d3ea173b30a3973243f854f3d6bd4733e6800bdcca3775912561e",
+        "bases/Bybit-Live/ticks/XAUUSD+/202411.tkc": "c7e44322c5a19e80993539de835f7aafd5434ab68803c24c860e9cb2da83fbc3",
+        "bases/Bybit-Live/ticks/XAUUSD+/202412.tkc": "061d86faf8a3988d3e5c514fc300a597c634068f645c14a61120bef52f052b69",
+        "bases/Bybit-Live/history/XAUUSD+/2025.hcc": "584754f9e222a589806b75c7d88a1e2eb62ffb991dd099fdc4743199dfc110ed",
+        "bases/Bybit-Live/ticks/XAUUSD+/202501.tkc": "0a5d540bc9b5b7a85e311024cc0b0dacb26b76ca7fa1839f38289d122e11caca"
+      },
+      "parent_cache_sha256": {
+        "D:\\CodexMT5Wave33RelativeRisk\\20261105_141708_UTC_aa9bf4a6\\year2024h2\\bases\\Bybit-Live\\history\\XAUUSD+\\2023.hcc": "b195c78210b4dbc392c4d5047c0fb47ec684ad6c5749c1bd97504191357f1cbc",
+        "D:\\CodexMT5Wave33RelativeRisk\\20261105_141708_UTC_aa9bf4a6\\year2024h2\\bases\\Bybit-Live\\history\\XAUUSD+\\2024.hcc": "976eb972f9e6d9093a78ec97affc8dade9da100f6db4807dee97ed740774e7df",
+        "D:\\CodexMT5Wave33RelativeRisk\\20261105_141708_UTC_aa9bf4a6\\year2024h2\\bases\\Bybit-Live\\ticks\\XAUUSD+\\202406.tkc": "fffbeac5b6fb5bb677fbc92017d0a18124c5cba9d3586b3101edecc330f22263",
+        "D:\\CodexMT5Wave33RelativeRisk\\20261105_141708_UTC_aa9bf4a6\\year2024h2\\bases\\Bybit-Live\\ticks\\XAUUSD+\\202407.tkc": "60d5e112261a67eefea736d3685ed54f689bd891defb2bea0f939e634c6d8a5b",
+        "D:\\CodexMT5Wave33RelativeRisk\\20261105_141708_UTC_aa9bf4a6\\year2024h2\\bases\\Bybit-Live\\ticks\\XAUUSD+\\202408.tkc": "f74d24e1821313fc94f5df4e8ef6067bcf32bd470b1ed0406250bd3a1c3d8cdf",
+        "D:\\CodexMT5Wave33RelativeRisk\\20261105_141708_UTC_aa9bf4a6\\year2024h2\\bases\\Bybit-Live\\ticks\\XAUUSD+\\202409.tkc": "4f02d53a1aac6e1e8c47bd0bf68c96bd5f62374eea730027c7bb6a96a2e70f6e",
+        "D:\\CodexMT5Wave33RelativeRisk\\20261105_141708_UTC_aa9bf4a6\\year2024h2\\bases\\Bybit-Live\\ticks\\XAUUSD+\\202410.tkc": "800c89ec5d6d3ea173b30a3973243f854f3d6bd4733e6800bdcca3775912561e",
+        "D:\\CodexMT5Wave33RelativeRisk\\20261105_141708_UTC_aa9bf4a6\\year2024h2\\bases\\Bybit-Live\\ticks\\XAUUSD+\\202411.tkc": "c7e44322c5a19e80993539de835f7aafd5434ab68803c24c860e9cb2da83fbc3",
+        "D:\\CodexMT5Wave33RelativeRisk\\20261105_141708_UTC_aa9bf4a6\\year2024h2\\bases\\Bybit-Live\\ticks\\XAUUSD+\\202412.tkc": "061d86faf8a3988d3e5c514fc300a597c634068f645c14a61120bef52f052b69",
+        "D:\\CodexMT5Wave33RelativeRisk\\20261105_141708_UTC_aa9bf4a6\\year2025\\bases\\Bybit-Live\\history\\XAUUSD+\\2025.hcc": "584754f9e222a589806b75c7d88a1e2eb62ffb991dd099fdc4743199dfc110ed",
+        "D:\\CodexMT5Wave33RelativeRisk\\20261105_141708_UTC_aa9bf4a6\\year2025\\bases\\Bybit-Live\\ticks\\XAUUSD+\\202501.tkc": "0a5d540bc9b5b7a85e311024cc0b0dacb26b76ca7fa1839f38289d122e11caca"
+      }
+    }
+  },
+  "input_sha256": {
+    "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2025/source/w33ct_20261106_102011_4ac3_25_continuation.csv": "dcbec320fdd428be085a2b68382061c53db928477aa333580f8116056f3067f0",
+    "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2025/source/w33ct_20261106_102011_4ac3_25_targets.csv": "b7bf755a4f2def1943c3ed06d30c19b5e56762d574cb33998f29578f7b2bcd87",
+    "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2025/source/w33ct_20261106_102011_4ac3_25_summary.csv": "edc4c88acd5072e13fc47eaa77742725ff69659bbdf549f33df43e393c67d82f",
+    "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2025/source/w33ct_20261106_102011_4ac3_25_config.csv": "cebdbb199ca627fe082210a379fe59ab77614442a36cfb939baab05a9dfa15fc",
+    "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/source/w33ct_20261106_102011_4ac3_24_continuation.csv": "87db3d31450128f8f9f8c6d9976e1c0fe4c3021c1554633782965f97f3c29409",
+    "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/source/w33ct_20261106_102011_4ac3_24_targets.csv": "3ee10c7787fee086840841ac118d2a9e98c938373a280889398527bcc40f006e",
+    "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/source/w33ct_20261106_102011_4ac3_24_summary.csv": "77fbfd6945fa08f6237f35fbfa0acf9c32f745ebaf5a6decf5fa4ff7e964d1e0",
+    "reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/year2024h2/source/w33ct_20261106_102011_4ac3_24_config.csv": "983be46458609d3ce0d16f4f2a838a1ca121e99107d5968655d49e501edb0c2f"
+  },
+  "pure_real_tick_gate": "FAIL_KNOWN_GENERATED_OR_DISCARDED_TICKS_IN_BOTH_WINDOWS",
+  "limits": [
+    "Independent output/cohort/source and native endpoint consistency audit; per-tick event stream was not independently re-exported/replayed.",
+    "535 exact native exit price/timestamp probes do not establish intra-millisecond fill order.",
+    "Strictly-after-fill activation excludes one same-ms quote per cohort and may miss intra-ms movement.",
+    "Native2025 TP at49.17h lies outside strict24h;203vs204 currentTP count is intentional horizon distinction.",
+    "Native journals explicitly report absent/discarded real ticks and generation in both windows; pure-real-tick gate FAIL. Historical fee fidelity remains unestablished.",
+    "2024H2 has29472/180916 discarded minutes and9 discarded whole days; exact native exit matching cannot establish the intervening paths were genuine real ticks.",
+    "Path overlaps after original TP do not represent executable portfolio trades; changed-exit costs not estimated."
+  ],
+  "tester_or_compiler_launched": false,
+  "source_or_preset_changed": false,
+  "protected_2026_payload_read": false
+}

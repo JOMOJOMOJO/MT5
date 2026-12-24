@@ -1,0 +1,1076 @@
+{
+  "recorded_at_utc": "2026-11-06T14:09:52.311836+00:00",
+  "status": "DESCRIPTIVE_FIXED535_PRICE_PATH_ANALYSIS_COMPLETE",
+  "errors": [],
+  "check_count": 60,
+  "checks": [
+    {
+      "check": "year2025: complete unique original denominator",
+      "passed": true
+    },
+    {
+      "check": "year2025: seven targets each",
+      "passed": true
+    },
+    {
+      "check": "year2025: original field entry_msc",
+      "passed": true
+    },
+    {
+      "check": "year2025: original field entry_price",
+      "passed": true
+    },
+    {
+      "check": "year2025: original field original_sl",
+      "passed": true
+    },
+    {
+      "check": "year2025: original field direction",
+      "passed": true
+    },
+    {
+      "check": "year2025: original field volume",
+      "passed": true
+    },
+    {
+      "check": "year2025: original field risk_money",
+      "passed": true
+    },
+    {
+      "check": "year2025: original field current_tp",
+      "passed": true
+    },
+    {
+      "check": "year2025: original field native_exit_msc",
+      "passed": true
+    },
+    {
+      "check": "year2025: original field native_exit_price",
+      "passed": true
+    },
+    {
+      "check": "year2025: original field native_net_cash",
+      "passed": true
+    },
+    {
+      "check": "year2025: original field native_net_r",
+      "passed": true
+    },
+    {
+      "check": "year2025: activation strictly later",
+      "passed": true
+    },
+    {
+      "check": "year2025: all535 source costs still reference only",
+      "passed": true
+    },
+    {
+      "check": "year2025: strict quote endpoints within deadline",
+      "passed": true
+    },
+    {
+      "check": "year2025: every hit strictly after entry and within24h",
+      "passed": true
+    },
+    {
+      "check": "year2025: native risk cash identity",
+      "passed": true
+    },
+    {
+      "check": "year2025: current hit field agrees target rows",
+      "passed": true
+    },
+    {
+      "check": "year2025: nested hits CURRENT_TP",
+      "passed": true
+    },
+    {
+      "check": "year2025: nested hits R1",
+      "passed": true
+    },
+    {
+      "check": "year2025: nested hits R1_25",
+      "passed": true
+    },
+    {
+      "check": "year2025: nested hits R1_5",
+      "passed": true
+    },
+    {
+      "check": "year2025: nested hits R2",
+      "passed": true
+    },
+    {
+      "check": "year2025: nested hits R3",
+      "passed": true
+    },
+    {
+      "check": "year2025: nested hits R5",
+      "passed": true
+    },
+    {
+      "check": "year2024h2: complete unique original denominator",
+      "passed": true
+    },
+    {
+      "check": "year2024h2: seven targets each",
+      "passed": true
+    },
+    {
+      "check": "year2024h2: original field entry_msc",
+      "passed": true
+    },
+    {
+      "check": "year2024h2: original field entry_price",
+      "passed": true
+    },
+    {
+      "check": "year2024h2: original field original_sl",
+      "passed": true
+    },
+    {
+      "check": "year2024h2: original field direction",
+      "passed": true
+    },
+    {
+      "check": "year2024h2: original field volume",
+      "passed": true
+    },
+    {
+      "check": "year2024h2: original field risk_money",
+      "passed": true
+    },
+    {
+      "check": "year2024h2: original field current_tp",
+      "passed": true
+    },
+    {
+      "check": "year2024h2: original field native_exit_msc",
+      "passed": true
+    },
+    {
+      "check": "year2024h2: original field native_exit_price",
+      "passed": true
+    },
+    {
+      "check": "year2024h2: original field native_net_cash",
+      "passed": true
+    },
+    {
+      "check": "year2024h2: original field native_net_r",
+      "passed": true
+    },
+    {
+      "check": "year2024h2: activation strictly later",
+      "passed": true
+    },
+    {
+      "check": "year2024h2: all535 source costs still reference only",
+      "passed": true
+    },
+    {
+      "check": "year2024h2: strict quote endpoints within deadline",
+      "passed": true
+    },
+    {
+      "check": "year2024h2: every hit strictly after entry and within24h",
+      "passed": true
+    },
+    {
+      "check": "year2024h2: native risk cash identity",
+      "passed": true
+    },
+    {
+      "check": "year2024h2: current hit field agrees target rows",
+      "passed": true
+    },
+    {
+      "check": "year2024h2: nested hits CURRENT_TP",
+      "passed": true
+    },
+    {
+      "check": "year2024h2: nested hits R1",
+      "passed": true
+    },
+    {
+      "check": "year2024h2: nested hits R1_25",
+      "passed": true
+    },
+    {
+      "check": "year2024h2: nested hits R1_5",
+      "passed": true
+    },
+    {
+      "check": "year2024h2: nested hits R2",
+      "passed": true
+    },
+    {
+      "check": "year2024h2: nested hits R3",
+      "passed": true
+    },
+    {
+      "check": "year2024h2: nested hits R5",
+      "passed": true
+    },
+    {
+      "check": "original total535",
+      "passed": true
+    },
+    {
+      "check": "original native winner total312",
+      "passed": true
+    },
+    {
+      "check": "unchanged analysis input:C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\backtest\\runs\\wave33_continuation_2024h2_2025\\20261106_102011_UTC_4ac30f07\\year2025\\source\\w33ct_20261106_102011_4ac3_25_continuation.csv",
+      "passed": true
+    },
+    {
+      "check": "unchanged analysis input:C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\backtest\\runs\\wave33_continuation_2024h2_2025\\20261106_102011_UTC_4ac30f07\\year2025\\source\\w33ct_20261106_102011_4ac3_25_targets.csv",
+      "passed": true
+    },
+    {
+      "check": "unchanged analysis input:C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\backtest\\runs\\wave33_continuation_2024h2_2025\\20261106_102011_UTC_4ac30f07\\year2025\\cohort.csv",
+      "passed": true
+    },
+    {
+      "check": "unchanged analysis input:C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\backtest\\runs\\wave33_continuation_2024h2_2025\\20261106_102011_UTC_4ac30f07\\year2024h2\\source\\w33ct_20261106_102011_4ac3_24_continuation.csv",
+      "passed": true
+    },
+    {
+      "check": "unchanged analysis input:C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\backtest\\runs\\wave33_continuation_2024h2_2025\\20261106_102011_UTC_4ac30f07\\year2024h2\\source\\w33ct_20261106_102011_4ac3_24_targets.csv",
+      "passed": true
+    },
+    {
+      "check": "unchanged analysis input:C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\backtest\\runs\\wave33_continuation_2024h2_2025\\20261106_102011_UTC_4ac30f07\\year2024h2\\cohort.csv",
+      "passed": true
+    }
+  ],
+  "windows": {
+    "year2025": {
+      "cohort_rows": 347,
+      "native_winners": 204,
+      "native_losses": 143,
+      "native_win_rate_reference": 0.5878962536023055,
+      "current_tp_crossed_within_strict_horizon": 203,
+      "native_losses_crossing_current_tp": 0,
+      "native_winners_without_strict_tp_crossing": [
+        {
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "entry_msc": 1738367460015,
+          "native_exit_msc": 1738544460538,
+          "native_exit_reason": "DEAL_REASON_TP",
+          "native_net_cash": 4.13,
+          "path_outcome": "TIME_BOUNDARY_NEXT_QUOTE_EXCLUDED",
+          "strict_last_r": -0.5845272206,
+          "first_after_deadline_msc": 1738544403050.0,
+          "native_hold_hours": 49.1668119444
+        }
+      ],
+      "censored_rows": 0,
+      "no_in_horizon_quotes": 0,
+      "activation_lag_seconds": {
+        "n": 347,
+        "p10": 0.1,
+        "p25": 0.103,
+        "p50": 0.202,
+        "p75": 0.4265,
+        "p90": 1.0072,
+        "p95": 2.2251999999999987,
+        "max": 9.779
+      },
+      "same_fill_msc_excluded_quotes": 347,
+      "native_probe_status_counts": {
+        "SAME_TIMESTAMP_ORDER_UNRESOLVED": 347
+      },
+      "native_probe_price_residual_ticks": {
+        "n": 347,
+        "p10": 0.0,
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "native_probe_lag_milliseconds": {
+        "n": 347,
+        "p10": 0.0,
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "invalid_quote_counts": 0,
+      "nonmonotonic_quote_counts": 0,
+      "path_outcome_counts": {
+        "ORIGINAL_SL_QUOTE_REACHED": 304,
+        "TIME_BOUNDARY_NEXT_QUOTE_EXCLUDED": 43
+      },
+      "ladder": [
+        {
+          "target": "CURRENT_TP",
+          "total_hits": 203,
+          "all_cohort_denominator": 347,
+          "fraction_all": 0.5850144092219021,
+          "current_tp_crossers_denominator": 203,
+          "hits_among_current_tp_crossers": 203,
+          "fraction_of_current_tp_crossers": 1.0,
+          "native_winners_denominator": 204,
+          "native_winners_reaching_target": 203,
+          "native_winners_not_reaching_target": 1,
+          "native_losses_reaching_target": 0,
+          "nonreaching_native_winners_sl_endpoint": 0,
+          "nonreaching_native_winners_positive_last_strict_quote": 0,
+          "nonreaching_native_winners_nonpositive_last_strict_quote": 1,
+          "time_after_current_tp_minutes_among_reachers": {
+            "n": 203,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "ordered_giveback_before_target_r_among_reachers": {
+            "n": 203,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "interpretation": "Reachability only. Not reaching a target does not always mean a losing executable exit; strict endpoint may still be positive and is not a guaranteed deadline fill."
+        },
+        {
+          "target": "R1",
+          "total_hits": 170,
+          "all_cohort_denominator": 347,
+          "fraction_all": 0.4899135446685879,
+          "current_tp_crossers_denominator": 203,
+          "hits_among_current_tp_crossers": 170,
+          "fraction_of_current_tp_crossers": 0.8374384236453202,
+          "native_winners_denominator": 204,
+          "native_winners_reaching_target": 170,
+          "native_winners_not_reaching_target": 34,
+          "native_losses_reaching_target": 0,
+          "nonreaching_native_winners_sl_endpoint": 33,
+          "nonreaching_native_winners_positive_last_strict_quote": 0,
+          "nonreaching_native_winners_nonpositive_last_strict_quote": 34,
+          "time_after_current_tp_minutes_among_reachers": {
+            "n": 170,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.014883333333333333,
+            "p75": 3.232454166666667,
+            "p90": 16.03029,
+            "p95": 27.360481666666647,
+            "max": 216.4936
+          },
+          "ordered_giveback_before_target_r_among_reachers": {
+            "n": 170,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.002100840336,
+            "p75": 0.3488948170735,
+            "p90": 0.7931717476067,
+            "p95": 1.06578297593015,
+            "max": 1.888475836431
+          },
+          "interpretation": "Reachability only. Not reaching a target does not always mean a losing executable exit; strict endpoint may still be positive and is not a guaranteed deadline fill."
+        },
+        {
+          "target": "R1_25",
+          "total_hits": 148,
+          "all_cohort_denominator": 347,
+          "fraction_all": 0.4265129682997118,
+          "current_tp_crossers_denominator": 203,
+          "hits_among_current_tp_crossers": 148,
+          "fraction_of_current_tp_crossers": 0.729064039408867,
+          "native_winners_denominator": 204,
+          "native_winners_reaching_target": 148,
+          "native_winners_not_reaching_target": 56,
+          "native_losses_reaching_target": 0,
+          "nonreaching_native_winners_sl_endpoint": 55,
+          "nonreaching_native_winners_positive_last_strict_quote": 0,
+          "nonreaching_native_winners_nonpositive_last_strict_quote": 56,
+          "time_after_current_tp_minutes_among_reachers": {
+            "n": 148,
+            "p10": 0.282325,
+            "p25": 0.845575,
+            "p50": 4.127191666666667,
+            "p75": 20.415666666666667,
+            "p90": 61.15675000000007,
+            "p95": 87.65309,
+            "max": 216.77511666666666
+          },
+          "ordered_giveback_before_target_r_among_reachers": {
+            "n": 148,
+            "p10": 0.0840579710143,
+            "p25": 0.1893137273985,
+            "p50": 0.430457304268,
+            "p75": 0.898345637765,
+            "p90": 1.3314930126436002,
+            "p95": 1.6091749644380005,
+            "max": 2.005813953488
+          },
+          "interpretation": "Reachability only. Not reaching a target does not always mean a losing executable exit; strict endpoint may still be positive and is not a guaranteed deadline fill."
+        },
+        {
+          "target": "R1_5",
+          "total_hits": 124,
+          "all_cohort_denominator": 347,
+          "fraction_all": 0.3573487031700288,
+          "current_tp_crossers_denominator": 203,
+          "hits_among_current_tp_crossers": 124,
+          "fraction_of_current_tp_crossers": 0.6108374384236454,
+          "native_winners_denominator": 204,
+          "native_winners_reaching_target": 124,
+          "native_winners_not_reaching_target": 80,
+          "native_losses_reaching_target": 0,
+          "nonreaching_native_winners_sl_endpoint": 78,
+          "nonreaching_native_winners_positive_last_strict_quote": 1,
+          "nonreaching_native_winners_nonpositive_last_strict_quote": 79,
+          "time_after_current_tp_minutes_among_reachers": {
+            "n": 124,
+            "p10": 0.91008,
+            "p25": 1.8467416666666665,
+            "p50": 10.424891666666667,
+            "p75": 40.7073375,
+            "p90": 100.77249500000002,
+            "p95": 190.31411583333332,
+            "max": 538.4788666666667
+          },
+          "ordered_giveback_before_target_r_among_reachers": {
+            "n": 124,
+            "p10": 0.20188769414570001,
+            "p25": 0.30496918335900003,
+            "p50": 0.668800642104,
+            "p75": 1.20113082269925,
+            "p90": 1.6917127936473002,
+            "p95": 1.9133346666036,
+            "max": 2.300771208226
+          },
+          "interpretation": "Reachability only. Not reaching a target does not always mean a losing executable exit; strict endpoint may still be positive and is not a guaranteed deadline fill."
+        },
+        {
+          "target": "R2",
+          "total_hits": 100,
+          "all_cohort_denominator": 347,
+          "fraction_all": 0.2881844380403458,
+          "current_tp_crossers_denominator": 203,
+          "hits_among_current_tp_crossers": 100,
+          "fraction_of_current_tp_crossers": 0.49261083743842365,
+          "native_winners_denominator": 204,
+          "native_winners_reaching_target": 100,
+          "native_winners_not_reaching_target": 104,
+          "native_losses_reaching_target": 0,
+          "nonreaching_native_winners_sl_endpoint": 99,
+          "nonreaching_native_winners_positive_last_strict_quote": 3,
+          "nonreaching_native_winners_nonpositive_last_strict_quote": 101,
+          "time_after_current_tp_minutes_among_reachers": {
+            "n": 100,
+            "p10": 2.3946650000000003,
+            "p25": 7.650166666666667,
+            "p50": 24.707075000000003,
+            "p75": 54.689350000000005,
+            "p90": 112.08867666666671,
+            "p95": 180.48779749999997,
+            "max": 298.06193333333334
+          },
+          "ordered_giveback_before_target_r_among_reachers": {
+            "n": 100,
+            "p10": 0.3416009136213,
+            "p25": 0.56629551154575,
+            "p50": 0.932605794891,
+            "p75": 1.3525873331184999,
+            "p90": 1.7200086816657,
+            "p95": 2.0002906976744,
+            "max": 2.300771208226
+          },
+          "interpretation": "Reachability only. Not reaching a target does not always mean a losing executable exit; strict endpoint may still be positive and is not a guaranteed deadline fill."
+        },
+        {
+          "target": "R3",
+          "total_hits": 75,
+          "all_cohort_denominator": 347,
+          "fraction_all": 0.21613832853025935,
+          "current_tp_crossers_denominator": 203,
+          "hits_among_current_tp_crossers": 75,
+          "fraction_of_current_tp_crossers": 0.3694581280788177,
+          "native_winners_denominator": 204,
+          "native_winners_reaching_target": 75,
+          "native_winners_not_reaching_target": 129,
+          "native_losses_reaching_target": 0,
+          "nonreaching_native_winners_sl_endpoint": 124,
+          "nonreaching_native_winners_positive_last_strict_quote": 3,
+          "nonreaching_native_winners_nonpositive_last_strict_quote": 126,
+          "time_after_current_tp_minutes_among_reachers": {
+            "n": 75,
+            "p10": 6.808790000000001,
+            "p25": 24.990366666666667,
+            "p50": 67.40475,
+            "p75": 130.44829166666665,
+            "p90": 269.85934333333364,
+            "p95": 365.54197500000004,
+            "max": 665.4401833333334
+          },
+          "ordered_giveback_before_target_r_among_reachers": {
+            "n": 75,
+            "p10": 0.6835393589826,
+            "p25": 0.9482938492274999,
+            "p50": 1.337579617834,
+            "p75": 1.9649595687335002,
+            "p90": 2.5030389871472014,
+            "p95": 2.7568451258418993,
+            "max": 3.669683257919
+          },
+          "interpretation": "Reachability only. Not reaching a target does not always mean a losing executable exit; strict endpoint may still be positive and is not a guaranteed deadline fill."
+        },
+        {
+          "target": "R5",
+          "total_hits": 50,
+          "all_cohort_denominator": 347,
+          "fraction_all": 0.1440922190201729,
+          "current_tp_crossers_denominator": 203,
+          "hits_among_current_tp_crossers": 50,
+          "fraction_of_current_tp_crossers": 0.24630541871921183,
+          "native_winners_denominator": 204,
+          "native_winners_reaching_target": 50,
+          "native_winners_not_reaching_target": 154,
+          "native_losses_reaching_target": 0,
+          "nonreaching_native_winners_sl_endpoint": 147,
+          "nonreaching_native_winners_positive_last_strict_quote": 5,
+          "nonreaching_native_winners_nonpositive_last_strict_quote": 149,
+          "time_after_current_tp_minutes_among_reachers": {
+            "n": 50,
+            "p10": 44.072361666666666,
+            "p25": 76.80271666666667,
+            "p50": 165.60708333333332,
+            "p75": 374.83656666666667,
+            "p90": 797.9749166666667,
+            "p95": 1053.1700508333333,
+            "max": 1382.3708333333334
+          },
+          "ordered_giveback_before_target_r_among_reachers": {
+            "n": 50,
+            "p10": 1.1409220079505,
+            "p25": 1.6405241935485,
+            "p50": 2.25838442958,
+            "p75": 3.27050872093025,
+            "p90": 3.7270902282423,
+            "p95": 3.9848045768662494,
+            "max": 5.246153846153
+          },
+          "interpretation": "Reachability only. Not reaching a target does not always mean a losing executable exit; strict endpoint may still be positive and is not a guaranteed deadline fill."
+        }
+      ],
+      "all_cohort_max_favorable_r": {
+        "n": 347,
+        "p10": 0.0783857306252,
+        "p25": 0.275553354713,
+        "p50": 0.974747474747,
+        "p75": 2.5379346522775,
+        "p90": 6.587456089583405,
+        "p95": 11.609587586770196,
+        "max": 23.484641638223
+      },
+      "current_tp_crossers_max_absolute_r": {
+        "n": 203,
+        "p10": 0.6871875467744,
+        "p25": 1.2168328863559998,
+        "p50": 1.972111553785,
+        "p75": 4.938342658297,
+        "p90": 10.217455194225613,
+        "p95": 14.540674619501274,
+        "max": 23.484641638223
+      },
+      "current_tp_crossers_extra_above_current_tp_price_r": {
+        "n": 203,
+        "p10": 0.1539393939392182,
+        "p25": 0.398712009942587,
+        "p50": 1.2705410821639718,
+        "p75": 4.176470357545085,
+        "p90": 9.288277493101893,
+        "p95": 13.540674619500779,
+        "max": 23.09897610921276
+      },
+      "current_tp_crossers_ordered_peak_to_later_quote_giveback_r": {
+        "n": 203,
+        "p10": 1.6462115973526001,
+        "p25": 2.1745121951220003,
+        "p50": 2.749397590361,
+        "p75": 4.9002911673425,
+        "p90": 7.568809536479802,
+        "p95": 9.93291051231949,
+        "max": 15.890909090913
+      },
+      "current_tp_crossers_minutes_to_max_peak": {
+        "n": 203,
+        "p10": 0.5502066666666667,
+        "p25": 3.8535916666666665,
+        "p50": 29.830633333333335,
+        "p75": 193.53795833333334,
+        "p90": 805.1387066666668,
+        "p95": 1341.039495,
+        "max": 1433.4823333333334
+      },
+      "current_tp_crossers_later_original_sl": 162,
+      "current_tp_crossers_later_at_or_below_entry": 184,
+      "current_tp_crossers_later_original_sl_fraction": 0.7980295566502463,
+      "current_tp_crossers_later_at_or_below_entry_fraction": 0.9064039408866995,
+      "strict_deadline_survivors_last_quote_r": {
+        "n": 43,
+        "p10": 0.6735042735042002,
+        "p25": 2.0098136246785,
+        "p50": 4.50651465798,
+        "p75": 9.357392473118,
+        "p90": 14.684207840258802,
+        "p95": 18.446236635779297,
+        "max": 22.919753086419
+      },
+      "first_after_deadline_lag_hours_separate_annotation": {
+        "n": 43,
+        "p10": 2.055555555555556e-06,
+        "p25": 1.7222222222222224e-05,
+        "p50": 3.25e-05,
+        "p75": 26.07561833333333,
+        "p90": 30.897993388888892,
+        "p95": 40.20556613888888,
+        "max": 45.38400361111111
+      },
+      "max_observed_within_path_interval_minutes": {
+        "n": 347,
+        "p10": 0.05788666666666667,
+        "p25": 0.09366666666666668,
+        "p50": 0.17093333333333333,
+        "p75": 0.3169416666666667,
+        "p90": 62.06040333333333,
+        "p95": 62.08808833333333,
+        "max": 62.31956666666667
+      }
+    },
+    "year2024h2": {
+      "cohort_rows": 188,
+      "native_winners": 108,
+      "native_losses": 80,
+      "native_win_rate_reference": 0.574468085106383,
+      "current_tp_crossed_within_strict_horizon": 108,
+      "native_losses_crossing_current_tp": 0,
+      "native_winners_without_strict_tp_crossing": [],
+      "censored_rows": 0,
+      "no_in_horizon_quotes": 0,
+      "activation_lag_seconds": {
+        "n": 188,
+        "p10": 0.1,
+        "p25": 0.101,
+        "p50": 0.2545,
+        "p75": 0.53525,
+        "p90": 1.3802000000000005,
+        "p95": 2.0091,
+        "max": 27.293
+      },
+      "same_fill_msc_excluded_quotes": 188,
+      "native_probe_status_counts": {
+        "SAME_TIMESTAMP_ORDER_UNRESOLVED": 188
+      },
+      "native_probe_price_residual_ticks": {
+        "n": 188,
+        "p10": 0.0,
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "native_probe_lag_milliseconds": {
+        "n": 188,
+        "p10": 0.0,
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "invalid_quote_counts": 0,
+      "nonmonotonic_quote_counts": 0,
+      "path_outcome_counts": {
+        "ORIGINAL_SL_QUOTE_REACHED": 163,
+        "TIME_BOUNDARY_NEXT_QUOTE_EXCLUDED": 23,
+        "TIME_EXACT_QUOTE_24H": 2
+      },
+      "ladder": [
+        {
+          "target": "CURRENT_TP",
+          "total_hits": 108,
+          "all_cohort_denominator": 188,
+          "fraction_all": 0.574468085106383,
+          "current_tp_crossers_denominator": 108,
+          "hits_among_current_tp_crossers": 108,
+          "fraction_of_current_tp_crossers": 1.0,
+          "native_winners_denominator": 108,
+          "native_winners_reaching_target": 108,
+          "native_winners_not_reaching_target": 0,
+          "native_losses_reaching_target": 0,
+          "nonreaching_native_winners_sl_endpoint": 0,
+          "nonreaching_native_winners_positive_last_strict_quote": 0,
+          "nonreaching_native_winners_nonpositive_last_strict_quote": 0,
+          "time_after_current_tp_minutes_among_reachers": {
+            "n": 108,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "ordered_giveback_before_target_r_among_reachers": {
+            "n": 108,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "interpretation": "Reachability only. Not reaching a target does not always mean a losing executable exit; strict endpoint may still be positive and is not a guaranteed deadline fill."
+        },
+        {
+          "target": "R1",
+          "total_hits": 90,
+          "all_cohort_denominator": 188,
+          "fraction_all": 0.4787234042553192,
+          "current_tp_crossers_denominator": 108,
+          "hits_among_current_tp_crossers": 90,
+          "fraction_of_current_tp_crossers": 0.8333333333333334,
+          "native_winners_denominator": 108,
+          "native_winners_reaching_target": 90,
+          "native_winners_not_reaching_target": 18,
+          "native_losses_reaching_target": 0,
+          "nonreaching_native_winners_sl_endpoint": 17,
+          "nonreaching_native_winners_positive_last_strict_quote": 1,
+          "nonreaching_native_winners_nonpositive_last_strict_quote": 17,
+          "time_after_current_tp_minutes_among_reachers": {
+            "n": 90,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 1.399325,
+            "p75": 13.390908333333334,
+            "p90": 42.47749000000004,
+            "p95": 60.880266666666664,
+            "max": 199.81491666666668
+          },
+          "ordered_giveback_before_target_r_among_reachers": {
+            "n": 90,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.187786180462,
+            "p75": 0.60724376079125,
+            "p90": 0.9515706806286004,
+            "p95": 1.20990105719745,
+            "max": 1.488372093023
+          },
+          "interpretation": "Reachability only. Not reaching a target does not always mean a losing executable exit; strict endpoint may still be positive and is not a guaranteed deadline fill."
+        },
+        {
+          "target": "R1_25",
+          "total_hits": 82,
+          "all_cohort_denominator": 188,
+          "fraction_all": 0.43617021276595747,
+          "current_tp_crossers_denominator": 108,
+          "hits_among_current_tp_crossers": 82,
+          "fraction_of_current_tp_crossers": 0.7592592592592593,
+          "native_winners_denominator": 108,
+          "native_winners_reaching_target": 82,
+          "native_winners_not_reaching_target": 26,
+          "native_losses_reaching_target": 0,
+          "nonreaching_native_winners_sl_endpoint": 24,
+          "nonreaching_native_winners_positive_last_strict_quote": 2,
+          "nonreaching_native_winners_nonpositive_last_strict_quote": 24,
+          "time_after_current_tp_minutes_among_reachers": {
+            "n": 82,
+            "p10": 0.6459383333333334,
+            "p25": 2.6060499999999998,
+            "p50": 7.730283333333333,
+            "p75": 29.4335375,
+            "p90": 61.22200333333333,
+            "p95": 123.6183733333334,
+            "max": 209.62016666666668
+          },
+          "ordered_giveback_before_target_r_among_reachers": {
+            "n": 82,
+            "p10": 0.09092889098199998,
+            "p25": 0.2347222222225,
+            "p50": 0.50402057036,
+            "p75": 0.895825711568,
+            "p90": 1.2196706107191,
+            "p95": 1.3516743858964,
+            "max": 1.800904977376
+          },
+          "interpretation": "Reachability only. Not reaching a target does not always mean a losing executable exit; strict endpoint may still be positive and is not a guaranteed deadline fill."
+        },
+        {
+          "target": "R1_5",
+          "total_hits": 76,
+          "all_cohort_denominator": 188,
+          "fraction_all": 0.40425531914893614,
+          "current_tp_crossers_denominator": 108,
+          "hits_among_current_tp_crossers": 76,
+          "fraction_of_current_tp_crossers": 0.7037037037037037,
+          "native_winners_denominator": 108,
+          "native_winners_reaching_target": 76,
+          "native_winners_not_reaching_target": 32,
+          "native_losses_reaching_target": 0,
+          "nonreaching_native_winners_sl_endpoint": 30,
+          "nonreaching_native_winners_positive_last_strict_quote": 2,
+          "nonreaching_native_winners_nonpositive_last_strict_quote": 30,
+          "time_after_current_tp_minutes_among_reachers": {
+            "n": 76,
+            "p10": 2.2190250000000002,
+            "p25": 5.116720833333333,
+            "p50": 15.707083333333333,
+            "p75": 44.87705416666667,
+            "p90": 105.29389166666667,
+            "p95": 162.59696666666667,
+            "max": 250.4982
+          },
+          "ordered_giveback_before_target_r_among_reachers": {
+            "n": 76,
+            "p10": 0.25900735294099997,
+            "p25": 0.41587983880799995,
+            "p50": 0.754266515544,
+            "p75": 1.09787390029325,
+            "p90": 1.4236092553514998,
+            "p95": 1.73700310384825,
+            "max": 2.317919075145
+          },
+          "interpretation": "Reachability only. Not reaching a target does not always mean a losing executable exit; strict endpoint may still be positive and is not a guaranteed deadline fill."
+        },
+        {
+          "target": "R2",
+          "total_hits": 62,
+          "all_cohort_denominator": 188,
+          "fraction_all": 0.32978723404255317,
+          "current_tp_crossers_denominator": 108,
+          "hits_among_current_tp_crossers": 62,
+          "fraction_of_current_tp_crossers": 0.5740740740740741,
+          "native_winners_denominator": 108,
+          "native_winners_reaching_target": 62,
+          "native_winners_not_reaching_target": 46,
+          "native_losses_reaching_target": 0,
+          "nonreaching_native_winners_sl_endpoint": 43,
+          "nonreaching_native_winners_positive_last_strict_quote": 3,
+          "nonreaching_native_winners_nonpositive_last_strict_quote": 43,
+          "time_after_current_tp_minutes_among_reachers": {
+            "n": 62,
+            "p10": 7.581276666666667,
+            "p25": 12.774070833333333,
+            "p50": 39.910758333333334,
+            "p75": 91.90540416666667,
+            "p90": 183.91705499999998,
+            "p95": 276.05111583333303,
+            "max": 809.4862666666667
+          },
+          "ordered_giveback_before_target_r_among_reachers": {
+            "n": 62,
+            "p10": 0.4515146708961,
+            "p25": 0.6850234619392499,
+            "p50": 1.1125022151335,
+            "p75": 1.646318640728,
+            "p90": 2.1040185456223996,
+            "p95": 2.3177299276704497,
+            "max": 2.699421965318
+          },
+          "interpretation": "Reachability only. Not reaching a target does not always mean a losing executable exit; strict endpoint may still be positive and is not a guaranteed deadline fill."
+        },
+        {
+          "target": "R3",
+          "total_hits": 50,
+          "all_cohort_denominator": 188,
+          "fraction_all": 0.26595744680851063,
+          "current_tp_crossers_denominator": 108,
+          "hits_among_current_tp_crossers": 50,
+          "fraction_of_current_tp_crossers": 0.46296296296296297,
+          "native_winners_denominator": 108,
+          "native_winners_reaching_target": 50,
+          "native_winners_not_reaching_target": 58,
+          "native_losses_reaching_target": 0,
+          "nonreaching_native_winners_sl_endpoint": 54,
+          "nonreaching_native_winners_positive_last_strict_quote": 4,
+          "nonreaching_native_winners_nonpositive_last_strict_quote": 54,
+          "time_after_current_tp_minutes_among_reachers": {
+            "n": 50,
+            "p10": 16.623393333333333,
+            "p25": 37.50010416666667,
+            "p50": 96.53382500000001,
+            "p75": 211.7580625,
+            "p90": 452.17632833333334,
+            "p95": 498.0958691666666,
+            "max": 1009.8857166666667
+          },
+          "ordered_giveback_before_target_r_among_reachers": {
+            "n": 50,
+            "p10": 0.7301109807276,
+            "p25": 1.06999999999975,
+            "p50": 1.6280193236715,
+            "p75": 2.17072300449425,
+            "p90": 2.4945099404017,
+            "p95": 2.6456820809248995,
+            "max": 2.967741935483
+          },
+          "interpretation": "Reachability only. Not reaching a target does not always mean a losing executable exit; strict endpoint may still be positive and is not a guaranteed deadline fill."
+        },
+        {
+          "target": "R5",
+          "total_hits": 26,
+          "all_cohort_denominator": 188,
+          "fraction_all": 0.13829787234042554,
+          "current_tp_crossers_denominator": 108,
+          "hits_among_current_tp_crossers": 26,
+          "fraction_of_current_tp_crossers": 0.24074074074074073,
+          "native_winners_denominator": 108,
+          "native_winners_reaching_target": 26,
+          "native_winners_not_reaching_target": 82,
+          "native_losses_reaching_target": 0,
+          "nonreaching_native_winners_sl_endpoint": 75,
+          "nonreaching_native_winners_positive_last_strict_quote": 7,
+          "nonreaching_native_winners_nonpositive_last_strict_quote": 75,
+          "time_after_current_tp_minutes_among_reachers": {
+            "n": 26,
+            "p10": 68.20802499999999,
+            "p25": 124.71309583333333,
+            "p50": 187.653175,
+            "p75": 288.89464999999996,
+            "p90": 652.085225,
+            "p95": 812.4076625,
+            "max": 1032.3807333333334
+          },
+          "ordered_giveback_before_target_r_among_reachers": {
+            "n": 26,
+            "p10": 1.326753044542,
+            "p25": 1.6309744779575,
+            "p50": 2.347365334674,
+            "p75": 2.62526315789475,
+            "p90": 3.0040865384615,
+            "p95": 3.216485104491,
+            "max": 3.974683544304
+          },
+          "interpretation": "Reachability only. Not reaching a target does not always mean a losing executable exit; strict endpoint may still be positive and is not a guaranteed deadline fill."
+        }
+      ],
+      "all_cohort_max_favorable_r": {
+        "n": 188,
+        "p10": 0.0971860189572,
+        "p25": 0.21904377203324998,
+        "p50": 0.8763714733545,
+        "p75": 3.14829755805725,
+        "p90": 6.787567389005611,
+        "p95": 12.05275888132995,
+        "max": 31.55102040816
+      },
+      "current_tp_crossers_max_absolute_r": {
+        "n": 108,
+        "p10": 0.7404529616723,
+        "p25": 1.2648640241732498,
+        "p50": 2.588309784057,
+        "p75": 4.9028037383175,
+        "p90": 11.596974985454498,
+        "p95": 15.918851221163443,
+        "max": 31.55102040816
+      },
+      "current_tp_crossers_extra_above_current_tp_price_r": {
+        "n": 108,
+        "p10": 0.2623195876291594,
+        "p25": 0.5497568670002714,
+        "p50": 2.0073156682026205,
+        "p75": 4.328980639083019,
+        "p90": 11.03676556137086,
+        "p95": 15.015961047753109,
+        "max": 30.755102040813224
+      },
+      "current_tp_crossers_ordered_peak_to_later_quote_giveback_r": {
+        "n": 108,
+        "p10": 1.6811029668414001,
+        "p25": 2.144806018854,
+        "p50": 3.365722310417,
+        "p75": 5.41535454155975,
+        "p90": 7.953332731213996,
+        "p95": 10.83321949912815,
+        "max": 13.059259259256
+      },
+      "current_tp_crossers_minutes_to_max_peak": {
+        "n": 108,
+        "p10": 0.6320583333333334,
+        "p25": 12.148545833333333,
+        "p50": 64.633975,
+        "p75": 234.63964166666668,
+        "p90": 750.36472,
+        "p95": 1200.457159999999,
+        "max": 1405.3995166666666
+      },
+      "current_tp_crossers_later_original_sl": 85,
+      "current_tp_crossers_later_at_or_below_entry": 99,
+      "current_tp_crossers_later_original_sl_fraction": 0.7870370370370371,
+      "current_tp_crossers_later_at_or_below_entry_fraction": 0.9166666666666666,
+      "strict_deadline_survivors_last_quote_r": {
+        "n": 25,
+        "p10": 0.6601254327548001,
+        "p25": 2.047120418848,
+        "p50": 4.682875264271,
+        "p75": 12.393750000001,
+        "p90": 20.43103673469221,
+        "p95": 24.175524525601393,
+        "max": 26.883720930237
+      },
+      "first_after_deadline_lag_hours_separate_annotation": {
+        "n": 23,
+        "p10": 1.1388888888888891e-05,
+        "p25": 2.5694444444444445e-05,
+        "p50": 0.0003958333333333333,
+        "p75": 26.700580416666668,
+        "p90": 31.870123666666665,
+        "p95": 34.809999999999995,
+        "max": 43.150685555555555
+      },
+      "max_observed_within_path_interval_minutes": {
+        "n": 188,
+        "p10": 0.05022166666666667,
+        "p25": 0.10877916666666666,
+        "p50": 0.19905,
+        "p75": 0.5714208333333334,
+        "p90": 62.06969166666667,
+        "p95": 62.09458416666667,
+        "max": 62.51826666666667
+      }
+    }
+  },
+  "source_sha256": {
+    "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\backtest\\runs\\wave33_continuation_2024h2_2025\\20261106_102011_UTC_4ac30f07\\year2025\\source\\w33ct_20261106_102011_4ac3_25_continuation.csv": "dcbec320fdd428be085a2b68382061c53db928477aa333580f8116056f3067f0",
+    "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\backtest\\runs\\wave33_continuation_2024h2_2025\\20261106_102011_UTC_4ac30f07\\year2025\\source\\w33ct_20261106_102011_4ac3_25_targets.csv": "b7bf755a4f2def1943c3ed06d30c19b5e56762d574cb33998f29578f7b2bcd87",
+    "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\backtest\\runs\\wave33_continuation_2024h2_2025\\20261106_102011_UTC_4ac30f07\\year2025\\cohort.csv": "b766fac92c633c98ed66a025048e05e6a8e0d93073ab547b0b4fcfd4756ea4f9",
+    "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\backtest\\runs\\wave33_continuation_2024h2_2025\\20261106_102011_UTC_4ac30f07\\year2024h2\\source\\w33ct_20261106_102011_4ac3_24_continuation.csv": "87db3d31450128f8f9f8c6d9976e1c0fe4c3021c1554633782965f97f3c29409",
+    "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\backtest\\runs\\wave33_continuation_2024h2_2025\\20261106_102011_UTC_4ac30f07\\year2024h2\\source\\w33ct_20261106_102011_4ac3_24_targets.csv": "3ee10c7787fee086840841ac118d2a9e98c938373a280889398527bcc40f006e",
+    "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\backtest\\runs\\wave33_continuation_2024h2_2025\\20261106_102011_UTC_4ac30f07\\year2024h2\\cohort.csv": "4df358e98c3426c319fa5cf4d356a1abfdd268b2f0734f8ef01d941efbee92bd"
+  },
+  "conclusion": "Both periods show substantial continuation headroom, but most current-TP crossers later revisit entry or original SL if held unmanaged. This supports considering one fixed profit-protection comparison, not blanket TP extension or a selected best ladder level.",
+  "limitations": [
+    "Quote reachability is not changed-exit native cash or execution; no swap/commission/fee forecast.",
+    "R means liquidation-side price change divided by original entry-SL price risk; differs from net monetary R.",
+    "All535 entries are fixed even when hypothetical holding overlaps later original trades; no implementable portfolio/compounding claim.",
+    "Strictly later-than-fill activation discards all equal-millisecond quotes; native same-ms ordering remains unresolved.",
+    "Strict24h measurements exclude later quotes; the Jan31 native TP after49.17h is intentionally absent from strict TP hits.",
+    "A not-reached extended target does not automatically mean a loss; last strict quote may remain positive or be nonexecutable at deadline.",
+    "Previously viewed windows and inherited generated/mismatched tick limitations; no untouched OOS or pure-real-tick certification.",
+    "Reachability ladder was fixed before replay; this report does not rank/select an optimized exit or estimate a trail from extrema alone."
+  ],
+  "ea_or_preset_changed": false,
+  "native_reexecuted": false
+}

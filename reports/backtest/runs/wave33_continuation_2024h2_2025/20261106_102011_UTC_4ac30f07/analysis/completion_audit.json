@@ -1,0 +1,21 @@
+{
+  "recorded_at_utc": "2026-11-06T14:18:02.404414+00:00",
+  "status": "ANALYSIS_COMPLETE_NO_EXIT_CHANGE",
+  "original_entries": 535,
+  "native_jobs_completed": 2,
+  "orders_sent": 0,
+  "root_independent_reconciled": true,
+  "independent_analysis_checks": 60,
+  "independent_integrity_checks": 28606,
+  "output_integrity": "PASS_WITH_PRICE_PATH_AND_DATA_LIMITATIONS",
+  "pure_real_tick_gate": "FAIL_KNOWN_GENERATED_OR_DISCARDED_TICKS_IN_BOTH_WINDOWS",
+  "decision": "KEEP_CURRENT_EA; DO_NOT_ADOPT_BLANKET_TP_EXTENSION; QUALIFY_DATA_BEFORE_ONE_FIXED_PROFIT_PROTECTION_TEST",
+  "new_exit_rule_adopted": false,
+  "native_exit_profit_established": false,
+  "untouched_oos": false,
+  "tester_or_compiler_reexecuted": false,
+  "ea_or_preset_changed": false,
+  "native_winners_reference": 312,
+  "current_tp_hits_within_strict24h": 311,
+  "strict_horizon_difference_accounted": true
+}

@@ -1,0 +1,349 @@
+{
+  "year2025": {
+    "off": {
+      "n": 347,
+      "wins": 204,
+      "losses": 143,
+      "flat": 0,
+      "win_rate": 0.5878962536023055,
+      "net_cash": 266.1100000000001,
+      "net_r": 0.8656621470071499,
+      "mean_r": 0.0024947035936805475,
+      "pf_cash": 1.0471936694403654,
+      "pf_r": 1.0058295395790102,
+      "max_loss_streak": 7,
+      "max_win_streak": 11,
+      "initial_risk_money_mean": 39.0428818443804,
+      "hold_hours_mean": 0.69948445325008,
+      "over24h": 2,
+      "signal_count": 472,
+      "request_orders": 348,
+      "wait_events": {
+        "ENTRY_GATE": 348
+      },
+      "wait_csv_repaired_rows": 0,
+      "costs": {
+        "price_profit": 532.76,
+        "commission": -235.2,
+        "swap": -31.450000000000003,
+        "fee": 0.0
+      },
+      "native_xml": {
+        "Pass": "0",
+        "Result": "5266.11",
+        "Profit": "266.11",
+        "Expected Payoff": "0.766888",
+        "Profit Factor": "1.046093",
+        "Recovery Factor": "0.355112",
+        "Sharpe Ratio": "2.358744",
+        "Custom": "0",
+        "Equity DD %": "14.7925",
+        "Trades": "347",
+        "InpProtectAndRun": "false"
+      },
+      "native_equity_dd_percent": 14.7925,
+      "closed_cash_dd": 748.3299999999999,
+      "mean_win_r": 0.7321640331514718,
+      "mean_loss_magnitude_r": 1.0384321721391125,
+      "gross_zero_net_loss": 0,
+      "gross_nonnegative_net_loss": 0,
+      "runner_armed_positions": 0,
+      "armed_then_net_loss": 0,
+      "armed_gross_zero_net_loss": 0,
+      "policy_events": {
+        "FILL": 347,
+        "EXIT": 347
+      }
+    },
+    "on": {
+      "n": 348,
+      "wins": 112,
+      "losses": 236,
+      "flat": 0,
+      "win_rate": 0.3218390804597701,
+      "net_cash": -406.38000000000005,
+      "net_r": -17.26750292880386,
+      "mean_r": -0.04961926128966627,
+      "pf_cash": 0.9259529202114382,
+      "pf_r": 0.8867774828398556,
+      "max_loss_streak": 17,
+      "max_win_streak": 5,
+      "initial_risk_money_mean": 37.11629310344827,
+      "hold_hours_mean": 1.0612206649106004,
+      "over24h": 3,
+      "signal_count": 471,
+      "request_orders": 349,
+      "wait_events": {
+        "ENTRY_GATE": 350
+      },
+      "wait_csv_repaired_rows": 0,
+      "costs": {
+        "price_profit": -136.61999999999995,
+        "commission": -225.29999999999998,
+        "swap": -44.46,
+        "fee": 0.0
+      },
+      "native_xml": {
+        "Pass": "1",
+        "Result": "4593.62",
+        "Profit": "-406.38",
+        "Expected Payoff": "-1.167759",
+        "Profit Factor": "0.926865",
+        "Recovery Factor": "-0.381173",
+        "Sharpe Ratio": "-2.379805",
+        "Custom": "0",
+        "Equity DD %": "20.9185",
+        "Trades": "348",
+        "InpProtectAndRun": "true"
+      },
+      "native_equity_dd_percent": 20.9185,
+      "closed_cash_dd": 996.8700000000003,
+      "mean_win_r": 1.2075173143086857,
+      "mean_loss_magnitude_r": 0.6462264497092232,
+      "gross_zero_net_loss": 15,
+      "gross_nonnegative_net_loss": 16,
+      "runner_armed_positions": 204,
+      "armed_then_net_loss": 93,
+      "armed_gross_zero_net_loss": 15,
+      "policy_events": {
+        "SL_REQUEST": 493,
+        "SL_ACCEPTED": 481,
+        "SL_CONFIRMED": 481,
+        "FILL": 348,
+        "RUNNER_FROZEN": 348,
+        "EXIT": 348,
+        "STAGE": 277,
+        "ARM": 204,
+        "SL_REJECTED": 12
+      }
+    },
+    "comparison": {
+      "delta_cash": -672.49,
+      "delta_r": -18.133165075811007,
+      "attribution": [
+        {
+          "category": "ADDED_ON_POSITION",
+          "n": 1,
+          "delta_cash": -1.0,
+          "delta_r": -0.023529411764705882
+        },
+        {
+          "category": "RETAINED_SAME_ENTRY",
+          "n": 347,
+          "delta_cash": -671.4900000000001,
+          "delta_r": -18.1096356640463
+        }
+      ],
+      "migrations": [
+        {
+          "off_win": false,
+          "on_win": false,
+          "n": 143,
+          "delta_cash": 283.80000000000007,
+          "delta_r": -0.00013088777275549468
+        },
+        {
+          "off_win": true,
+          "on_win": false,
+          "n": 92,
+          "delta_cash": -2672.17,
+          "delta_r": -67.33639047122013
+        },
+        {
+          "off_win": true,
+          "on_win": true,
+          "n": 112,
+          "delta_cash": 1716.8799999999999,
+          "delta_r": 49.22688569494657
+        }
+      ],
+      "matched": 347,
+      "changes": {
+        "entry_msc": 0,
+        "entry_price": 0,
+        "initial_sl": 0,
+        "planned_tp": 0,
+        "initial_broker_tp": 347,
+        "volume": 155,
+        "exit_msc": 204,
+        "exit_price": 204,
+        "exit_reason": 204
+      },
+      "removed": 0,
+      "added": 1,
+      "gross_zero_losses_off": 0,
+      "gross_zero_losses_on": 15
+    }
+  },
+  "year2024h2": {
+    "off": {
+      "n": 188,
+      "wins": 108,
+      "losses": 80,
+      "flat": 0,
+      "win_rate": 0.574468085106383,
+      "net_cash": -551.0,
+      "net_r": -17.004523610160145,
+      "mean_r": -0.0904495936710646,
+      "pf_cash": 0.8075546164189792,
+      "pf_r": 0.8031181916199749,
+      "max_loss_streak": 5,
+      "max_win_streak": 9,
+      "initial_risk_money_mean": 33.046436170212765,
+      "hold_hours_mean": 0.8345139908392436,
+      "over24h": 2,
+      "signal_count": 253,
+      "request_orders": 188,
+      "wait_events": {
+        "ENTRY_GATE": 191
+      },
+      "wait_csv_repaired_rows": 0,
+      "costs": {
+        "price_profit": -379.68999999999994,
+        "commission": -152.39999999999998,
+        "swap": -18.91,
+        "fee": 0.0
+      },
+      "native_xml": {
+        "Pass": "0",
+        "Result": "4449.00",
+        "Profit": "-551.00",
+        "Expected Payoff": "-2.930851",
+        "Profit Factor": "0.813127",
+        "Recovery Factor": "-0.834014",
+        "Sharpe Ratio": "-5.000000",
+        "Custom": "0",
+        "Equity DD %": "13.0223",
+        "Trades": "188",
+        "InpProtectAndRun": "false"
+      },
+      "native_equity_dd_percent": 13.0223,
+      "closed_cash_dd": 645.0100000000003,
+      "mean_win_r": 0.6422654904219688,
+      "mean_loss_magnitude_r": 1.0796149571966596,
+      "gross_zero_net_loss": 0,
+      "gross_nonnegative_net_loss": 0,
+      "runner_armed_positions": 0,
+      "armed_then_net_loss": 0,
+      "armed_gross_zero_net_loss": 0,
+      "policy_events": {
+        "FILL": 188,
+        "EXIT": 188
+      }
+    },
+    "on": {
+      "n": 188,
+      "wins": 65,
+      "losses": 123,
+      "flat": 0,
+      "win_rate": 0.34574468085106386,
+      "net_cash": -779.1000000000001,
+      "net_r": -21.741318239990274,
+      "mean_r": -0.11564530978718231,
+      "pf_cash": 0.7343584847761601,
+      "pf_r": 0.7694890302838121,
+      "max_loss_streak": 11,
+      "max_win_streak": 4,
+      "initial_risk_money_mean": 31.69154255319149,
+      "hold_hours_mean": 1.6047401521867615,
+      "over24h": 4,
+      "signal_count": 252,
+      "request_orders": 188,
+      "wait_events": {
+        "ENTRY_GATE": 191
+      },
+      "wait_csv_repaired_rows": 0,
+      "costs": {
+        "price_profit": -589.2,
+        "commission": -146.15999999999997,
+        "swap": -43.74,
+        "fee": 0.0
+      },
+      "native_xml": {
+        "Pass": "1",
+        "Result": "4220.90",
+        "Profit": "-779.10",
+        "Expected Payoff": "-4.144149",
+        "Profit Factor": "0.738536",
+        "Recovery Factor": "-0.866129",
+        "Sharpe Ratio": "-5.000000",
+        "Custom": "0",
+        "Equity DD %": "17.7358",
+        "Trades": "188",
+        "InpProtectAndRun": "true"
+      },
+      "native_equity_dd_percent": 17.7358,
+      "closed_cash_dd": 843.6700000000001,
+      "mean_win_r": 1.116563306838915,
+      "mean_loss_magnitude_r": 0.7668124649147946,
+      "gross_zero_net_loss": 17,
+      "gross_nonnegative_net_loss": 18,
+      "runner_armed_positions": 108,
+      "armed_then_net_loss": 43,
+      "armed_gross_zero_net_loss": 17,
+      "policy_events": {
+        "SL_REQUEST": 256,
+        "SL_ACCEPTED": 256,
+        "SL_CONFIRMED": 256,
+        "FILL": 188,
+        "RUNNER_FROZEN": 188,
+        "EXIT": 188,
+        "STAGE": 150,
+        "ARM": 108,
+        "FLOOR_CLOSE_REQUEST": 2,
+        "FLOOR_CLOSE_ACCEPTED": 2
+      }
+    },
+    "comparison": {
+      "delta_cash": -228.10000000000005,
+      "delta_r": -4.736794629830124,
+      "attribution": [
+        {
+          "category": "RETAINED_SAME_ENTRY",
+          "n": 188,
+          "delta_cash": -228.10000000000005,
+          "delta_r": -4.736794629830124
+        }
+      ],
+      "migrations": [
+        {
+          "off_win": false,
+          "on_win": false,
+          "n": 80,
+          "delta_cash": 115.90999999999998,
+          "delta_r": -0.00014135868877995783
+        },
+        {
+          "off_win": true,
+          "on_win": false,
+          "n": 43,
+          "delta_cash": -999.52,
+          "delta_r": -31.82794283190465
+        },
+        {
+          "off_win": true,
+          "on_win": true,
+          "n": 65,
+          "delta_cash": 655.5099999999999,
+          "delta_r": 27.09128956076331
+        }
+      ],
+      "matched": 188,
+      "changes": {
+        "entry_msc": 0,
+        "entry_price": 0,
+        "initial_sl": 0,
+        "planned_tp": 0,
+        "initial_broker_tp": 188,
+        "volume": 103,
+        "exit_msc": 108,
+        "exit_price": 108,
+        "exit_reason": 108
+      },
+      "removed": 0,
+      "added": 0,
+      "gross_zero_losses_off": 0,
+      "gross_zero_losses_on": 17
+    }
+  }
+}

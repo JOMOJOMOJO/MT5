@@ -1,0 +1,40 @@
+{
+  "recorded_at_utc": "2026-11-06T10:18:56.486461+00:00",
+  "status": "PASS_INDEPENDENT_OBSERVER_AND_COHORT_SOURCE_REVIEW",
+  "errors": [],
+  "check_evaluations": 9866,
+  "check_families": [
+    "independent MQL source and timing review",
+    "independent all535 actual fill/cohort/confirmedTP reconciliation",
+    "historical protection",
+    "runner author self-review"
+  ],
+  "independence_scope": "Observer/cohort source independently reviewed. Runner code was authored by this reviewer and is self-reviewed, not independently audited.",
+  "files_sha256": {
+    "mql/Experts/Wave33ContinuationDiagnostic.mq5": "3a1ae6d68a0f74c9578dc372e9ae9d1c556230e331f03c394e3eb48de683f076",
+    "mql/Include/Wave33Visual/ContinuationPath.mqh": "4ca797626ae5dc35985aa70b9619820253618d64ab2d027c699786e94dffd387",
+    "mql/Include/Wave33Visual/ContinuationPathTests.mqh": "d382bbabb7566bf8d470ef653bff2286d487c7886ea74eb20a5436abe99ca323",
+    "mql/Include/Wave33Visual/RewardRatio.mqh": "d7bdb64f7dfedf04ba15a612be3cf72122add86d255d7022065e415b9024f87f",
+    "reports/qa/w33_continuation_20261106/cohort_manifest.json": "a7653211a51402db47ccae2b01971ad3fe4d40964f0f3f1e53354d17c2495713",
+    "reports/qa/w33_continuation_20261106/cohort_year2025.csv": "b766fac92c633c98ed66a025048e05e6a8e0d93073ab547b0b4fcfd4756ea4f9",
+    "reports/qa/w33_continuation_20261106/cohort_year2024h2.csv": "4df358e98c3426c319fa5cf4d356a1abfdd268b2f0734f8ef01d941efbee92bd",
+    "tools/wave33_continuation/common.py": "2793dd71718fc8dd5d7832cc502c99a2fadb9e510e94f683a9736e2a63a15b17",
+    "tools/wave33_continuation/prepare.py": "b3476215df8e55db3a821f6212fb579b153ae495006690a8a2e90e68709b0429",
+    "tools/wave33_continuation/check_prepared.py": "5e4d850b849517176c40fa80f60a04bea34f4ab81ced5de52aadc4c297826d7c",
+    "tools/wave33_continuation/collect.py": "f50c6d492b4e1b12b430fb096c387aa8e33ee28bf1ed62a6dd87e04133510454",
+    "reports/backtest/runs/wave33_continuation_2024h2_2025/prepare.ps1": "d42aa1a49f1ec7c509529880b9fddb2afd4781eab28d8ed2c3b43949d6cbacff",
+    "reports/backtest/runs/wave33_continuation_2024h2_2025/launch.ps1": "d061ba3a7abc8c23b63ab04fb1853569c815ad74f7f48debbb75feb9b27a1ac0",
+    "reports/backtest/runs/wave33_continuation_2024h2_2025/collect_results.ps1": "5ee3bc13871f5e08cca234cfb5ddf2af4d9280c2cb57bc24c816a76b77c21cd2"
+  },
+  "native_tests_executed_by_reviewer": false,
+  "tester_or_compiler_launched_by_reviewer": false,
+  "limitations": [
+    "36 pure tests have not been natively executed; compiler success is separate root evidence.",
+    "Strictly later-than-fill quotes intentionally omit all same-ms fill quotes; activation residual and lag must qualify results.",
+    "Native exit quote probe is not execution-price parity proof when intra-ms ordering is unknown.",
+    "No changed-exit cost or native-profit forecast; fixed target levels are descriptive and do not select an optimal exit.",
+    "Generated/mismatched source tick limitations and previously viewed periods remain; no OOS/pure-real-tick/profitability certification.",
+    "Invalid/nonmonotone counts are since activation through row write and may include native-probe continuation beyond strict path endpoint."
+  ],
+  "manual_review": "Read complete final EA/helper/36-case source and cohort builder. Endpoint priority, strict24h exclusion, ordered rolling giveback, active-row retirement and all-row outputs have no blocking source issue."
+}

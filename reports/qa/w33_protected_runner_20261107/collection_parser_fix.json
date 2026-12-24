@@ -1,0 +1,14 @@
+{
+  "scope": "collection parser only; no EA/test/budget changes",
+  "old_file": "tools\\wave33_protected_runner\\collect.py",
+  "old_sha256": "1ad488f6ed9ba98ffdadb03dfcfa9a772af3650e7b4be451e82a7b8fffe420e7",
+  "new_file": "tools\\wave33_protected_runner\\collect_v2.py",
+  "new_sha256": "dba05b8ab608ba267856eddc593ef1caed21e046590fd350867f3f0a0670ef7f",
+  "change": {
+    "old": "counter = deployment.get('native_test_counter', 'checks')",
+    "new": "counter = deployment.get('native_test_counter', 'tests' if marker == 'PROTECTED_RUNNER_TEST_SUMMARY' else 'checks')"
+  },
+  "reason": "frozen deployment omitted native_test_counter; actual protected marker uses tests=48, not checks=48; all4 exactsuccessmarkersverified",
+  "native_reexecuted": false,
+  "additional_change": "Config-only native2-field repair: rejoin all cells after parameter as free-text value; reject missing/duplicate keys. Raw source unchanged and all numeric/policy gates retained."
+}

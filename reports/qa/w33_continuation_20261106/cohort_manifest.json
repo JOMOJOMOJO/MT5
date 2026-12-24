@@ -1,0 +1,86 @@
+{
+  "status": "FROZEN_ALL535_ACTUAL_ON_FILLED_COHORT",
+  "symbol": "XAUUSD+",
+  "windows": [
+    {
+      "id": "year2025",
+      "file": "reports/qa/w33_continuation_20261106/cohort_year2025.csv",
+      "sha256": "b766fac92c633c98ed66a025048e05e6a8e0d93073ab547b0b4fcfd4756ea4f9",
+      "rows": 347,
+      "first_entry_msc": 1735807800017,
+      "last_entry_msc": 1767091260053,
+      "max_deadline_msc": 1767177660053,
+      "confirmed_tp_differs_request": 0,
+      "native_wins": 204,
+      "native_losses": 143,
+      "native_cost_cash": 266.1100000000001,
+      "source_sha256": {
+        "reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/analysis/positions_year2025_on.csv": "deff8cccf03fd6b9ad63c9b570a993d00a8f95b74622fa48cc050e444e55446a",
+        "reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/year2025/on/source/w33rel_20261105_141708_aa9b_25_XAUUSD+_EFB0C88295F31A1E_0_wave1_cap.csv": "51048ef22ab99ba78a00e3b5c8482c13e02618dc2d492f4bf5b68476c65a0e3e"
+      },
+      "tp_provenance": "exact one CONFIRMED broker_tp=selected_tp per native actual fill; not inferred from exit price"
+    },
+    {
+      "id": "year2024h2",
+      "file": "reports/qa/w33_continuation_20261106/cohort_year2024h2.csv",
+      "sha256": "4df358e98c3426c319fa5cf4d356a1abfdd268b2f0734f8ef01d941efbee92bd",
+      "rows": 188,
+      "first_entry_msc": 1719838140000,
+      "last_entry_msc": 1735676040030,
+      "max_deadline_msc": 1735762440030,
+      "confirmed_tp_differs_request": 0,
+      "native_wins": 108,
+      "native_losses": 80,
+      "native_cost_cash": -551.0,
+      "source_sha256": {
+        "reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/analysis/positions_year2024h2_on.csv": "5683f9ca91d1701725bf866309e5ca7fc109d3594d8fd21a749bad39ed2fcc9c",
+        "reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/year2024h2/on/source/w33rel_20261105_141708_aa9b_24_XAUUSD+_9D395084C501E85C_0_wave1_cap.csv": "87c259c9ec74426ecba7f8006c40710c4c37485d41b83ecf542616db60699ece"
+      },
+      "tp_provenance": "exact one CONFIRMED broker_tp=selected_tp per native actual fill; not inferred from exit price"
+    }
+  ],
+  "schema": [
+    "setup_id",
+    "entry_msc",
+    "entry_price",
+    "original_sl",
+    "direction",
+    "volume",
+    "risk_money",
+    "current_tp",
+    "native_exit_msc",
+    "native_exit_price",
+    "native_exit_reason",
+    "native_net_cash",
+    "native_net_r",
+    "commission",
+    "swap",
+    "fee"
+  ],
+  "total_rows": 535,
+  "checks": [
+    {
+      "window": "year2025",
+      "confirmed_tp_count": 347,
+      "filled_geometry_risk_volume_match": true,
+      "all_original_ids_retained": true,
+      "tp_confirmed_with_broker": true,
+      "fixed_no_reweighting": true
+    },
+    {
+      "window": "year2024h2",
+      "confirmed_tp_count": 188,
+      "filled_geometry_risk_volume_match": true,
+      "all_original_ids_retained": true,
+      "tp_confirmed_with_broker": true,
+      "fixed_no_reweighting": true
+    }
+  ],
+  "scope": "QUOTE_PATH_DIAGNOSTIC; no new native orders, entry selection, risk allocation or TP changes",
+  "clock": "native broker epoch-millisecond convention preserved; calendar not independently UTC-mapped",
+  "strict_deadline": "entry_msc+86400000; later quotes separate from within24h MFE/targets",
+  "year2024h2_followup": "Only188 original H2 entries; replay through2025.01.03 for final24h/Jan1 holiday followup. No additional2025 entries.",
+  "cost_scope": "reference native costs only; changed-exit swap/commission/fee not estimated",
+  "protected_2026_payload_read": false,
+  "tester_launched": false
+}

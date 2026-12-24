@@ -1,0 +1,1166 @@
+{
+  "recorded_at_utc": "2026-11-06T16:27:05.487584+00:00",
+  "status": "PASS_INDEPENDENT_PROTECTED_RUNNER_SOURCE_REVIEW",
+  "check_count": 281,
+  "errors": [],
+  "checks": [
+    {
+      "check": "protected:mql/Experts/Wave33ChopDiagnostic.ex5",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Experts/Wave33ChopDiagnostic.mq5",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Experts/Wave33ContinuationDiagnostic.ex5",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Experts/Wave33ContinuationDiagnostic.mq5",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Experts/Wave33Current.ex5",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Experts/Wave33Current.mq5",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Experts/Wave33DayTradePartialVerifier.ex5",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Experts/Wave33DayTradePartialVerifier.mq5",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Experts/Wave33DayTradeVerifier.ex5",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Experts/Wave33DayTradeVerifier.mq5",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Experts/Wave33H1BreakoutWaitVerifier.ex5",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Experts/Wave33H1BreakoutWaitVerifier.mq5",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Experts/Wave33H1EfficiencyVerifier.ex5",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Experts/Wave33H1EfficiencyVerifier.mq5",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Experts/Wave33HTFBreakoutVerifier.ex5",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Experts/Wave33HTFBreakoutVerifier.mq5",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Experts/Wave33HTFChannelSnapshotVerifier.ex5",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Experts/Wave33HTFChannelSnapshotVerifier.mq5",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Experts/Wave33HTFHumanLinesVerifier.ex5",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Experts/Wave33HTFHumanLinesVerifier.mq5",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Experts/Wave33HTFStructureVerifier.ex5",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Experts/Wave33HTFStructureVerifier.mq5",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Experts/Wave33HTFWave2SnapshotVerifier.ex5",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Experts/Wave33HTFWave2SnapshotVerifier.mq5",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Experts/Wave33HTFWaveSnapshotVerifier.ex5",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Experts/Wave33HTFWaveSnapshotVerifier.mq5",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Experts/Wave33OppositeConflictVerifier.ex5",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Experts/Wave33OppositeConflictVerifier.mq5",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Experts/Wave33RelativeCostRiskVerifier.ex5",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Experts/Wave33RelativeCostRiskVerifier.mq5",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Experts/Wave33RewardRatioVerifier.ex5",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Experts/Wave33RewardRatioVerifier.mq5",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Experts/Wave33VisualVerifier.ex5",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Experts/Wave33VisualVerifier.mq5",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Experts/Wave33Wave1CapVerifier.ex5",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Experts/Wave33Wave1CapVerifier.mq5",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Experts/Wave33Wave1TargetDiagnostic.ex5",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Experts/Wave33Wave1TargetDiagnostic.mq5",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/BarOrder.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/Chop.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/ChopDisplay.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/ConnectedPair.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/ConnectedWave.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/ContinuationPath.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/ContinuationPathTests.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/CSVCell.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/CurrentCapExecution.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/CurrentCostObservation.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/DayTrade.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/DayTradeExecution.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/DayTradePartial.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/DayTradePartialExecution.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/DayTradePartialPolicyTests.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/DayTradePartialStops.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/DayTradePolicyTests.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/Display.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/Engine.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/FixedEntryRRObserver.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/FixedEntryRRObserverTests.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/FixedEntryWave1Observer.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/FixedEntryWave1ObserverTests.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/H1BreakoutWait.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/H1BreakoutWaitExecution.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/H1BreakoutWaitTests.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/H1Efficiency.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/H1EfficiencyExecution.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/H1EfficiencyTests.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/HTFBreakoutDisplay.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/HTFBreakoutPolicy.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/HTFBreakoutPolicyTests.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/HTFChannelSelection.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/HTFChannelSelectionTests.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/HTFChannelSnapshotDisplay.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/HTFChannelSnapshotObserver.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/HTFHumanCore.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/HTFHumanCoreTests.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/HTFHumanDisplay.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/HTFHumanObserver.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/HTFHumanSelection.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/HTFSnapshotTiming.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/HTFSnapshotTimingTests.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/HTFStructureBreakObserver.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/HTFStructureCore.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/HTFStructureCoreTests.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/HTFStructureObserver.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/HTFWave2SnapshotDisplay.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/HTFWave2SnapshotObserver.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/HTFWaveSnapshotDisplay.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/HTFWaveSnapshotObserver.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/LabelLayout.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/Ledger.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/OppositeConflict.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/OppositeConflictEngine.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/OppositeConflictTests.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/OppositeExit.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/PriorContext.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/RelativeCostRisk.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/RelativeCostRiskAudit.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/RelativeCostRiskContract.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/RelativeCostRiskTests.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/RewardRatio.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/RewardRatioExecution.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/RewardRatioTests.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/Room.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/ScaleOut.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/ScaleOutExecution.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/TesterRun.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/Types.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/Wave1Cap.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/Wave1CapExecution.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/Wave1CapTests.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:mql/Include/Wave33Visual/Wave1Target.mqh",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/CURRENT.md",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33Chop_v182_A_FilterOff.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33Chop_v182_A_FilterOn.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33Chop_v182_B_FilterOff.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33Chop_v182_B_FilterOn.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33Context_v183_A_FilterOff.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33Context_v183_A_FilterOn.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33Context_v183_B_FilterOff.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33Context_v183_B_FilterOn.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33Current_v205_A_M15_M5_VISUAL.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33Current_v205_B_M5_M1_TEST.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33Current_v205_B_M5_M1_VISUAL.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33DayTrade_v190_A_SLFixed_Visual.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33DayTrade_v190_A_Visual.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33DayTrade_v190_B_SLFixed_Visual.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33DayTrade_v190_B_Visual.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33DayTradePartial_v191_A_Visual.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33DayTradePartial_v191_B_Visual.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33H1BreakoutWait_v198_A_OFF.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33H1BreakoutWait_v198_A_ON.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33H1BreakoutWait_v198_B_OFF.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33H1BreakoutWait_v198_B_ON.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33H1Efficiency_v192_B_OFF.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33H1Efficiency_v192_B_ON.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33HTFBreakout_v194_A_DIAGNOSTIC.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33HTFBreakout_v194_B_DIAGNOSTIC.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33HTFChannelSnapshot_v197_A_DIAGNOSTIC.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33HTFChannelSnapshot_v197_B_DIAGNOSTIC.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33HTFHumanLines_v199_A_VISUAL.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33HTFHumanLines_v199_B_VISUAL.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33HTFStructure_v193_A_DIAGNOSTIC.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33HTFStructure_v193_B_DIAGNOSTIC.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33HTFWave2Snapshot_v196_A_DIAGNOSTIC.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33HTFWave2Snapshot_v196_B_DIAGNOSTIC.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33HTFWaveSnapshot_v195_A_DIAGNOSTIC.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33HTFWaveSnapshot_v195_B_DIAGNOSTIC.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33OppositeConflict_v200_A_OFF_VISUAL.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33OppositeConflict_v200_A_ON_VISUAL.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33OppositeConflict_v200_B_OFF.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33OppositeConflict_v200_B_OFF_VISUAL.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33OppositeConflict_v200_B_ON.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33OppositeConflict_v200_B_ON_VISUAL.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33Pair_v184_A_BothOff.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33Pair_v184_A_BothOn.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33Pair_v184_B_BothOff.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33Pair_v184_B_BothOn.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33Prior_v185_B_Off_Visual.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33Prior_v185_B_On_Visual.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33RelativeCostRisk_v204_B_OFF.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33RelativeCostRisk_v204_B_ON.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33RelativeCostRisk_v204_B_OPT.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33RewardRatio_v201_B_OPT_RR.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33RewardRatio_v201_B_RR100.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33RewardRatio_v201_B_RR120.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33ScaleOut_v185_A_Off.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33ScaleOut_v185_A_On.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33ScaleOut_v185_B_Off.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33ScaleOut_v185_B_On.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33Wave1Cap_v203_B_OFF.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33Wave1Cap_v203_B_ON.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33Wave1Cap_v203_B_OPT.set",
+      "passed": true
+    },
+    {
+      "check": "protected:presets/wave33/Wave33Wave1Target_v202_DIAG.set",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/analysis/artifact_manifest.json",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/analysis/completion_audit.json",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/analysis/continuation.png",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/analysis/independent_analysis.json",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/analysis/independent_analysis.md",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/analysis/input_hashes.json",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/analysis/integrity_audit.json",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/analysis/integrity_audit.md",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/analysis/ladder.csv",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/analysis/native_data_quality.json",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/analysis/native_quote_parity.csv",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/analysis/positions.csv",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/analysis/README.md",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/analysis/summary.json",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/backtest/runs/wave33_continuation_2024h2_2025/20261106_102011_UTC_4ac30f07/status.json",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/backtest/runs/wave33_continuation_2024h2_2025/latest.json",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/analysis/artifact_manifest.json",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/analysis/comparison.png",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/analysis/completion_audit.json",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/analysis/csv_repairs.json",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/analysis/independent_accounting.json",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/analysis/independent_accounting.md",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/analysis/independent_positions.csv",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/analysis/integrity_audit.json",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/analysis/integrity_audit.md",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/analysis/monthly.csv",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/analysis/paired_trades.csv",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/analysis/policy_groups.csv",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/analysis/positions_all.csv",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/analysis/positions_year2024h2_off.csv",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/analysis/positions_year2024h2_on.csv",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/analysis/positions_year2025_off.csv",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/analysis/positions_year2025_on.csv",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/analysis/README.md",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/analysis/risk_effects.json",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/analysis/sides.csv",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/analysis/source_input_hashes.json",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/analysis/summary.json",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/analysis/weekly_deltas_year2024h2.csv",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/analysis/weekly_deltas_year2025.csv",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/status.json",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/optimization/wave33_relative_cost_risk_2024h2_2025/latest.json",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/qa/w33_current_20261106/adoption_verification.json",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/qa/w33_current_20261106/artifact_manifest.json",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/qa/w33_current_20261106/ea_compile.log",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/qa/w33_current_20261106/generation.json",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/qa/w33_current_20261106/independent_review.json",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/qa/w33_current_20261106/independent_review.md",
+      "passed": true
+    },
+    {
+      "check": "protected:reports/qa/w33_current_20261106/protected_before.json",
+      "passed": true
+    },
+    {
+      "check": "unchanged base function Plan",
+      "passed": true
+    },
+    {
+      "check": "unchanged base function FeedClosed",
+      "passed": true
+    },
+    {
+      "check": "unchanged base function TesterExecutionContext",
+      "passed": true
+    },
+    {
+      "check": "OFF cap execution body exact",
+      "passed": true
+    },
+    {
+      "check": "native fill risk/cash block unchanged",
+      "passed": true
+    },
+    {
+      "check": "86 unique inputs",
+      "passed": true
+    },
+    {
+      "check": "two added inputs only",
+      "passed": true
+    },
+    {
+      "check": "risk reduction standard ON",
+      "passed": true
+    },
+    {
+      "check": "entry cutoff before submission",
+      "passed": true
+    },
+    {
+      "check": "no ON brokerTP installed",
+      "passed": true
+    },
+    {
+      "check": "ON cap reinstaller bypass",
+      "passed": true
+    },
+    {
+      "check": "time management has priority",
+      "passed": true
+    },
+    {
+      "check": "no future native price arrays or cohort data in new policy",
+      "passed": true
+    },
+    {
+      "check": "LONG Bid SHORT Ask",
+      "passed": true
+    },
+    {
+      "check": "half-R ratchet exact",
+      "passed": true
+    },
+    {
+      "check": "monotone peak and stage",
+      "passed": true
+    },
+    {
+      "check": "fixed initial anchors",
+      "passed": true
+    },
+    {
+      "check": "no widening brokerSL",
+      "passed": true
+    },
+    {
+      "check": "positive rounding",
+      "passed": true
+    },
+    {
+      "check": "broker context only",
+      "passed": true
+    },
+    {
+      "check": "actual fill target reconciliation",
+      "passed": true
+    },
+    {
+      "check": "crossed fill fresh close",
+      "passed": true
+    },
+    {
+      "check": "floor crossing evaluated before SLpending guard",
+      "passed": true
+    },
+    {
+      "check": "fresh close quote and no assumed floor fill",
+      "passed": true
+    },
+    {
+      "check": "full remaining volume",
+      "passed": true
+    },
+    {
+      "check": "close pending suppresses duplicate",
+      "passed": true
+    },
+    {
+      "check": "fresh desired-floor recheck",
+      "passed": true
+    },
+    {
+      "check": "registration before legacy day reason",
+      "passed": true
+    },
+    {
+      "check": "both close reason comments attributed",
+      "passed": true
+    },
+    {
+      "check": "actual SL confirmation",
+      "passed": true
+    },
+    {
+      "check": "SL request TP stays0",
+      "passed": true
+    },
+    {
+      "check": "deadline remains first fill24h",
+      "passed": true
+    },
+    {
+      "check": "forced native end label",
+      "passed": true
+    },
+    {
+      "check": "forced/open boundary preserved",
+      "passed": true
+    },
+    {
+      "check": "48 pure cases declared",
+      "passed": true
+    },
+    {
+      "check": "ON/OFF metadata accurate fixed_tp",
+      "passed": true
+    },
+    {
+      "check": "ON/OFF metadata accurate scale_out_policy",
+      "passed": true
+    },
+    {
+      "check": "ON/OFF metadata accurate scale_out_break_even",
+      "passed": true
+    },
+    {
+      "check": "ON/OFF metadata accurate tp_wave1_policy",
+      "passed": true
+    },
+    {
+      "check": "preset complete OFF",
+      "passed": true
+    },
+    {
+      "check": "preset only one policy OFF",
+      "passed": true
+    },
+    {
+      "check": "preset legacy policy parity OFF",
+      "passed": true
+    },
+    {
+      "check": "one optimized input OFF",
+      "passed": true
+    },
+    {
+      "check": "preset complete ON",
+      "passed": true
+    },
+    {
+      "check": "preset only one policy ON",
+      "passed": true
+    },
+    {
+      "check": "preset legacy policy parity ON",
+      "passed": true
+    },
+    {
+      "check": "one optimized input ON",
+      "passed": true
+    },
+    {
+      "check": "preset complete OPT",
+      "passed": true
+    },
+    {
+      "check": "preset only one policy OPT",
+      "passed": true
+    },
+    {
+      "check": "preset legacy policy parity OPT",
+      "passed": true
+    },
+    {
+      "check": "one optimized input OPT",
+      "passed": true
+    },
+    {
+      "check": "periods and cutoff fixed",
+      "passed": true
+    },
+    {
+      "check": "no protected2026 cache payload",
+      "passed": true
+    },
+    {
+      "check": "launcher hidden and stop-after",
+      "passed": true
+    },
+    {
+      "check": "collector no forced denominator535",
+      "passed": true
+    },
+    {
+      "check": "collector keeps boundary cash separate",
+      "passed": true
+    },
+    {
+      "check": "collector requires common observed costs",
+      "passed": true
+    },
+    {
+      "check": "Plan distinguishes protection/time close priority from duplicate requests",
+      "passed": true
+    }
+  ],
+  "protected_assets_unchanged": 223,
+  "files_sha256": {
+    "mql/Experts/Wave33ProtectedRunnerVerifier.mq5": "f9c93879b23dbed617dfa7d9b10feff5bbd5f3731bd05884a91e0ec655ed94d4",
+    "mql/Include/Wave33Visual/ProtectedRunner.mqh": "04761223ab70fc0ce77bd2beaa44c93511c837a8a4f0d06d16de05e54a6a57cd",
+    "mql/Include/Wave33Visual/ProtectedRunnerExecution.mqh": "6a2973c10aa397894fda0d245b9ed78eff9d45e68d481625a84cc975365dd3b3",
+    "mql/Include/Wave33Visual/ProtectedRunnerCapExecution.mqh": "2f966dfea967be2bbdeec99034c4382eca0ab09f62bbc4d16f52cc124fe1e9b2",
+    "mql/Include/Wave33Visual/ProtectedRunnerTests.mqh": "5b8b61d488ae078c336c3000f07439f0fa2d1d79732d893571feb54ef342cb5d",
+    "presets/wave33/Wave33ProtectedRunner_v207_B_OFF.set": "2c0a5ff835fc81407bcc220aa2e6667d4f50b5aea44bdeb869a36d381276fd97",
+    "presets/wave33/Wave33ProtectedRunner_v207_B_ON.set": "17b61cf3169716bad989bb08415bbd234267cdb4912eddb57e414806462ac64c",
+    "presets/wave33/Wave33ProtectedRunner_v207_B_OPT.set": "0fe5d8237d8ceb9180b65989a28f1d0f58bcbd7414df382724b04fffd7b27538",
+    "tools/wave33_protected_runner/common.py": "ac811948ca58072db41f9fa86a9825dabb5bb62cec6b0e4913634ccca6afade3",
+    "tools/wave33_protected_runner/prepare.py": "dcec983c4a18c1634b6b7792799214a5ce1686ddf44cffeb64e93560a6edd0bc",
+    "tools/wave33_protected_runner/check_prepared.py": "a38454f31779a3031810ef60b6c95c624f049acc3b56e8b0003d0e6a480cf13d",
+    "tools/wave33_protected_runner/collect.py": "1ad488f6ed9ba98ffdadb03dfcfa9a772af3650e7b4be451e82a7b8fffe420e7",
+    "reports/optimization/wave33_protected_runner_2024h2_2025/prepare.ps1": "d53b9ba6d8cebeb62fe2abbde726f8d249706a3dcc706c6e7fd480e6addb8db8",
+    "reports/optimization/wave33_protected_runner_2024h2_2025/launch.ps1": "d6ad556a89107cd33ac4d21e63bc45262da58596b8810443dd6b8541e5251861",
+    "reports/optimization/wave33_protected_runner_2024h2_2025/collect_results.ps1": "85e791e1a0248cc91a04ae6600fdc3791324c08666e1d82a486c262d4f7b5ffd"
+  },
+  "scope": "Read-only independent source/preset and bounded runner review; no compiler or native execution by reviewer.",
+  "resolved_findings": [
+    "ON Config stale fixedTP/originalSL strings now conditional and OFF strings preserved.",
+    "Invalid/crossed fill target explicitly requests fresh market close.",
+    "Runner close comment registration precedes legacy dayDeal accounting."
+  ],
+  "limits": [
+    "48 pure helper checks are source-reviewed; native execution remains pending.",
+    "Gross-price BE can be net loss after native fees/swap; win rate is not promised.",
+    "Half-R is ratchet increment; effective lag varies with frozen triggerR.",
+    "Open/forced-end positions retain raw native cash but are censored for strategy-profit attribution.",
+    "Same existing generated/discarded-tick data accepted by user for this fixed comparison; no pure-real-tick or OOS claim.",
+    "Plan clarifies floor/time close priority over an unresolved SL request; no duplicate close or new SL while closing."
+  ],
+  "source_or_preset_changed": false,
+  "tester_or_compiler_launched": false
+}

@@ -1,0 +1,155 @@
+{
+  "year2025": {
+    "n": 347,
+    "native_wins": 204,
+    "native_losses": 143,
+    "current_tp_strict_hits": 203,
+    "native_win_without_strict_tp": 1,
+    "native_loss_with_strict_tp": 0,
+    "censored": 0,
+    "path_endpoints": {
+      "ORIGINAL_SL_QUOTE_REACHED": 304,
+      "TIME_BOUNDARY_NEXT_QUOTE_EXCLUDED": 43
+    },
+    "native_quote_timestamp_price_exact": 347,
+    "same_ms_probe_order_unresolved": 347,
+    "same_fill_ms_quotes_excluded": 347,
+    "activation_lag_msc": {
+      "0": 5.0,
+      "0.25": 103.0,
+      "0.5": 202.0,
+      "0.75": 426.5,
+      "0.9": 1007.2,
+      "0.95": 2225.199999999999,
+      "1": 9779.0
+    },
+    "mfe_all_entries_price_r": {
+      "0": 0.0,
+      "0.25": 0.275553354713,
+      "0.5": 0.974747474747,
+      "0.75": 2.5379346522775,
+      "0.9": 6.587456089583405,
+      "0.95": 11.609587586770196,
+      "1": 23.484641638223
+    },
+    "current_tp_price_r": {
+      "0": 0.21383647798755448,
+      "0.25": 0.5754863410595716,
+      "0.5": 0.9212121212120594,
+      "0.75": 1.0,
+      "0.9": 1.0000000000000715,
+      "0.95": 1.0000000000001783,
+      "1": 1.0000000000005511
+    },
+    "after_current_tp_peak_absolute_price_r": {
+      "0": 0.301886792453,
+      "0.25": 1.2168328863559998,
+      "0.5": 1.972111553785,
+      "0.75": 4.938342658297,
+      "0.9": 10.217455194225613,
+      "0.95": 14.540674619501274,
+      "1": 23.484641638223
+    },
+    "after_current_tp_ordered_giveback_r": {
+      "0": 0.370414201183,
+      "0.25": 2.1745121951220003,
+      "0.5": 2.749397590361,
+      "0.75": 4.9002911673425,
+      "0.9": 7.568809536479802,
+      "0.95": 9.93291051231949,
+      "1": 15.890909090913
+    },
+    "after_current_tp_extra_peak_over_frozen_tp_r": {
+      "0": 0.017857142856993025,
+      "0.25": 0.398712009942587,
+      "0.5": 1.2705410821639718,
+      "0.75": 4.176470357545085,
+      "0.9": 9.288277493101893,
+      "0.95": 13.540674619500779,
+      "1": 23.09897610921276
+    },
+    "current_tp_then_original_sl": 162,
+    "current_tp_then_ever_at_or_below_entry": 184,
+    "current_tp_then_ever_above5r": 50,
+    "native_winners_with_mfe_below1r": 34,
+    "monetary_profit_simulated": false,
+    "original_entries_inside_any_prior_tp_winners_unmanaged_extension": 55
+  },
+  "year2024h2": {
+    "n": 188,
+    "native_wins": 108,
+    "native_losses": 80,
+    "current_tp_strict_hits": 108,
+    "native_win_without_strict_tp": 0,
+    "native_loss_with_strict_tp": 0,
+    "censored": 0,
+    "path_endpoints": {
+      "ORIGINAL_SL_QUOTE_REACHED": 163,
+      "TIME_BOUNDARY_NEXT_QUOTE_EXCLUDED": 23,
+      "TIME_EXACT_QUOTE_24H": 2
+    },
+    "native_quote_timestamp_price_exact": 188,
+    "same_ms_probe_order_unresolved": 188,
+    "same_fill_ms_quotes_excluded": 188,
+    "activation_lag_msc": {
+      "0": 10.0,
+      "0.25": 101.0,
+      "0.5": 254.5,
+      "0.75": 535.25,
+      "0.9": 1380.2000000000005,
+      "0.95": 2009.1000000000001,
+      "1": 27293.0
+    },
+    "mfe_all_entries_price_r": {
+      "0": 0.0,
+      "0.25": 0.21904377203324998,
+      "0.5": 0.8763714733545,
+      "0.75": 3.14829755805725,
+      "0.9": 6.787567389005611,
+      "0.95": 12.05275888132995,
+      "1": 31.55102040816
+    },
+    "current_tp_price_r": {
+      "0": 0.10714285714291515,
+      "0.25": 0.42044063647491087,
+      "0.5": 0.6820673400672697,
+      "0.75": 0.9999999999998649,
+      "0.9": 1.0,
+      "0.95": 1.0000000000001368,
+      "1": 1.000000000000274
+    },
+    "after_current_tp_peak_absolute_price_r": {
+      "0": 0.319587628866,
+      "0.25": 1.2648640241732498,
+      "0.5": 2.588309784057,
+      "0.75": 4.9028037383175,
+      "0.9": 11.596974985454498,
+      "0.95": 15.918851221163443,
+      "1": 31.55102040816
+    },
+    "after_current_tp_ordered_giveback_r": {
+      "0": 0.698996655518,
+      "0.25": 2.144806018854,
+      "0.5": 3.365722310417,
+      "0.75": 5.41535454155975,
+      "0.9": 7.953332731213996,
+      "0.95": 10.83321949912815,
+      "1": 13.059259259256
+    },
+    "after_current_tp_extra_peak_over_frozen_tp_r": {
+      "0": 0.018867924527999902,
+      "0.25": 0.5497568670002714,
+      "0.5": 2.0073156682026205,
+      "0.75": 4.328980639083019,
+      "0.9": 11.03676556137086,
+      "0.95": 15.015961047753109,
+      "1": 30.755102040813224
+    },
+    "current_tp_then_original_sl": 85,
+    "current_tp_then_ever_at_or_below_entry": 99,
+    "current_tp_then_ever_above5r": 26,
+    "native_winners_with_mfe_below1r": 18,
+    "monetary_profit_simulated": false,
+    "original_entries_inside_any_prior_tp_winners_unmanaged_extension": 38
+  }
+}

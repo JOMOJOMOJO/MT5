@@ -1,0 +1,20 @@
+parameter;value
+ea_version;2.06
+symbol;XAUUSD+
+chart_tf;PERIOD_M1
+cohort_file;w33ct_20261106_102011_4ac3_24_cohort.csv
+resolved_run_tag;w33ct_20261106_102011_4ac3_24
+max_hours;24.0
+orders_sent;0
+tester;1
+optimization;0
+tick_size;0.01
+point;0.01
+digits;2
+terminal_build;6230
+activation_policy;first valid quote STRICTLY later than actual fill timestamp; all equal-ms quotes excluded/count logged; no assumed intra-ms order
+horizon_policy;originalSL first if observed at/before exact24h; MFE/hits only at/before deadline; first later quote recorded separately and excluded
+target_policy;descriptive CURRENT_TP,1,1.25,1.5,2,3,5R absolute levels; unbounded MFE; no optimization and no simulated orders
+giveback_policy;after currentTP firstcross, max running peakR minus later currentR; not wholeinterval max-min
+native_exit_probe;continues after path endpoint; first quote at/after source native exit timestamp; same-ms nativefillorder unresolved
+cost_policy;native money/charges retained as references only; no changed-exit swap/commission or monetary forecast
