@@ -1,0 +1,29 @@
+{
+  "status": "PASS_PRELAUNCH_SOURCE_AND_ARCHIVE",
+  "batch": "20261105_141708_UTC_aa9bf4a6",
+  "unchanged_strategy_functions": [
+    "Plan",
+    "FeedClosed",
+    "OnTick"
+  ],
+  "frozen_files": 76,
+  "old_assets_unchanged": 221,
+  "windows": [
+    {
+      "id": "year2025",
+      "from": "2025.01.01",
+      "to": "2026.01.01",
+      "expected_passes": 2
+    },
+    {
+      "id": "year2024h2",
+      "from": "2024.07.01",
+      "to": "2025.01.01",
+      "expected_passes": 2
+    }
+  ],
+  "risk_threshold": 0.0305,
+  "risk_multiplier": 0.5,
+  "native_tests_executed": false,
+  "native_or_tester_launched": false
+}

@@ -1,0 +1,977 @@
+{
+  "recorded_at_utc": "2026-11-06T00:44:24.245881+00:00",
+  "status": "PASS_WITH_DATA_AND_EXECUTION_LIMITATIONS",
+  "check_evaluations": 57680,
+  "check_families": {
+    "four-pass collected design": 1,
+    "fixed single policy switch": 1,
+    "historical cost limitation explicit": 1,
+    "deployment sha fixed": 1,
+    "frozen76 source artifact unchanged": 76,
+    "current76 source artifact unchanged": 76,
+    "old221 protected asset unchanged": 221,
+    "parent old failure preserved": 1,
+    "archive manifest SHA": 86,
+    "v203 strategy function unchanged": 3,
+    "strict greater threshold implementation": 1,
+    "budget scaled before native lot floor": 1,
+    "min lot rejected no risk up": 1,
+    "request-time causal input only": 1,
+    "exclusive common-file guard lock implementation": 1,
+    "sticky cost drift blocks new submissions": 1,
+    "private native cache unchanged since launch": 24,
+    "frozen native initial deposit explicit": 2,
+    "native optimization finished all two passes": 2,
+    "native local tasks completed no remote": 2,
+    "no native init fatal or user cancellation": 2,
+    "native two complete helper suites": 14,
+    "native full-window tick sync": 2,
+    "single archived source": 32,
+    "config keys unique": 736,
+    "native v204 fixed policy": 4,
+    "other optional policies inactive": 40,
+    "24 hour nominal holding cap": 4,
+    "USD native accounting": 4,
+    "correct window shared guard filename": 4,
+    "actual shared guard matches config payload": 4,
+    "cost INIT and final END one each": 4,
+    "native observed full end date": 4,
+    "no observed cost contract drift at every phase": 3220,
+    "risk sidecar25 columns": 4,
+    "risk strict threshold scale": 5356,
+    "budget halved before floor only above strict threshold": 5356,
+    "ratio is observed spread divided request risk": 5356,
+    "lot floor recomputed native no minimum clamp": 5356,
+    "no risk min-lot rejection this sample": 4,
+    "cap sidecar24 columns": 4,
+    "causal equity budget equals prior native cash": 1070,
+    "full expected native closed positions": 4,
+    "all fill exit and brokerTP event attribution complete": 4,
+    "cost record every actual native deal": 4,
+    "cost before every order sizing request": 4,
+    "one fill one full exit no partial or censoring": 1070,
+    "one setup attribution per native position": 1070,
+    "positive actual structural initial risk": 1070,
+    "one cap order freeze and actual fill snapshot": 1070,
+    "known wave1 source frozen before order": 1070,
+    "inward nearest tick cap buffer": 1070,
+    "cap originalSL source target never drift": 4346,
+    "broker TP native confirmed as selected cap": 1070,
+    "actual fill cap geometry unchanged": 1070,
+    "native fixed target matches actual fill cap rule": 1070,
+    "originalSL and actual initial risk immutable after fill": 3210,
+    "per-position risk sizing phases complete": 1070,
+    "sizing request risk matches causal ORDER geometry": 1070,
+    "sizing inputs frozen through actual exit no future relabel": 5350,
+    "risk sidecar actual volume and cash attribution": 2140,
+    "actual filled volume equals floored request": 1070,
+    "actual flat6entry0exit fee zero cent rounding": 2140,
+    "bars persist through final trading day": 8,
+    "2025 bars exactly previous known limited source": 4,
+    "one first writer and one matching reader per window": 2,
+    "paired setup universe unchanged": 2,
+    "paired actual entry exit and SLTP unchanged": 535,
+    "paired upper lower bars identical": 2,
+    "all four arms same observed cost payload": 1,
+    "no threshold display precision boundary in native sample": 1
+  },
+  "errors": [],
+  "frozen_assets_checked": 76,
+  "old_assets_checked": 221,
+  "archived_manifest_checked": 86,
+  "native_windows": {
+    "year2025": {
+      "helper_markers": {
+        "RELATIVE_COST_RISK": [
+          [
+            "48",
+            "0"
+          ],
+          [
+            "48",
+            "0"
+          ]
+        ],
+        "WAVE1_CAP": [
+          [
+            "46",
+            "0"
+          ],
+          [
+            "46",
+            "0"
+          ]
+        ],
+        "REWARD_RATIO": [
+          [
+            "54",
+            "0"
+          ],
+          [
+            "54",
+            "0"
+          ]
+        ],
+        "FIXED_ENTRY_RR": [
+          [
+            "46",
+            "0"
+          ],
+          [
+            "46",
+            "0"
+          ]
+        ],
+        "OPPOSITE_CONFLICT": [
+          [
+            "76",
+            "0"
+          ],
+          [
+            "76",
+            "0"
+          ]
+        ],
+        "H1_WAIT": [
+          [
+            "63",
+            "0"
+          ],
+          [
+            "63",
+            "0"
+          ]
+        ],
+        "HTF_BREAKOUT": [
+          [
+            "43",
+            "0"
+          ],
+          [
+            "43",
+            "0"
+          ]
+        ]
+      },
+      "tick_sync": [
+        [
+          "2025.01.02",
+          "2025.12.31"
+        ],
+        [
+          "2025.01.02",
+          "2025.12.31"
+        ]
+      ],
+      "warning_lines_observed": [],
+      "no_warning_does_not_prove_pure_real_ticks": true,
+      "private_cache_sha256": [
+        {
+          "file": "bases/Bybit-Live/history/XAUUSD+/2024.hcc",
+          "sha256": "976eb972f9e6d9093a78ec97affc8dade9da100f6db4807dee97ed740774e7df",
+          "same_as_prelaunch": true
+        },
+        {
+          "file": "bases/Bybit-Live/history/XAUUSD+/2025.hcc",
+          "sha256": "584754f9e222a589806b75c7d88a1e2eb62ffb991dd099fdc4743199dfc110ed",
+          "same_as_prelaunch": true
+        },
+        {
+          "file": "bases/Bybit-Live/ticks/XAUUSD+/202412.tkc",
+          "sha256": "061d86faf8a3988d3e5c514fc300a597c634068f645c14a61120bef52f052b69",
+          "same_as_prelaunch": true
+        },
+        {
+          "file": "bases/Bybit-Live/ticks/XAUUSD+/202501.tkc",
+          "sha256": "0a5d540bc9b5b7a85e311024cc0b0dacb26b76ca7fa1839f38289d122e11caca",
+          "same_as_prelaunch": true
+        },
+        {
+          "file": "bases/Bybit-Live/ticks/XAUUSD+/202502.tkc",
+          "sha256": "afbcf6757791cda0893578bfb9f35e01be58dc76e7e64b7e0d6367b2b8f22960",
+          "same_as_prelaunch": true
+        },
+        {
+          "file": "bases/Bybit-Live/ticks/XAUUSD+/202503.tkc",
+          "sha256": "771363d1b5f245ab84059dfdf18cd8c676b34e3b1972db9b4d83922c48935440",
+          "same_as_prelaunch": true
+        },
+        {
+          "file": "bases/Bybit-Live/ticks/XAUUSD+/202504.tkc",
+          "sha256": "af3d52e09b5bc50a5936008e71b7b446fce42081d1c00957da5887b82951f439",
+          "same_as_prelaunch": true
+        },
+        {
+          "file": "bases/Bybit-Live/ticks/XAUUSD+/202505.tkc",
+          "sha256": "2905d10ab21746be065b601eae3e5633c5a410a043665041b6183fdf740fdeb0",
+          "same_as_prelaunch": true
+        },
+        {
+          "file": "bases/Bybit-Live/ticks/XAUUSD+/202506.tkc",
+          "sha256": "234a4f24e1de402de663f8cd391ea4a7411d66c6dfee5f140e001287fe02c2be",
+          "same_as_prelaunch": true
+        },
+        {
+          "file": "bases/Bybit-Live/ticks/XAUUSD+/202507.tkc",
+          "sha256": "b6664f9d9b3de21136d45655e73ccf557d10b874d1790dcdaace546cc0b61003",
+          "same_as_prelaunch": true
+        },
+        {
+          "file": "bases/Bybit-Live/ticks/XAUUSD+/202508.tkc",
+          "sha256": "66029e064f0c1e4bfee3968aa716ef2aeec76fe2ad1d2935ac20d48634652598",
+          "same_as_prelaunch": true
+        },
+        {
+          "file": "bases/Bybit-Live/ticks/XAUUSD+/202509.tkc",
+          "sha256": "5410414cb37d0b938afdf2f85b7f093a35f94f166cbd64d9f49fd241c9108dcf",
+          "same_as_prelaunch": true
+        },
+        {
+          "file": "bases/Bybit-Live/ticks/XAUUSD+/202510.tkc",
+          "sha256": "80eb16ae381b3dc040972b71ba8996bdd99028446828950277c789f9b246e7c8",
+          "same_as_prelaunch": true
+        },
+        {
+          "file": "bases/Bybit-Live/ticks/XAUUSD+/202511.tkc",
+          "sha256": "a6a702ac8b7365070c8bcf11abef29e3aa81e2e5f42e2b14b0f9c59f343e626f",
+          "same_as_prelaunch": true
+        },
+        {
+          "file": "bases/Bybit-Live/ticks/XAUUSD+/202512.tkc",
+          "sha256": "72ccaaa486423213f74025ce1e3ea3a914fe0fffd5a0a0573ddcec27340e248a",
+          "same_as_prelaunch": true
+        }
+      ]
+    },
+    "year2024h2": {
+      "helper_markers": {
+        "RELATIVE_COST_RISK": [
+          [
+            "48",
+            "0"
+          ],
+          [
+            "48",
+            "0"
+          ]
+        ],
+        "WAVE1_CAP": [
+          [
+            "46",
+            "0"
+          ],
+          [
+            "46",
+            "0"
+          ]
+        ],
+        "REWARD_RATIO": [
+          [
+            "54",
+            "0"
+          ],
+          [
+            "54",
+            "0"
+          ]
+        ],
+        "FIXED_ENTRY_RR": [
+          [
+            "46",
+            "0"
+          ],
+          [
+            "46",
+            "0"
+          ]
+        ],
+        "OPPOSITE_CONFLICT": [
+          [
+            "76",
+            "0"
+          ],
+          [
+            "76",
+            "0"
+          ]
+        ],
+        "H1_WAIT": [
+          [
+            "63",
+            "0"
+          ],
+          [
+            "63",
+            "0"
+          ]
+        ],
+        "HTF_BREAKOUT": [
+          [
+            "43",
+            "0"
+          ],
+          [
+            "43",
+            "0"
+          ]
+        ]
+      },
+      "tick_sync": [
+        [
+          "2024.07.01",
+          "2024.12.31"
+        ],
+        [
+          "2024.07.01",
+          "2024.12.31"
+        ]
+      ],
+      "warning_lines_observed": [],
+      "no_warning_does_not_prove_pure_real_ticks": true,
+      "private_cache_sha256": [
+        {
+          "file": "bases/Bybit-Live/history/XAUUSD+/2023.hcc",
+          "sha256": "b195c78210b4dbc392c4d5047c0fb47ec684ad6c5749c1bd97504191357f1cbc",
+          "same_as_prelaunch": true
+        },
+        {
+          "file": "bases/Bybit-Live/history/XAUUSD+/2024.hcc",
+          "sha256": "976eb972f9e6d9093a78ec97affc8dade9da100f6db4807dee97ed740774e7df",
+          "same_as_prelaunch": true
+        },
+        {
+          "file": "bases/Bybit-Live/ticks/XAUUSD+/202406.tkc",
+          "sha256": "fffbeac5b6fb5bb677fbc92017d0a18124c5cba9d3586b3101edecc330f22263",
+          "same_as_prelaunch": true
+        },
+        {
+          "file": "bases/Bybit-Live/ticks/XAUUSD+/202407.tkc",
+          "sha256": "60d5e112261a67eefea736d3685ed54f689bd891defb2bea0f939e634c6d8a5b",
+          "same_as_prelaunch": true
+        },
+        {
+          "file": "bases/Bybit-Live/ticks/XAUUSD+/202408.tkc",
+          "sha256": "f74d24e1821313fc94f5df4e8ef6067bcf32bd470b1ed0406250bd3a1c3d8cdf",
+          "same_as_prelaunch": true
+        },
+        {
+          "file": "bases/Bybit-Live/ticks/XAUUSD+/202409.tkc",
+          "sha256": "4f02d53a1aac6e1e8c47bd0bf68c96bd5f62374eea730027c7bb6a96a2e70f6e",
+          "same_as_prelaunch": true
+        },
+        {
+          "file": "bases/Bybit-Live/ticks/XAUUSD+/202410.tkc",
+          "sha256": "800c89ec5d6d3ea173b30a3973243f854f3d6bd4733e6800bdcca3775912561e",
+          "same_as_prelaunch": true
+        },
+        {
+          "file": "bases/Bybit-Live/ticks/XAUUSD+/202411.tkc",
+          "sha256": "c7e44322c5a19e80993539de835f7aafd5434ab68803c24c860e9cb2da83fbc3",
+          "same_as_prelaunch": true
+        },
+        {
+          "file": "bases/Bybit-Live/ticks/XAUUSD+/202412.tkc",
+          "sha256": "061d86faf8a3988d3e5c514fc300a597c634068f645c14a61120bef52f052b69",
+          "same_as_prelaunch": true
+        }
+      ]
+    }
+  },
+  "arms": {
+    "year2025/off": {
+      "positions": 347,
+      "deal_rows": 694,
+      "native_fully_closed": true,
+      "net_cash": -38.71,
+      "cost_phase_counts": {
+        "INIT": 1,
+        "PRE_ORDER": 348,
+        "DEAL": 694,
+        "END": 1
+      },
+      "shared_guard_status": "CREATED",
+      "fingerprint": "6A98E0FFABE69851",
+      "risk_phase_counts": {
+        "SIZE_READY": 348,
+        "ORDER_SEND": 348,
+        "ORDER_SEND_RESULT": 348,
+        "FILL": 347,
+        "EXIT": 347
+      },
+      "high_cost_size_ready": 88,
+      "effective_reduced_size_ready": 0,
+      "effective_reduced_filled": 0,
+      "cap_applied_filled": 190,
+      "cap_phase_counts": {
+        "PLAN": 435,
+        "ORDER_FREEZE": 348,
+        "FILL_SNAPSHOT": 347,
+        "FILL_TARGET": 347,
+        "CONFIRMED": 347,
+        "PLAN_REJECT": 37,
+        "CLOSE_REQUEST": 26
+      },
+      "anomaly_reasons": {
+        "Market closed": 26
+      },
+      "anomaly_events": [
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1742424600_312",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1742424600_312",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1742424600_312",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1742424600_312",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1742424600_312",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1742424600_312",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1742424600_312",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1742424600_312",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1742424600_312",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1742424600_312",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1742424600_312",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1742424600_312",
+          "reason": "Market closed"
+        }
+      ],
+      "bars": {
+        "lower_bars": {
+          "sha256": "70316f83d4630e5cf3452816a2143e0bd888045c7037899cc37cf4b255d87f1a",
+          "rows": 353655,
+          "first_bar": "2024.12.31 23:57:00",
+          "last_bar": "2025.12.31 23:56:00",
+          "first_known_at": "2025.01.02 01:00:02",
+          "last_known_at": "2025.12.31 23:57:00"
+        },
+        "upper_bars": {
+          "sha256": "9bbb056b53afe693057a9480ba580f1658106c72036f29ea12352ab20dc4b8af",
+          "rows": 70844,
+          "first_bar": "2024.12.31 23:55:00",
+          "last_bar": "2025.12.31 23:50:00",
+          "first_known_at": "2025.01.02 01:00:02",
+          "last_known_at": "2025.12.31 23:55:00"
+        }
+      },
+      "unfilled_order_setup_ids": [
+        "W33_XAUUSD+_5_1_SHORT_1761175200_1128"
+      ]
+    },
+    "year2025/on": {
+      "positions": 347,
+      "deal_rows": 694,
+      "native_fully_closed": true,
+      "net_cash": 266.11,
+      "cost_phase_counts": {
+        "INIT": 1,
+        "PRE_ORDER": 348,
+        "DEAL": 694,
+        "END": 1
+      },
+      "shared_guard_status": "MATCH",
+      "fingerprint": "6A98E0FFABE69851",
+      "risk_phase_counts": {
+        "SIZE_READY": 348,
+        "ORDER_SEND": 348,
+        "ORDER_SEND_RESULT": 348,
+        "FILL": 347,
+        "EXIT": 347
+      },
+      "high_cost_size_ready": 88,
+      "effective_reduced_size_ready": 88,
+      "effective_reduced_filled": 87,
+      "cap_applied_filled": 190,
+      "cap_phase_counts": {
+        "PLAN": 435,
+        "ORDER_FREEZE": 348,
+        "FILL_SNAPSHOT": 347,
+        "FILL_TARGET": 347,
+        "CONFIRMED": 347,
+        "PLAN_REJECT": 37,
+        "CLOSE_REQUEST": 26
+      },
+      "anomaly_reasons": {
+        "Market closed": 26
+      },
+      "anomaly_events": [
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1742424600_312",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1742424600_312",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1742424600_312",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1742424600_312",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1742424600_312",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1742424600_312",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1742424600_312",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1742424600_312",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1742424600_312",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1742424600_312",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1742424600_312",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1742424600_312",
+          "reason": "Market closed"
+        }
+      ],
+      "bars": {
+        "lower_bars": {
+          "sha256": "70316f83d4630e5cf3452816a2143e0bd888045c7037899cc37cf4b255d87f1a",
+          "rows": 353655,
+          "first_bar": "2024.12.31 23:57:00",
+          "last_bar": "2025.12.31 23:56:00",
+          "first_known_at": "2025.01.02 01:00:02",
+          "last_known_at": "2025.12.31 23:57:00"
+        },
+        "upper_bars": {
+          "sha256": "9bbb056b53afe693057a9480ba580f1658106c72036f29ea12352ab20dc4b8af",
+          "rows": 70844,
+          "first_bar": "2024.12.31 23:55:00",
+          "last_bar": "2025.12.31 23:50:00",
+          "first_known_at": "2025.01.02 01:00:02",
+          "last_known_at": "2025.12.31 23:55:00"
+        }
+      },
+      "unfilled_order_setup_ids": [
+        "W33_XAUUSD+_5_1_SHORT_1761175200_1128"
+      ]
+    },
+    "year2024h2/off": {
+      "positions": 188,
+      "deal_rows": 376,
+      "native_fully_closed": true,
+      "net_cash": -811.15,
+      "cost_phase_counts": {
+        "INIT": 1,
+        "PRE_ORDER": 188,
+        "DEAL": 376,
+        "END": 1
+      },
+      "shared_guard_status": "MATCH",
+      "fingerprint": "6A98E0FFABE69851",
+      "risk_phase_counts": {
+        "SIZE_READY": 188,
+        "ORDER_SEND": 188,
+        "ORDER_SEND_RESULT": 188,
+        "FILL": 188,
+        "EXIT": 188
+      },
+      "high_cost_size_ready": 102,
+      "effective_reduced_size_ready": 0,
+      "effective_reduced_filled": 0,
+      "cap_applied_filled": 123,
+      "cap_phase_counts": {
+        "PLAN": 223,
+        "ORDER_FREEZE": 188,
+        "FILL_SNAPSHOT": 188,
+        "FILL_TARGET": 188,
+        "CONFIRMED": 188,
+        "PLAN_REJECT": 28,
+        "CLOSE_REQUEST": 7
+      },
+      "anomaly_reasons": {
+        "Market closed": 7
+      },
+      "anomaly_events": [
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1735063800_666",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1735063800_666",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1735063800_666",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1735063800_666",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1735063800_666",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1735063800_666",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1735063800_666",
+          "reason": "Market closed"
+        }
+      ],
+      "bars": {
+        "lower_bars": {
+          "sha256": "ab80a5236297911eae66f36e5909b71c15ed0c1380341344c02d19c21a5dee32",
+          "rows": 179538,
+          "first_bar": "2024.06.28 23:56:00",
+          "last_bar": "2024.12.31 23:56:00",
+          "first_known_at": "2024.07.01 01:00:00",
+          "last_known_at": "2024.12.31 23:57:00"
+        },
+        "upper_bars": {
+          "sha256": "e6e96dd0feb6584cc6115f435751f4b3dbedabb22dc6491c3bcc65c083cb45af",
+          "rows": 35966,
+          "first_bar": "2024.06.28 23:55:00",
+          "last_bar": "2024.12.31 23:50:00",
+          "first_known_at": "2024.07.01 01:00:00",
+          "last_known_at": "2024.12.31 23:55:00"
+        }
+      },
+      "unfilled_order_setup_ids": []
+    },
+    "year2024h2/on": {
+      "positions": 188,
+      "deal_rows": 376,
+      "native_fully_closed": true,
+      "net_cash": -551.0,
+      "cost_phase_counts": {
+        "INIT": 1,
+        "PRE_ORDER": 188,
+        "DEAL": 376,
+        "END": 1
+      },
+      "shared_guard_status": "CREATED",
+      "fingerprint": "6A98E0FFABE69851",
+      "risk_phase_counts": {
+        "SIZE_READY": 188,
+        "ORDER_SEND": 188,
+        "ORDER_SEND_RESULT": 188,
+        "FILL": 188,
+        "EXIT": 188
+      },
+      "high_cost_size_ready": 102,
+      "effective_reduced_size_ready": 102,
+      "effective_reduced_filled": 102,
+      "cap_applied_filled": 123,
+      "cap_phase_counts": {
+        "PLAN": 223,
+        "ORDER_FREEZE": 188,
+        "FILL_SNAPSHOT": 188,
+        "FILL_TARGET": 188,
+        "CONFIRMED": 188,
+        "PLAN_REJECT": 28,
+        "CLOSE_REQUEST": 7
+      },
+      "anomaly_reasons": {
+        "Market closed": 7
+      },
+      "anomaly_events": [
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1735063800_666",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1735063800_666",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1735063800_666",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1735063800_666",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1735063800_666",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1735063800_666",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1735063800_666",
+          "reason": "Market closed"
+        }
+      ],
+      "bars": {
+        "lower_bars": {
+          "sha256": "ab80a5236297911eae66f36e5909b71c15ed0c1380341344c02d19c21a5dee32",
+          "rows": 179538,
+          "first_bar": "2024.06.28 23:56:00",
+          "last_bar": "2024.12.31 23:56:00",
+          "first_known_at": "2024.07.01 01:00:00",
+          "last_known_at": "2024.12.31 23:57:00"
+        },
+        "upper_bars": {
+          "sha256": "e6e96dd0feb6584cc6115f435751f4b3dbedabb22dc6491c3bcc65c083cb45af",
+          "rows": 35966,
+          "first_bar": "2024.06.28 23:55:00",
+          "last_bar": "2024.12.31 23:50:00",
+          "first_known_at": "2024.07.01 01:00:00",
+          "last_known_at": "2024.12.31 23:55:00"
+        }
+      },
+      "unfilled_order_setup_ids": []
+    }
+  },
+  "paired_comparisons": {
+    "year2025": {
+      "paired_positions": 347,
+      "new_positions": 0,
+      "removed_positions": 0,
+      "entry_exit_sl_tp_differences": []
+    },
+    "year2024h2": {
+      "paired_positions": 188,
+      "new_positions": 0,
+      "removed_positions": 0,
+      "entry_exit_sl_tp_differences": []
+    }
+  },
+  "common_payload_count": 1,
+  "threshold_boundary_rows": [],
+  "limitations": [
+    "This is a new prospective paired OBSERVED native cost contract, not a historical swap override or historical fee fidelity proof. The parent v2.03 control-economic-reproduction failure remains blocked.",
+    "Both periods were previously examined. Neither is untouched OOS. No 2026 protected-data evaluation occurred.",
+    "Annual2025 bars match the earlier known data-limited run exactly. That source recorded6 generated minutes and14 inconsistent minute bars /1466 tick prices. Optimization journals omit these warnings; an empty warning list does not prove pure real ticks. See .company/qa/2026-10-31-wave33-opposite-conflict-results.md.",
+    "2024H2 native synchronization and final-day bars/END show the requested window ran. Cache existence, native sync and no warning text do not certify every source tick or historical broker cost.",
+    "Threshold classification is strict double >0.0305.16decimal CSV serialization can lose boundary bits. Rows within1e-12 are surfaced rather than treated as independently exact; this sample has none.",
+    "Costs are checked from actual deals as flat6USD per entry lot and0exit, fee0 within halfcent rounding. This experiment does not validate tiered, nonlinear or other-broker commission schedules.",
+    "Sidecars lack simultaneous Bid/Ask at cap market-close requests. Rejected Market closed requests and eventual native exits must not be equated with accepted close requests or exact intratick causal proof.",
+    "ORDER ledger initial risk cash is legacy unmerged zero. Positive cash-risk invariants are checked from first actual FILL through confirmed TP and EXIT, with originalSL checked against ORDER.",
+    "Risk reduction changes quantity, not SLTP. With other account sizes, minimum-lot rules can skip entries; same trade count or win rate is not a general guarantee.",
+    "No MT5/compiler execution, source/preset/status edits or parameter searches were performed by this independent audit."
+  ],
+  "tester_or_compiler_reexecuted": false
+}

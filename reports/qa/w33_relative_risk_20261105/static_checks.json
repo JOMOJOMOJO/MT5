@@ -1,0 +1,189 @@
+{
+  "recorded_at_utc": "2026-11-05T14:16:19.132453+00:00",
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "exactly84 native inputs and only3 added",
+      "passed": true
+    },
+    {
+      "name": "v204 isolated source",
+      "passed": true
+    },
+    {
+      "name": "tester only inherited guard",
+      "passed": true
+    },
+    {
+      "name": "relative risk test gate",
+      "passed": true
+    },
+    {
+      "name": "fixed cap and risk policy guard",
+      "passed": true
+    },
+    {
+      "name": "disabled budget preserves bits",
+      "passed": true
+    },
+    {
+      "name": "strict ratio boundary and no risk increase",
+      "passed": true
+    },
+    {
+      "name": "relative scaling before volume floor",
+      "passed": true
+    },
+    {
+      "name": "risk uses last checked quote and original SL",
+      "passed": true
+    },
+    {
+      "name": "budget is equity times original risk rate",
+      "passed": true
+    },
+    {
+      "name": "legacy downward lot expression",
+      "passed": true
+    },
+    {
+      "name": "below minimum never enlarged",
+      "passed": true
+    },
+    {
+      "name": "no sleeps or symbol overrides",
+      "passed": true
+    },
+    {
+      "name": "initial contract guard uses shared original prefix",
+      "passed": true
+    },
+    {
+      "name": "exclusive guard plus readback",
+      "passed": true
+    },
+    {
+      "name": "OS clock bounded guard",
+      "passed": true
+    },
+    {
+      "name": "preorder deal end cost capture",
+      "passed": true
+    },
+    {
+      "name": "sticky drift blocks new entries",
+      "passed": true
+    },
+    {
+      "name": "contract property SYMBOL_SWAP_LONG",
+      "passed": true
+    },
+    {
+      "name": "contract property SYMBOL_SWAP_SHORT",
+      "passed": true
+    },
+    {
+      "name": "contract property SYMBOL_SWAP_MODE",
+      "passed": true
+    },
+    {
+      "name": "contract property SYMBOL_SWAP_ROLLOVER3DAYS",
+      "passed": true
+    },
+    {
+      "name": "contract property SYMBOL_SWAP_SUNDAY",
+      "passed": true
+    },
+    {
+      "name": "contract property SYMBOL_SWAP_SATURDAY",
+      "passed": true
+    },
+    {
+      "name": "contract property SYMBOL_CURRENCY_PROFIT",
+      "passed": true
+    },
+    {
+      "name": "contract property SYMBOL_VOLUME_STEP",
+      "passed": true
+    },
+    {
+      "name": "preset covers84inputs",
+      "passed": true
+    },
+    {
+      "name": "only one boolean optimized",
+      "passed": true
+    },
+    {
+      "name": "exact fixed comparison",
+      "passed": true
+    },
+    {
+      "name": "all other baseline inputs unchanged",
+      "passed": true
+    },
+    {
+      "name": "all221 previous assets preserved",
+      "passed": true
+    },
+    {
+      "name": "raw clean compile ea_compile.log",
+      "passed": true
+    },
+    {
+      "name": "binary exists Wave33RelativeCostRiskVerifier.ex5",
+      "passed": true
+    },
+    {
+      "name": "raw clean compile tests_compile.log",
+      "passed": true
+    },
+    {
+      "name": "binary exists Wave33RelativeCostRiskTests.ex5",
+      "passed": true
+    },
+    {
+      "name": "Python syntax build_source.py",
+      "passed": true
+    },
+    {
+      "name": "Python syntax check_prepared.py",
+      "passed": true
+    },
+    {
+      "name": "Python syntax collect.py",
+      "passed": true
+    },
+    {
+      "name": "Python syntax prepare.py",
+      "passed": true
+    },
+    {
+      "name": "Python syntax qa.py",
+      "passed": true
+    },
+    {
+      "name": "runner prepare.ps1",
+      "passed": true
+    },
+    {
+      "name": "runner launch.ps1",
+      "passed": true
+    },
+    {
+      "name": "runner collect_results.ps1",
+      "passed": true
+    },
+    {
+      "name": "runner PLAN.md",
+      "passed": true
+    }
+  ],
+  "checks_count": 44,
+  "old_assets_unchanged": 221,
+  "changed_old_assets": [],
+  "dependency_files": 55,
+  "native_tests_executed": false,
+  "independent_agent_review": "UNAVAILABLE_USAGE_LIMIT; parent source and compile review only",
+  "tester_launched": false
+}

@@ -1,0 +1,271 @@
+{
+  "year2025": {
+    "off": {
+      "n": 347,
+      "wins": 204,
+      "losses": 143,
+      "flat": 0,
+      "win_rate": 0.5878962536023055,
+      "net_cash": -38.70999999999992,
+      "net_r": 0.8654894270465219,
+      "mean_r": 0.002494205841632628,
+      "pf_cash": 0.9940537817088118,
+      "pf_r": 1.0058283828357224,
+      "max_loss_streak": 7,
+      "max_win_streak": 11,
+      "initial_risk_money_mean": 43.52613832853026,
+      "hold_hours_mean": 0.69948445325008,
+      "over24h": 2,
+      "signal_count": 472,
+      "request_orders": 348,
+      "wait_events": {
+        "ENTRY_GATE": 348
+      },
+      "wait_csv_repaired_rows": 0,
+      "costs": {
+        "price_profit": 316.58,
+        "commission": -292.56,
+        "swap": -62.73,
+        "fee": 0.0
+      },
+      "native_optimization_row": {
+        "Pass": "0",
+        "Result": "4961.29",
+        "Profit": "-38.71",
+        "Expected Payoff": "-0.111556",
+        "Profit Factor": "0.994198",
+        "Recovery Factor": "-0.043349",
+        "Sharpe Ratio": "-0.311151",
+        "Custom": "0",
+        "Equity DD %": "17.6058",
+        "Trades": "347",
+        "InpReduceHighRelativeCostRisk": "false"
+      },
+      "native_equity_dd_percent": 17.6058,
+      "closed_cash_dd": 860.0899999999998,
+      "high_relative_cost_positions": 87,
+      "budget_reduced_positions": 0,
+      "sizing_rejection_rows": 0
+    },
+    "on": {
+      "n": 347,
+      "wins": 204,
+      "losses": 143,
+      "flat": 0,
+      "win_rate": 0.5878962536023055,
+      "net_cash": 266.1100000000001,
+      "net_r": 0.8656621470071499,
+      "mean_r": 0.0024947035936805475,
+      "pf_cash": 1.0471936694403654,
+      "pf_r": 1.0058295395790102,
+      "max_loss_streak": 7,
+      "max_win_streak": 11,
+      "initial_risk_money_mean": 39.0428818443804,
+      "hold_hours_mean": 0.69948445325008,
+      "over24h": 2,
+      "signal_count": 472,
+      "request_orders": 348,
+      "wait_events": {
+        "ENTRY_GATE": 348
+      },
+      "wait_csv_repaired_rows": 0,
+      "costs": {
+        "price_profit": 532.76,
+        "commission": -235.2,
+        "swap": -31.450000000000003,
+        "fee": 0.0
+      },
+      "native_optimization_row": {
+        "Pass": "1",
+        "Result": "5266.11",
+        "Profit": "266.11",
+        "Expected Payoff": "0.766888",
+        "Profit Factor": "1.046093",
+        "Recovery Factor": "0.355112",
+        "Sharpe Ratio": "2.358744",
+        "Custom": "0",
+        "Equity DD %": "14.7925",
+        "Trades": "347",
+        "InpReduceHighRelativeCostRisk": "true"
+      },
+      "native_equity_dd_percent": 14.7925,
+      "closed_cash_dd": 748.3299999999999,
+      "high_relative_cost_positions": 87,
+      "budget_reduced_positions": 87,
+      "sizing_rejection_rows": 0
+    },
+    "comparison": {
+      "delta_cash": 304.81999999999994,
+      "delta_own_r": 0.00017271996062781514,
+      "matched": 347,
+      "changes": {
+        "entry_msc": 0,
+        "entry_price": 0,
+        "initial_sl": 0,
+        "request_tp": 0,
+        "exit_msc": 0,
+        "exit_price": 0,
+        "exit_reason": 0,
+        "volume": 178
+      },
+      "attribution": [
+        {
+          "category": "RETAINED_SAME_ENTRY",
+          "n": 347,
+          "delta_cash": 304.81999999999994,
+          "delta_own_r": 0.00017271996062781514
+        }
+      ],
+      "wins_to_losses": 0,
+      "losses_to_wins": 0,
+      "removed": 0,
+      "added": 0,
+      "sum_off_anchor_r_on": 7.188876035837146,
+      "sum_off_anchor_r_off": 0.8654894270465219,
+      "weekly_bootstrap_95_delta_cash_per_original_position": [
+        -0.16604968739315198,
+        2.013557827199207
+      ],
+      "weekly_clusters": 53,
+      "inference": "DESCRIPTIVE_ALREADY_VIEWED_WINDOWS_NOT_UNTOUCHED_OOS"
+    }
+  },
+  "year2024h2": {
+    "off": {
+      "n": 188,
+      "wins": 108,
+      "losses": 80,
+      "flat": 0,
+      "win_rate": 0.574468085106383,
+      "net_cash": -811.1499999999999,
+      "net_r": -17.004346887096798,
+      "mean_r": -0.0904486536547702,
+      "pf_cash": 0.7910505816529455,
+      "pf_r": 0.8031191794452718,
+      "max_loss_streak": 5,
+      "max_win_streak": 9,
+      "initial_risk_money_mean": 44.55037234042554,
+      "hold_hours_mean": 0.8345139908392436,
+      "over24h": 2,
+      "signal_count": 251,
+      "request_orders": 188,
+      "wait_events": {
+        "ENTRY_GATE": 189
+      },
+      "wait_csv_repaired_rows": 0,
+      "costs": {
+        "price_profit": -547.3600000000001,
+        "commission": -229.38,
+        "swap": -34.410000000000004,
+        "fee": 0.0
+      },
+      "native_optimization_row": {
+        "Pass": "0",
+        "Result": "4188.85",
+        "Profit": "-811.15",
+        "Expected Payoff": "-4.314628",
+        "Profit Factor": "0.797810",
+        "Recovery Factor": "-0.802166",
+        "Sharpe Ratio": "-5.000000",
+        "Custom": "0",
+        "Equity DD %": "19.7467",
+        "Trades": "188",
+        "InpReduceHighRelativeCostRisk": "false"
+      },
+      "native_equity_dd_percent": 19.7467,
+      "closed_cash_dd": 982.5599999999998,
+      "high_relative_cost_positions": 102,
+      "budget_reduced_positions": 0,
+      "sizing_rejection_rows": 0
+    },
+    "on": {
+      "n": 188,
+      "wins": 108,
+      "losses": 80,
+      "flat": 0,
+      "win_rate": 0.574468085106383,
+      "net_cash": -551.0,
+      "net_r": -17.004523610160145,
+      "mean_r": -0.0904495936710646,
+      "pf_cash": 0.8075546164189792,
+      "pf_r": 0.8031181916199749,
+      "max_loss_streak": 5,
+      "max_win_streak": 9,
+      "initial_risk_money_mean": 33.046436170212765,
+      "hold_hours_mean": 0.8345139908392436,
+      "over24h": 2,
+      "signal_count": 251,
+      "request_orders": 188,
+      "wait_events": {
+        "ENTRY_GATE": 189
+      },
+      "wait_csv_repaired_rows": 0,
+      "costs": {
+        "price_profit": -379.68999999999994,
+        "commission": -152.39999999999998,
+        "swap": -18.91,
+        "fee": 0.0
+      },
+      "native_optimization_row": {
+        "Pass": "1",
+        "Result": "4449.00",
+        "Profit": "-551.00",
+        "Expected Payoff": "-2.930851",
+        "Profit Factor": "0.813127",
+        "Recovery Factor": "-0.834014",
+        "Sharpe Ratio": "-5.000000",
+        "Custom": "0",
+        "Equity DD %": "13.0223",
+        "Trades": "188",
+        "InpReduceHighRelativeCostRisk": "true"
+      },
+      "native_equity_dd_percent": 13.0223,
+      "closed_cash_dd": 645.0100000000003,
+      "high_relative_cost_positions": 102,
+      "budget_reduced_positions": 102,
+      "sizing_rejection_rows": 0
+    },
+    "comparison": {
+      "delta_cash": 260.15,
+      "delta_own_r": -0.00017672306334973187,
+      "matched": 188,
+      "changes": {
+        "entry_msc": 0,
+        "entry_price": 0,
+        "initial_sl": 0,
+        "request_tp": 0,
+        "exit_msc": 0,
+        "exit_price": 0,
+        "exit_reason": 0,
+        "volume": 131
+      },
+      "attribution": [
+        {
+          "category": "RETAINED_SAME_ENTRY",
+          "n": 188,
+          "delta_cash": 260.15,
+          "delta_own_r": -0.00017672306334973187
+        }
+      ],
+      "wins_to_losses": 0,
+      "losses_to_wins": 0,
+      "removed": 0,
+      "added": 0,
+      "sum_off_anchor_r_on": -11.444778375328887,
+      "sum_off_anchor_r_off": -17.004346887096798,
+      "weekly_bootstrap_95_delta_cash_per_original_position": [
+        -0.9030886894707207,
+        3.7007491933497527
+      ],
+      "weekly_clusters": 27,
+      "inference": "DESCRIPTIVE_ALREADY_VIEWED_WINDOWS_NOT_UNTOUCHED_OOS"
+    }
+  },
+  "limits": [
+    "2025 and2024 were already viewed; no untouched OOS",
+    "Observed common stable specification and flat fee profile do not prove historical cost fidelity",
+    "Both jobs start with5000 independently; do not sum windows as one compounded portfolio",
+    "Native risk allocation can preserve own-risk R while changing cash and drawdown",
+    "Cache availability is not pure real-tick coverage certification; native journals and parent dataset limitations apply"
+  ]
+}

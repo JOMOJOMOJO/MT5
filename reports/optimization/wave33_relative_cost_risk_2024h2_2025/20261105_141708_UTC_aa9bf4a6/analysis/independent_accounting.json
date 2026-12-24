@@ -1,0 +1,493 @@
+{
+  "recorded_at_utc": "2026-11-06T00:43:05.047602+00:00",
+  "status": "PASS_INDEPENDENT_NATIVE_ACCOUNTING",
+  "performance_adoption": "NOT_ESTABLISHED; native results below describe this fixed comparison only",
+  "arms": {
+    "year2025": {
+      "off": {
+        "n": 347,
+        "wins": 204,
+        "losses": 143,
+        "flat": 0,
+        "win_rate": 0.5878962536023055,
+        "net_cash": -38.71,
+        "net_r": 0.8654894270465229,
+        "mean_cash": -0.11155619596541787,
+        "mean_r": 0.0024942058416326305,
+        "profit": 316.58,
+        "commission": -292.56,
+        "swap": -62.73,
+        "fee": 0.0,
+        "pf_net_cash": 0.994053781708812,
+        "mean_win_r": 0.7321623887996278,
+        "mean_loss_r_magnitude": 1.0384310341823606,
+        "mean_actual_initial_risk": 43.52613832853026,
+        "maximum_loss_streak_exit_order": 7,
+        "maximum_win_streak_exit_order": 11,
+        "closed_trade_cash_drawdown": 860.09,
+        "closed_trade_cash_drawdown_fraction": 0.16957309511463717,
+        "closed_trade_r_drawdown": 18.091181260845392,
+        "cash_weighting_identity_residual": 1.4e-25,
+        "over24h_count": 2,
+        "over24h_positions": [
+          {
+            "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+            "entry_broker_clock": "2025.01.31 23:51:00",
+            "exit_broker_clock": "2025.02.03 01:01:00",
+            "hold_hours": 49.16681194444445,
+            "exit_reason": "DEAL_REASON_TP",
+            "net_cash": 8.94
+          },
+          {
+            "setup_id": "W33_XAUUSD+_5_1_LONG_1762556100_1189",
+            "entry_broker_clock": "2025.11.07 23:51:00",
+            "exit_broker_clock": "2025.11.10 01:01:01",
+            "hold_hours": 49.166962777777776,
+            "exit_reason": "DEAL_REASON_EXPERT",
+            "net_cash": -28.42
+          }
+        ],
+        "exit_reason_counts": {
+          "DEAL_REASON_SL": 142,
+          "DEAL_REASON_TP": 204,
+          "DEAL_REASON_EXPERT": 1
+        },
+        "native_equity_dd_percent": 17.6058,
+        "native_xml_pf_deal_aggregation": 0.994198,
+        "recomputed_native_deal_pf": 0.9941977936327118
+      },
+      "on": {
+        "n": 347,
+        "wins": 204,
+        "losses": 143,
+        "flat": 0,
+        "win_rate": 0.5878962536023055,
+        "net_cash": 266.11,
+        "net_r": 0.8656621470071534,
+        "mean_cash": 0.7668876080691642,
+        "mean_r": 0.0024947035936805574,
+        "profit": 532.76,
+        "commission": -235.2,
+        "swap": -31.45,
+        "fee": 0.0,
+        "pf_net_cash": 1.0471936694403654,
+        "mean_win_r": 0.7321640331514718,
+        "mean_loss_r_magnitude": 1.0384321721391125,
+        "mean_actual_initial_risk": 39.0428818443804,
+        "maximum_loss_streak_exit_order": 7,
+        "maximum_win_streak_exit_order": 11,
+        "closed_trade_cash_drawdown": 748.33,
+        "closed_trade_cash_drawdown_fraction": 0.14771964594502832,
+        "closed_trade_r_drawdown": 18.09102241435868,
+        "cash_weighting_identity_residual": 0.0,
+        "over24h_count": 2,
+        "over24h_positions": [
+          {
+            "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+            "entry_broker_clock": "2025.01.31 23:51:00",
+            "exit_broker_clock": "2025.02.03 01:01:00",
+            "hold_hours": 49.16681194444445,
+            "exit_reason": "DEAL_REASON_TP",
+            "net_cash": 4.13
+          },
+          {
+            "setup_id": "W33_XAUUSD+_5_1_LONG_1762556100_1189",
+            "entry_broker_clock": "2025.11.07 23:51:00",
+            "exit_broker_clock": "2025.11.10 01:01:01",
+            "hold_hours": 49.166962777777776,
+            "exit_reason": "DEAL_REASON_EXPERT",
+            "net_cash": -14.21
+          }
+        ],
+        "exit_reason_counts": {
+          "DEAL_REASON_SL": 142,
+          "DEAL_REASON_TP": 204,
+          "DEAL_REASON_EXPERT": 1
+        },
+        "native_equity_dd_percent": 14.7925,
+        "native_xml_pf_deal_aggregation": 1.046093,
+        "recomputed_native_deal_pf": 1.046092583547246
+      }
+    },
+    "year2024h2": {
+      "off": {
+        "n": 188,
+        "wins": 108,
+        "losses": 80,
+        "flat": 0,
+        "win_rate": 0.574468085106383,
+        "net_cash": -811.15,
+        "net_r": -17.0043468870968,
+        "mean_cash": -4.314627659574468,
+        "mean_r": -0.09044865365477021,
+        "profit": -547.36,
+        "commission": -229.38,
+        "swap": -34.41,
+        "fee": 0.0,
+        "pf_net_cash": 0.7910505816529454,
+        "mean_win_r": 0.6422628279725531,
+        "mean_loss_r_magnitude": 1.0796091538516566,
+        "mean_actual_initial_risk": 44.55037234042553,
+        "maximum_loss_streak_exit_order": 5,
+        "maximum_win_streak_exit_order": 9,
+        "closed_trade_cash_drawdown": 982.56,
+        "closed_trade_cash_drawdown_fraction": 0.19244939330728325,
+        "closed_trade_r_drawdown": 20.832667368044877,
+        "cash_weighting_identity_residual": -1e-25,
+        "over24h_count": 2,
+        "over24h_positions": [
+          {
+            "setup_id": "W33_XAUUSD+_5_1_SHORT_1731708000_526",
+            "entry_broker_clock": "2024.11.15 23:29:00",
+            "exit_broker_clock": "2024.11.18 01:01:00",
+            "hold_hours": 49.53335138888889,
+            "exit_reason": "DEAL_REASON_SL",
+            "net_cash": -104.22
+          },
+          {
+            "setup_id": "W33_XAUUSD+_5_1_LONG_1735063800_666",
+            "entry_broker_clock": "2024.12.24 20:35:00",
+            "exit_broker_clock": "2024.12.26 01:01:00",
+            "hold_hours": 28.43332611111111,
+            "exit_reason": "DEAL_REASON_EXPERT",
+            "net_cash": -64.22
+          }
+        ],
+        "exit_reason_counts": {
+          "DEAL_REASON_TP": 108,
+          "DEAL_REASON_SL": 79,
+          "DEAL_REASON_EXPERT": 1
+        },
+        "native_equity_dd_percent": 19.7467,
+        "native_xml_pf_deal_aggregation": 0.79781,
+        "recomputed_native_deal_pf": 0.7978099715341167
+      },
+      "on": {
+        "n": 188,
+        "wins": 108,
+        "losses": 80,
+        "flat": 0,
+        "win_rate": 0.574468085106383,
+        "net_cash": -551.0,
+        "net_r": -17.00452361016015,
+        "mean_cash": -2.9308510638297873,
+        "mean_r": -0.09044959367106462,
+        "profit": -379.69,
+        "commission": -152.4,
+        "swap": -18.91,
+        "fee": 0.0,
+        "pf_net_cash": 0.8075546164189791,
+        "mean_win_r": 0.6422654904219687,
+        "mean_loss_r_magnitude": 1.0796149571966596,
+        "mean_actual_initial_risk": 33.046436170212765,
+        "maximum_loss_streak_exit_order": 5,
+        "maximum_win_streak_exit_order": 9,
+        "closed_trade_cash_drawdown": 645.01,
+        "closed_trade_cash_drawdown_fraction": 0.12733065778590225,
+        "closed_trade_r_drawdown": 20.832844091108225,
+        "cash_weighting_identity_residual": 0.0,
+        "over24h_count": 2,
+        "over24h_positions": [
+          {
+            "setup_id": "W33_XAUUSD+_5_1_SHORT_1731708000_526",
+            "entry_broker_clock": "2024.11.15 23:29:00",
+            "exit_broker_clock": "2024.11.18 01:01:00",
+            "hold_hours": 49.53335138888889,
+            "exit_reason": "DEAL_REASON_SL",
+            "net_cash": -104.22
+          },
+          {
+            "setup_id": "W33_XAUUSD+_5_1_LONG_1735063800_666",
+            "entry_broker_clock": "2024.12.24 20:35:00",
+            "exit_broker_clock": "2024.12.26 01:01:00",
+            "hold_hours": 28.43332611111111,
+            "exit_reason": "DEAL_REASON_EXPERT",
+            "net_cash": -33.64
+          }
+        ],
+        "exit_reason_counts": {
+          "DEAL_REASON_TP": 108,
+          "DEAL_REASON_SL": 79,
+          "DEAL_REASON_EXPERT": 1
+        },
+        "native_equity_dd_percent": 13.0223,
+        "native_xml_pf_deal_aggregation": 0.813127,
+        "recomputed_native_deal_pf": 0.8131272193262405
+      }
+    }
+  },
+  "pairs": {
+    "year2025": {
+      "matched": 347,
+      "missing_in_on": [],
+      "new_in_on": [],
+      "differing_fields": {
+        "entry_msc": 0,
+        "entry_price": 0,
+        "original_sl": 0,
+        "request_tp": 0,
+        "direction": 0,
+        "exit_msc": 0,
+        "exit_price": 0,
+        "exit_reason": 0
+      },
+      "migrations": {
+        "W_TO_W": 204,
+        "L_TO_L": 143
+      },
+      "volume_changed": 178,
+      "risk_scaled_on": 87,
+      "delta_cash": 304.82,
+      "delta_own_r": 0.000172719960630547,
+      "common_off_r": 0.8654894270465229,
+      "common_on_cash_in_off_actual_risk_units": 7.188876035837144,
+      "shared_risk_units_interpretation": "Descriptive normalization by corresponding OFF actual risk, not a fixed-risk strategy backtest.",
+      "components_delta": {
+        "profit": 216.18,
+        "commission": 57.36,
+        "swap": 31.28,
+        "fee": 0.0
+      },
+      "groups": {
+        "high_ratio": {
+          "n": 87,
+          "off_cash": -709.49,
+          "on_cash": -354.37,
+          "delta_cash": 355.12,
+          "reduced_on": 87,
+          "actual_risk_ratio_median": 0.5
+        },
+        "other": {
+          "n": 260,
+          "off_cash": 670.78,
+          "on_cash": 620.48,
+          "delta_cash": -50.3,
+          "reduced_on": 0,
+          "actual_risk_ratio_median": 1.0
+        }
+      }
+    },
+    "year2024h2": {
+      "matched": 188,
+      "missing_in_on": [],
+      "new_in_on": [],
+      "differing_fields": {
+        "entry_msc": 0,
+        "entry_price": 0,
+        "original_sl": 0,
+        "request_tp": 0,
+        "direction": 0,
+        "exit_msc": 0,
+        "exit_price": 0,
+        "exit_reason": 0
+      },
+      "migrations": {
+        "W_TO_W": 108,
+        "L_TO_L": 80
+      },
+      "volume_changed": 131,
+      "risk_scaled_on": 102,
+      "delta_cash": 260.15,
+      "delta_own_r": -0.0001767230633478878,
+      "common_off_r": -17.0043468870968,
+      "common_on_cash_in_off_actual_risk_units": -11.444778375328887,
+      "shared_risk_units_interpretation": "Descriptive normalization by corresponding OFF actual risk, not a fixed-risk strategy backtest.",
+      "components_delta": {
+        "profit": 167.67,
+        "commission": 76.98,
+        "swap": 15.5,
+        "fee": 0.0
+      },
+      "groups": {
+        "high_ratio": {
+          "n": 102,
+          "off_cash": -499.49,
+          "on_cash": -248.8,
+          "delta_cash": 250.69,
+          "reduced_on": 102,
+          "actual_risk_ratio_median": 0.5
+        },
+        "other": {
+          "n": 86,
+          "off_cash": -311.66,
+          "on_cash": -302.2,
+          "delta_cash": 9.46,
+          "reduced_on": 0,
+          "actual_risk_ratio_median": 1.0
+        }
+      }
+    }
+  },
+  "risk_decisions": {
+    "year2025": {
+      "off": {
+        "risk_row_count": 1738,
+        "size_ready_count": 348,
+        "above_threshold_ready": 88,
+        "reduced_ready": 0,
+        "size_rejects": [],
+        "failed_order_send_results": [
+          {
+            "observed_at": "2025.10.23 01:00:04",
+            "setup_id": "W33_XAUUSD+_5_1_SHORT_1761175200_1128",
+            "phase": "ORDER_SEND_RESULT",
+            "enabled": "false",
+            "direction": "-1",
+            "entry_now": "4094.640000000000",
+            "original_sl": "4108.030000000000",
+            "request_spread_points": "390.000000000009",
+            "request_risk_points": "1338.999999999987",
+            "ratio": "0.2912621359223397",
+            "threshold": "0.0305000000000000",
+            "scale": "1.000000000000",
+            "base_budget": "47.155600000000",
+            "effective_budget": "47.155600000000",
+            "raw_lots": "0.035217027633",
+            "volume": "0.03000000",
+            "volume_min": "0.01000000",
+            "volume_step": "0.01000000",
+            "volume_max": "100.00000000",
+            "initial_risk_money": "40.170000000000",
+            "filled_volume": "0.00000000",
+            "closed_volume": "0.00000000",
+            "position_id": "0",
+            "one_lot_loss": "1339.000000000000",
+            "reason": "10018"
+          }
+        ],
+        "order_at_minimum_lot": 0,
+        "raw_lots_below_minimum": 0,
+        "filled_at_minimum_lot": 0,
+        "actual_initial_risk_to_effective_budget_min": 0.7215068820656443,
+        "actual_initial_risk_to_effective_budget_max": 0.9998304252362484,
+        "mean_lot_floor_unused_budget": 2.063678386167147,
+        "recomputed_native_deal_pf": 0.9941977936327118,
+        "filled_high_ratio": 87,
+        "filled_risk_reduced": 0
+      },
+      "on": {
+        "risk_row_count": 1738,
+        "size_ready_count": 348,
+        "above_threshold_ready": 88,
+        "reduced_ready": 88,
+        "size_rejects": [],
+        "failed_order_send_results": [
+          {
+            "observed_at": "2025.10.23 01:00:04",
+            "setup_id": "W33_XAUUSD+_5_1_SHORT_1761175200_1128",
+            "phase": "ORDER_SEND_RESULT",
+            "enabled": "true",
+            "direction": "-1",
+            "entry_now": "4094.640000000000",
+            "original_sl": "4108.030000000000",
+            "request_spread_points": "390.000000000009",
+            "request_risk_points": "1338.999999999987",
+            "ratio": "0.2912621359223397",
+            "threshold": "0.0305000000000000",
+            "scale": "0.500000000000",
+            "base_budget": "49.610400000000",
+            "effective_budget": "24.805200000000",
+            "raw_lots": "0.018525168036",
+            "volume": "0.01000000",
+            "volume_min": "0.01000000",
+            "volume_step": "0.01000000",
+            "volume_max": "100.00000000",
+            "initial_risk_money": "13.390000000000",
+            "filled_volume": "0.00000000",
+            "closed_volume": "0.00000000",
+            "position_id": "0",
+            "one_lot_loss": "1339.000000000000",
+            "reason": "10018"
+          }
+        ],
+        "order_at_minimum_lot": 1,
+        "raw_lots_below_minimum": 0,
+        "filled_at_minimum_lot": 0,
+        "actual_initial_risk_to_effective_budget_min": 0.6855816896951799,
+        "actual_initial_risk_to_effective_budget_max": 0.9996036517778569,
+        "mean_lot_floor_unused_budget": 2.1501478386167148,
+        "recomputed_native_deal_pf": 1.046092583547246,
+        "filled_high_ratio": 87,
+        "filled_risk_reduced": 87
+      }
+    },
+    "year2024h2": {
+      "off": {
+        "risk_row_count": 940,
+        "size_ready_count": 188,
+        "above_threshold_ready": 102,
+        "reduced_ready": 0,
+        "size_rejects": [],
+        "failed_order_send_results": [],
+        "order_at_minimum_lot": 0,
+        "raw_lots_below_minimum": 0,
+        "filled_at_minimum_lot": 0,
+        "actual_initial_risk_to_effective_budget_min": 0.8595144290669091,
+        "actual_initial_risk_to_effective_budget_max": 0.9995531409487524,
+        "mean_lot_floor_unused_budget": 1.2869686170212766,
+        "recomputed_native_deal_pf": 0.7978099715341167,
+        "filled_high_ratio": 102,
+        "filled_risk_reduced": 0
+      },
+      "on": {
+        "risk_row_count": 940,
+        "size_ready_count": 188,
+        "above_threshold_ready": 102,
+        "reduced_ready": 102,
+        "size_rejects": [],
+        "failed_order_send_results": [],
+        "order_at_minimum_lot": 0,
+        "raw_lots_below_minimum": 0,
+        "filled_at_minimum_lot": 0,
+        "actual_initial_risk_to_effective_budget_min": 0.8233640426652277,
+        "actual_initial_risk_to_effective_budget_max": 0.999646791467015,
+        "mean_lot_floor_unused_budget": 1.4382784574468086,
+        "recomputed_native_deal_pf": 0.8131272193262405,
+        "filled_high_ratio": 102,
+        "filled_risk_reduced": 102
+      }
+    }
+  },
+  "parent33_rescued_winners_2025": {
+    "off": {
+      "present": 33,
+      "wins": 33,
+      "net_cash": 581.63,
+      "reduced": 0
+    },
+    "on": {
+      "present": 33,
+      "wins": 33,
+      "net_cash": 563.91,
+      "reduced": 4
+    }
+  },
+  "pf_definition": "Cash PF: sum positive all-cost POSITION net cash / absolute sum negative all-cost POSITION net cash. Native XML PF reproduced independently by the same calculation on DEAL rows, which leaves entry commission as separate negative deals.",
+  "accounting_checks": 19304,
+  "accounting_errors": [],
+  "input_sha256": {
+    "reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/year2025/native/w33rel_20261105_141708_aa9b_25.xml": "e60a3d9f8c6f2757cfb62268026120c581fcfc5eb9b2c0847a0363f49d83bb96",
+    "reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/year2025/off/source/w33rel_20261105_141708_aa9b_25_XAUUSD+_7C8AFEA3D70A7429_0_raw_deals.csv": "152c3d07a341d1fe6e074e0aa343aaac607089954c1c325c728dcfea0820970c",
+    "reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/year2025/off/source/w33rel_20261105_141708_aa9b_25_XAUUSD+_7C8AFEA3D70A7429_0_events.csv": "1ba6fb3b8e87e2767d97fdac647aac154edb8b12e1f19af8aa00a763d8bfc511",
+    "reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/year2025/off/source/w33rel_20261105_141708_aa9b_25_XAUUSD+_7C8AFEA3D70A7429_0_relative_cost_risk.csv": "d1e5345943d87c01321d755244b9a969cc92053f6124b8d46cccd817fdaa17f8",
+    "reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/year2025/on/source/w33rel_20261105_141708_aa9b_25_XAUUSD+_EFB0C88295F31A1E_0_raw_deals.csv": "e3a85fa22de35830fc1f30f522db40c7fc9e2845d3fd98a279c0ec009a0384f0",
+    "reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/year2025/on/source/w33rel_20261105_141708_aa9b_25_XAUUSD+_EFB0C88295F31A1E_0_events.csv": "4f60c761d7414a56c80304b6f4d14f34b799c38f16f853f0307237279ba93bb6",
+    "reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/year2025/on/source/w33rel_20261105_141708_aa9b_25_XAUUSD+_EFB0C88295F31A1E_0_relative_cost_risk.csv": "2948afbd1d158beeb5ff5eb99da7148e121c11dff6d1dd5ac5dd81ecea0c3a80",
+    "reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/year2024h2/native/w33rel_20261105_141708_aa9b_24.xml": "bc24d9137cfc3c93e13de064fe708de6b85f60aad37499dd6b228806a5294fbf",
+    "reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/year2024h2/off/source/w33rel_20261105_141708_aa9b_24_XAUUSD+_346F59D9D372B8E3_0_raw_deals.csv": "958593b814dec33ea546c1863225613a6c54db460c3804e3c8c326533dc67280",
+    "reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/year2024h2/off/source/w33rel_20261105_141708_aa9b_24_XAUUSD+_346F59D9D372B8E3_0_events.csv": "dffcf9682610e29ab7586ead0336c6b9b295cc5c6af11084703305013083787a",
+    "reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/year2024h2/off/source/w33rel_20261105_141708_aa9b_24_XAUUSD+_346F59D9D372B8E3_0_relative_cost_risk.csv": "3847c5198ee62528f080dbddd9b4a10a3abc7e2f8335eb5df79310acaee754a3",
+    "reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/year2024h2/on/source/w33rel_20261105_141708_aa9b_24_XAUUSD+_9D395084C501E85C_0_raw_deals.csv": "c3b2417d9382deea93175342a484577c5de7a6b737c1d2fe262efde8e9ed5002",
+    "reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/year2024h2/on/source/w33rel_20261105_141708_aa9b_24_XAUUSD+_9D395084C501E85C_0_events.csv": "8bf443e82a0bd5c25ecd0457c77d8ad04698f6733cf7097b609aee676545cca6",
+    "reports/optimization/wave33_relative_cost_risk_2024h2_2025/20261105_141708_UTC_aa9bf4a6/year2024h2/on/source/w33rel_20261105_141708_aa9b_24_XAUUSD+_9D395084C501E85C_0_relative_cost_risk.csv": "fdca3ae3c09958893103ad0536bf61dea8edf9fcb81a2a20213ad80e0e069bda",
+    "reports/optimization/wave33_w1_cap_2025/20261105_003849_UTC_3f62e74e/analysis/paired_trades.csv": "79e5a4f195fbf4e51d12400ccf99bb5a8f081517bedda0ae8e08b45d7627d848"
+  },
+  "limitations": [
+    "Observed cost equality is audited separately; historical cost schedule fidelity is not established.",
+    "Both periods were previously viewed;2024H2 is a different period, not untouched OOS.",
+    "Closed-trade cash/R DD is not intratrade native equity DD.",
+    "Hold timestamps are broker-clock encoded milliseconds; UTC datetime conversion is used for formatting only, not broker timezone identification. All holds over24h are disclosed, without assuming timer enforcement through market closures.",
+    "Own-risk R may remain almost unchanged while conditional size allocation changes cash and drawdown.",
+    "No new threshold, multiplier, backtest or EA modification was performed."
+  ]
+}
