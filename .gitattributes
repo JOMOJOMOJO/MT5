@@ -80,3 +80,12 @@ reports/qa/wave33_*/** -text whitespace=trailing-space,space-before-tab,cr-at-eo
 # Preserve recorded tester configuration formatting.
 reports/backtest/wave33-v1*-orders-visual.ini whitespace=-blank-at-eof
 reports/presets/wave33-v1*-orders.set whitespace=-blank-at-eof
+
+# Preserve frozen Wave33 inputs, manifests and source snapshots byte-for-byte.
+reports/optimization/wave33_w1_cap_2025/** -text
+reports/optimization/wave33_relative_cost_risk_2024h2_2025/** -text
+reports/optimization/wave33_protected_runner_2024h2_2025/** -text
+reports/optimization/wave33_nested_entry_2024h2_2025/** -text
+reports/optimization/wave33_structure_entry_*/** -text
+reports/optimization/wave33_archive_20261224/*.gz binary
+presets/wave33/Wave33Current_*.set -text
