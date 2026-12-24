@@ -1,0 +1,115 @@
+{
+  "tag": "w33_3y_20261205_165758_179df",
+  "status": "FAILED_ON_INIT",
+  "expert": "Wave33Current.ex5",
+  "expert_sha256": "9b265b2fa866271929c26eb36f904aee9c4beeff5ec72465bbcb21c2cdb9b554",
+  "preset": "Wave33Current_v205_B_M5_M1_TEST.set",
+  "effective_preset_sha256": "cf9e0e9026e7e4e2c133147c0fd6e2058a1648d8aecf371653506a29c1c293cf",
+  "symbol": "XAUUSD+",
+  "from": "2023-12-01",
+  "to_exclusive": "2026-12-01",
+  "runtime": "D:\\CodexMT5Wave33FixedOneR\\w33_3y_20261205_165758_179df",
+  "expected_native_report": "D:\\CodexMT5Wave33FixedOneR\\w33_3y_20261205_165758_179df\\w33_3y_20261205_165758_179df.htm",
+  "output": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\backtest\\runs\\wave33_current_v207_3y\\w33_3y_20261205_165758_179df",
+  "launch_utc": "2026-12-05T16:58:14.170548+00:00",
+  "pid": 15572,
+  "journal_evidence": [
+    "DL\t0\t01:58:31.800\tTester\tXAUUSD+: ticks data begins from 2024.06.24 00:00",
+    "MM\t0\t01:58:32.433\tTester\tXAUUSD+,M1 (Bybit-Live): testing of Experts\\Wave33Current.ex5 from 2023.12.01 00:00 to 2026.12.01 00:00"
+  ],
+  "failure_evidence": [
+    "PO\t0\t01:58:57.977\tCore 1\t  InpH1BreakoutWait=true",
+    "GD\t0\t01:58:57.977\tCore 1\t2023.12.01 00:00:00   Current requires W2 capture=1 and H1BreakoutWait=false. Human geometry is observation only.",
+    "LK\t2\t01:58:57.977\tCore 1\ttester stopped because OnInit reports incorrect input parameters"
+  ],
+  "failure_reason": "Generated SET contained duplicate CR before LF. MT5 read false boolean inputs as true.",
+  "expected_input_count": 85,
+  "staged_duplicate_crlf": 86,
+  "native_input_mismatches": {
+    "InpRejectDeepFib": [
+      "false",
+      "true"
+    ],
+    "InpCapTPAtWave1": [
+      "false",
+      "true"
+    ],
+    "InpExtendTPToWave1": [
+      "false",
+      "true"
+    ],
+    "InpScaleOut": [
+      "false",
+      "true"
+    ],
+    "InpExitOnOppositeWave1": [
+      "false",
+      "true"
+    ],
+    "InpAuditOppositeExitTicks": [
+      "false",
+      "true"
+    ],
+    "InpDraw": [
+      "false",
+      "true"
+    ],
+    "InpShowInfoPanel": [
+      "false",
+      "true"
+    ],
+    "InpDiagnosticLabels": [
+      "false",
+      "true"
+    ],
+    "InpReadableLabels": [
+      "false",
+      "true"
+    ],
+    "InpScreenshots": [
+      "false",
+      "true"
+    ],
+    "InpSkipChoppyWave1": [
+      "false",
+      "true"
+    ],
+    "InpChopLabels": [
+      "false",
+      "true"
+    ],
+    "InpSkipPriorLevelRetest": [
+      "false",
+      "true"
+    ],
+    "InpStepSL": [
+      "false",
+      "true"
+    ],
+    "InpCloseBeforeWeekend": [
+      "false",
+      "true"
+    ],
+    "InpSkipH1LowEfficiency": [
+      "false",
+      "true"
+    ],
+    "InpHTFDraw": [
+      "false",
+      "true"
+    ],
+    "InpHTFKeepHistory": [
+      "false",
+      "true"
+    ],
+    "InpH1BreakoutWait": [
+      "false",
+      "true"
+    ],
+    "InpFixedEntryRRAudit": [
+      "false",
+      "true"
+    ]
+  },
+  "retry": "w33_3y_20261206_045802_d01a2"
+}

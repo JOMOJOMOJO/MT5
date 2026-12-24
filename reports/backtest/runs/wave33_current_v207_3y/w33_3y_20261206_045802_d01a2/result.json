@@ -1,0 +1,128 @@
+{
+  "report": "D:\\CodexMT5Wave33FixedOneR\\w33_3y_20261206_045802_d01a2\\w33_3y_20261206_045802_d01a2.htm",
+  "report_sha256": "be666540f8721a46e7000101eae9198ee790aa8f4f9c33685af19deb451ade5a",
+  "native_result": [
+    "RH\t0\t16:09:41.600\tCore 1\tfinal balance 4043.95 USD",
+    "HR\t0\t16:09:41.600\tCore 1\tXAUUSD+,M1: 258190325 ticks, 1060213 bars generated. Environment synchronized in 0:00:18.636. Test passed in 2:10:49.874 (including ticks preprocessing 0:00:35.203)."
+  ],
+  "currency": "USD",
+  "initial_deposit": 5000,
+  "final_balance": 4043.95,
+  "native_profit_factor": 0.89,
+  "max_balance_dd": "1 007.07 (19.94%)",
+  "max_equity_dd": "1 040.47 (20.47%)",
+  "max_consecutive_losses": 8,
+  "history_quality": "81% \u30ea\u30a2\u30eb\u30c6\u30a3\u30c3\u30af",
+  "all_trades_net_after_costs": {
+    "count": 467,
+    "wins": 228,
+    "losses": 239,
+    "win_pct": 48.82,
+    "net": -956.05,
+    "gross": -584.59,
+    "commission": -296.94,
+    "swap": -74.52,
+    "r": -23.8605,
+    "mean_win": 34.5254,
+    "mean_loss": -36.9365,
+    "breakeven_pct": 51.687,
+    "net_per_trade": -2.0472
+  },
+  "by_exit_12_months": {
+    "2023.12-2024.11": {
+      "count": 134,
+      "wins": 70,
+      "losses": 64,
+      "win_pct": 52.24,
+      "net": -60.62,
+      "gross": 66.6,
+      "commission": -117.0,
+      "swap": -10.22,
+      "r": 0.7717,
+      "mean_win": 30.7041,
+      "mean_loss": -34.5298,
+      "breakeven_pct": 52.9323,
+      "net_per_trade": -0.4524
+    },
+    "2024.12-2025.11": {
+      "count": 168,
+      "wins": 81,
+      "losses": 87,
+      "win_pct": 48.21,
+      "net": -304.77,
+      "gross": -117.35,
+      "commission": -117.18,
+      "swap": -70.24,
+      "r": -10.8808,
+      "mean_win": 36.3746,
+      "mean_loss": -37.3691,
+      "breakeven_pct": 50.6743,
+      "net_per_trade": -1.8141
+    },
+    "2025.12-2026.11": {
+      "count": 165,
+      "wins": 77,
+      "losses": 88,
+      "win_pct": 46.67,
+      "net": -590.66,
+      "gross": -533.84,
+      "commission": -62.76,
+      "swap": 5.94,
+      "r": -13.7514,
+      "mean_win": 36.0539,
+      "mean_loss": -38.2592,
+      "breakeven_pct": 51.4838,
+      "net_per_trade": -3.5798
+    }
+  },
+  "by_size_multiplier": {
+    "1": {
+      "count": 299,
+      "wins": 142,
+      "losses": 157,
+      "win_pct": 47.49,
+      "net": -886.66,
+      "gross": -706.33,
+      "commission": -173.1,
+      "swap": -7.23,
+      "r": -21.2012,
+      "mean_win": 42.4271,
+      "mean_loss": -44.0211,
+      "breakeven_pct": 50.9219,
+      "net_per_trade": -2.9654
+    },
+    "0.5": {
+      "count": 168,
+      "wins": 86,
+      "losses": 82,
+      "win_pct": 51.19,
+      "net": -69.39,
+      "gross": 121.74,
+      "commission": -123.84,
+      "swap": -67.29,
+      "r": -2.6593,
+      "mean_win": 21.4783,
+      "mean_loss": -23.3722,
+      "breakeven_pct": 52.1114,
+      "net_per_trade": -0.413
+    }
+  },
+  "exit_counts": {
+    "DEAL_REASON_TP": 228,
+    "DEAL_REASON_SL": 237,
+    "DEAL_REASON_EXPERT": 2
+  },
+  "over_24h_market_closed": 4,
+  "max_elapsed_hours": 51.933,
+  "matched_deals": 934,
+  "matched_round_trips": 467,
+  "initial_broker_sl_tp_verified_1r": 467,
+  "tp_short_of_apex": 466,
+  "tp_at_apex": 1,
+  "evidence_sha256": {
+    "w33_3y_20261206_045802_d01a2_raw_deals.csv": "e56e51cfa092160dd0c93f75de86f0547c72b82235ea84cd96fab0df491950d2",
+    "w33_3y_20261206_045802_d01a2_wave1_cap.csv": "59a4aaa5ae4eab3f0e1ada3d01ab3f9c7f3c955033900f17e7e2f86c63070f83",
+    "w33_3y_20261206_045802_d01a2_relative_cost_risk.csv": "d5e9f68f00e9fe28da9853b434774b5c8ccfd92d163e7231fc5f1bcfcc40dff5",
+    "w33_3y_20261206_045802_d01a2_daytrade.csv": "1d8714216775f6bfda08007d3ba5cd21d5bb52a79461e8a97ab39f8c0c922d62"
+  }
+}

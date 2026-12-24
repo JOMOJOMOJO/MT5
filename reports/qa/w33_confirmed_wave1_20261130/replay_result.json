@@ -1,0 +1,70 @@
+{
+  "year2024h2": {
+    "bars": 36242,
+    "ledger_matched_pivots": 9628,
+    "sides": {
+      "LONG": {
+        "ledger_matched_legacy_breaks": 339,
+        "protected_breaks": 374,
+        "same_bar_both": 154,
+        "same_bar_level_and_origin": 121,
+        "legacy_only_bars": 185,
+        "protected_only_bars": 220
+      },
+      "SHORT": {
+        "ledger_matched_legacy_breaks": 361,
+        "protected_breaks": 361,
+        "same_bar_both": 158,
+        "same_bar_level_and_origin": 135,
+        "legacy_only_bars": 203,
+        "protected_only_bars": 203
+      }
+    }
+  },
+  "year2025": {
+    "bars": 70844,
+    "ledger_matched_pivots": 18733,
+    "sides": {
+      "LONG": {
+        "ledger_matched_legacy_breaks": 694,
+        "protected_breaks": 706,
+        "same_bar_both": 286,
+        "same_bar_level_and_origin": 238,
+        "legacy_only_bars": 408,
+        "protected_only_bars": 420
+      },
+      "SHORT": {
+        "ledger_matched_legacy_breaks": 677,
+        "protected_breaks": 686,
+        "same_bar_both": 283,
+        "same_bar_level_and_origin": 246,
+        "legacy_only_bars": 394,
+        "protected_only_bars": 403
+      }
+    },
+    "example_legacy": [
+      [
+        "2025.01.02 15:45:00",
+        "LONG",
+        "2025.01.02 15:25:00",
+        2641.14,
+        "2025.01.02 15:20:00",
+        2636.15
+      ]
+    ],
+    "example_protected": [
+      [
+        "2025.01.02 16:10:00",
+        "LONG",
+        "2025.01.02 14:45:00",
+        2646.43,
+        "2025.01.02 15:20:00",
+        2636.15
+      ]
+    ]
+  },
+  "prior_filled_cohort_m1_recognition": {
+    "NORMALIZED_COUNTERTREND": 197,
+    "SIMPLE_REACTION_BREAK": 338
+  }
+}

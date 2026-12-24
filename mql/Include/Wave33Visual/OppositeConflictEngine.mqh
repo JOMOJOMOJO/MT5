@@ -3,6 +3,7 @@
 #include "Types.mqh"
 #include "ConnectedPair.mqh"
 #include "OppositeConflict.mqh"
+#include "Wave1StructuralBreak.mqh"
 
 // Each call appends exactly one CLOSED candle. Arrays are chronological.
 // A pivot's candle time and availability time are deliberately different.
@@ -75,6 +76,8 @@ class CWave33ConflictEngine
   {
 private:
    CWave33ConflictSeries m_upper,m_lower,m_h1,m_m15;
+   CWave33StructuralBreak m_structural_break[2];
+   bool m_require_structural_wave1;
    W33Setup m_setup[2];
    W33Event m_events[];
    bool m_has[2],m_frozen[2];
@@ -340,13 +343,21 @@ private:
          int direction=side==0 ? 1 : -1;
          W33Pivot h1,h2,l1,l2;
          // A level becoming confirmed on this candle's close cannot explain its break.
-         if(!CounterPivots(m_upper,direction,0,bar.time,h1,h2,l1,l2)) continue;
+         bool counter=CounterPivots(m_upper,direction,0,bar.time,h1,h2,l1,l2);
          W33Pivot level,origin;
-         if(direction>0) { level=h2; origin=l2; }
-         else { level=l2; origin=h2; }
+         if(m_require_structural_wave1)
+           {
+            if(!m_structural_break[side].Update(direction,counter,h1,h2,l1,l2,m_upper.bars,level,origin)) continue;
+           }
+         else
+           {
+            if(!counter) continue;
+            if(direction>0) { level=h2; origin=l2; }
+            else { level=l2; origin=h2; }
+            bool crossed=direction>0 ? previous.close<=level.price && bar.close>level.price : previous.close>=level.price && bar.close<level.price;
+            if(!crossed) continue;
+           }
          if(level.time==m_last_break[side]) continue;
-         bool crossed=direction>0 ? previous.close<=level.price && bar.close>level.price : previous.close>=level.price && bar.close<level.price;
-         if(!crossed) continue;
          if(m_has[side] && m_setup[side].active)
            {
             // Record every distinct observable break, even while a prior setup
@@ -894,6 +905,7 @@ public:
       m_reject_deep=false; m_require_fib=true;
       m_reject_deep_close=false;
       m_extend_wave1=false;
+      m_require_structural_wave1=false;
       m_cancel_connected_opposite=false;
       m_skip_connected_pair=false;
       m_skip_confirmed_opposite=false;
@@ -915,6 +927,7 @@ public:
    void SetPoint(const double point) { if(point>0) m_point=point; }
    void SetTriggerMode(const W33TriggerMode mode) { m_mode=mode; }
    void SetLowerRecognition(const W33LowerRecognitionMode mode) { m_lower_recognition=mode; }
+   void SetStructuralWave1Policy(const bool enabled) { m_require_structural_wave1=enabled; }
    void SetLifecyclePolicy(const bool strict=true) { m_strict_lifecycle=strict; }
    void SetDeepFibClosePolicy(const bool reject=false) { m_reject_deep_close=reject; }
    void SetWave1ExtensionPolicy(const bool enabled=false) { m_extend_wave1=enabled; }
@@ -941,6 +954,7 @@ public:
          m_order_submitted[i]=false;
          m_order_ever_submitted[i]=false;
          m_last_break[i]=0; m_structure_key[i]=0;
+         m_structural_break[i].Reset();
          m_rejected_structure_key[i]=0;
         }
      }

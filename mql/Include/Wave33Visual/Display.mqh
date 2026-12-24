@@ -14,6 +14,8 @@ class CWave33Display
 private:
    string m_prefix;
    bool m_enabled,m_panel,m_details,m_paths,m_panel_clean;
+   bool m_video_evidence;
+   double m_video_min_room;
    int m_serial;
    ENUM_TIMEFRAMES m_upper,m_lower;
    W33TriggerMode m_trigger_mode;
@@ -295,6 +297,92 @@ private:
       string label=source+" "+candidate+" "+DoubleToString(s.obstacle_distance_r,2)+"R";
       Reference(s,"obstacle",source,label,s.nearest_obstacle_time,s.nearest_obstacle_known_at,s.nearest_obstacle_tf,high,s.nearest_obstacle_price,at,clrOrchid);
      }
+   // These markers are historical anchors shown only once the corresponding
+   // decision is observable. Coordinates use the recorded source candle.
+   void VideoPoint(const W33Setup &s,const string key,const datetime at,const double price,
+                   const string caption,const color c,const int anchor,const string tip)
+     {
+      string name=WaveName(s.setup_id,key,s.wave1_revision);
+      Dot(name,at,price,c,2);Tip(name,tip);
+      Text(name+"T",at,price,caption,c,anchor,8);Tip(name+"T",tip);
+     }
+   void VideoUpperBreak(const W33Setup &s,const datetime at)
+     {
+      if(s.upper_break_level_time<=0 || s.upper_break_level_known_at<=0 || s.upper_break_level_known_at>at ||
+         s.upper_break_confirmed_at<=0 || s.upper_break_confirmed_at>at || s.upper_break_bar_time<=s.upper_break_level_time)return;
+      bool buy=s.direction>0;
+      datetime source=PlotTime(s.upper_break_level_time,s.upper_break_level,s.upper_tf,buy,at);
+      string tf=TF(s.upper_tf),level=buy?"戻り高値":"押し安値";
+      string tip=tf+" "+level+" "+DoubleToString(s.upper_break_level,_Digits)+" | 足 "+ShortClock(s.upper_break_level_time)+
+                 " | 山谷確定 "+ShortClock(s.upper_break_level_known_at)+" | 突破確定 "+ShortClock(s.upper_break_confirmed_at);
+      VideoPoint(s,"vbSrc",source,s.upper_break_level,tf+" "+level,clrDeepSkyBlue,buy?ANCHOR_RIGHT_LOWER:ANCHOR_RIGHT_UPPER,tip);
+      string line=Name(s.setup_id,"vbLine");
+      Segment(line,source,s.upper_break_level,s.upper_break_confirmed_at,s.upper_break_level,clrDeepSkyBlue,false,1,STYLE_DOT);Tip(line,tip);
+      if(s.wave1_start_time>s.upper_break_level_time && s.wave1_start_known_at>0 && s.wave1_start_known_at<=at)
+        {
+         datetime origin=PlotTime(s.wave1_start_time,s.wave1_start_price,s.upper_tf,!buy,at);
+         string leg=Name(s.setup_id,"vbLeg"),originTip=tf+(buy?" 最後に更新した安値 ":" 最後に更新した高値 ")+
+                         DoubleToString(s.wave1_start_price,_Digits)+" | 足 "+ShortClock(s.wave1_start_time)+" | 山谷確定 "+ShortClock(s.wave1_start_known_at);
+         Segment(leg,source,s.upper_break_level,origin,s.wave1_start_price,clrDeepSkyBlue,false,1,STYLE_DOT);
+         Tip(leg,tip+" | ①起点 "+ShortClock(s.wave1_start_time));
+         VideoPoint(s,"vbOrigin",origin,s.wave1_start_price,"①起点",clrDeepSkyBlue,buy?ANCHOR_RIGHT_UPPER:ANCHOR_RIGHT_LOWER,originTip);
+        }
+      MqlRates bar[1];
+      if(CopyRates(_Symbol,s.upper_tf,s.upper_break_bar_time,1,bar)==1 && bar[0].time==s.upper_break_bar_time)
+         VideoPoint(s,"vbClose",s.upper_break_confirmed_at,bar[0].close,tf+(buy?" 上抜け":" 下抜け"),clrDeepSkyBlue,
+                    buy?ANCHOR_LEFT_LOWER:ANCHOR_LEFT_UPPER,tf+" 突破足終値 "+DoubleToString(bar[0].close,_Digits)+" | 確定 "+Clock(s.upper_break_confirmed_at));
+     }
+   void VideoLowerBreak(const W33Setup &s,const datetime at)
+     {
+      if(!s.lower_structure_confirmed || s.lower_structure_known_at<=0 || s.lower_structure_known_at>at ||
+         s.signal_known_at<=0 || s.signal_known_at>at || s.lower_high1_time<=0 || s.lower_high2_time<=s.lower_high1_time ||
+         s.lower_low1_time<=0 || s.lower_low2_time<=s.lower_low1_time || s.trigger_bar_time<=0)return;
+      string tf=TF(s.lower_tf),h=tf+" 高値",l=tf+" 安値";
+      string known=" | 4点確定 "+ShortClock(s.lower_structure_known_at);
+      VideoPoint(s,"vh1",s.lower_high1_time,s.lower_high1_price,"山1",clrPlum,ANCHOR_RIGHT_LOWER,h+"1 "+DoubleToString(s.lower_high1_price,_Digits)+" "+ShortClock(s.lower_high1_time)+known);
+      VideoPoint(s,"vh2",s.lower_high2_time,s.lower_high2_price,"山2",clrPlum,ANCHOR_RIGHT_LOWER,h+"2 "+DoubleToString(s.lower_high2_price,_Digits)+" "+ShortClock(s.lower_high2_time)+known);
+      VideoPoint(s,"vl1",s.lower_low1_time,s.lower_low1_price,"谷1",clrPlum,ANCHOR_RIGHT_UPPER,l+"1 "+DoubleToString(s.lower_low1_price,_Digits)+" "+ShortClock(s.lower_low1_time)+known);
+      VideoPoint(s,"vl2",s.lower_low2_time,s.lower_low2_price,"谷2",clrPlum,ANCHOR_RIGHT_UPPER,l+"2 "+DoubleToString(s.lower_low2_price,_Digits)+" "+ShortClock(s.lower_low2_time)+known);
+      bool buy=s.direction>0,pivot=s.trigger_type=="PIVOT_BREAK";
+      if(!pivot && s.trigger_type!="TRENDLINE_BREAK")return;
+      datetime crossAt=pivot?s.pivot_trigger_at:s.trendline_trigger_at;
+      double close=pivot?s.pivot_trigger_price:s.trendline_trigger_price;
+      if(crossAt!=s.signal_at || crossAt>at || close<=0 || s.trigger_line_price<=0 ||
+         s.direction*(close-s.trigger_line_price)<=0)return;
+      if(pivot)
+        {
+         datetime source=buy?s.lower_high2_time:s.lower_low2_time;
+         string line=WaveName(s.setup_id,"vTrigger",s.wave1_revision);
+         Segment(line,source,s.trigger_line_price,crossAt,s.trigger_line_price,clrViolet,false,1,STYLE_DOT);
+         Tip(line,tf+(buy?" 山2":" 谷2")+" "+DoubleToString(s.trigger_line_price,_Digits)+known);
+        }
+      string trigger=pivot?(buy?"山2上抜け":"谷2下抜け"):(buy?"TL上抜け":"TL下抜け");
+      VideoPoint(s,"vClose",crossAt,close,tf+" "+trigger,clrViolet,buy?ANCHOR_RIGHT_LOWER:ANCHOR_RIGHT_UPPER,
+                 tf+" 突破足終値 "+DoubleToString(close,_Digits)+" | 基準 "+DoubleToString(s.trigger_line_price,_Digits)+" | 確定 "+Clock(crossAt));
+     }
+   void VideoConfirmedTP(const W33Setup &s,const datetime at,const string unique)
+     {
+      if(s.tp_price<=0 || s.entry_price<=0 || s.direction*(s.entry_price-s.sl_price)<=0)return;
+      string line=Name(s.setup_id,"TP");
+      if(ObjectFind(0,line)>=0)
+        {
+         double old=ObjectGetDouble(0,line,OBJPROP_PRICE,0);
+         if(MathAbs(old-s.tp_price)>_Point*0.1)
+           {
+            datetime start=(datetime)ObjectGetInteger(0,line,OBJPROP_TIME,0);
+            string oldLine=Name(s.setup_id,"oldTP"+unique);
+            Segment(oldLine,start,old,(datetime)MathMax((long)start+1,(long)at),old,clrSlateGray,false,1,STYLE_DOT);
+            Tip(oldLine,"更新前TP "+DoubleToString(old,_Digits));
+            ObjectMove(0,line,0,at,s.tp_price);ObjectMove(0,line,1,at+Step(),s.tp_price);
+           }
+        }
+      else Level(s.setup_id,"TP",at,s.tp_price,clrLimeGreen);
+      double rr=(s.tp_price-s.entry_price)/(s.entry_price-s.sl_price);
+      string caption="TP確定 +"+DoubleToString(rr,2)+"R",tip=caption+" | 約定 "+DoubleToString(s.entry_price,_Digits)+
+                 " | SL "+DoubleToString(s.sl_price,_Digits)+" | TP "+DoubleToString(s.tp_price,_Digits)+" | 確認 "+Clock(at);
+      Text(Name(s.setup_id,"TP_label"),at+Step(),s.tp_price,caption,clrLimeGreen,ANCHOR_LEFT_LOWER,8);
+      Tip(line,tip);Tip(Name(s.setup_id,"TP_label"),tip);
+     }
    bool Seen(const string key)
      {
       for(int i=0;i<ArraySize(m_seen);i++)if(m_seen[i]==key)return true;
@@ -337,6 +425,7 @@ private:
      {
       if(StringFind(reason,"CONNECTED_OPPOSITE_W1_CANDIDATE")>=0)return "接続する逆①候補";
       if(StringFind(reason,"INITIAL_MOVE_MISSED")>=0)return "初動を逃したため終了";
+      if(StringFind(reason,"WAVE1_APEX_UNAVAILABLE")>=0)return "①の頂点を確認できず";
       if(StringFind(reason,"WAVE1_ROOM_TOO_SMALL")>=0)return "①終点まで余地不足";
       if(StringFind(reason,"WAVE1_ORIGIN_BROKEN")>=0)return "起点を突破";
       if(StringFind(reason,"TIMEOUT")>=0)return "時間切れ";
@@ -352,11 +441,13 @@ public:
    void Init(const string prefix,const bool enabled)
      {
       m_prefix=prefix;m_enabled=enabled;m_serial=0;m_panel=false;m_details=false;m_paths=true;m_panel_clean=false;m_trigger_mode=W33_PIVOT_BREAK;
+      m_video_evidence=false;m_video_min_room=0;
       ArrayResize(m_ids,0);ArrayResize(m_levels,0);ArrayResize(m_trends,0);ArrayResize(m_seen,0);ArrayResize(m_decision_live,0);ArrayResize(m_risk_live,0);ArrayResize(m_revision,0);
       for(int i=0;i<2;i++){m_have_previous[i]=false;m_last_path[i]="";m_plot_previous[i]=0;ZeroMemory(m_previous[i]);}
       if(enabled){ChartSetInteger(0,CHART_SHIFT,true);ChartSetDouble(0,CHART_SHIFT_SIZE,20.0);}
      }
    void ConfigureVisuals(const bool showPanel=false,const bool diagnosticLabels=false,const bool swingPaths=true){m_panel=showPanel;m_details=diagnosticLabels;m_paths=swingPaths;m_panel_clean=false;}
+   void ConfigureVideoEvidence(const bool enabled,const double minimumRoomR){m_video_evidence=enabled && m_enabled;m_video_min_room=minimumRoomR;}
    void SetFrames(const ENUM_TIMEFRAMES upper,const ENUM_TIMEFRAMES lower){m_upper=upper;m_lower=lower;}
    void SetTriggerMode(const W33TriggerMode mode){m_trigger_mode=mode;}
    void Event(const W33Event &e)
@@ -372,6 +463,7 @@ public:
          m_revision[lane]=s.wave1_revision;
       if(e.event_type=="WAVE1_BREAK")
         {
+         if(m_video_evidence)VideoUpperBreak(s,e.at);
          Level(id,"upper_break",e.at,s.upper_break_level,clrSteelBlue,STYLE_DASH);
          Dot(Name(id,"candidate_point"),e.at,s.upper_break_level,clrSteelBlue);
          if(m_details){Text(Name(id,"candidate"),e.at,s.upper_break_level,"転換候補",clrSteelBlue);Tip(Name(id,"candidate"),info);}
@@ -454,6 +546,7 @@ public:
         }
       if(e.event_type=="LOWER_STRUCTURE_LOST"){CloseLine(m_levels[lane],e.at);CloseLine(m_trends[lane],e.at);m_levels[lane]="";m_trends[lane]="";}
       if(e.event_type=="SIGNAL" || e.event_type=="RISK_CHECK")RiskReferences(s,e.at);
+      if(m_video_evidence && e.event_type=="SIGNAL")VideoLowerBreak(s,e.at);
       bool riskRejected=s.entry_status=="SIGNAL_RISK_REJECTED";
       if((e.event_type=="SIGNAL" && !riskRejected) || e.event_type=="ORDER" || e.event_type=="FILL")
         {
@@ -464,7 +557,18 @@ public:
          Tip(Name(id,"entry_text"),LowerTip(s,e.at));
          Level(id,"SL",e.at,s.sl_price,clrTomato);Level(id,"TP",e.at,s.tp_price,clrLimeGreen);
          RiskCaptions(s,e.at);
+         if(m_video_evidence)
+           {
+            string caption=e.event_type=="FILL"?"TP 確認待ち":"発注TP";
+            ObjectSetString(0,Name(id,"TP_label"),OBJPROP_TEXT,caption);
+            ObjectSetString(0,Name(id,"SL_label"),OBJPROP_TEXT,"初期SL");
+            string terms=(e.event_type=="FILL"?"約定 ":"発注 ")+DoubleToString(price,_Digits)+
+                         " | ①まで "+DoubleToString(s.wave1_room_r,3)+"R | 初期SL "+DoubleToString(s.sl_price,_Digits);
+            if(e.event_type=="ORDER")terms+=" | 判定基準 "+DoubleToString(m_video_min_room,2)+"R";
+            Tip(n,terms);Tip(Name(id,"entry_text"),terms);
+           }
         }
+      if(m_video_evidence && e.event_type=="FIXED_RR_TP_CONFIRMED")VideoConfirmedTP(s,e.at,unique);
       if(e.event_type=="SIGNAL")CloseDecision(lane,e.at);
       // POSITION_TRACKING is an engine acknowledgement drained later than
       // immediate trade callbacks. It must not reopen lines after an EXIT.
@@ -531,6 +635,8 @@ public:
             Segment(Name(id,"skipped_leader_"+unique),e.at,p,textAt,textPrice,clrIndianRed,false,1,STYLE_DOT);Tip(Name(id,"skipped_leader_"+unique),priceTip);
            }
          string caption="見送り: "+Reason(e.reason);
+         if(m_video_evidence && e.reason=="WAVE1_ROOM_TOO_SMALL")
+            caption="見送り ①まで"+DoubleToString(s.wave1_room_r,3)+"R（必要"+DoubleToString(m_video_min_room,2)+"R）";
          if(e.reason=="FIB_CLOSE_TOO_DEEP")caption="見送り: "+TF(s.upper_tf)+"終値の押し "+DoubleToString(s.fib_close_ratio*100,1)+"%";
          string n=Name(id,"skip_"+unique);Text(n,textAt,textPrice,caption,clrIndianRed,s.direction>0?ANCHOR_LEFT_UPPER:ANCHOR_LEFT_LOWER,8);
          string skipDetail=StringSubstr(e.reason,0,48)+" unmet "+StringSubstr(s.lower_unmet_reason,0,40)+" known "+TimeToString(e.at,TIME_DATE|TIME_MINUTES);

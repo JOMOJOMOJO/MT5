@@ -1,0 +1,122 @@
+{
+  "status": "GENERATED_NOT_YET_COMPILED",
+  "historical_assets_unchanged": 188,
+  "source": "mql/Experts/Wave33Current.mq5",
+  "version": "2.05",
+  "base_source_sha256": "a309aaf3c64f2304495831be5ecedc8bedd6e2b513870053aaad2fe95f98c468",
+  "current_source_sha256": "5566c67cbd3b59b59ac4574736e8789041c43f07b9f375894b8ea7d1c6f32e8b",
+  "source_replacements": [
+    {
+      "old": "#property version \"2.04\"",
+      "new": "#property version \"2.05\""
+    },
+    {
+      "old": "#property description \"Wave33 native full1R versus cap-only at known Wave1; immutable original SL, order-time cap and24h.\"",
+      "new": "#property description \"Wave33 current: W1-capped full TP, conditional risk reduction, original SL and24h. Tester orders only.\""
+    },
+    {
+      "old": "input double InpRewardR=1.0; // Frozen1R baseline for this single-policy experiment.",
+      "new": "input double InpRewardR=1.0; // 基準TPのRR。①手前が近ければ短縮。検証済み標準値1.0。"
+    },
+    {
+      "old": "input bool InpReduceHighRelativeCostRisk=false;",
+      "new": "input bool InpReduceHighRelativeCostRisk=true; // spread/元SL比が境界より大きい場合だけrisk予算を縮小。"
+    },
+    {
+      "old": "input double InpRelativeCostThreshold=0.0305;",
+      "new": "input double InpRelativeCostThreshold=0.0305; // 境界3.05%。等しい場合は縮小しない。"
+    },
+    {
+      "old": "input double InpHighRelativeCostMultiplier=0.5;",
+      "new": "input double InpHighRelativeCostMultiplier=0.5; // 対象のrisk予算を半分。lot刻みは切り下げ。"
+    },
+    {
+      "old": "input bool InpEnableTesterOrders=false;",
+      "new": "input bool InpEnableTesterOrders=true;"
+    },
+    {
+      "old": "input ulong InpMagic=3322261033;",
+      "new": "input ulong InpMagic=3325261106;"
+    },
+    {
+      "old": "input string InpRunTag=\"wave33_relative_risk_v204\";",
+      "new": "input string InpRunTag=\"wave33_current_v205\";"
+    },
+    {
+      "old": "#include \"../Include/Wave33Visual/RelativeCostRiskContract.mqh\"",
+      "new": "#include \"../Include/Wave33Visual/CurrentCostObservation.mqh\""
+    },
+    {
+      "old": "#include \"../Include/Wave33Visual/Wave1CapExecution.mqh\"",
+      "new": "#include \"../Include/Wave33Visual/CurrentCapExecution.mqh\""
+    },
+    {
+      "old": "   string value=\"2.03_WAVE1_CAP_ONLY|\"",
+      "new": "   string value=\"2.05_CURRENT|\""
+    },
+    {
+      "old": "   if(!W33CostObserve(\"PRE_ORDER\",s.setup_id))\n     {s.entry_status=\"SKIPPED\";s.skip_reason=\"COST_CONTRACT_DRIFT\";g_records[n].setup=s;Emit(s,\"SKIP\",\"EXCLUSION\",s.skip_reason);g_engine.FinishUnordered(s.setup_id,TimeCurrent(),s.skip_reason);return;}",
+      "new": "   W33CostObserve(\"PRE_ORDER\",s.setup_id); // 観測のみ。為替換算tick値やswap変更で入口を止めない。"
+    },
+    {
+      "old": "FileWrite(file,\"ea_version\",\"2.04\")",
+      "new": "FileWrite(file,\"ea_version\",\"2.05\")"
+    },
+    {
+      "old": "   FileWrite(file,\"fixed_tp\",\"W1_CAP_ONLY_V1; base=actualweightedfill+direction*originalSLrisk*1R; nearer frozen W1 target caps base; broker confirmation required; original SL unchanged\");",
+      "new": "   FileWrite(file,\"fixed_tp\",\"W1_CAP_ONLY_V1; base=actualweightedfill+direction*originalSLrisk*InpRewardR; nearer frozen W1 target caps base; broker confirmation required; original SL unchanged\");"
+    },
+    {
+      "old": "cap current actual-fill1R;",
+      "new": "cap current actual-fill requestedRR;"
+    },
+    {
+      "old": "   FileWrite(file,\"cost_contract_policy\",\"shared initial observed native specification; sticky drift stops new entries and invalidates comparison; not a historical swap override\");",
+      "new": "   FileWrite(file,\"cost_contract_policy\",\"CURRENT_RUN_LOCAL_OBSERVATION_ONLY; changes and unavailable fields logged; no shared guard, no entry veto, no broker specification override; not strict paired-contract research mode\");"
+    },
+    {
+      "old": "   FileWrite(file,\"commission_policy\",\"Actual deal charges audited against preregistered USD6 per entry lot and zero exit fees within cent rounding; account tier profile not exposed by SymbolInfo\");",
+      "new": "   FileWrite(file,\"commission_policy\",\"Actual native deal charges logged; no assumed universal flat commission; historical cost fidelity not established by current observer\");"
+    },
+    {
+      "old": "   if(!InpCapTPAtWave1 || !MathIsValidNumber(InpRelativeCostThreshold) || MathAbs(InpRelativeCostThreshold-.0305)>1e-14 ||\n      !MathIsValidNumber(InpHighRelativeCostMultiplier) || MathAbs(InpHighRelativeCostMultiplier-.5)>1e-14)\n     {Print(\"v204 fixed experiment requires cap ON, threshold .0305 and multiplier .5\");return INIT_PARAMETERS_INCORRECT;}",
+      "new": "   if(!MathIsValidNumber(InpRelativeCostThreshold) || InpRelativeCostThreshold<=0 || InpRelativeCostThreshold>=1 ||\n      !MathIsValidNumber(InpHighRelativeCostMultiplier) || InpHighRelativeCostMultiplier<=0 || InpHighRelativeCostMultiplier>1)\n     {Print(\"Current risk inputs require 0<threshold<1 and 0<multiplier<=1\");return INIT_PARAMETERS_INCORRECT;}"
+    },
+    {
+      "old": "   if(!MQLInfoInteger(MQL_TESTER) || _Symbol!=\"XAUUSD+\" || _Period!=PERIOD_M1 || InpFixedEntryRRAudit ||\n      !MathIsValidNumber(InpRewardR) || MathAbs(InpRewardR-1.0)>1e-12)\n     {Print(\"v203 requires tester XAUUSD+ M1, reward1R, fixed-cohort observer OFF.\");return INIT_PARAMETERS_INCORRECT;}",
+      "new": "   if((InpPattern!=M15_M5 && InpPattern!=M5_M1) || InpFixedEntryRRAudit)\n     {Print(\"Current requires pattern M15_M5 or M5_M1; frozen-cohort observer remains OFF.\");return INIT_PARAMETERS_INCORRECT;}"
+    },
+    {
+      "old": "Print(\"v203 requires W2 capture=1 and H1BreakoutWait=false. Human geometry is observation only.\")",
+      "new": "Print(\"Current requires W2 capture=1 and H1BreakoutWait=false. Human geometry is observation only.\")"
+    },
+    {
+      "old": "Print(\"RR experiment requires full volume, original SL, no partial/trail/W1 extension/opposite/weekend exit, 24h, wait60.\")",
+      "new": "Print(\"Current uses full volume, original SL, no partial/trail/W1 extension/opposite/weekend exit, 24h, wait60.\")"
+    },
+    {
+      "old": "input bool InpCapTPAtWave1=true; // Known W1 nearer than1R: shorten only, never extend.",
+      "new": "input bool InpCapTPAtWave1=true; // ①手前が基準RRのTPより近ければ短縮。延長はしない。"
+    },
+    {
+      "old": "input bool InpExtendTPToWave1=false; // Must remain false for this experiment.",
+      "new": "input bool InpExtendTPToWave1=false; // 現行版は延長なし。trueは起動拒否。"
+    },
+    {
+      "old": "input bool InpScaleOut=false; // Must remain false for full-position requested RR.",
+      "new": "input bool InpScaleOut=false; // 現行版は全量決済。trueは起動拒否。"
+    },
+    {
+      "old": "input bool InpStepSL=false; // Must remain false: original SL never trails.",
+      "new": "input bool InpStepSL=false; // 現行版は元SL固定。trueは起動拒否。"
+    }
+  ],
+  "presets": [
+    "presets/wave33/Wave33Current_v205_B_M5_M1_VISUAL.set",
+    "presets/wave33/Wave33Current_v205_B_M5_M1_TEST.set",
+    "presets/wave33/Wave33Current_v205_A_M15_M5_VISUAL.set"
+  ],
+  "native_test_started": false,
+  "normal_chart_orders_enabled": false,
+  "strategy": "Adopt exact v2.04 ON defaults; run-local cost observation replaces experiment-only shared contract veto."
+}

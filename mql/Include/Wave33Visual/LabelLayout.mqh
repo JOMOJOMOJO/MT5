@@ -102,6 +102,7 @@ private:
       if(Has(name,"_entry_text"))return (Has(text,"買")?"買 ENTRY":"売 ENTRY")+(Has(text,"約定")?" 約定":"")+id;
       if(Has(name,"_skip_"))
         {
+         if(Has(text,"①まで") && Has(text,"必要"))return text+id;
          if(Has(text,"両側") || Has(text,"CONNECTED_OPPOSITE_W1_BOTH"))return "見送り 両側①"+id;
          if(Has(text,"接続") || Has(text,"逆①"))return "見送り 接続①"+id;
          if(Has(text,"往復"))return "見送り 往復"+id;
@@ -116,7 +117,11 @@ private:
          return "見送り 条件未成立"+id;
         }
       if(Has(name,"_SL_label"))return (Has(text,"建値")?"SL 建値":"SL")+id;
-      if(Has(name,"_TP_label"))return (Has(text,"分割不可")?"TP 全量":(Has(text,"①手前")?"TP ①手前":"TP"))+id;
+      if(Has(name,"_TP_label"))
+        {
+         if(Has(text,"TP確定") || Has(text,"確認待ち") || Has(text,"発注TP"))return text+id;
+         return (Has(text,"分割不可")?"TP 全量":(Has(text,"①手前")?"TP ①手前":"TP"))+id;
+        }
       if(Has(name,"_opposite_wait"))return "逆① 利益決済待ち"+id;
       if(Has(name,"_opposite_exit_text"))return "EXIT 逆①"+id;
       if(Has(name,"_wave1_room_source_label"))return text+" @"+DoubleToString(price,_Digits)+id;

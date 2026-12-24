@@ -1,0 +1,189 @@
+parameter;value
+version;1.0
+ea_version;2.06
+symbol;XAUUSD+
+upper_tf;PERIOD_M5
+lower_tf;PERIOD_M1
+resolved_run_tag;w33sr_261204_005628_3c7c_242_XAUUSD+_8DF6482CEE020420_0
+chop_diagnostic;true
+chop_labels;false
+skip_choppy_wave1;false
+chop_effective_observation;true
+chop_observation_policy;filter ON forces causal pivot observation and CSV even if diagnostic OFF
+chop_formula_version;LOWER_PIVOT_BACKTRACK_V1
+chop_threshold;0.5
+chop_policy;optional entry-only filter; known lower pivots strictly inside fixed W1 anchors; sum adverse moves / positive directional span
+chop_formula;sum(max(0,-direction*(path[i]-path[i-1]))) / (direction*(peak-start)); normalize same-side interior pivots to most extreme; fixed anchors
+chop_exclusion_policy;enabled AND status CHOPPY only; ratio >= fixed 0.5; SIGNAL prefix before any submission or ORDER_DISABLED; canonical SKIP CHOPPY_WAVE1; release unsubmitted lane
+chop_missing_policy;UNAVAILABLE allows entry with explicit measurement reason; numeric zero is never substituted for missing evidence
+prior_context;true
+skip_prior_level_retest;false
+prior_context_band_fraction;0.05
+prior_context_formula;PRIOR_EXTREME_RETEST_V1
+prior_context_effective_observation;true
+prior_context_source_policy;published M15/H1 HIGH for LONG or LOW for SHORT; source before W1 start; known by signal; all prospective observed history; no manual levels
+prior_context_band_policy;halfwidth=fraction*fixed directional W1 span; peak inside inclusive; executable entry not beyond outer edge; final TP strictly beyond; latest accepted source-TF close not beyond
+prior_context_selection_policy;evaluate all; blocking first, near next, closest peak next; ties H1 then newer source; same-move M15/H1 are not independent touches
+prior_context_missing_policy;UNAVAILABLE allows with explicit reason; no level allows; filter ON forces observation even diagnostic OFF; invalid fraction rejects init
+prior_context_exclusion_policy;optional entry-only PRIOR_LEVEL_RETEST; pre-submission skip and release; chop exclusion retains precedence; default OFF; not completed double-top prediction
+allow_tester_batch_runs;true
+optimization;1
+effective_draw;false
+input_hash;B429C303490DBE4D
+batch_namespace;symbol/context hash + exclusive persistent claim
+swing_left;2
+swing_right;2
+fib_min;0.382
+fib_max;0.618
+require_fib_touch;true
+reject_deep_fib;false
+timeout_upper_bars;96
+reject_deep_fib_close;true
+extend_wave1_before_fib;true
+upper_wave1_break_rule;fresh close across initiating pivot of the last countertrend extreme, both known by bar open
+wave1_extension_assumption;active pre-signal only; before first minimum Fib penetration; closed upper new extreme; re-confirm upper pivot; fixed origin; no revival
+wave1_extension_ambiguity;same upper candle new extreme and old minimum retracement: lock without extension; OHLC order unknown
+wave1_extension_exit_identity;extension confirmation has separate event type; never a fresh opposite W1 exit source
+deep_fib_close_basis;upper timeframe closed candle; strict beyond configured fib_max; wick alone allowed; pre-signal only
+equal_close_feed_order;H1 M15 M5 M1; upper before lower, including backlog
+strict_wave_lifecycle;true
+initial_move_boundary;strict lower close beyond fixed W1 after prior qualifying pullback; same-bar valid signal allowed
+lower_wave2_binding;countertrend extreme price matches current deepest W2 within half a point; equal-price retest allowed
+research_arm;3
+research_arm_name;W33_STRUCTURAL_W1_FOUR_PIVOTS
+structural_wave1;1
+entry_cutoff;2025.01.01 00:00:00
+entry_cutoff_msc;1735689600000
+lower_recognition_mode;W33_NORMALIZED_COUNTERTREND
+minimum_wave1_room_r;0.25
+wave1_room_assumption;signed executable quote to fixed W1 endpoint divided by rounded structural stop risk; zero disables
+obstacle_source_policy;all known swing highs and lows; source trace and W1 room separate; no claim of current importance
+trigger_mode;W33_PIVOT_BREAK
+obstacle_mode;DISPLAY_ONLY
+reward_r;1.0
+cancel_connected_opposite;true
+skip_both_connected_wave1;true
+connected_pair_policy;both ON overrides old-only flag; existing shared-endpoint predicate; both unordered only; invalidate each once and release both lanes; no future evidence
+skip_both_confirmed_opposite;true
+confirmed_opposite_policy;CONFIRMED_OPPOSITE_W1_CONFLICT_V1; same symbol/TF pair; both active endpoint-fixed not extension-pending; both unsubmitted/unfilled; after BOTH lower Feed updates before any order; no geometry intersection threshold
+confirmed_opposite_evidence;paired OPPOSITE_W1_CONFLICT snapshots plus INVALIDATE; counterpart IDs in reason; endpoints and known times in each setup; existing connected-endpoint policy kept separate
+connected_pair_position_policy;submitted/open prior trade protected; reverse candidate continues; post-fill opposite exit OFF in RR comparison
+connected_opposite_policy;new accepted opposite W1_BREAK shares the old fixed endpoint; strictly older unsubmitted candidate only; submitted/open positions preserved
+extend_tp_to_wave1;false
+tp_wave1_buffer_points;10.0
+h1_breakout_wait;false
+h1_wait_minutes;60
+h1_wait_rule;nearest ahead native H1 geometry <=1 original plannedR AND line at original entry decision within0.25R W1 endpoint; freeze A/B/C; full new M1 Bid close crossing; next quote, frozen original SL, fresh sizing and 1R target
+h1_wait_source;native H1 closed256 bars; strict2/2 pivots; first snapshot known at bootstrap; later bar observed at current tick; H4 remains diagnostic only
+h1_wait_cancel;max60 elapsed minutes; executable originalSL touch; engine inactive/revision/origin/timeout/connected-pair; no additional post-signal Fib-close filter
+h1_wait_room;original minW1room check only; deliberate delayed breakout must not be vetoed by reapplying W1 room on release
+h1_wait_missing;ALLOW_UNAVAILABLE; no fabricated numeric zero or line; OFF still logs gate selection
+daytrade_mode;FULL_FIXED_RR_ORIGINAL_SL_24H
+partial_at_r;1.0
+skip_h1_low_efficiency;false
+h1_er_definition;NATIVE_H1_CLOSED_ER12_025_V1
+h1_er_lookback;12
+h1_er_close_count;13
+h1_er_threshold;0.25
+h1_er_source;CopyRates native PERIOD_H1 shift1 13 observed CLOSED bars; each open+3600<=decision; not reconstructed M5; past pre-start history may be used
+h1_er_math;ER=abs(last-first)/sum12abs(close[i]-close[i-1]); roundtrip=1-ER; not reversal count; not direction predictor
+h1_er_missing_policy;ALLOW with explicit unavailable reason including ZERO_PATH; never impute ER=0
+h1_er_gaps;13 observed bars; session gaps and price jumps included; gap count and span reported; no extra veto
+h1_er_numerical_edge;ER<=0.25+1e-12; numerical boundary only; no threshold optimization
+step_sl;false
+step_start_r;1.5
+step_size_r;0.5
+step_lag_r;0.5
+max_hold_hours;24.0
+close_before_weekend;false
+weekend_buffer_minutes;5
+time_exit_policy;FIRST actual fill millisecond +24 elapsed hours, first executable tick; no weekend early exit in this experiment
+fixed_tp;W1_CAP_ONLY_V1; base=actualweightedfill+direction*originalSLrisk*InpRewardR; nearer frozen W1 target caps base; broker confirmation required; original SL unchanged
+scale_out;false
+scale_out_policy;DISABLED_BY_INIT_GUARD; full-position requested RR only
+scale_out_small_volume;NORMAL_RISK_VOLUME_DOWN; no even-half sizing requirement
+scale_out_break_even;NO_PARTIAL_NO_BE_NO_STEP; original SL immutable
+tp_wave1_policy;W1_CAP_ONLY_V1; no extension; freeze signal-known peak/order-spread buffer; cap current actual-fill requestedRR; original SL unchanged; fill-cross retained until quote reaches
+cap_tp_at_wave1;true
+reduce_high_relative_cost_risk;true
+relative_cost_threshold;0.0305000000000000
+high_relative_cost_multiplier;0.5000000000000000
+relative_cost_formula;final pre-order spread_points / originalSL risk_points; strict > threshold; budget scaled BEFORE lot-floor; no new SLTP or exclusion
+cost_contract_initial_fingerprint;8A198EDB15731F23
+cost_contract_shared_file;
+cost_contract_shared_status;RUN_LOCAL_OBSERVATION_ONLY
+cost_contract_initial_payload;W33_CURRENT_COST_V205|symbol=XAUUSD+|account_currency=USD|leverage=100|swap_mode=1|swap_rollover3days=3|calc_mode=2|digits=2|stops_level=20|freeze_level=0|filling_mode=2|swap_long=-66.4300000000000068|swap_short=29.6099999999999995|swap_sunday=0.0000000000000000|swap_monday=1.0000000000000000|swap_tuesday=1.0000000000000000|swap_wednesday=3.0000000000000000|swap_thursday=1.0000000000000000|swap_friday=1.0000000000000000|swap_saturday=0.0000000000000000|point=0.0100000000000000|tick_size=0.0100000000000000|tick_value_profit=1.0000000000000000|tick_value_loss=1.0000000000000000|contract_size=100.0000000000000000|volume_min=0.0100000000000000|volume_step=0.0100000000000000|volume_max=100.0000000000000000|currency_base=USD|currency_profit=USD|currency_margin=USD|trade_session_count_0=0|trade_session_1_0=3660:86280:82620|trade_session_count_1=1|trade_session_2_0=3660:86280:82620|trade_session_count_2=1|trade_session_3_0=3660:86280:82620|trade_session_count_3=1|trade_session_4_0=3660:86280:82620|trade_session_count_4=1|trade_session_5_0=3660:86220:82560|trade_session_count_5=1|trade_session_count_6=0|
+cost_contract_policy;CURRENT_RUN_LOCAL_OBSERVATION_ONLY; changes and unavailable fields logged; no shared guard, no entry veto, no broker specification override; not strict paired-contract research mode
+commission_policy;Actual native deal charges logged; no assumed universal flat commission; historical cost fidelity not established by current observer
+cap_invalid_policy;ORDER invalid/nonprofitable or broker distance: explicit skip; FILL crossed: immutable target retained, executable quote crossing requests market close; no fallback
+risk_percent;1.0
+sl_extra_points;10.0
+tester_orders;true
+exit_on_opposite_wave1;false
+audit_opposite_exit_ticks;false
+opposite_exit_trigger;WAVE1_PEAK_CONFIRMED known after actual fill; same upper/lower pair; sticky first opposite source
+opposite_exit_profit_basis;current executable bid/ask profit + booked cash + remaining swap - estimated exit commission/fee; strict >0; no SL/TP change
+opposite_exit_fee_estimate;remaining volume times observed negative entry commission+fee per filled volume; future fee/slippage unknown, actual net not guaranteed
+magic;3327261107
+deviation_points;20
+manual_levels_display_only;
+draw;false
+keep_objects;true
+screenshots;false
+screenshot_limit;12
+show_info_panel;false
+diagnostic_labels;false
+show_swing_paths;true
+readable_labels;false
+label_layout_policy;display only; compact captions, full provenance in tips/logs; collision spacing from original anchors; finite leaders
+fixed_entry_rr_audit;false
+fixed_entry_rr_file;
+fixed_entry_rr_cost_policy;quote-path reference only; changed exit swap/fee unverified; native EA accounting is separate
+tester;1
+visual;0
+terminal_build;6230
+chart_tf;PERIOD_M1
+point;0.01
+tick_size;0.01
+account_currency;USD
+symbol_currency_profit;USD
+symbol_calc_mode;2
+volume_min;0.01
+volume_step;0.01
+contract_size;100.0
+htf_structure;true
+htf_tf1;PERIOD_H1
+htf_tf2;PERIOD_H4
+htf_swing_left;2
+htf_swing_right;2
+htf_history_bars;256
+htf_touch_points;0.0
+htf_retest_bars;12
+htf_forward_chart_bars;480
+htf_labels;true
+htf_source_links;true
+htf_keep_history;false
+htf_policy;OBSERVATION_ONLY; confirmed rising-low support/falling-high resistance; exterior endpoint-body check; bounded12-pivot pairs; 2-point provisional or independent third touch; broken explicit; W2 only
+htf_availability;bootstrap source history available at first update only; no historical break replay; old lines tested before new pivot feed; line known before tested source candle
+htf_retest_assumption;OHLC-envelope overlap with closes on breakout side; candidate only; unknown intrabar moving-line intersection
+htf_display;coloured projection starts at availability; optional grey source connectors are retrospective evidence; finite endpoints and current lines by default
+htf_channel_pairs;true
+htf_channel_pair_policy;focus: exterior support and resistance or horizontal fallback plus paired BASE/PARALLEL; same anchored geometry merged; channel quality describes BASE; no invented channel
+htf_channel_source_policy;real A/B base pivots, C opposite extreme; paired native checks before draw; static shared evidence once; no entry filter
+htf_focus_view;true
+htf_chart_breaks;true
+htf_break_markers;true
+htf_break_history;4
+htf_chart_break_policy;closed chart candle before HTF update; line known before chart candle; no bootstrap/gap replay; chart marker does not confirm source TF
+htf_marker_policy;only frozen selected-stage lines; latest snapshot per direction; stop on setup end, extension start or fixed display horizon; no entry filter
+htf_wave_snapshot_history;3
+htf_verify_source_points;true
+htf_capture_moment;W33_HTF_W2_REVERSAL_CONFIRMED
+htf_capture_stage;②転換確認時
+htf_capture_events;SIGNAL at actual event.at; W2 frozen by lower reversal; includes later rejected entries; no extreme-time backdating
+htf_focus_reference;signal entry reference; fallback W2 extreme if quote unavailable; all lines logged
+htf_human_geometry;HUMAN_V1; ATR14=SMA(TR); tolerance=max(tick,0.05ATR14); min_anchor_bars=left+right+1; candidate_pivots=12; endpoints open@bar_time close@closed_at; touches assessed at snapshot; no future knowledge
+htf_static_display;source A/B dates and prices; grey retrospective connector; solid effective line from snapshot; no per-chart-bar redraw
+htf_csv_schema;v197: 29 columns with explicit CSV quoting; source point audit in separate 15-column CSV
+stops_level;20
+freeze_level;0

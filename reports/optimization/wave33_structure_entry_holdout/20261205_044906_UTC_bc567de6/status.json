@@ -1,0 +1,93 @@
+{
+  "batch": "20261205_044906_UTC_bc567de6",
+  "status": "ANALYSIS_COMPLETE",
+  "output": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\optimization\\wave33_structure_entry_holdout\\20261205_044906_UTC_bc567de6",
+  "reference": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\optimization\\wave33_structure_entry_2024h2_2025\\20261204_005628_UTC_3c7cca59",
+  "jobs": [
+    {
+      "id": "year2026h1",
+      "status": "COMPLETED",
+      "arms": [
+        0,
+        1
+      ],
+      "expected_passes": 2,
+      "start": "2026.01.01",
+      "end": "2026.07.03",
+      "entry_cutoff": "2026.07.01 00:00:00",
+      "runtime": "D:\\CodexMT5Wave33Holdout\\20261205_044906_UTC_bc567de6",
+      "output": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\optimization\\wave33_structure_entry_holdout\\20261205_044906_UTC_bc567de6\\year2026h1",
+      "ini": "D:\\CodexMT5Wave33Holdout\\20261205_044906_UTC_bc567de6\\w33ho_20261205_044906_bc56.ini",
+      "tag": "w33ho_20261205_044906_bc56",
+      "port": 43800,
+      "hashes": {
+        "terminal64.exe": "8b13c3119f29a4de564ef12d633b62dc54d652c538c10c232067ef01b8518d4d",
+        "metatester64.exe": "5033d9d45d669cebd735e8a6be20b54d74b75274f885c9a0e48e52d872104efb",
+        "bases/Bybit-Live/symbols/selected-ACCOUNT.dat": "794731e7d41b1264335b68d9310d90c1ce111493865f1111429d51936764fab8",
+        "bases/Bybit-Live/symbols/selected-ACCOUNT.dat": "0baead35821222de71c45355a115f31aff1503cda347154c3323522cd36fb392",
+        "bases/Bybit-Live/symbols/selected-ACCOUNT.dat": "cab54b5f4c2869f70ee2aa0b3ed73b2f6ed5e6d4934af4b35b2ca0df73e48dcc",
+        "bases/Bybit-Live/symbols/symbols-ACCOUNT.dat": "3aee137d63904fc7a9f5229067243c84a59b902625cf14ea3d7e2851007948a3",
+        "bases/Bybit-Live/symbols/symbols-ACCOUNT.dat": "8372a2c85157acaeba5a6a8f170b24462612f65ea1424e2e4ee804e73022e986",
+        "MQL5/Experts/Wave33StructureEntryComparison.ex5": "19701499d15c7e569ca8711c945ea6768d132165932392ab618681d3861ef218",
+        "bases/Bybit-Live/history/XAUUSD+/2023.hcc": "b195c78210b4dbc392c4d5047c0fb47ec684ad6c5749c1bd97504191357f1cbc",
+        "bases/Bybit-Live/history/XAUUSD+/2024.hcc": "976eb972f9e6d9093a78ec97affc8dade9da100f6db4807dee97ed740774e7df",
+        "bases/Bybit-Live/history/XAUUSD+/2025.hcc": "584754f9e222a589806b75c7d88a1e2eb62ffb991dd099fdc4743199dfc110ed",
+        "bases/Bybit-Live/history/XAUUSD+/2026.hcc": "e0376104014b7a8495e010b17b9722b3dc04621d29c67fa32bac61470113b5de",
+        "bases/Bybit-Live/ticks/XAUUSD+/202512.tkc": "72ccaaa486423213f74025ce1e3ea3a914fe0fffd5a0a0573ddcec27340e248a",
+        "bases/Bybit-Live/ticks/XAUUSD+/202601.tkc": "d478284e76909803a1fad058e959f70952d3c585ba94042845751ca53cbb605d",
+        "bases/Bybit-Live/ticks/XAUUSD+/202602.tkc": "11381584483140ba89050978112a2ca20b8760a544de33b5006c56bca165baf1",
+        "bases/Bybit-Live/ticks/XAUUSD+/202603.tkc": "9dda717a05211e3557f437ff7980f17a13bef13b3af797dc23f9e60cbbfd4fcc",
+        "bases/Bybit-Live/ticks/XAUUSD+/202604.tkc": "2e5d74272a9c9249a52a705b27c75cd841ee42c6a858348e42e3ca9b0797822b",
+        "bases/Bybit-Live/ticks/XAUUSD+/202605.tkc": "f327822b69c73fce0fd8e5bcf3ee5897247ccd509ed48dc24a410861ecbcb9fb",
+        "bases/Bybit-Live/ticks/XAUUSD+/202606.tkc": "b1f65f1ae5340c0f6d246baea8b1927b1731079b7d59a1c691d35961c3ab5230",
+        "bases/Bybit-Live/ticks/XAUUSD+/202607.tkc": "61ee997a4fde4c3be1cfd41413845f60f4b7a0f8a2f24199fd38bd08dbcf5879",
+        "w33ho_20261205_044906_bc56.ini": "6c844861adde65b25ff2bdecc4e721adf05efd6fb75cf8756c4b52f43a70a21b",
+        "MQL5/Profiles/Tester/w33ho_20261205_044906_bc56.set": "e6c76f9a407c47a77bf8734524c4b0791e4a8e460c7decbb38677e7fdda76071"
+      },
+      "reference_preset_sha256": "227569c6f9802d1546180ac549cdba1d5b92d0ffd8354041aac61e96fc086ca2",
+      "process_id": 9908,
+      "started_at": "2026-12-05T04:49:42+00:00",
+      "proof": {
+        "native_arm_config": {
+          "0": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\Common\\Files\\w33ho_20261205_044906_bc56_XAUUSD+_6D2141DE22B8EA04_0_config.csv",
+          "1": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\Common\\Files\\w33ho_20261205_044906_bc56_XAUUSD+_F89F372C1C0CAE66_0_config.csv"
+        }
+      },
+      "confirmed_at": "2026-12-05T04:49:57+00:00",
+      "finished_at": "2026-12-05T04:59:36+00:00",
+      "hashes_output": {
+        "w33ho_20261205_044906_bc56.xml": "68c2ab846213c761e2a66799f02c1e9f57097308d3d4ff08da24c9a9d3edf14f",
+        "arm0/source/w33ho_20261205_044906_bc56_XAUUSD+_6D2141DE22B8EA04_0_config.csv": "d67e2493fb7225dfbc683c5bfa35b5bb983632b3a3bd3cc93a77b9daeb8fe0db",
+        "arm0/source/w33ho_20261205_044906_bc56_XAUUSD+_6D2141DE22B8EA04_0_cost_contract.csv": "2c01535b924ba15e43851c8d597e92dd30970e353df0e94ab3af159229e11d2d",
+        "arm0/source/w33ho_20261205_044906_bc56_XAUUSD+_6D2141DE22B8EA04_0_events.csv": "e599bb88a40deec61ca65de01512a59f5f625aa523dacfeb4739e2ed9ffaed20",
+        "arm0/source/w33ho_20261205_044906_bc56_XAUUSD+_6D2141DE22B8EA04_0_raw_deals.csv": "db9714ea4fcce237fded35b2a5cc9c95275bbe73ecfce0bb2cb2e9a90d967130",
+        "arm0/source/w33ho_20261205_044906_bc56_XAUUSD+_6D2141DE22B8EA04_0_h1_breakout_wait.csv": "2a8a728dd2e4ca1bd6e42895a007d8b53b6c11be16c3252e130c8cff4f9e2b5c",
+        "arm0/source/w33ho_20261205_044906_bc56_XAUUSD+_6D2141DE22B8EA04_0_upper_bars.csv": "77bad88e1523f4e16176333160c09d1390bbe9f1bc79380d2afc9adb0d8af016",
+        "arm0/source/w33ho_20261205_044906_bc56_XAUUSD+_6D2141DE22B8EA04_0_lower_bars.csv": "0e0f434fb59bb35b3dce3bfc3201cee4fd8196f7cfc5cabedeb3022412556801",
+        "arm1/source/w33ho_20261205_044906_bc56_XAUUSD+_F89F372C1C0CAE66_0_config.csv": "283d388c10ed444b08427972bc70d7386057adb5333fc26d10d4635fa1546433",
+        "arm1/source/w33ho_20261205_044906_bc56_XAUUSD+_F89F372C1C0CAE66_0_cost_contract.csv": "8d34b774822a308096f0c78563491b7435a113acb1a7f86fd3fec48dcdf8650d",
+        "arm1/source/w33ho_20261205_044906_bc56_XAUUSD+_F89F372C1C0CAE66_0_events.csv": "dc94f5b0a4f1eb2f396c86c9eb9d41b27500ace81cd80f9c3d3b191cf2d39abd",
+        "arm1/source/w33ho_20261205_044906_bc56_XAUUSD+_F89F372C1C0CAE66_0_raw_deals.csv": "c0ca3e553d28185984eaac519008e21f13064918c238dfdf0d42e6bbf39fdb29",
+        "arm1/source/w33ho_20261205_044906_bc56_XAUUSD+_F89F372C1C0CAE66_0_h1_breakout_wait.csv": "f0a6e4d17b9a677c1cbab4486bb923cd6f23c1acf12fb905b43ca0e9c1973661",
+        "arm1/source/w33ho_20261205_044906_bc56_XAUUSD+_F89F372C1C0CAE66_0_upper_bars.csv": "77bad88e1523f4e16176333160c09d1390bbe9f1bc79380d2afc9adb0d8af016",
+        "arm1/source/w33ho_20261205_044906_bc56_XAUUSD+_F89F372C1C0CAE66_0_lower_bars.csv": "0e0f434fb59bb35b3dce3bfc3201cee4fd8196f7cfc5cabedeb3022412556801"
+      }
+    }
+  ],
+  "expected_passes": 2,
+  "prepared_at": "2026-12-05T04:49:30+00:00",
+  "frozen_tools_sha256": {
+    "holdout.py": "17ae9f5183f98a8547138d80a37bf3c72c53d55c40b407be9d849d84f2a89b7f",
+    "batch.py": "39f87a17ca165315d69c8d04e4dabd0774d339178bfb5571a4391af8b882d6f6",
+    "retry.py": "7e68d72a445d1900a357b0fa663a602180ed12ad332c8e4b343a5da7dc3b40e0"
+  },
+  "analyzed_at": "2026-12-05T05:02:42+00:00",
+  "decision": "FOUR_PIVOTS_FAILED_MEAN_R_CRITERION",
+  "analysis_sha256": {
+    "README.md": "771c504f1d2ec0846138dc196c8aee93d4bbb62a4d181d77fcf2aee5521780d8",
+    "metrics.csv": "80f56206c519ea51d30cc9e76529746880dc5b3acce6adce98f4d95bec8a328f",
+    "positions.csv": "7f2c6a921ff7a289e405d60b80f548e0d66d94d5f2e82c5bffdcbc7cedbc3679",
+    "matched_positions.csv": "4bcf068ab09e2b55722bbd8d0024ed82fb9c4e6e419fc4ceadfdc7b187dd603b",
+    "comparison.json": "a14b13392d17fc1067bef40cd87ec171e3a668b57c0dd94178ad69242e9177a7"
+  }
+}

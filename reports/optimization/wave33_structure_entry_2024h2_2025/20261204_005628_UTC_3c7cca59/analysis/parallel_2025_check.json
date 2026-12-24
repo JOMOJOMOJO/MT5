@@ -1,0 +1,58 @@
+{
+  "window": "year2025",
+  "xml_sha256": "04be9729e4a4febe2fcc640fdd53d8dd1486135a0aa9f7b963b367cc5e1121c9",
+  "retry_reference_arm": 2,
+  "complete": [
+    {
+      "arm": 3,
+      "tag": "w33se_20261202_000658_f65a_25_XAUUSD+_1C3E8E22EB8B062E_0",
+      "trades": 221,
+      "net_usd": -34.59,
+      "cost_stable": true,
+      "same_cost_payload": true,
+      "same_bars": {
+        "upper_bars": false,
+        "lower_bars": false
+      }
+    },
+    {
+      "arm": 2,
+      "tag": "w33se_20261202_000658_f65a_25_XAUUSD+_6F67B6038629F7A1_0",
+      "trades": 431,
+      "net_usd": -577.51,
+      "cost_stable": true,
+      "same_cost_payload": true,
+      "same_bars": {
+        "upper_bars": false,
+        "lower_bars": false
+      }
+    },
+    {
+      "arm": 1,
+      "tag": "w33se_20261202_000658_f65a_25_XAUUSD+_8B03A2B9BF438097_1",
+      "trades": 149,
+      "net_usd": 219.7,
+      "cost_stable": true,
+      "same_cost_payload": true,
+      "same_bars": {
+        "upper_bars": false,
+        "lower_bars": false
+      }
+    },
+    {
+      "arm": 0,
+      "tag": "w33se_20261202_000658_f65a_25_XAUUSD+_A119E003C86461B9_0",
+      "trades": 347,
+      "net_usd": 272.52,
+      "cost_stable": true,
+      "same_cost_payload": true,
+      "same_bars": {
+        "upper_bars": true,
+        "lower_bars": true
+      }
+    }
+  ],
+  "incomplete": [
+    "w33se_20261202_000658_f65a_25_XAUUSD+_8B03A2B9BF438097_0_config.csv"
+  ]
+}

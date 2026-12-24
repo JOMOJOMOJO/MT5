@@ -1,0 +1,77 @@
+{
+  "period": "year2026h1",
+  "entry_start": "2026.01.01",
+  "entry_cutoff": "2026.07.01 00:00:00",
+  "native_end": "2026.07.03",
+  "native_arms": [
+    0,
+    1
+  ],
+  "bar_sha256": {
+    "upper_bars": "77bad88e1523f4e16176333160c09d1390bbe9f1bc79380d2afc9adb0d8af016",
+    "lower_bars": "0e0f434fb59bb35b3dce3bfc3201cee4fd8196f7cfc5cabedeb3022412556801"
+  },
+  "unit_execution_charges": {
+    "0": {
+      "DEAL_ENTRY_IN": {
+        "commission": [
+          -6.0
+        ],
+        "fee": [
+          0.0
+        ]
+      },
+      "DEAL_ENTRY_OUT": {
+        "commission": [
+          0.0
+        ],
+        "fee": [
+          0.0
+        ]
+      }
+    },
+    "1": {
+      "DEAL_ENTRY_IN": {
+        "commission": [
+          -6.0
+        ],
+        "fee": [
+          0.0
+        ]
+      },
+      "DEAL_ENTRY_OUT": {
+        "commission": [
+          0.0
+        ],
+        "fee": [
+          0.0
+        ]
+      }
+    }
+  },
+  "matched_unit_charges": true,
+  "cost_contract_stable": true,
+  "end_of_test_deals": 0,
+  "delta_cash": 110.28000000000031,
+  "delta_r": 5.267777345482937,
+  "attribution": [
+    {
+      "category": "changed_fill",
+      "rows": 16,
+      "delta_cash": 291.19000000000005,
+      "delta_r": 6.13816880041297
+    },
+    {
+      "category": "old_only",
+      "rows": 101,
+      "delta_cash": -210.09000000000006,
+      "delta_r": -0.8703914549300317
+    },
+    {
+      "category": "same_fill",
+      "rows": 99,
+      "delta_cash": 29.180000000000014,
+      "delta_r": -2.7755575615628914e-16
+    }
+  ]
+}

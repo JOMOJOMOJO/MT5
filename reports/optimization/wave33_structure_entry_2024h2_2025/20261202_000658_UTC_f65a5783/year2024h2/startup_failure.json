@@ -1,0 +1,18 @@
+{
+  "period": "year2024h2",
+  "successful_native_report_rows": 0,
+  "journal_sha256": "d0685dae60b40326ffb4b80b67cf371a4337455d66ab19cde398623c1b2d7ece",
+  "xml_sha256": "21a66f2077a032a64e19b8e35b0020e0528889b04d733d2d79b152d502882aa9",
+  "errors": [
+    "pass 1 tested with error \"critical runtime error 502 in OnTester function (array out of range, module Experts\\Wave33StructureEntryComparison.ex5, file Chop.mqh, line 190, col 71)\" in 0:00:23.887",
+    "pass 3 tested with error \"critical runtime error 502 in OnTester function (array out of range, module Experts\\Wave33StructureEntryComparison.ex5, file Chop.mqh, line 190, col 71)\" in 0:00:24.159",
+    "pass 0 tested with error \"critical runtime error 502 in OnTester function (array out of range, module Experts\\Wave33StructureEntryComparison.ex5, file Chop.mqh, line 190, col 71)\" in 0:00:23.837",
+    "pass 2 tested with error \"critical runtime error 502 in OnTester function (array out of range, module Experts\\Wave33StructureEntryComparison.ex5, file Chop.mqh, line 190, col 71)\" in 0:00:24.606"
+  ],
+  "allocation_failures": [
+    "VirtualAlloc failed in large allocator, size=382954",
+    "VirtualAlloc failed in large allocator, size=512318",
+    "VirtualAlloc failed in large allocator, size=352236",
+    "VirtualAlloc failed in large allocator, size=443876"
+  ]
+}

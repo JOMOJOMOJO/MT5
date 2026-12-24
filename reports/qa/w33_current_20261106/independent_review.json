@@ -1,0 +1,92 @@
+{
+  "recorded_at_utc": "2026-11-06T01:04:10.814314+00:00",
+  "status": "PASS_INDEPENDENT_SOURCE_REVIEW",
+  "check_evaluations": 253,
+  "errors": [],
+  "historical_assets_unchanged": 188,
+  "current_source_sha256": "5566c67cbd3b59b59ac4574736e8789041c43f07b9f375894b8ea7d1c6f32e8b",
+  "current_cap_execution_sha256": "d900c563947f0e6bbeeda93c64da4f9063ea1d28c4bb8f9c7ce7be186cf99f7a",
+  "current_cost_observation_sha256": "4343358516097057459377ea7ecf938c2e71f4d95421ac6dd93c7e7c6a9e0596",
+  "source_change_parity": "All recorded replacements reconstruct exact v2.04 source; current-only cap file differs only guard and 3 audit strings.",
+  "presets": [
+    {
+      "file": "presets/wave33/Wave33Current_v205_B_M5_M1_VISUAL.set",
+      "inputs": 84,
+      "differences_from_v204_on": {
+        "InpMagic": [
+          "3322261033",
+          "3325261106"
+        ],
+        "InpDraw": [
+          "false",
+          "true"
+        ],
+        "InpRunTag": [
+          "w33rrisk_v204",
+          "w33current_v205"
+        ],
+        "InpHTFDraw": [
+          "false",
+          "true"
+        ]
+      }
+    },
+    {
+      "file": "presets/wave33/Wave33Current_v205_B_M5_M1_TEST.set",
+      "inputs": 84,
+      "differences_from_v204_on": {
+        "InpMagic": [
+          "3322261033",
+          "3325261106"
+        ],
+        "InpRunTag": [
+          "w33rrisk_v204",
+          "w33current_v205"
+        ]
+      }
+    },
+    {
+      "file": "presets/wave33/Wave33Current_v205_A_M15_M5_VISUAL.set",
+      "inputs": 84,
+      "differences_from_v204_on": {
+        "InpPattern": [
+          "1",
+          "0"
+        ],
+        "InpMagic": [
+          "3322261033",
+          "3325261106"
+        ],
+        "InpDraw": [
+          "false",
+          "true"
+        ],
+        "InpRunTag": [
+          "w33rrisk_v204",
+          "w33current_v205"
+        ],
+        "InpHTFDraw": [
+          "false",
+          "true"
+        ]
+      }
+    }
+  ],
+  "tester_only_orders": true,
+  "cost_observation_only": true,
+  "resolved_findings": [
+    "RR Config and cap event audit strings now use requestedRR instead of hardcoded1R."
+  ],
+  "limitations": [
+    "Read-only source and preset review; no compilation claimed.",
+    "No native launch or new performance validation; prior v2.04 evidence remains separate.",
+    "General symbols/M15_M5 initialization allowance does not establish profitability for them.",
+    "Normal chart trading remains disabled; this adoption does not enable live execution."
+  ],
+  "compile_executed_by_reviewer": false,
+  "native_test_executed_by_reviewer": false,
+  "written_files": [
+    "reports/qa/w33_current_20261106/independent_review.json",
+    "reports/qa/w33_current_20261106/independent_review.md"
+  ]
+}
