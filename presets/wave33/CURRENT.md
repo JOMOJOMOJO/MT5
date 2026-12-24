@@ -36,4 +36,6 @@ MetaEditorで [Wave33Current.mq5](../../mql/Experts/Wave33Current.mq5) を開き
 
 [3年間の集計](../../reports/backtest/runs/wave33_current_v207_3y/w33_3y_20261206_045802_d01a2/result.json)と[部分利確の検証条件](../../docs/devlog/2026-12-24-wave33-apex-after-one-r.md)を参照。Python 3.11とpandas 3.0.1で、リポジトリ直下から `python tools/wave33_continuation/apex_after_one_r.py` を実行すると、保存した1分足と約定データから試算を再生成できる。
 
+保存済みのティック観測を集計するには `python tools/wave33_continuation/apex_after_one_r.py --collect` を実行する。MT5を起動せずに[比較結果](../../reports/backtest/runs/wave33_current_v207_3y/w33_3y_20261206_045802_d01a2/apex_after_1r/native_summary.json)を再計算できる。部分利確は観測用の試算で、現行EAは全量を固定1Rで決済する。
+
 過去の最適化で使用したCSVが必要な場合は `python tools/restore_wave33_inputs.py` で114ファイルを元の場所に復元する。約7GBの空き容量を使い、既存ファイルと展開データのSHA-256を照合する。古い記録の絶対パスは実行当時のPCのもの。口座別キャッシュのファイル名は一部の記録で `ACCOUNT` に置換した。過去のLFS資料は `git lfs pull` で取得できる。

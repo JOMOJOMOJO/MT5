@@ -74,16 +74,14 @@ bool UpdatePath(Probe &p,const MqlTick &tick)
       if(move>p.best)p.best=move;
       if(p.apex_time==0 && p.side*(price-p.apex)>=0)p.apex_time=tick.time_msc;
      }
-   if(p.exit_time==0)
+   bool reached=p.side*(price-p.target)>=0;
+   if(p.exit_time==0 && (move<=0 || reached || timeout))
      {
       if(move<=0)p.outcome="BE";
-      else if(p.side*(price-p.target)>=0)p.outcome="TARGET";
-      else if(timeout)p.outcome="TIME";
-      if(p.outcome!="")
-        {
-         p.exit_time=tick.time_msc;
-         p.exit_move=move;
-        }
+      else if(reached)p.outcome="TARGET";
+      else p.outcome="TIME";
+      p.exit_time=tick.time_msc;
+      p.exit_move=move;
      }
    // Continue after the hypothetical TP to measure uncapped MFE before the first return to entry.
    if(move>0 && !timeout)return false;

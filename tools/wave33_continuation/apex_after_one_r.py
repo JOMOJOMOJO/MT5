@@ -188,6 +188,7 @@ def collect(winners):
         records = list(csv.DictReader(stream,delimiter=";"))
     assert len(records) == len(winners) == 228
     by_id = {int(x["pid"]): x for x in records}
+    assert len(by_id) == len(winners)
     paths = {}
     excursions = []
     for p in winners:
@@ -196,10 +197,17 @@ def collect(winners):
         move = int(row["exit_move"])
         ms = int(row["exit_time"])
         assert p["exit_ms"] <= ms <= int(row["end_time"])
+        target_points = p["side"] * (p["target"] - p["entry"])
+        apex_points = p["side"] * (p["apex"] - p["entry"])
+        best = int(row["best_points"])
+        assert best >= p["side"] * (p["exit_price"] - p["entry"])
+        assert (best >= apex_points) == (int(row["apex_time"]) > 0)
+        if ms <= p["entry_ms"] + DAY:
+            assert (row["kind"] == "TARGET") == (best >= target_points)
         if row["kind"] == "BE":
-            assert move <= 0
+            assert move <= 0 and ms == int(row["end_time"])
         elif row["kind"] == "TARGET":
-            assert move >= p["side"] * (p["target"] - p["entry"])
+            assert move >= target_points
         else:
             assert row["kind"] == "TIME" and ms >= p["entry_ms"] + DAY
         paths[p["pid"]] = dict(kind=row["kind"], move=move, ms=ms, ambiguous=False)

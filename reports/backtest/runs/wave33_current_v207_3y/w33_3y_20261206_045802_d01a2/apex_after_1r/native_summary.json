@@ -1,0 +1,173 @@
+{
+  "all": {
+    "events": {
+      "TARGET": 116,
+      "ORIGINAL_LOSS": 239,
+      "FULL_AT_1R": 6,
+      "BE": 103,
+      "TIME": 1,
+      "MIN_LOT": 2
+    },
+    "n": 467,
+    "ambiguous": 0,
+    "delta_r": -8.5419,
+    "base": {
+      "usd": -956.05,
+      "wins": 228,
+      "mean_usd": -2.047,
+      "pf": 0.8917
+    },
+    "new": {
+      "usd": -1292.22,
+      "wins": 227,
+      "mean_usd": -2.767,
+      "pf": 0.8538
+    },
+    "conservative": {
+      "usd": -1292.22,
+      "wins": 227,
+      "mean_usd": -2.767,
+      "pf": 0.8538
+    },
+    "delta_usd": -336.17
+  },
+  "trading_days": 774,
+  "trades_per_day": 0.603,
+  "BE": {
+    "count": 103,
+    "delta_usd": -1786.07
+  },
+  "TARGET": {
+    "count": 116,
+    "delta_usd": 1448.48
+  },
+  "TIME": {
+    "count": 1,
+    "delta_usd": 1.42
+  },
+  "first24": {
+    "events": {
+      "TARGET": 73,
+      "ORIGINAL_LOSS": 151,
+      "FULL_AT_1R": 5,
+      "BE": 72,
+      "TIME": 1
+    },
+    "n": 302,
+    "ambiguous": 0,
+    "delta_r": -11.1226,
+    "base": {
+      "usd": -365.39,
+      "wins": 151,
+      "mean_usd": -1.21,
+      "pf": 0.9331
+    },
+    "new": {
+      "usd": -746.23,
+      "wins": 150,
+      "mean_usd": -2.471,
+      "pf": 0.8637
+    },
+    "conservative": {
+      "usd": -746.23,
+      "wins": 150,
+      "mean_usd": -2.471,
+      "pf": 0.8637
+    },
+    "delta_usd": -380.84
+  },
+  "last12": {
+    "events": {
+      "TARGET": 43,
+      "ORIGINAL_LOSS": 88,
+      "BE": 31,
+      "MIN_LOT": 2,
+      "FULL_AT_1R": 1
+    },
+    "n": 165,
+    "ambiguous": 0,
+    "delta_r": 2.5807,
+    "base": {
+      "usd": -590.66,
+      "wins": 77,
+      "mean_usd": -3.58,
+      "pf": 0.8246
+    },
+    "new": {
+      "usd": -545.99,
+      "wins": 77,
+      "mean_usd": -3.309,
+      "pf": 0.8378
+    },
+    "conservative": {
+      "usd": -545.99,
+      "wins": 77,
+      "mean_usd": -3.309,
+      "pf": 0.8378
+    },
+    "delta_usd": 44.67
+  },
+  "long": {
+    "events": {
+      "FULL_AT_1R": 4,
+      "BE": 51,
+      "TARGET": 60,
+      "ORIGINAL_LOSS": 119,
+      "MIN_LOT": 1
+    },
+    "n": 235,
+    "ambiguous": 0,
+    "delta_r": -5.371,
+    "base": {
+      "usd": -668.98,
+      "wins": 116,
+      "mean_usd": -2.847,
+      "pf": 0.855
+    },
+    "new": {
+      "usd": -859.58,
+      "wins": 115,
+      "mean_usd": -3.658,
+      "pf": 0.8142
+    },
+    "conservative": {
+      "usd": -859.58,
+      "wins": 115,
+      "mean_usd": -3.658,
+      "pf": 0.8142
+    },
+    "delta_usd": -190.6
+  },
+  "short": {
+    "events": {
+      "TARGET": 56,
+      "ORIGINAL_LOSS": 120,
+      "BE": 52,
+      "FULL_AT_1R": 2,
+      "TIME": 1,
+      "MIN_LOT": 1
+    },
+    "n": 232,
+    "ambiguous": 0,
+    "delta_r": -3.1709,
+    "base": {
+      "usd": -287.07,
+      "wins": 112,
+      "mean_usd": -1.237,
+      "pf": 0.9319
+    },
+    "new": {
+      "usd": -432.64,
+      "wins": 112,
+      "mean_usd": -1.865,
+      "pf": 0.8973
+    },
+    "conservative": {
+      "usd": -432.64,
+      "wins": 112,
+      "mean_usd": -1.865,
+      "pf": 0.8973
+    },
+    "delta_usd": -145.57
+  }
+}
