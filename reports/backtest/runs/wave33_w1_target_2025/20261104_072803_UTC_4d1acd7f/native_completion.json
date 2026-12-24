@@ -1,0 +1,71 @@
+{
+  "native_completed": true,
+  "date_from": "2025.01.01",
+  "date_to": "2026.01.01",
+  "optimization": 0,
+  "orders_sent_declared": 0,
+  "affirmative_broker_entry_log_markers": 0,
+  "reward_ratio_checks": 54,
+  "wave1_target_checks": 59,
+  "helper_failures": 0,
+  "expected_tick_count": 71083382,
+  "modes": [
+    {
+      "mode": "rr1",
+      "prefix": "w33w1_20261104_072803_7a31c9_rr1",
+      "summary": {
+        "schema": "FIXED_ENTRY_WAVE1_QUOTES_V1",
+        "nonmonotonic_ticks": "0",
+        "mode": "0",
+        "active_censored": "0",
+        "started": "347",
+        "scope": "OBSERVED_QUOTE_PATH|HISTORICAL_COST_PROXY|NOT_NATIVE_BROKER_FILL_PNL",
+        "first_valid_tick_msc": "1735779602502",
+        "closed": "347",
+        "target_unplaceable": "0",
+        "cohort_rows": "347",
+        "source_csv": "w33w1_20261104_072803_7a31c9_cohort.csv",
+        "unstarted_censored": "0",
+        "mode_name": "RR1_BASELINE",
+        "observed_ticks": "71083382",
+        "orders_sent_by_observer": "0",
+        "last_valid_tick_msc": "1767225479740",
+        "invalid_quote_ticks": "0",
+        "profit_calc_failures": "0"
+      },
+      "path": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\Common\\Files\\w33w1_20261104_072803_7a31c9_rr1_fixed_entry_wave1.csv",
+      "summary_path": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\Common\\Files\\w33w1_20261104_072803_7a31c9_rr1_fixed_entry_wave1_summary.csv"
+    },
+    {
+      "mode": "w1",
+      "prefix": "w33w1_20261104_072803_7a31c9_w1",
+      "summary": {
+        "schema": "FIXED_ENTRY_WAVE1_QUOTES_V1",
+        "nonmonotonic_ticks": "0",
+        "mode": "1",
+        "active_censored": "0",
+        "started": "347",
+        "scope": "OBSERVED_QUOTE_PATH|HISTORICAL_COST_PROXY|NOT_NATIVE_BROKER_FILL_PNL",
+        "first_valid_tick_msc": "1735779602502",
+        "closed": "347",
+        "target_unplaceable": "0",
+        "cohort_rows": "347",
+        "source_csv": "w33w1_20261104_072803_7a31c9_cohort.csv",
+        "unstarted_censored": "0",
+        "mode_name": "W1_TARGET",
+        "observed_ticks": "71083382",
+        "orders_sent_by_observer": "0",
+        "last_valid_tick_msc": "1767225479740",
+        "invalid_quote_ticks": "0",
+        "profit_calc_failures": "0"
+      },
+      "path": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\Common\\Files\\w33w1_20261104_072803_7a31c9_w1_fixed_entry_wave1.csv",
+      "summary_path": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\Common\\Files\\w33w1_20261104_072803_7a31c9_w1_fixed_entry_wave1_summary.csv"
+    }
+  ],
+  "native_report_files": 5,
+  "scope": "FIXED347_OBSERVED_QUOTE_PATH_ONLY_NOT_NATIVE_ORDER_PNL",
+  "costs": "historical cost proxy; changed exit swap/fee not reestimated",
+  "baseline_limit": "Known RR1 quote-versus-native residuals around reopening require analysis; lag0 is not execution proof",
+  "real_tick_purity": "NOT_CERTIFIED_REQUIRES_DATA_AUDIT"
+}

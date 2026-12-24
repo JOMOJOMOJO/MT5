@@ -1,0 +1,299 @@
+{
+  "status": "VALIDATION_BLOCKED_CONTROL_PARITY",
+  "batch": "20261105_003849_UTC_3f62e74e",
+  "output": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\optimization\\wave33_w1_cap_2025\\20261105_003849_UTC_3f62e74e",
+  "tag_prefix": "w33cap_20261105_003849_417b1d",
+  "passes": [
+    {
+      "id": "cap_off",
+      "cap_enabled": false,
+      "output": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\optimization\\wave33_w1_cap_2025\\20261105_003849_UTC_3f62e74e\\cap_off",
+      "tag": "w33cap_20261105_003849_417b1d_XAUUSD+_2F85266843B787AA_0",
+      "native_status": "COMPLETED_QUARANTINED_CONTROL_PARITY_FAILED"
+    },
+    {
+      "id": "cap_on",
+      "cap_enabled": true,
+      "output": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\optimization\\wave33_w1_cap_2025\\20261105_003849_UTC_3f62e74e\\cap_on",
+      "tag": "w33cap_20261105_003849_417b1d_XAUUSD+_19FC9F93F7D95A9B_0",
+      "native_status": "COMPLETED_QUARANTINED_CONTROL_PARITY_FAILED"
+    }
+  ],
+  "job": {
+    "runtime": "D:\\CodexMT5Wave33W1Cap\\20261105_003849_UTC_3f62e74e",
+    "ini": "D:\\CodexMT5Wave33W1Cap\\20261105_003849_UTC_3f62e74e\\w33cap_20261105_003849_417b1d.ini",
+    "ini_sha256": "fbb2fbb60b4b434e2bac8692767dfc9d4a502905374b478d2c7ede017b408014",
+    "port": 39790,
+    "artifact_sha256": {
+      "metatester64.exe": "5033d9d45d669cebd735e8a6be20b54d74b75274f885c9a0e48e52d872104efb",
+      "MQL5/Experts/Wave33Wave1CapVerifier.ex5": "cb84967d4f4b9d0b07bbf859650a83278eb63acb856736872fbfc8230f5b1378",
+      "terminal64.exe": "8b13c3119f29a4de564ef12d633b62dc54d652c538c10c232067ef01b8518d4d",
+      "MQL5/Profiles/Tester/w33cap_20261105_003849_417b1d.set": "1c68ad7cf94e419bfb6205d5a6eb27788f9ad6a214865b1e8ee5607ffbddc1f9"
+    },
+    "cache_sha256": {
+      "history/2025.hcc": "584754f9e222a589806b75c7d88a1e2eb62ffb991dd099fdc4743199dfc110ed",
+      "ticks/202508.tkc": "66029e064f0c1e4bfee3968aa716ef2aeec76fe2ad1d2935ac20d48634652598",
+      "ticks/202506.tkc": "234a4f24e1de402de663f8cd391ea4a7411d66c6dfee5f140e001287fe02c2be",
+      "ticks/202511.tkc": "a6a702ac8b7365070c8bcf11abef29e3aa81e2e5f42e2b14b0f9c59f343e626f",
+      "ticks/202507.tkc": "b6664f9d9b3de21136d45655e73ccf557d10b874d1790dcdaace546cc0b61003",
+      "ticks/202502.tkc": "afbcf6757791cda0893578bfb9f35e01be58dc76e7e64b7e0d6367b2b8f22960",
+      "ticks/202509.tkc": "5410414cb37d0b938afdf2f85b7f093a35f94f166cbd64d9f49fd241c9108dcf",
+      "ticks/202505.tkc": "2905d10ab21746be065b601eae3e5633c5a410a043665041b6183fdf740fdeb0",
+      "ticks/202512.tkc": "72ccaaa486423213f74025ce1e3ea3a914fe0fffd5a0a0573ddcec27340e248a",
+      "ticks/202503.tkc": "771363d1b5f245ab84059dfdf18cd8c676b34e3b1972db9b4d83922c48935440",
+      "history/2024.hcc": "976eb972f9e6d9093a78ec97affc8dade9da100f6db4807dee97ed740774e7df",
+      "ticks/202510.tkc": "80eb16ae381b3dc040972b71ba8996bdd99028446828950277c789f9b246e7c8",
+      "ticks/202504.tkc": "af3d52e09b5bc50a5936008e71b7b446fce42081d1c00957da5887b82951f439",
+      "ticks/202412.tkc": "061d86faf8a3988d3e5c514fc300a597c634068f645c14a61120bef52f052b69",
+      "ticks/202501.tkc": "0a5d540bc9b5b7a85e311024cc0b0dacb26b76ca7fa1839f38289d122e11caca"
+    },
+    "symbols_sha256": "d810ec3827aef40b3f380b6d8f53ed2da34ffc4094c0e027a17f8ec2cff16830",
+    "inputs": {
+      "InpPattern": "1",
+      "InpTriggerMode": "0",
+      "InpSwingLeft": "2",
+      "InpSwingRight": "2",
+      "InpFibMin": "0.382",
+      "InpFibMax": "0.618",
+      "InpRequireFibTouch": "true",
+      "InpExtendWave1BeforeFib": "true",
+      "InpRejectDeepFib": "false",
+      "InpRejectDeepFibClose": "true",
+      "InpStrictWaveLifecycle": "true",
+      "InpLowerRecognition": "2",
+      "InpMinWave1RoomR": "0.25",
+      "InpTimeoutUpperBars": "96",
+      "InpObstacleMode": "0",
+      "InpRewardR": "1.0",
+      "InpCapTPAtWave1": "false||false||0||true||Y",
+      "InpExtendTPToWave1": "false",
+      "InpScaleOut": "false",
+      "InpTPWave1BufferPoints": "10.0",
+      "InpRiskPercent": "1.0",
+      "InpSLExtraPoints": "10.0",
+      "InpEnableTesterOrders": "true",
+      "InpAllowTesterBatchRuns": "true",
+      "InpCancelConnectedOpposite": "true",
+      "InpSkipBothConnectedWave1": "true",
+      "InpSkipBothConfirmedOpposite": "true",
+      "InpExitOnOppositeWave1": "false",
+      "InpAuditOppositeExitTicks": "false",
+      "InpMagic": "3322261033",
+      "InpDeviationPoints": "20",
+      "InpDraw": "false",
+      "InpShowInfoPanel": "false",
+      "InpDiagnosticLabels": "false",
+      "InpShowSwingPaths": "true",
+      "InpReadableLabels": "false",
+      "InpKeepObjects": "true",
+      "InpScreenshots": "false",
+      "InpScreenshotLimit": "12",
+      "InpRunTag": "w33cap_20261105_003849_417b1d",
+      "InpChopDiagnostic": "true",
+      "InpSkipChoppyWave1": "false",
+      "InpChopLabels": "false",
+      "InpPriorContext": "true",
+      "InpSkipPriorLevelRetest": "false",
+      "InpPriorContextBandFraction": "0.05",
+      "InpManualLevels": "",
+      "InpStepSL": "false",
+      "InpStepStartR": "1.5",
+      "InpStepSizeR": "0.5",
+      "InpStepLagR": "0.5",
+      "InpMaxHoldHours": "24.0",
+      "InpCloseBeforeWeekend": "false",
+      "InpWeekendBufferMinutes": "5",
+      "InpPartialAtR": "1.0",
+      "InpSkipH1LowEfficiency": "false",
+      "InpHTFStructure": "true",
+      "InpHTFContext1": "16385",
+      "InpHTFContext2": "16388",
+      "InpHTFSwingLeft": "2",
+      "InpHTFSwingRight": "2",
+      "InpHTFHistoryBars": "256",
+      "InpHTFForwardChartBars": "480",
+      "InpHTFDraw": "false",
+      "InpHTFLabels": "true",
+      "InpHTFSourceLinks": "true",
+      "InpHTFKeepHistory": "false",
+      "InpHTFTouchPoints": "0.0",
+      "InpHTFRetestBars": "12",
+      "InpHTFFocusView": "true",
+      "InpHTFChartBreaks": "true",
+      "InpHTFBreakMarkers": "true",
+      "InpHTFBreakHistory": "4",
+      "InpHTFWaveSnapshotHistory": "3",
+      "InpHTFVerifySourcePoints": "true",
+      "InpHTFCaptureMoment": "1",
+      "InpHTFChannelPairs": "true",
+      "InpH1WaitMinutes": "60",
+      "InpH1BreakoutWait": "false",
+      "InpFixedEntryRRAudit": "false",
+      "InpFixedEntryRRFile": ""
+    }
+  },
+  "single_changed_parameter": "InpCapTPAtWave1",
+  "expected_passes": 2,
+  "optimization": 1,
+  "optimization_criterion": 0,
+  "forward_mode": 0,
+  "cap_grid": [
+    false,
+    true
+  ],
+  "reward_r": "1.0",
+  "date_from": "2025.01.01",
+  "date_to": "2026.01.01",
+  "symbol": "XAUUSD+",
+  "upper_tf": "M5",
+  "lower_tf": "M1",
+  "requested_tick_model": 4,
+  "source_server": "Bybit-Live",
+  "source_data_root": "D:\\CodexMT5Wave33H1Wait\\20261029_050414_UTC_c2978fbf\\off",
+  "reference_batch": "20261031_035821_UTC_83f4aca4",
+  "baseline_bars_sha256": {
+    "lower_bars": {
+      "file": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\backtest\\runs\\wave33_opposite_conflict_2025\\20261031_035821_UTC_83f4aca4\\on\\source\\w33conflict_20261031_035821_UTC_83f4aca4_on_lower_bars.csv",
+      "sha256": "70316f83d4630e5cf3452816a2143e0bd888045c7037899cc37cf4b255d87f1a"
+    },
+    "upper_bars": {
+      "file": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\backtest\\runs\\wave33_opposite_conflict_2025\\20261031_035821_UTC_83f4aca4\\on\\source\\w33conflict_20261031_035821_UTC_83f4aca4_on_upper_bars.csv",
+      "sha256": "9bbb056b53afe693057a9480ba580f1658106c72036f29ea12352ab20dc4b8af"
+    }
+  },
+  "source_symbol_databases": [
+    {
+      "name": "\\symbols-ACCOUNT.dat",
+      "sha256": "3aee137d63904fc7a9f5229067243c84a59b902625cf14ea3d7e2851007948a3"
+    },
+    {
+      "name": "\\symbols-ACCOUNT.dat",
+      "sha256": "8372a2c85157acaeba5a6a8f170b24462612f65ea1424e2e4ee804e73022e986"
+    }
+  ],
+  "preflight_reference_audit": {
+    "reference_basis": "FROZEN_PRE_V200_DATABASE_FILES_STATUS_AND_ORIGINAL_AUDIT_JSON",
+    "reference_status_file": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\backtest\\runs\\wave33_opposite_conflict_2025\\20261031_035821_UTC_83f4aca4\\status.json",
+    "reference_audit_file": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\backtest\\runs\\wave33_opposite_conflict_2025\\20261031_035821_UTC_83f4aca4\\symbol_snapshot_audit.json",
+    "reference_audit_sha256": "2aa61431e8e49fd0573e064850bafa11dc384e2f906435e5d65b904150b4ba12",
+    "frozen_status_and_original_audit_database_entries_equal": true,
+    "source_database_files_match_frozen_pre_v200": true,
+    "frozen_pre_v200_database_files": [
+      {
+        "name": "\\symbols-ACCOUNT.dat",
+        "sha256": "3aee137d63904fc7a9f5229067243c84a59b902625cf14ea3d7e2851007948a3",
+        "bytes": 307200,
+        "modified_at_utc": "2026-10-28T13:58:52.1572143Z"
+      },
+      {
+        "name": "\\symbols-ACCOUNT.dat",
+        "sha256": "8372a2c85157acaeba5a6a8f170b24462612f65ea1424e2e4ee804e73022e986",
+        "bytes": 110592,
+        "modified_at_utc": "2025-08-15T10:27:36.8194695Z"
+      }
+    ],
+    "current_source_database_files": [
+      {
+        "name": "\\symbols-ACCOUNT.dat",
+        "sha256": "3aee137d63904fc7a9f5229067243c84a59b902625cf14ea3d7e2851007948a3"
+      },
+      {
+        "name": "\\symbols-ACCOUNT.dat",
+        "sha256": "8372a2c85157acaeba5a6a8f170b24462612f65ea1424e2e4ee804e73022e986"
+      }
+    ],
+    "current_source_full_tree_sha256": "d810ec3827aef40b3f380b6d8f53ed2da34ffc4094c0e027a17f8ec2cff16830",
+    "current_completed_runtime_database_files": {
+      "off": [
+        {
+          "name": "\\symbols-ACCOUNT.dat",
+          "sha256": "b31bb1271e485c8e785c91778823db876c97ff18590653d7c7001d01e548b393"
+        },
+        {
+          "name": "\\symbols-ACCOUNT.dat",
+          "sha256": "8372a2c85157acaeba5a6a8f170b24462612f65ea1424e2e4ee804e73022e986"
+        }
+      ],
+      "on": [
+        {
+          "name": "\\symbols-ACCOUNT.dat",
+          "sha256": "30b6f00dca0258a574d92fdc7a5d724ea9f9ba908231b68f6cd8fc6924d1b14b"
+        },
+        {
+          "name": "\\symbols-ACCOUNT.dat",
+          "sha256": "8372a2c85157acaeba5a6a8f170b24462612f65ea1424e2e4ee804e73022e986"
+        }
+      ]
+    },
+    "current_completed_runtime_full_tree_digests": {
+      "off": "d0b7fb5d1112f983d83981b6ba634666032698a174564cbe9e37f5a038ad6a4b",
+      "on": "900eebf30084966b7d635a0063c6408d89f5893bdd0fcba28f8a0b9976fd90fa"
+    },
+    "postrun_database_differences": [
+      {
+        "arm": "off",
+        "name": "\\symbols-ACCOUNT.dat",
+        "status": "OPERATIONAL_POSTRUN_MUTATION_UNEXPLAINED",
+        "pre_v200": [
+          {
+            "name": "\\symbols-ACCOUNT.dat",
+            "sha256": "3aee137d63904fc7a9f5229067243c84a59b902625cf14ea3d7e2851007948a3",
+            "bytes": 307200,
+            "modified_at_utc": "2026-10-28T13:58:52.1572143Z"
+          }
+        ],
+        "current_postrun": [
+          {
+            "name": "\\symbols-ACCOUNT.dat",
+            "sha256": "b31bb1271e485c8e785c91778823db876c97ff18590653d7c7001d01e548b393"
+          }
+        ]
+      },
+      {
+        "arm": "on",
+        "name": "\\symbols-ACCOUNT.dat",
+        "status": "OPERATIONAL_POSTRUN_MUTATION_UNEXPLAINED",
+        "pre_v200": [
+          {
+            "name": "\\symbols-ACCOUNT.dat",
+            "sha256": "3aee137d63904fc7a9f5229067243c84a59b902625cf14ea3d7e2851007948a3",
+            "bytes": 307200,
+            "modified_at_utc": "2026-10-28T13:58:52.1572143Z"
+          }
+        ],
+        "current_postrun": [
+          {
+            "name": "\\symbols-ACCOUNT.dat",
+            "sha256": "30b6f00dca0258a574d92fdc7a5d724ea9f9ba908231b68f6cd8fc6924d1b14b"
+          }
+        ]
+      }
+    ],
+    "postrun_mutation_explanation": "UNEXPLAINED; not assumed to be selection-only or contract-neutral",
+    "runtime_contract_equivalence": "PENDING_NATIVE_INIT_CONFIG_AND_RR1_ECONOMIC_PARITY",
+    "full_tree_policy": "Freeze current preserved source identically; historical DB source identity is proved against PRE-v200 entries, not post-run runtime files"
+  },
+  "previous_native_rr1": {
+    "raw_deals_file": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\optimization\\wave33_rr_2025\\20261031_092044_UTC_bcc2fa24\\rr1_0\\source\\w33rr_20261031_092044_6c5b35_XAUUSD+_998E35BB95A6B7C9_0_raw_deals.csv",
+    "raw_deals_sha256": "e4f8ac89b3886cbb055f0e19f9ff673b88e484268ae9985a0342f8abe6b1123d",
+    "config_file": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\optimization\\wave33_rr_2025\\20261031_092044_UTC_bcc2fa24\\rr1_0\\source\\w33rr_20261031_092044_6c5b35_XAUUSD+_998E35BB95A6B7C9_0_config.csv",
+    "config_sha256": "53917a1333d3125173244d55ce5f9f666b30ebd24bb1ffe3f9455d0cd0e6e7ad",
+    "expected_entries": 347
+  },
+  "deployment_sha256": "6d4f0fd24d2b76cab75a97a967494757d5b83232229b826cf0ea45fd02af1ff6",
+  "native_performance": "QUARANTINED_DESCRIPTIVE_ONLY_CONTROL_ECONOMIC_DRIFT",
+  "stop_after_launch": true,
+  "auto_analysis": false,
+  "decision": "BOUNDED_NATIVE_TWO_PASS_CAP_ONLY_PREVIOUSLY_VIEWED2025_NOT_OOS_OR_PROMOTION",
+  "comparison_scope": "Native whole-EA orders, fees, swap and downstream entries; no frozen347 cohort simulation",
+  "retry_of_batch": "20261104_120143_UTC_84d859fa",
+  "retry_provenance": "retry_provenance.json",
+  "process_id": 22688,
+  "launched_at_utc": "2026-11-05T00:40:04.9192780Z",
+  "quarantine_manifest": "quarantine_manifest.json",
+  "completed_passes": 2,
+  "normal_result_collection_accepted": false,
+  "analysis_status": "DESCRIPTIVE_ANALYSIS_COMPLETE_ACCEPTANCE_GATE_FAILED",
+  "analysis_report": "analysis/README.md",
+  "comparison_decision": "DO_NOT_ADOPT_CONTROL_REPRODUCTION_FAILED_AND_NATIVE_ON_CASH_NEGATIVE"
+}

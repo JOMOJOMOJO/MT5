@@ -1,5 +1,5 @@
 {
-  "status": "LAUNCHED_AWAIT_USER_RESUME",
+  "status": "RESULTS_COLLECTED",
   "batch": "20261104_072803_UTC_4d1acd7f",
   "output": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\backtest\\runs\\wave33_w1_target_2025\\20261104_072803_UTC_4d1acd7f",
   "tag": "w33w1_20261104_072803_7a31c9",
@@ -94,11 +94,14 @@
     "rows": 347
   },
   "deployment_sha256": "e443b12a673a25f719fb2c35e91cac002fb900914fe311447eed47536fa197da",
-  "native_performance": "DIAGNOSTIC_NOT_RUN",
+  "native_performance": "DIAGNOSTIC_ANALYZED_COMBINED_W1_NOT_ADOPTED",
   "stop_after_launch": true,
   "auto_analysis": false,
   "decision": "FIXED347_QUOTE_PATH_DIAGNOSTIC_NOT_NATIVE_ORDER_PNL_NOT_OOS_OR_PROMOTION",
   "observer_scope": "observed Bid/Ask quote paths with historical cost proxy; broker/session/swap equivalence unproved",
   "process_id": 25640,
-  "launched_at_utc": "2026-11-04T07:29:31.7862206Z"
+  "launched_at_utc": "2026-11-04T07:29:31.7862206Z",
+  "analysis_status": "COMPLETE_WITH_DATA_AND_ARCHIVE_LIMITATIONS",
+  "comparison_decision": "DO_NOT_ADOPT_COMBINED_W1_TARGET",
+  "analysis_report": "analysis/README.md"
 }

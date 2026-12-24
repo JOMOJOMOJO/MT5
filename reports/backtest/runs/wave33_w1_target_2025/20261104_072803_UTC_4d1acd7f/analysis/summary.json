@@ -1,0 +1,219 @@
+{
+  "rr1": {
+    "n": 347,
+    "outcomes": {
+      "SL": 175,
+      "TP": 170,
+      "TIME_LIMIT_24H": 2
+    },
+    "priced_n": 347,
+    "price_r": -5.571633051309,
+    "price_cash": -410.6900000000001,
+    "historical_cost_proxy_r": -12.795753058559999,
+    "historical_cost_proxy_cash": -704.4599999999999,
+    "proxy_wins": 169,
+    "proxy_losses": 178,
+    "proxy_win_rate": 0.48703170028818443,
+    "proxy_mean_r": -0.0368753690448415,
+    "average_positive_proxy_r": 1.006833868833846,
+    "average_negative_proxy_magnitude_r": 1.0278127915251685,
+    "proxy_pf": 0.9036272151950686,
+    "proxy_max_loss_streak": 8,
+    "closed_proxy_r_drawdown": 32.239729763327986,
+    "cost_status": {
+      "SAME_EXIT_HISTORICAL_COSTS": 343,
+      "CHANGED_EXIT_COSTS_UNVERIFIED": 4
+    }
+  },
+  "w1": {
+    "n": 347,
+    "outcomes": {
+      "TP": 176,
+      "SL": 168,
+      "TIME_LIMIT_24H": 3
+    },
+    "priced_n": 347,
+    "price_r": -7.638007989238997,
+    "price_cash": -417.97999999999996,
+    "historical_cost_proxy_r": -14.862127996492,
+    "historical_cost_proxy_cash": -711.75,
+    "proxy_wins": 176,
+    "proxy_losses": 171,
+    "proxy_win_rate": 0.5072046109510087,
+    "proxy_mean_r": -0.04283034004752737,
+    "average_positive_proxy_r": 0.9160464920709148,
+    "average_negative_proxy_magnitude_r": 1.0297445064384387,
+    "proxy_pf": 0.8980490739547077,
+    "proxy_max_loss_streak": 7,
+    "closed_proxy_r_drawdown": 22.550556351975,
+    "cost_status": {
+      "CHANGED_EXIT_COSTS_UNVERIFIED": 202,
+      "SAME_EXIT_HISTORICAL_COSTS": 145
+    }
+  },
+  "comparison": {
+    "n": 347,
+    "delta_price_r": -2.0663749379299983,
+    "delta_price_cash": -7.289999999999964,
+    "delta_historical_cost_proxy_r": -2.066374937932002,
+    "delta_historical_cost_proxy_cash": -7.2900000000000205,
+    "lost_tp": 27,
+    "saved_sl": 33,
+    "mean_target_rr": 1.225709606019539,
+    "median_target_rr": 0.921212121212,
+    "groups": {
+      "EXTEND": {
+        "n": 156,
+        "delta_price_r": -15.729786656276003,
+        "delta_price_cash": -594.9399999999999,
+        "delta_historical_cost_proxy_r": -15.729786656273,
+        "delta_historical_cost_proxy_cash": -594.9399999999999,
+        "lost_tp": 27,
+        "saved_sl": 0,
+        "mean_target_rr": 1.9837477097933396,
+        "median_target_rr": 1.6070511459075
+      },
+      "SAME": {
+        "n": 1,
+        "delta_price_r": 0.0,
+        "delta_price_cash": 0.0,
+        "delta_historical_cost_proxy_r": 0.0,
+        "delta_historical_cost_proxy_cash": 0.0,
+        "lost_tp": 0,
+        "saved_sl": 0,
+        "mean_target_rr": 1.0,
+        "median_target_rr": 1.0
+      },
+      "SHORTEN": {
+        "n": 190,
+        "delta_price_r": 13.663411718346001,
+        "delta_price_cash": 587.65,
+        "delta_historical_cost_proxy_r": 13.663411718341003,
+        "delta_historical_cost_proxy_cash": 587.6500000000001,
+        "lost_tp": 0,
+        "saved_sl": 33,
+        "mean_target_rr": 0.6045083713737842,
+        "median_target_rr": 0.6088724340445
+      }
+    },
+    "migrations": [
+      {
+        "from_outcome": "SL",
+        "to_outcome": "SL",
+        "n": 142,
+        "delta_price_r": 0.0,
+        "delta_price_cash": 0.0,
+        "delta_historical_cost_proxy_r": 0.0,
+        "delta_historical_cost_proxy_cash": 0.0,
+        "lost_tp": 0,
+        "saved_sl": 0,
+        "mean_target_rr": 1.346484110988824,
+        "median_target_rr": 1.0648278420135
+      },
+      {
+        "from_outcome": "SL",
+        "to_outcome": "TP",
+        "n": 33,
+        "delta_price_r": 47.520851809582005,
+        "delta_price_cash": 1911.4599999999998,
+        "delta_historical_cost_proxy_r": 47.520851809580996,
+        "delta_historical_cost_proxy_cash": 1911.4599999999998,
+        "lost_tp": 0,
+        "saved_sl": 33,
+        "mean_target_rr": 0.40985002488948485,
+        "median_target_rr": 0.396078431373
+      },
+      {
+        "from_outcome": "TIME_LIMIT_24H",
+        "to_outcome": "TIME_LIMIT_24H",
+        "n": 2,
+        "delta_price_r": 0.0,
+        "delta_price_cash": 0.0,
+        "delta_historical_cost_proxy_r": 0.0,
+        "delta_historical_cost_proxy_cash": 0.0,
+        "lost_tp": 0,
+        "saved_sl": 0,
+        "mean_target_rr": 0.418363591062,
+        "median_target_rr": 0.418363591062
+      },
+      {
+        "from_outcome": "TP",
+        "to_outcome": "SL",
+        "n": 26,
+        "delta_price_r": -53.170976669062,
+        "delta_price_cash": -2034.86,
+        "delta_historical_cost_proxy_r": -53.17097666906301,
+        "delta_historical_cost_proxy_cash": -2034.86,
+        "lost_tp": 26,
+        "saved_sl": 0,
+        "mean_target_rr": 2.745413888878038,
+        "median_target_rr": 1.7303236891695
+      },
+      {
+        "from_outcome": "TP",
+        "to_outcome": "TIME_LIMIT_24H",
+        "n": 1,
+        "delta_price_r": 0.41880341880299987,
+        "delta_price_cash": 18.620000000000005,
+        "delta_historical_cost_proxy_r": 0.41880341880399996,
+        "delta_historical_cost_proxy_cash": 18.620000000000005,
+        "lost_tp": 1,
+        "saved_sl": 0,
+        "mean_target_rr": 1.75641025641,
+        "median_target_rr": 1.75641025641
+      },
+      {
+        "from_outcome": "TP",
+        "to_outcome": "TP",
+        "n": 143,
+        "delta_price_r": 3.164946502747,
+        "delta_price_cash": 97.49000000000001,
+        "delta_historical_cost_proxy_r": 3.164946502746,
+        "delta_historical_cost_proxy_cash": 97.48999999999995,
+        "lost_tp": 0,
+        "saved_sl": 0,
+        "mean_target_rr": 1.025325455647909,
+        "median_target_rr": 0.8375
+      }
+    ],
+    "direction": [
+      {
+        "direction": -1,
+        "n": 161,
+        "delta_price_r": -0.5783399530000004,
+        "delta_price_cash": -13.749999999999929,
+        "delta_historical_cost_proxy_r": -0.5783399529949995,
+        "delta_historical_cost_proxy_cash": -13.749999999999872,
+        "lost_tp": 18,
+        "saved_sl": 20,
+        "mean_target_rr": 1.2248285359468385,
+        "median_target_rr": 0.951076320939
+      },
+      {
+        "direction": 1,
+        "n": 186,
+        "delta_price_r": -1.4880349849299987,
+        "delta_price_cash": 6.460000000000036,
+        "delta_historical_cost_proxy_r": -1.4880349849369985,
+        "delta_historical_cost_proxy_cash": 6.459999999999923,
+        "lost_tp": 9,
+        "saved_sl": 13,
+        "mean_target_rr": 1.226472252695371,
+        "median_target_rr": 0.9038846615939999
+      }
+    ],
+    "delta_price_r_per_original_entry": -0.00595497100268011,
+    "weekly_cluster_bootstrap_95_price_delta_per_original_entry": [
+      -0.09900385801010833,
+      0.0901971633961921
+    ],
+    "inference": "DESCRIPTIVE_VIEWED_YEAR_ONLY_DEPENDENCE_MAY_REMAIN_NOT_NEW_OOS"
+  },
+  "limits": [
+    "No orders; prices are observed quotes, not promised broker fills",
+    "Historical costs copied; changed-exit swap/fee unverified",
+    "Prior RR1 baseline had4native residuals; check current baseline equality",
+    "2025 already viewed; group attribution is not independent validation of a new cap-only policy",
+    "No entry/SL/quantity changes; no normal-EA subsequent-candidate/compounding effect"
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "recorded_at_utc": "2026-11-04T12:01:23.319365+00:00",
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "only added input is cap boolean",
+      "passed": true
+    },
+    {
+      "name": "81 unique native inputs",
+      "passed": true
+    },
+    {
+      "name": "v203 isolated EA",
+      "passed": true
+    },
+    {
+      "name": "preset covers all inputs exactly",
+      "passed": true
+    },
+    {
+      "name": "only cap flag explored",
+      "passed": true
+    },
+    {
+      "name": "exact bool false true grid",
+      "passed": true
+    },
+    {
+      "name": "baseline reward fixed1R",
+      "passed": true
+    },
+    {
+      "name": "all other baseline inputs identical",
+      "passed": true
+    },
+    {
+      "name": "inactive policy InpExtendTPToWave1",
+      "passed": true
+    },
+    {
+      "name": "inactive policy InpScaleOut",
+      "passed": true
+    },
+    {
+      "name": "inactive policy InpStepSL",
+      "passed": true
+    },
+    {
+      "name": "inactive policy InpExitOnOppositeWave1",
+      "passed": true
+    },
+    {
+      "name": "inactive policy InpCloseBeforeWeekend",
+      "passed": true
+    },
+    {
+      "name": "inactive policy InpFixedEntryRRAudit",
+      "passed": true
+    },
+    {
+      "name": "no external observer cohort",
+      "passed": true
+    },
+    {
+      "name": "24h held fixed",
+      "passed": true
+    },
+    {
+      "name": "test orders enabled only inside tester",
+      "passed": true
+    },
+    {
+      "name": "211 previous assets unchanged",
+      "passed": true
+    },
+    {
+      "name": "raw clean compile log ea_compile.log",
+      "passed": true
+    },
+    {
+      "name": "compiled binary exists Wave33Wave1CapVerifier.ex5",
+      "passed": true
+    },
+    {
+      "name": "raw clean compile log tests_compile.log",
+      "passed": true
+    },
+    {
+      "name": "compiled binary exists Wave33Wave1CapTests.ex5",
+      "passed": true
+    },
+    {
+      "name": "independent source review pass",
+      "passed": true
+    },
+    {
+      "name": "review hashes cover new source and adapter",
+      "passed": true
+    },
+    {
+      "name": "reviewed source unchanged",
+      "passed": true
+    },
+    {
+      "name": "new execution helper in dependency closure",
+      "passed": true
+    },
+    {
+      "name": "new cap target tests in dependency closure",
+      "passed": true
+    },
+    {
+      "name": "runner required prepare.ps1",
+      "passed": true
+    },
+    {
+      "name": "runner required launch.ps1",
+      "passed": true
+    },
+    {
+      "name": "runner required collect_results.ps1",
+      "passed": true
+    },
+    {
+      "name": "runner required PLAN.md",
+      "passed": true
+    }
+  ],
+  "checks_count": 31,
+  "changed_old_assets": [],
+  "changed_unexpected_inputs": [],
+  "old_assets_unchanged": 211,
+  "dependency_closure": [
+    "mql/Experts/Wave33Wave1CapVerifier.mq5",
+    "mql/Include/Wave33Visual/BarOrder.mqh",
+    "mql/Include/Wave33Visual/CSVCell.mqh",
+    "mql/Include/Wave33Visual/Chop.mqh",
+    "mql/Include/Wave33Visual/ChopDisplay.mqh",
+    "mql/Include/Wave33Visual/ConnectedPair.mqh",
+    "mql/Include/Wave33Visual/ConnectedWave.mqh",
+    "mql/Include/Wave33Visual/DayTrade.mqh",
+    "mql/Include/Wave33Visual/DayTradePartial.mqh",
+    "mql/Include/Wave33Visual/DayTradePartialExecution.mqh",
+    "mql/Include/Wave33Visual/DayTradePartialStops.mqh",
+    "mql/Include/Wave33Visual/Display.mqh",
+    "mql/Include/Wave33Visual/FixedEntryRRObserver.mqh",
+    "mql/Include/Wave33Visual/FixedEntryRRObserverTests.mqh",
+    "mql/Include/Wave33Visual/H1BreakoutWait.mqh",
+    "mql/Include/Wave33Visual/H1BreakoutWaitTests.mqh",
+    "mql/Include/Wave33Visual/H1Efficiency.mqh",
+    "mql/Include/Wave33Visual/H1EfficiencyExecution.mqh",
+    "mql/Include/Wave33Visual/H1EfficiencyTests.mqh",
+    "mql/Include/Wave33Visual/HTFBreakoutDisplay.mqh",
+    "mql/Include/Wave33Visual/HTFBreakoutPolicy.mqh",
+    "mql/Include/Wave33Visual/HTFBreakoutPolicyTests.mqh",
+    "mql/Include/Wave33Visual/HTFChannelSelection.mqh",
+    "mql/Include/Wave33Visual/HTFChannelSelectionTests.mqh",
+    "mql/Include/Wave33Visual/HTFHumanCore.mqh",
+    "mql/Include/Wave33Visual/HTFHumanCoreTests.mqh",
+    "mql/Include/Wave33Visual/HTFHumanDisplay.mqh",
+    "mql/Include/Wave33Visual/HTFHumanObserver.mqh",
+    "mql/Include/Wave33Visual/HTFHumanSelection.mqh",
+    "mql/Include/Wave33Visual/HTFSnapshotTiming.mqh",
+    "mql/Include/Wave33Visual/HTFSnapshotTimingTests.mqh",
+    "mql/Include/Wave33Visual/HTFStructureCore.mqh",
+    "mql/Include/Wave33Visual/HTFStructureCoreTests.mqh",
+    "mql/Include/Wave33Visual/LabelLayout.mqh",
+    "mql/Include/Wave33Visual/Ledger.mqh",
+    "mql/Include/Wave33Visual/OppositeConflict.mqh",
+    "mql/Include/Wave33Visual/OppositeConflictEngine.mqh",
+    "mql/Include/Wave33Visual/OppositeConflictTests.mqh",
+    "mql/Include/Wave33Visual/OppositeExit.mqh",
+    "mql/Include/Wave33Visual/PriorContext.mqh",
+    "mql/Include/Wave33Visual/RewardRatio.mqh",
+    "mql/Include/Wave33Visual/RewardRatioTests.mqh",
+    "mql/Include/Wave33Visual/Room.mqh",
+    "mql/Include/Wave33Visual/ScaleOut.mqh",
+    "mql/Include/Wave33Visual/TesterRun.mqh",
+    "mql/Include/Wave33Visual/Types.mqh",
+    "mql/Include/Wave33Visual/Wave1Cap.mqh",
+    "mql/Include/Wave33Visual/Wave1CapExecution.mqh",
+    "mql/Include/Wave33Visual/Wave1CapTests.mqh",
+    "mql/Include/Wave33Visual/Wave1Target.mqh",
+    "mql/Scripts/Wave33Wave1CapTests.mq5"
+  ],
+  "native_tests_executed": false,
+  "native_or_tester_launched": false,
+  "profitability_verified": false
+}

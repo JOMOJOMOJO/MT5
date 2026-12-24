@@ -1,0 +1,23 @@
+parameter;value
+ea_version;2.02
+symbol;XAUUSD+
+chart_tf;PERIOD_M1
+cohort_file;w33w1_20261104_072803_7a31c9_cohort.csv
+max_hold_hours;24.0
+resolved_run_tag;w33w1_20261104_072803_7a31c9
+orders_sent;0
+diagnostic_scope;QUOTE_PATH_ONLY_NO_NATIVE_BROKER_ORDER
+optimization;0
+tester;1
+point;0.01
+tick_size;0.01
+digits;2
+contract_size;100.0
+account_currency;USD
+symbol_currency_profit;USD
+terminal_build;6230
+mode_rr1;RR1_BASELINE
+mode_w1;W1_TARGET
+target_policy;frozen known W1 endpoint with original extra10points,ORDER spread,1tick buffer | inside rounding
+cost_policy;historical-cost proxy | changed swap/fee and broker execution not guaranteed
+quote_policy;first observed valid quote at/after source fill | same millisecond execution order unknown

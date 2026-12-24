@@ -1,0 +1,17 @@
+{
+  "recorded_at_utc": "2026-11-05T06:05:12.899092+00:00",
+  "status": "DESCRIPTIVE_ANALYSIS_COMPLETE_ACCEPTANCE_GATE_FAILED",
+  "native_passes_completed": 2,
+  "normal_result_collection_accepted": false,
+  "decision": "DO_NOT_ADOPT_CONTROL_REPRODUCTION_FAILED_AND_NATIVE_ON_CASH_NEGATIVE",
+  "control_economic_gate": "FAIL_CONTROL_ECONOMIC_REPRODUCTION",
+  "engineering": "PASS_WITH_EVIDENCE_LIMITATIONS",
+  "independent_accounting_checks": 7648,
+  "delta_native_cash_descriptive": 635.1800000000001,
+  "delta_native_r_descriptive": 13.000614293716833,
+  "native_on_cash_descriptive": -47.57999999999993,
+  "root_independent_reconciled": true,
+  "ea_or_preset_changed": false,
+  "tester_or_compiler_reexecuted": false,
+  "next_work": "Establish reproducible execution-time swap/cost contract before further strategy adjustment; not executed"
+}

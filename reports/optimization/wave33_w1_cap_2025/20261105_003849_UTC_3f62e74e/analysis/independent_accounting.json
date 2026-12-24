@@ -1,0 +1,788 @@
+{
+  "recorded_at_utc": "2026-11-05T06:02:09.473231+00:00",
+  "status": "QUARANTINED_BASELINE_ECONOMIC_DRIFT",
+  "comparative_adoption_gate": "BLOCKED",
+  "arms_descriptive_only": {
+    "cap_off": {
+      "n": 347,
+      "wins": 171,
+      "losses": 176,
+      "flat": 0,
+      "win_rate": 0.49279538904899134,
+      "net_cash": -682.76,
+      "net_r": -12.298326575099617,
+      "profit": -378.35,
+      "commission": -267.12,
+      "swap": -37.29,
+      "fee": 0.0,
+      "gross_positive_cash": 6606.41,
+      "gross_negative_cash_magnitude": 7289.17,
+      "pf_net_cash": 0.9063322710267424,
+      "mean_win_r": 0.9955676320419149,
+      "mean_loss_r_magnitude": 1.0371613162174265,
+      "mean_r": -0.03544186332881734,
+      "mean_cash": -1.9676080691642652,
+      "mean_initial_risk_money": 39.373025936599426,
+      "cash_from_sum_of_r_times_own_initial_risk": -682.76,
+      "cash_weighting_identity_residual": 0.0,
+      "maximum_loss_streak_exit_order": 8,
+      "maximum_win_streak_exit_order": 6,
+      "closed_trade_cash_drawdown": 1366.9,
+      "closed_trade_cash_drawdown_fraction": 0.27338,
+      "closed_trade_r_drawdown": 31.728583818815416,
+      "drawdown_scope": "Closed original-position net totals ordered by final exit; not native intratrade equity DD.",
+      "exit_reason_counts": {
+        "DEAL_REASON_SL": 175,
+        "DEAL_REASON_TP": 170,
+        "DEAL_REASON_EXPERT": 2
+      }
+    },
+    "cap_on": {
+      "n": 347,
+      "wins": 204,
+      "losses": 143,
+      "flat": 0,
+      "win_rate": 0.5878962536023055,
+      "net_cash": -47.58,
+      "net_r": 0.7022877186172203,
+      "profit": 314.61,
+      "commission": -292.26,
+      "swap": -69.93,
+      "fee": 0.0,
+      "gross_positive_cash": 6457.94,
+      "gross_negative_cash_magnitude": 6505.52,
+      "pf_net_cash": 0.9926862110945781,
+      "mean_win_r": 0.7316954580258195,
+      "mean_loss_r_magnitude": 1.038906193836713,
+      "mean_r": 0.0020238839153234015,
+      "mean_cash": -0.13711815561959653,
+      "mean_initial_risk_money": 43.46403458213256,
+      "cash_from_sum_of_r_times_own_initial_risk": -47.58,
+      "cash_weighting_identity_residual": 1.4e-25,
+      "maximum_loss_streak_exit_order": 7,
+      "maximum_win_streak_exit_order": 11,
+      "closed_trade_cash_drawdown": 863.91,
+      "closed_trade_cash_drawdown_fraction": 0.1703262363246709,
+      "closed_trade_r_drawdown": 18.228643460629115,
+      "drawdown_scope": "Closed original-position net totals ordered by final exit; not native intratrade equity DD.",
+      "exit_reason_counts": {
+        "DEAL_REASON_SL": 142,
+        "DEAL_REASON_TP": 204,
+        "DEAL_REASON_EXPERT": 1
+      }
+    }
+  },
+  "historical_off_control": {
+    "historical_raw_deals": 694,
+    "current_off_raw_deals": 694,
+    "exact_economic_parity": false,
+    "same_694_deal_identities": true,
+    "same_all_execution_times_prices_reasons": true,
+    "differing_deals": 17,
+    "fields_changed_counts": {
+      "swap": 11,
+      "volume": 6,
+      "commission": 3,
+      "profit": 3
+    },
+    "component_cash_drift": {
+      "profit": 0.71,
+      "commission": 0.18,
+      "swap": -10.82,
+      "fee": 0.0,
+      "net_cash": -9.93
+    },
+    "volume_changed_setup_ids": [
+      "W33_XAUUSD+_5_1_LONG_1749114600_622",
+      "W33_XAUUSD+_5_1_SHORT_1743033300_340",
+      "W33_XAUUSD+_5_1_SHORT_1753059600_788"
+    ],
+    "deal_differences": [
+      {
+        "identity": [
+          "W33_XAUUSD+_5_1_SHORT_1737669300_85",
+          "1737680460005",
+          "DEAL_ENTRY_OUT",
+          "DEAL_TYPE_BUY"
+        ],
+        "changes": {
+          "swap": {
+            "old": "10.6000000000",
+            "new": "8.2800000000"
+          }
+        }
+      },
+      {
+        "identity": [
+          "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "1738544461018",
+          "DEAL_ENTRY_OUT",
+          "DEAL_TYPE_SELL"
+        ],
+        "changes": {
+          "swap": {
+            "old": "-9.1400000000",
+            "new": "-8.9000000000"
+          }
+        }
+      },
+      {
+        "identity": [
+          "W33_XAUUSD+_5_1_SHORT_1741215600_251",
+          "1741224215036",
+          "DEAL_ENTRY_OUT",
+          "DEAL_TYPE_BUY"
+        ],
+        "changes": {
+          "swap": {
+            "old": "29.6100000000",
+            "new": "23.1200000000"
+          }
+        }
+      },
+      {
+        "identity": [
+          "W33_XAUUSD+_5_1_LONG_1742333400_307",
+          "1742346664952",
+          "DEAL_ENTRY_OUT",
+          "DEAL_TYPE_SELL"
+        ],
+        "changes": {
+          "swap": {
+            "old": "-20.5600000000",
+            "new": "-20.0300000000"
+          }
+        }
+      },
+      {
+        "identity": [
+          "W33_XAUUSD+_5_1_LONG_1742424600_312",
+          "1742432460038",
+          "DEAL_ENTRY_OUT",
+          "DEAL_TYPE_SELL"
+        ],
+        "changes": {
+          "swap": {
+            "old": "-43.4100000000",
+            "new": "-42.2800000000"
+          }
+        }
+      },
+      {
+        "identity": [
+          "W33_XAUUSD+_5_1_SHORT_1743033300_340",
+          "1743037980005",
+          "DEAL_ENTRY_IN",
+          "DEAL_TYPE_SELL"
+        ],
+        "changes": {
+          "volume": {
+            "old": "0.23000000",
+            "new": "0.22000000"
+          },
+          "commission": {
+            "old": "-1.3800000000",
+            "new": "-1.3200000000"
+          }
+        }
+      },
+      {
+        "identity": [
+          "W33_XAUUSD+_5_1_SHORT_1743033300_340",
+          "1743043789954",
+          "DEAL_ENTRY_OUT",
+          "DEAL_TYPE_BUY"
+        ],
+        "changes": {
+          "volume": {
+            "old": "0.23000000",
+            "new": "0.22000000"
+          },
+          "profit": {
+            "old": "-44.6200000000",
+            "new": "-42.6800000000"
+          }
+        }
+      },
+      {
+        "identity": [
+          "W33_XAUUSD+_5_1_LONG_1749114600_622",
+          "1749117180000",
+          "DEAL_ENTRY_IN",
+          "DEAL_TYPE_BUY"
+        ],
+        "changes": {
+          "volume": {
+            "old": "0.13000000",
+            "new": "0.12000000"
+          },
+          "commission": {
+            "old": "-0.7800000000",
+            "new": "-0.7200000000"
+          }
+        }
+      },
+      {
+        "identity": [
+          "W33_XAUUSD+_5_1_LONG_1749114600_622",
+          "1749118088401",
+          "DEAL_ENTRY_OUT",
+          "DEAL_TYPE_SELL"
+        ],
+        "changes": {
+          "volume": {
+            "old": "0.13000000",
+            "new": "0.12000000"
+          },
+          "profit": {
+            "old": "40.5600000000",
+            "new": "37.4400000000"
+          }
+        }
+      },
+      {
+        "identity": [
+          "W33_XAUUSD+_5_1_SHORT_1753059600_788",
+          "1753062540020",
+          "DEAL_ENTRY_IN",
+          "DEAL_TYPE_SELL"
+        ],
+        "changes": {
+          "volume": {
+            "old": "0.22000000",
+            "new": "0.21000000"
+          },
+          "commission": {
+            "old": "-1.3200000000",
+            "new": "-1.2600000000"
+          }
+        }
+      },
+      {
+        "identity": [
+          "W33_XAUUSD+_5_1_SHORT_1753059600_788",
+          "1753063255735",
+          "DEAL_ENTRY_OUT",
+          "DEAL_TYPE_BUY"
+        ],
+        "changes": {
+          "volume": {
+            "old": "0.22000000",
+            "new": "0.21000000"
+          },
+          "profit": {
+            "old": "-41.5800000000",
+            "new": "-39.6900000000"
+          }
+        }
+      },
+      {
+        "identity": [
+          "W33_XAUUSD+_5_1_LONG_1753374600_801",
+          "1753406823380",
+          "DEAL_ENTRY_OUT",
+          "DEAL_TYPE_SELL"
+        ],
+        "changes": {
+          "swap": {
+            "old": "-7.6200000000",
+            "new": "-7.4200000000"
+          }
+        }
+      },
+      {
+        "identity": [
+          "W33_XAUUSD+_5_1_SHORT_1754428500_833",
+          "1754442078244",
+          "DEAL_ENTRY_OUT",
+          "DEAL_TYPE_BUY"
+        ],
+        "changes": {
+          "swap": {
+            "old": "5.8500000000",
+            "new": "4.5700000000"
+          }
+        }
+      },
+      {
+        "identity": [
+          "W33_XAUUSD+_5_1_SHORT_1755630600_895",
+          "1755658315295",
+          "DEAL_ENTRY_OUT",
+          "DEAL_TYPE_BUY"
+        ],
+        "changes": {
+          "swap": {
+            "old": "4.0200000000",
+            "new": "3.1400000000"
+          }
+        }
+      },
+      {
+        "identity": [
+          "W33_XAUUSD+_5_1_SHORT_1758838800_1024",
+          "1758848610863",
+          "DEAL_ENTRY_OUT",
+          "DEAL_TYPE_BUY"
+        ],
+        "changes": {
+          "swap": {
+            "old": "5.1200000000",
+            "new": "4.0000000000"
+          }
+        }
+      },
+      {
+        "identity": [
+          "W33_XAUUSD+_5_1_LONG_1762556100_1189",
+          "1762736461122",
+          "DEAL_ENTRY_OUT",
+          "DEAL_TYPE_SELL"
+        ],
+        "changes": {
+          "swap": {
+            "old": "-5.3300000000",
+            "new": "-5.1900000000"
+          }
+        }
+      },
+      {
+        "identity": [
+          "W33_XAUUSD+_5_1_SHORT_1764881400_1288",
+          "1764898822999",
+          "DEAL_ENTRY_OUT",
+          "DEAL_TYPE_BUY"
+        ],
+        "changes": {
+          "swap": {
+            "old": "4.3900000000",
+            "new": "3.4200000000"
+          }
+        }
+      }
+    ],
+    "old_component_cash": {
+      "profit": -379.06,
+      "commission": -267.3,
+      "swap": -26.47,
+      "fee": 0.0
+    },
+    "current_component_cash": {
+      "profit": -378.35,
+      "commission": -267.12,
+      "swap": -37.29,
+      "fee": 0.0
+    },
+    "interpretation": "Historical control gate failed: swap differences and three size-rounding positions. Timing/price/reason parity is insufficient for the preregistered full economic gate."
+  },
+  "current_off_on_descriptive_only": {
+    "matched_setup_ids": 347,
+    "missing_in_on": [],
+    "new_in_on": [],
+    "same_entry_time_price_direction": 347,
+    "same_entry_time_price_direction_original_sl": 347,
+    "volume_changed_positions": 259,
+    "costs_cash_delta": {
+      "profit": 692.96,
+      "commission": -25.14,
+      "swap": -32.64,
+      "fee": 0.0
+    },
+    "net_cash_delta": 635.18,
+    "net_r_delta": 13.000614293716836,
+    "migrations": {
+      "WIN_TO_WIN": {
+        "n": 171,
+        "delta_cash": -728.45,
+        "delta_r": -34.39671342121143,
+        "setup_ids": [
+          "W33_XAUUSD+_5_1_LONG_1735832700_5",
+          "W33_XAUUSD+_5_1_LONG_1736370900_32",
+          "W33_XAUUSD+_5_1_LONG_1737466200_75",
+          "W33_XAUUSD+_5_1_LONG_1738044300_96",
+          "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "W33_XAUUSD+_5_1_LONG_1738586400_118",
+          "W33_XAUUSD+_5_1_LONG_1738663800_120",
+          "W33_XAUUSD+_5_1_LONG_1738845300_140",
+          "W33_XAUUSD+_5_1_LONG_1739161200_149",
+          "W33_XAUUSD+_5_1_LONG_1740025200_195",
+          "W33_XAUUSD+_5_1_LONG_1740034800_196",
+          "W33_XAUUSD+_5_1_LONG_1740069000_201",
+          "W33_XAUUSD+_5_1_LONG_1741314900_256",
+          "W33_XAUUSD+_5_1_LONG_1741327500_257",
+          "W33_XAUUSD+_5_1_LONG_1741597200_264",
+          "W33_XAUUSD+_5_1_LONG_1741685100_273",
+          "W33_XAUUSD+_5_1_LONG_1741753500_281",
+          "W33_XAUUSD+_5_1_LONG_1742288400_305",
+          "W33_XAUUSD+_5_1_LONG_1742424600_312",
+          "W33_XAUUSD+_5_1_LONG_1742503800_316",
+          "W33_XAUUSD+_5_1_LONG_1742579100_322",
+          "W33_XAUUSD+_5_1_LONG_1744059000_388",
+          "W33_XAUUSD+_5_1_LONG_1744183200_400",
+          "W33_XAUUSD+_5_1_LONG_1744248600_406",
+          "W33_XAUUSD+_5_1_LONG_1744679400_427",
+          "W33_XAUUSD+_5_1_LONG_1745245800_445",
+          "W33_XAUUSD+_5_1_LONG_1745430000_461",
+          "W33_XAUUSD+_5_1_LONG_1745456400_464",
+          "W33_XAUUSD+_5_1_LONG_1745915700_487",
+          "W33_XAUUSD+_5_1_LONG_1746181500_500",
+          "W33_XAUUSD+_5_1_LONG_1746223200_503",
+          "W33_XAUUSD+_5_1_LONG_1746710400_524",
+          "W33_XAUUSD+_5_1_LONG_1747016700_536",
+          "W33_XAUUSD+_5_1_LONG_1747114500_545",
+          "W33_XAUUSD+_5_1_LONG_1747662600_565",
+          "W33_XAUUSD+_5_1_LONG_1747748700_570",
+          "W33_XAUUSD+_5_1_LONG_1747816800_575",
+          "W33_XAUUSD+_5_1_LONG_1748493900_601",
+          "W33_XAUUSD+_5_1_LONG_1749114600_622",
+          "W33_XAUUSD+_5_1_LONG_1749487500_629",
+          "W33_XAUUSD+_5_1_LONG_1750696200_677",
+          "W33_XAUUSD+_5_1_LONG_1750870800_686",
+          "W33_XAUUSD+_5_1_LONG_1751318100_713",
+          "W33_XAUUSD+_5_1_LONG_1751453100_721",
+          "W33_XAUUSD+_5_1_LONG_1752000300_743",
+          "W33_XAUUSD+_5_1_LONG_1753409100_804",
+          "W33_XAUUSD+_5_1_LONG_1754575800_841",
+          "W33_XAUUSD+_5_1_LONG_1754599200_843",
+          "W33_XAUUSD+_5_1_LONG_1755296700_881",
+          "W33_XAUUSD+_5_1_LONG_1755669900_898",
+          "W33_XAUUSD+_5_1_LONG_1756125600_915",
+          "W33_XAUUSD+_5_1_LONG_1756261200_923",
+          "W33_XAUUSD+_5_1_LONG_1756408200_931",
+          "W33_XAUUSD+_5_1_LONG_1756477800_934",
+          "W33_XAUUSD+_5_1_LONG_1756779600_936",
+          "W33_XAUUSD+_5_1_LONG_1756914900_940",
+          "W33_XAUUSD+_5_1_LONG_1758021000_984",
+          "W33_XAUUSD+_5_1_LONG_1758724200_1019",
+          "W33_XAUUSD+_5_1_LONG_1758755100_1020",
+          "W33_XAUUSD+_5_1_LONG_1758823800_1023",
+          "W33_XAUUSD+_5_1_LONG_1758886200_1029",
+          "W33_XAUUSD+_5_1_LONG_1759171200_1034",
+          "W33_XAUUSD+_5_1_LONG_1759474800_1059",
+          "W33_XAUUSD+_5_1_LONG_1759743900_1067",
+          "W33_XAUUSD+_5_1_LONG_1759780800_1070",
+          "W33_XAUUSD+_5_1_LONG_1760128500_1086",
+          "W33_XAUUSD+_5_1_LONG_1760336700_1088",
+          "W33_XAUUSD+_5_1_LONG_1760436900_1089",
+          "W33_XAUUSD+_5_1_LONG_1760500800_1094",
+          "W33_XAUUSD+_5_1_LONG_1760533500_1096",
+          "W33_XAUUSD+_5_1_LONG_1760733600_1109",
+          "W33_XAUUSD+_5_1_LONG_1761658200_1146",
+          "W33_XAUUSD+_5_1_LONG_1761668100_1147",
+          "W33_XAUUSD+_5_1_LONG_1761807300_1157",
+          "W33_XAUUSD+_5_1_LONG_1763092200_1208",
+          "W33_XAUUSD+_5_1_LONG_1763113500_1209",
+          "W33_XAUUSD+_5_1_LONG_1763466600_1220",
+          "W33_XAUUSD+_5_1_LONG_1763946000_1240",
+          "W33_XAUUSD+_5_1_LONG_1763962200_1242",
+          "W33_XAUUSD+_5_1_LONG_1764076200_1251",
+          "W33_XAUUSD+_5_1_LONG_1764617100_1272",
+          "W33_XAUUSD+_5_1_LONG_1764730500_1275",
+          "W33_XAUUSD+_5_1_LONG_1764861900_1286",
+          "W33_XAUUSD+_5_1_LONG_1764869400_1287",
+          "W33_XAUUSD+_5_1_LONG_1765273800_1294",
+          "W33_XAUUSD+_5_1_LONG_1765574400_1312",
+          "W33_XAUUSD+_5_1_LONG_1765778700_1315",
+          "W33_XAUUSD+_5_1_LONG_1766140200_1339",
+          "W33_XAUUSD+_5_1_LONG_1766464200_1344",
+          "W33_XAUUSD+_5_1_LONG_1766725800_1350",
+          "W33_XAUUSD+_5_1_LONG_1767066000_1365",
+          "W33_XAUUSD+_5_1_SHORT_1736341200_29",
+          "W33_XAUUSD+_5_1_SHORT_1736517600_39",
+          "W33_XAUUSD+_5_1_SHORT_1736790600_44",
+          "W33_XAUUSD+_5_1_SHORT_1737741300_91",
+          "W33_XAUUSD+_5_1_SHORT_1739248500_154",
+          "W33_XAUUSD+_5_1_SHORT_1739524800_170",
+          "W33_XAUUSD+_5_1_SHORT_1739847600_181",
+          "W33_XAUUSD+_5_1_SHORT_1739993400_193",
+          "W33_XAUUSD+_5_1_SHORT_1740376200_210",
+          "W33_XAUUSD+_5_1_SHORT_1740414000_215",
+          "W33_XAUUSD+_5_1_SHORT_1740987000_240",
+          "W33_XAUUSD+_5_1_SHORT_1741173300_248",
+          "W33_XAUUSD+_5_1_SHORT_1741215600_251",
+          "W33_XAUUSD+_5_1_SHORT_1741603500_265",
+          "W33_XAUUSD+_5_1_SHORT_1741655400_270",
+          "W33_XAUUSD+_5_1_SHORT_1741879200_289",
+          "W33_XAUUSD+_5_1_SHORT_1741937100_292",
+          "W33_XAUUSD+_5_1_SHORT_1742458800_313",
+          "W33_XAUUSD+_5_1_SHORT_1742499000_315",
+          "W33_XAUUSD+_5_1_SHORT_1742933400_334",
+          "W33_XAUUSD+_5_1_SHORT_1743193500_349",
+          "W33_XAUUSD+_5_1_SHORT_1743436800_355",
+          "W33_XAUUSD+_5_1_SHORT_1744136400_394",
+          "W33_XAUUSD+_5_1_SHORT_1744230000_405",
+          "W33_XAUUSD+_5_1_SHORT_1744592400_419",
+          "W33_XAUUSD+_5_1_SHORT_1744644000_424",
+          "W33_XAUUSD+_5_1_SHORT_1745345100_454",
+          "W33_XAUUSD+_5_1_SHORT_1745396700_458",
+          "W33_XAUUSD+_5_1_SHORT_1745497500_467",
+          "W33_XAUUSD+_5_1_SHORT_1745603400_476",
+          "W33_XAUUSD+_5_1_SHORT_1745829300_480",
+          "W33_XAUUSD+_5_1_SHORT_1745839800_482",
+          "W33_XAUUSD+_5_1_SHORT_1745984700_491",
+          "W33_XAUUSD+_5_1_SHORT_1747034700_538",
+          "W33_XAUUSD+_5_1_SHORT_1747627200_564",
+          "W33_XAUUSD+_5_1_SHORT_1747716900_569",
+          "W33_XAUUSD+_5_1_SHORT_1747945500_579",
+          "W33_XAUUSD+_5_1_SHORT_1748328900_591",
+          "W33_XAUUSD+_5_1_SHORT_1749243900_626",
+          "W33_XAUUSD+_5_1_SHORT_1750084200_654",
+          "W33_XAUUSD+_5_1_SHORT_1750748400_678",
+          "W33_XAUUSD+_5_1_SHORT_1750939200_693",
+          "W33_XAUUSD+_5_1_SHORT_1751401200_718",
+          "W33_XAUUSD+_5_1_SHORT_1751465700_722",
+          "W33_XAUUSD+_5_1_SHORT_1752730800_777",
+          "W33_XAUUSD+_5_1_SHORT_1753769100_812",
+          "W33_XAUUSD+_5_1_SHORT_1753794300_815",
+          "W33_XAUUSD+_5_1_SHORT_1754933100_860",
+          "W33_XAUUSD+_5_1_SHORT_1755107100_867",
+          "W33_XAUUSD+_5_1_SHORT_1755514200_884",
+          "W33_XAUUSD+_5_1_SHORT_1755630600_895",
+          "W33_XAUUSD+_5_1_SHORT_1756105500_914",
+          "W33_XAUUSD+_5_1_SHORT_1756298700_926",
+          "W33_XAUUSD+_5_1_SHORT_1756959300_942",
+          "W33_XAUUSD+_5_1_SHORT_1757047800_945",
+          "W33_XAUUSD+_5_1_SHORT_1758687600_1016",
+          "W33_XAUUSD+_5_1_SHORT_1758814200_1022",
+          "W33_XAUUSD+_5_1_SHORT_1758838800_1024",
+          "W33_XAUUSD+_5_1_SHORT_1759194900_1036",
+          "W33_XAUUSD+_5_1_SHORT_1759518900_1064",
+          "W33_XAUUSD+_5_1_SHORT_1759532100_1066",
+          "W33_XAUUSD+_5_1_SHORT_1760027400_1082",
+          "W33_XAUUSD+_5_1_SHORT_1761203100_1131",
+          "W33_XAUUSD+_5_1_SHORT_1761911400_1161",
+          "W33_XAUUSD+_5_1_SHORT_1762266000_1171",
+          "W33_XAUUSD+_5_1_SHORT_1763484600_1222",
+          "W33_XAUUSD+_5_1_SHORT_1763574300_1227",
+          "W33_XAUUSD+_5_1_SHORT_1763587200_1228",
+          "W33_XAUUSD+_5_1_SHORT_1763700600_1237",
+          "W33_XAUUSD+_5_1_SHORT_1764050400_1250",
+          "W33_XAUUSD+_5_1_SHORT_1764171600_1255",
+          "W33_XAUUSD+_5_1_SHORT_1764565800_1267",
+          "W33_XAUUSD+_5_1_SHORT_1764881400_1288",
+          "W33_XAUUSD+_5_1_SHORT_1765260000_1293",
+          "W33_XAUUSD+_5_1_SHORT_1765486500_1305",
+          "W33_XAUUSD+_5_1_SHORT_1765502400_1306",
+          "W33_XAUUSD+_5_1_SHORT_1765559700_1310",
+          "W33_XAUUSD+_5_1_SHORT_1765789200_1317",
+          "W33_XAUUSD+_5_1_SHORT_1766109900_1334",
+          "W33_XAUUSD+_5_1_SHORT_1766579400_1348"
+        ]
+      },
+      "LOSS_TO_LOSS": {
+        "n": 143,
+        "delta_cash": -580.06,
+        "delta_r": 0.00012309149188074477,
+        "setup_ids": [
+          "W33_XAUUSD+_5_1_LONG_1736320500_26",
+          "W33_XAUUSD+_5_1_LONG_1737040200_57",
+          "W33_XAUUSD+_5_1_LONG_1737085800_60",
+          "W33_XAUUSD+_5_1_LONG_1737389100_71",
+          "W33_XAUUSD+_5_1_LONG_1738314600_112",
+          "W33_XAUUSD+_5_1_LONG_1738781400_133",
+          "W33_XAUUSD+_5_1_LONG_1739204700_151",
+          "W33_XAUUSD+_5_1_LONG_1739911500_187",
+          "W33_XAUUSD+_5_1_LONG_1740436800_216",
+          "W33_XAUUSD+_5_1_LONG_1741183800_249",
+          "W33_XAUUSD+_5_1_LONG_1741645200_269",
+          "W33_XAUUSD+_5_1_LONG_1742333400_307",
+          "W33_XAUUSD+_5_1_LONG_1742857500_329",
+          "W33_XAUUSD+_5_1_LONG_1742883000_330",
+          "W33_XAUUSD+_5_1_LONG_1742917800_333",
+          "W33_XAUUSD+_5_1_LONG_1743199200_350",
+          "W33_XAUUSD+_5_1_LONG_1743442200_356",
+          "W33_XAUUSD+_5_1_LONG_1743697800_377",
+          "W33_XAUUSD+_5_1_LONG_1743722700_378",
+          "W33_XAUUSD+_5_1_LONG_1744260300_408",
+          "W33_XAUUSD+_5_1_LONG_1744604400_420",
+          "W33_XAUUSD+_5_1_LONG_1744631700_423",
+          "W33_XAUUSD+_5_1_LONG_1744822500_438",
+          "W33_XAUUSD+_5_1_LONG_1744847100_439",
+          "W33_XAUUSD+_5_1_LONG_1745259600_446",
+          "W33_XAUUSD+_5_1_LONG_1745836500_481",
+          "W33_XAUUSD+_5_1_LONG_1745947500_488",
+          "W33_XAUUSD+_5_1_LONG_1746112800_496",
+          "W33_XAUUSD+_5_1_LONG_1746195300_501",
+          "W33_XAUUSD+_5_1_LONG_1746737700_527",
+          "W33_XAUUSD+_5_1_LONG_1746822600_533",
+          "W33_XAUUSD+_5_1_LONG_1747086300_541",
+          "W33_XAUUSD+_5_1_LONG_1747211700_549",
+          "W33_XAUUSD+_5_1_LONG_1747347600_557",
+          "W33_XAUUSD+_5_1_LONG_1748634900_609",
+          "W33_XAUUSD+_5_1_LONG_1749606000_637",
+          "W33_XAUUSD+_5_1_LONG_1749620400_641",
+          "W33_XAUUSD+_5_1_LONG_1750225200_661",
+          "W33_XAUUSD+_5_1_LONG_1750655100_674",
+          "W33_XAUUSD+_5_1_LONG_1750926600_692",
+          "W33_XAUUSD+_5_1_LONG_1750963800_699",
+          "W33_XAUUSD+_5_1_LONG_1751024700_702",
+          "W33_XAUUSD+_5_1_LONG_1751636700_734",
+          "W33_XAUUSD+_5_1_LONG_1752584100_766",
+          "W33_XAUUSD+_5_1_LONG_1753374600_801",
+          "W33_XAUUSD+_5_1_LONG_1753990800_824",
+          "W33_XAUUSD+_5_1_LONG_1754528400_839",
+          "W33_XAUUSD+_5_1_LONG_1754618100_845",
+          "W33_XAUUSD+_5_1_LONG_1754629800_846",
+          "W33_XAUUSD+_5_1_LONG_1755201900_875",
+          "W33_XAUUSD+_5_1_LONG_1755582600_889",
+          "W33_XAUUSD+_5_1_LONG_1755597900_893",
+          "W33_XAUUSD+_5_1_LONG_1755797400_907",
+          "W33_XAUUSD+_5_1_LONG_1756359600_929",
+          "W33_XAUUSD+_5_1_LONG_1756443600_933",
+          "W33_XAUUSD+_5_1_LONG_1757443200_958",
+          "W33_XAUUSD+_5_1_LONG_1757588100_971",
+          "W33_XAUUSD+_5_1_LONG_1758034200_986",
+          "W33_XAUUSD+_5_1_LONG_1758502800_1004",
+          "W33_XAUUSD+_5_1_LONG_1758804300_1021",
+          "W33_XAUUSD+_5_1_LONG_1760470500_1091",
+          "W33_XAUUSD+_5_1_LONG_1761252900_1135",
+          "W33_XAUUSD+_5_1_LONG_1761551400_1143",
+          "W33_XAUUSD+_5_1_LONG_1761750600_1151",
+          "W33_XAUUSD+_5_1_LONG_1761921600_1162",
+          "W33_XAUUSD+_5_1_LONG_1762202400_1169",
+          "W33_XAUUSD+_5_1_LONG_1762206600_1170",
+          "W33_XAUUSD+_5_1_LONG_1762435800_1180",
+          "W33_XAUUSD+_5_1_LONG_1762496400_1185",
+          "W33_XAUUSD+_5_1_LONG_1762556100_1189",
+          "W33_XAUUSD+_5_1_LONG_1763041200_1207",
+          "W33_XAUUSD+_5_1_LONG_1763406000_1213",
+          "W33_XAUUSD+_5_1_LONG_1763526900_1225",
+          "W33_XAUUSD+_5_1_LONG_1763636100_1232",
+          "W33_XAUUSD+_5_1_LONG_1764783000_1277",
+          "W33_XAUUSD+_5_1_LONG_1764813900_1282",
+          "W33_XAUUSD+_5_1_LONG_1764826800_1283",
+          "W33_XAUUSD+_5_1_LONG_1765446000_1301",
+          "W33_XAUUSD+_5_1_LONG_1765793400_1318",
+          "W33_XAUUSD+_5_1_LONG_1766046600_1329",
+          "W33_XAUUSD+_5_1_LONG_1766121900_1335",
+          "W33_XAUUSD+_5_1_LONG_1766989800_1357",
+          "W33_XAUUSD+_5_1_SHORT_1735804800_3",
+          "W33_XAUUSD+_5_1_SHORT_1736177100_15",
+          "W33_XAUUSD+_5_1_SHORT_1736364000_31",
+          "W33_XAUUSD+_5_1_SHORT_1736923200_53",
+          "W33_XAUUSD+_5_1_SHORT_1737035700_56",
+          "W33_XAUUSD+_5_1_SHORT_1737106800_61",
+          "W33_XAUUSD+_5_1_SHORT_1737140400_66",
+          "W33_XAUUSD+_5_1_SHORT_1737669300_85",
+          "W33_XAUUSD+_5_1_SHORT_1738152900_102",
+          "W33_XAUUSD+_5_1_SHORT_1738180800_104",
+          "W33_XAUUSD+_5_1_SHORT_1738672200_121",
+          "W33_XAUUSD+_5_1_SHORT_1738738500_129",
+          "W33_XAUUSD+_5_1_SHORT_1738778700_132",
+          "W33_XAUUSD+_5_1_SHORT_1739263200_156",
+          "W33_XAUUSD+_5_1_SHORT_1740132000_206",
+          "W33_XAUUSD+_5_1_SHORT_1740503700_222",
+          "W33_XAUUSD+_5_1_SHORT_1740573900_227",
+          "W33_XAUUSD+_5_1_SHORT_1740674100_232",
+          "W33_XAUUSD+_5_1_SHORT_1741149000_246",
+          "W33_XAUUSD+_5_1_SHORT_1741312800_255",
+          "W33_XAUUSD+_5_1_SHORT_1741594500_263",
+          "W33_XAUUSD+_5_1_SHORT_1741612500_267",
+          "W33_XAUUSD+_5_1_SHORT_1741674300_272",
+          "W33_XAUUSD+_5_1_SHORT_1741734600_279",
+          "W33_XAUUSD+_5_1_SHORT_1742181300_296",
+          "W33_XAUUSD+_5_1_SHORT_1742989500_336",
+          "W33_XAUUSD+_5_1_SHORT_1743012000_337",
+          "W33_XAUUSD+_5_1_SHORT_1743551100_366",
+          "W33_XAUUSD+_5_1_SHORT_1744003800_383",
+          "W33_XAUUSD+_5_1_SHORT_1744028100_385",
+          "W33_XAUUSD+_5_1_SHORT_1744740000_431",
+          "W33_XAUUSD+_5_1_SHORT_1745274300_449",
+          "W33_XAUUSD+_5_1_SHORT_1745510400_468",
+          "W33_XAUUSD+_5_1_SHORT_1745813400_478",
+          "W33_XAUUSD+_5_1_SHORT_1748888700_612",
+          "W33_XAUUSD+_5_1_SHORT_1748991000_617",
+          "W33_XAUUSD+_5_1_SHORT_1749062100_620",
+          "W33_XAUUSD+_5_1_SHORT_1750834800_683",
+          "W33_XAUUSD+_5_1_SHORT_1752112800_747",
+          "W33_XAUUSD+_5_1_SHORT_1752261000_756",
+          "W33_XAUUSD+_5_1_SHORT_1753059600_788",
+          "W33_XAUUSD+_5_1_SHORT_1753695000_809",
+          "W33_XAUUSD+_5_1_SHORT_1753954800_823",
+          "W33_XAUUSD+_5_1_SHORT_1754972400_862",
+          "W33_XAUUSD+_5_1_SHORT_1755257100_878",
+          "W33_XAUUSD+_5_1_SHORT_1755552900_886",
+          "W33_XAUUSD+_5_1_SHORT_1755601800_894",
+          "W33_XAUUSD+_5_1_SHORT_1756312200_927",
+          "W33_XAUUSD+_5_1_SHORT_1757454000_959",
+          "W33_XAUUSD+_5_1_SHORT_1757607300_973",
+          "W33_XAUUSD+_5_1_SHORT_1758852600_1025",
+          "W33_XAUUSD+_5_1_SHORT_1759176900_1035",
+          "W33_XAUUSD+_5_1_SHORT_1759255500_1042",
+          "W33_XAUUSD+_5_1_SHORT_1759493700_1061",
+          "W33_XAUUSD+_5_1_SHORT_1759870800_1075",
+          "W33_XAUUSD+_5_1_SHORT_1761328200_1141",
+          "W33_XAUUSD+_5_1_SHORT_1762314600_1175",
+          "W33_XAUUSD+_5_1_SHORT_1763003100_1204",
+          "W33_XAUUSD+_5_1_SHORT_1764321600_1264",
+          "W33_XAUUSD+_5_1_SHORT_1764615300_1271",
+          "W33_XAUUSD+_5_1_SHORT_1767047700_1363"
+        ]
+      },
+      "LOSS_TO_WIN": {
+        "n": 33,
+        "delta_cash": 1943.69,
+        "delta_r": 47.39720462343639,
+        "setup_ids": [
+          "W33_XAUUSD+_5_1_LONG_1738165800_103",
+          "W33_XAUUSD+_5_1_LONG_1738265400_108",
+          "W33_XAUUSD+_5_1_LONG_1738735800_128",
+          "W33_XAUUSD+_5_1_LONG_1738932900_145",
+          "W33_XAUUSD+_5_1_LONG_1742567700_321",
+          "W33_XAUUSD+_5_1_LONG_1743169800_347",
+          "W33_XAUUSD+_5_1_LONG_1745826300_479",
+          "W33_XAUUSD+_5_1_LONG_1748264400_588",
+          "W33_XAUUSD+_5_1_LONG_1752663600_771",
+          "W33_XAUUSD+_5_1_LONG_1758063900_990",
+          "W33_XAUUSD+_5_1_LONG_1759135800_1032",
+          "W33_XAUUSD+_5_1_LONG_1761233400_1133",
+          "W33_XAUUSD+_5_1_LONG_1764225000_1259",
+          "W33_XAUUSD+_5_1_SHORT_1736314500_25",
+          "W33_XAUUSD+_5_1_SHORT_1736854500_49",
+          "W33_XAUUSD+_5_1_SHORT_1740966300_239",
+          "W33_XAUUSD+_5_1_SHORT_1742266200_302",
+          "W33_XAUUSD+_5_1_SHORT_1742855100_328",
+          "W33_XAUUSD+_5_1_SHORT_1743033300_340",
+          "W33_XAUUSD+_5_1_SHORT_1743625200_372",
+          "W33_XAUUSD+_5_1_SHORT_1746510000_513",
+          "W33_XAUUSD+_5_1_SHORT_1746541500_516",
+          "W33_XAUUSD+_5_1_SHORT_1746587700_517",
+          "W33_XAUUSD+_5_1_SHORT_1746734400_526",
+          "W33_XAUUSD+_5_1_SHORT_1748017800_581",
+          "W33_XAUUSD+_5_1_SHORT_1748280300_590",
+          "W33_XAUUSD+_5_1_SHORT_1752492300_760",
+          "W33_XAUUSD+_5_1_SHORT_1752571200_763",
+          "W33_XAUUSD+_5_1_SHORT_1754428500_833",
+          "W33_XAUUSD+_5_1_SHORT_1755159600_871",
+          "W33_XAUUSD+_5_1_SHORT_1759924500_1078",
+          "W33_XAUUSD+_5_1_SHORT_1760559000_1099",
+          "W33_XAUUSD+_5_1_SHORT_1763038500_1206"
+        ]
+      }
+    }
+  },
+  "accounting_checks": 7648,
+  "accounting_errors": [],
+  "daytrade_reason_delimiter_repairs": {
+    "cap_off": 347,
+    "cap_on": 347
+  },
+  "limitations": [
+    "Historical OFF economic reproduction failed; do not promote or call this a validated improvement.",
+    "Current native recorded costs reflect this test symbol environment; historical swap schedule fidelity is not established.",
+    "2025 was already viewed and is not new out of sample.",
+    "Closed-trade drawdown does not measure intratrade equity or margin drawdown.",
+    "No new optimization, threshold rescue, or MT5 rerun performed."
+  ],
+  "input_sha256": {
+    "\\\\?\\C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\optimization\\wave33_w1_cap_2025\\20261105_003849_UTC_3f62e74e\\quarantine\\cap_off\\source\\w33cap_20261105_003849_417b1d_XAUUSD+_2F85266843B787AA_0_raw_deals.csv": "c7fb238ee70237b7868f5b20fa442307caaa66f1d4be6064b2080858c19f98fc",
+    "\\\\?\\C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\optimization\\wave33_w1_cap_2025\\20261105_003849_UTC_3f62e74e\\quarantine\\cap_off\\source\\w33cap_20261105_003849_417b1d_XAUUSD+_2F85266843B787AA_0_config.csv": "f635cfd89391ab2d556655adf6079e76c0adc96cc0c4e56d1e40de931deb2736",
+    "\\\\?\\C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\optimization\\wave33_w1_cap_2025\\20261105_003849_UTC_3f62e74e\\quarantine\\cap_off\\source\\w33cap_20261105_003849_417b1d_XAUUSD+_2F85266843B787AA_0_events.csv": "9066e9bfc924fcb0dc4568584648047e048e8ade5d716c8aeaef3e5253a2db01",
+    "\\\\?\\C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\optimization\\wave33_w1_cap_2025\\20261105_003849_UTC_3f62e74e\\quarantine\\cap_off\\source\\w33cap_20261105_003849_417b1d_XAUUSD+_2F85266843B787AA_0_daytrade.csv": "2168975cfcb75b603dde04d992af5e1d152f0288a78d2e0cdd72f8a3245ab7bc",
+    "\\\\?\\C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\optimization\\wave33_w1_cap_2025\\20261105_003849_UTC_3f62e74e\\quarantine\\cap_on\\source\\w33cap_20261105_003849_417b1d_XAUUSD+_19FC9F93F7D95A9B_0_raw_deals.csv": "053e8af48ab4a00ffb0464d30dd879abfc6141c03263086c770b9633632ec478",
+    "\\\\?\\C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\optimization\\wave33_w1_cap_2025\\20261105_003849_UTC_3f62e74e\\quarantine\\cap_on\\source\\w33cap_20261105_003849_417b1d_XAUUSD+_19FC9F93F7D95A9B_0_config.csv": "2dc5248532a4d171a33214527abdc718772febcb5fee89b49c47d9245e15284e",
+    "\\\\?\\C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\optimization\\wave33_w1_cap_2025\\20261105_003849_UTC_3f62e74e\\quarantine\\cap_on\\source\\w33cap_20261105_003849_417b1d_XAUUSD+_19FC9F93F7D95A9B_0_events.csv": "498ef9e2a5a39a8e522c01a6f671d2a99fdafb3c63845c61dff6f7cbaf36e1d4",
+    "\\\\?\\C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\optimization\\wave33_w1_cap_2025\\20261105_003849_UTC_3f62e74e\\quarantine\\cap_on\\source\\w33cap_20261105_003849_417b1d_XAUUSD+_19FC9F93F7D95A9B_0_daytrade.csv": "946ae8373de4813b09d9d48436572928a3268b77499b48e54c09cf095ac04ebf",
+    "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\optimization\\wave33_rr_2025\\20261031_092044_UTC_bcc2fa24\\rr1_0\\source\\w33rr_20261031_092044_6c5b35_XAUUSD+_998E35BB95A6B7C9_0_raw_deals.csv": "e4f8ac89b3886cbb055f0e19f9ff673b88e484268ae9985a0342f8abe6b1123d"
+  }
+}

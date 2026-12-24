@@ -1,0 +1,14 @@
+{
+  "recorded_at_utc": "2026-11-04T12:00:54.734020+00:00",
+  "status": "PASS_PRELAUNCH_WITH_NATIVE_PENDING",
+  "reviewer": "independent cap_only_design_review agent",
+  "reviewed_files_sha256": {
+    "mql/Experts/Wave33Wave1CapVerifier.mq5": "21ef5daf23072ff4ab883bf83794f18d2af6865fd5b1ac9dc2a5f434b32af45e",
+    "mql/Include/Wave33Visual/Wave1Cap.mqh": "6a7d7f1ab90b93d94f63748f6df7c43f3c0d16d75dc8ed062858cfacb1aa879d",
+    "mql/Include/Wave33Visual/Wave1CapExecution.mqh": "14d52cb6b9ab738ad9629b2f09de0df7fe9e6f946343a3139dc17b71fad48880",
+    "mql/Include/Wave33Visual/Wave1CapTests.mqh": "4301a7addbf0d95208235aa3c098bcaa014ba90e87e4a4ea2de0c9a10a2a266d"
+  },
+  "material_unresolved_code_issues": [],
+  "tester_executed_by_reviewer": false,
+  "scope": "Read-only source review. OFF economic parity and ON execution invariants remain native-pending."
+}

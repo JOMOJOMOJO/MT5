@@ -1,0 +1,675 @@
+{
+  "recorded_at_utc": "2026-11-05T06:04:03.845756+00:00",
+  "status": "FAIL_CONTROL_ECONOMIC_REPRODUCTION",
+  "engineering_status": "PASS_WITH_EVIDENCE_LIMITATIONS",
+  "check_evaluations": 13221,
+  "check_families": {
+    "full two-condition design fixed": 1,
+    "gate preserved blocked state": 1,
+    "frozen deployment manifest": 1,
+    "frozen source/artifact unchanged": 72,
+    "current source/artifact unchanged": 72,
+    "old asset unchanged": 211,
+    "quarantined evidence sha": 39,
+    "native optimization completed both passes": 1,
+    "no user stop in retry journals": 1,
+    "exact two local completed native tasks": 1,
+    "two native init helper suites": 2,
+    "one quarantined source": 13,
+    "old/off deal counts347 positions": 1,
+    "old/off setup universe equal": 1,
+    "control entry/exit identity time price reason": 694,
+    "prior RR1 native economic reproduction": 1,
+    "config unique key": 520,
+    "native version/cap input identity": 2,
+    "known static native contract fields equal": 2,
+    "other policy inactive": 20,
+    "frozen max hold24h": 2,
+    "full annual native bars equal original": 4,
+    "cap sidecar24 fields": 2,
+    "all347 fills confirmed/exited native": 2,
+    "complete native volume no censoring": 694,
+    "one native setup attribution": 694,
+    "positive initial risk cash recorded at fill": 694,
+    "single order freeze and fill evidence": 694,
+    "actual fill snapshot target and SL": 694,
+    "sidecar initial risk agrees with native fill ledger": 694,
+    "native target confirmed as rule": 694,
+    "execution original SL and risk cash retained": 2082,
+    "cap peak known by order": 347,
+    "cap source identity equals order": 347,
+    "inward nearest tick buffer geometry": 347,
+    "effective buffer field": 347,
+    "frozen source/target/SL immutable": 1414,
+    "selected target never extends base": 1414,
+    "broker confirmed selected cap": 347,
+    "market close request volume snapshot not already closed": 26,
+    "eventual native exit beyond requested target": 26
+  },
+  "errors": [
+    {
+      "check": "prior RR1 native economic reproduction",
+      "detail": {
+        "changed_rows": 17,
+        "changed_fields": {
+          "swap": 11,
+          "volume": 6,
+          "commission": 3,
+          "profit": 3
+        }
+      },
+      "gate": "control_economic_reproduction"
+    }
+  ],
+  "frozen_artifacts_checked": 72,
+  "old_assets_unchanged": 211,
+  "quarantine_manifest_checked": 39,
+  "native_init_markers": {
+    "WAVE1_CAP_TEST_SUMMARY": [
+      [
+        "46",
+        "0"
+      ],
+      [
+        "46",
+        "0"
+      ]
+    ],
+    "REWARD_RATIO_TEST_SUMMARY": [
+      [
+        "54",
+        "0"
+      ],
+      [
+        "54",
+        "0"
+      ]
+    ]
+  },
+  "arms": {
+    "cap_off": {
+      "native_contract": {
+        "terminal_build": "6230",
+        "point": "0.01",
+        "tick_size": "0.01",
+        "contract_size": "100.0",
+        "volume_min": "0.01",
+        "volume_step": "0.01",
+        "symbol_calc_mode": "2",
+        "account_currency": "USD",
+        "symbol_currency_profit": "USD",
+        "stops_level": "20",
+        "freeze_level": "0"
+      },
+      "bars": {
+        "lower_bars": {
+          "sha256": "70316f83d4630e5cf3452816a2143e0bd888045c7037899cc37cf4b255d87f1a",
+          "bytes": 50572724
+        },
+        "upper_bars": {
+          "sha256": "9bbb056b53afe693057a9480ba580f1658106c72036f29ea12352ab20dc4b8af",
+          "bytes": 10130751
+        }
+      },
+      "positions": 347,
+      "deal_rows": 694,
+      "closed_volume_all": true,
+      "cap_phase_counts": {
+        "ORDER_OFF": 348,
+        "FILL_OFF": 347
+      },
+      "applied_caps_among_filled": 0,
+      "fill_crossed_row_counts": {},
+      "close_requests": 0,
+      "target_anomaly_events": [],
+      "target_anomaly_reasons": {},
+      "skip_reason_counts": {
+        "WAVE1_ROOM_TOO_SMALL": 123,
+        "ACTIVE_SETUP_SAME_DIRECTION": 48,
+        "ORDER_SEND 10018 Market closed": 1
+      },
+      "recorded_swap_contract_fields": []
+    },
+    "cap_on": {
+      "native_contract": {
+        "terminal_build": "6230",
+        "point": "0.01",
+        "tick_size": "0.01",
+        "contract_size": "100.0",
+        "volume_min": "0.01",
+        "volume_step": "0.01",
+        "symbol_calc_mode": "2",
+        "account_currency": "USD",
+        "symbol_currency_profit": "USD",
+        "stops_level": "20",
+        "freeze_level": "0"
+      },
+      "bars": {
+        "lower_bars": {
+          "sha256": "70316f83d4630e5cf3452816a2143e0bd888045c7037899cc37cf4b255d87f1a",
+          "bytes": 50572724
+        },
+        "upper_bars": {
+          "sha256": "9bbb056b53afe693057a9480ba580f1658106c72036f29ea12352ab20dc4b8af",
+          "bytes": 10130751
+        }
+      },
+      "positions": 347,
+      "deal_rows": 694,
+      "closed_volume_all": true,
+      "cap_phase_counts": {
+        "PLAN": 435,
+        "ORDER_FREEZE": 348,
+        "FILL_SNAPSHOT": 347,
+        "FILL_TARGET": 347,
+        "CONFIRMED": 347,
+        "PLAN_REJECT": 37,
+        "CLOSE_REQUEST": 26
+      },
+      "applied_caps_among_filled": 190,
+      "fill_crossed_row_counts": {
+        "false": 1414
+      },
+      "close_requests": 26,
+      "target_anomaly_events": [
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1742424600_312",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1742424600_312",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1742424600_312",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1742424600_312",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1742424600_312",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1742424600_312",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1742424600_312",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1742424600_312",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1742424600_312",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1742424600_312",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1742424600_312",
+          "reason": "Market closed"
+        },
+        {
+          "event_type": "FIXED_TP_REBASE_REJECTED",
+          "setup_id": "W33_XAUUSD+_5_1_LONG_1742424600_312",
+          "reason": "Market closed"
+        }
+      ],
+      "target_anomaly_reasons": {
+        "Market closed": 26
+      },
+      "skip_reason_counts": {
+        "WAVE1_ROOM_TOO_SMALL": 87,
+        "ACTIVE_SETUP_SAME_DIRECTION": 44,
+        "W1_CAP_NOT_PROFITABLE_AT_ORDER": 37,
+        "ORDER_SEND 10018 Market closed": 1
+      },
+      "recorded_swap_contract_fields": []
+    }
+  },
+  "control_reproduction": {
+    "rows": 694,
+    "changed_deal_rows": 17,
+    "changed_fields": {
+      "swap": 11,
+      "volume": 6,
+      "commission": 3,
+      "profit": 3
+    },
+    "differences": [
+      {
+        "deal_ticket": "41",
+        "setup_id": "W33_XAUUSD+_5_1_SHORT_1737669300_85",
+        "entry": "DEAL_ENTRY_OUT",
+        "differences": {
+          "swap": [
+            "10.6000000000",
+            "8.2800000000"
+          ]
+        }
+      },
+      {
+        "deal_ticket": "57",
+        "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+        "entry": "DEAL_ENTRY_OUT",
+        "differences": {
+          "swap": [
+            "-9.1400000000",
+            "-8.9000000000"
+          ]
+        }
+      },
+      {
+        "deal_ticket": "123",
+        "setup_id": "W33_XAUUSD+_5_1_SHORT_1741215600_251",
+        "entry": "DEAL_ENTRY_OUT",
+        "differences": {
+          "swap": [
+            "29.6100000000",
+            "23.1200000000"
+          ]
+        }
+      },
+      {
+        "deal_ticket": "161",
+        "setup_id": "W33_XAUUSD+_5_1_LONG_1742333400_307",
+        "entry": "DEAL_ENTRY_OUT",
+        "differences": {
+          "swap": [
+            "-20.5600000000",
+            "-20.0300000000"
+          ]
+        }
+      },
+      {
+        "deal_ticket": "163",
+        "setup_id": "W33_XAUUSD+_5_1_LONG_1742424600_312",
+        "entry": "DEAL_ENTRY_OUT",
+        "differences": {
+          "swap": [
+            "-43.4100000000",
+            "-42.2800000000"
+          ]
+        }
+      },
+      {
+        "deal_ticket": "188",
+        "setup_id": "W33_XAUUSD+_5_1_SHORT_1743033300_340",
+        "entry": "DEAL_ENTRY_IN",
+        "differences": {
+          "volume": [
+            "0.23000000",
+            "0.22000000"
+          ],
+          "commission": [
+            "-1.3800000000",
+            "-1.3200000000"
+          ]
+        }
+      },
+      {
+        "deal_ticket": "189",
+        "setup_id": "W33_XAUUSD+_5_1_SHORT_1743033300_340",
+        "entry": "DEAL_ENTRY_OUT",
+        "differences": {
+          "volume": [
+            "0.23000000",
+            "0.22000000"
+          ],
+          "profit": [
+            "-44.6200000000",
+            "-42.6800000000"
+          ]
+        }
+      },
+      {
+        "deal_ticket": "340",
+        "setup_id": "W33_XAUUSD+_5_1_LONG_1749114600_622",
+        "entry": "DEAL_ENTRY_IN",
+        "differences": {
+          "volume": [
+            "0.13000000",
+            "0.12000000"
+          ],
+          "commission": [
+            "-0.7800000000",
+            "-0.7200000000"
+          ]
+        }
+      },
+      {
+        "deal_ticket": "341",
+        "setup_id": "W33_XAUUSD+_5_1_LONG_1749114600_622",
+        "entry": "DEAL_ENTRY_OUT",
+        "differences": {
+          "volume": [
+            "0.13000000",
+            "0.12000000"
+          ],
+          "profit": [
+            "40.5600000000",
+            "37.4400000000"
+          ]
+        }
+      },
+      {
+        "deal_ticket": "398",
+        "setup_id": "W33_XAUUSD+_5_1_SHORT_1753059600_788",
+        "entry": "DEAL_ENTRY_IN",
+        "differences": {
+          "volume": [
+            "0.22000000",
+            "0.21000000"
+          ],
+          "commission": [
+            "-1.3200000000",
+            "-1.2600000000"
+          ]
+        }
+      },
+      {
+        "deal_ticket": "399",
+        "setup_id": "W33_XAUUSD+_5_1_SHORT_1753059600_788",
+        "entry": "DEAL_ENTRY_OUT",
+        "differences": {
+          "volume": [
+            "0.22000000",
+            "0.21000000"
+          ],
+          "profit": [
+            "-41.5800000000",
+            "-39.6900000000"
+          ]
+        }
+      },
+      {
+        "deal_ticket": "401",
+        "setup_id": "W33_XAUUSD+_5_1_LONG_1753374600_801",
+        "entry": "DEAL_ENTRY_OUT",
+        "differences": {
+          "swap": [
+            "-7.6200000000",
+            "-7.4200000000"
+          ]
+        }
+      },
+      {
+        "deal_ticket": "415",
+        "setup_id": "W33_XAUUSD+_5_1_SHORT_1754428500_833",
+        "entry": "DEAL_ENTRY_OUT",
+        "differences": {
+          "swap": [
+            "5.8500000000",
+            "4.5700000000"
+          ]
+        }
+      },
+      {
+        "deal_ticket": "451",
+        "setup_id": "W33_XAUUSD+_5_1_SHORT_1755630600_895",
+        "entry": "DEAL_ENTRY_OUT",
+        "differences": {
+          "swap": [
+            "4.0200000000",
+            "3.1400000000"
+          ]
+        }
+      },
+      {
+        "deal_ticket": "511",
+        "setup_id": "W33_XAUUSD+_5_1_SHORT_1758838800_1024",
+        "entry": "DEAL_ENTRY_OUT",
+        "differences": {
+          "swap": [
+            "5.1200000000",
+            "4.0000000000"
+          ]
+        }
+      },
+      {
+        "deal_ticket": "595",
+        "setup_id": "W33_XAUUSD+_5_1_LONG_1762556100_1189",
+        "entry": "DEAL_ENTRY_OUT",
+        "differences": {
+          "swap": [
+            "-5.3300000000",
+            "-5.1900000000"
+          ]
+        }
+      },
+      {
+        "deal_ticket": "655",
+        "setup_id": "W33_XAUUSD+_5_1_SHORT_1764881400_1288",
+        "entry": "DEAL_ENTRY_OUT",
+        "differences": {
+          "swap": [
+            "4.3900000000",
+            "3.4200000000"
+          ]
+        }
+      }
+    ],
+    "cash_delta_components": {
+      "profit": 0.7099999999999937,
+      "commission": 0.17999999999999994,
+      "swap": -10.820000000000004,
+      "fee": 0.0
+    },
+    "net_cash_difference": -9.93000000000001,
+    "realized_swap_observations": [
+      {
+        "setup_id": "W33_XAUUSD+_5_1_SHORT_1737669300_85",
+        "time_msc": "1737680460005",
+        "entry_volume": 0.29,
+        "old_swap_cash": 10.6,
+        "current_swap_cash": 8.28,
+        "old_realized_swap_per_lot": 36.55172413793104,
+        "current_realized_swap_per_lot": 28.551724137931036
+      },
+      {
+        "setup_id": "W33_XAUUSD+_5_1_LONG_1738363200_116",
+        "time_msc": "1738544461018",
+        "entry_volume": 0.12,
+        "old_swap_cash": -9.14,
+        "current_swap_cash": -8.9,
+        "old_realized_swap_per_lot": -76.16666666666667,
+        "current_realized_swap_per_lot": -74.16666666666667
+      },
+      {
+        "setup_id": "W33_XAUUSD+_5_1_SHORT_1741215600_251",
+        "time_msc": "1741224215036",
+        "entry_volume": 0.27,
+        "old_swap_cash": 29.61,
+        "current_swap_cash": 23.12,
+        "old_realized_swap_per_lot": 109.66666666666666,
+        "current_realized_swap_per_lot": 85.62962962962963
+      },
+      {
+        "setup_id": "W33_XAUUSD+_5_1_LONG_1742333400_307",
+        "time_msc": "1742346664952",
+        "entry_volume": 0.27,
+        "old_swap_cash": -20.56,
+        "current_swap_cash": -20.03,
+        "old_realized_swap_per_lot": -76.14814814814814,
+        "current_realized_swap_per_lot": -74.18518518518519
+      },
+      {
+        "setup_id": "W33_XAUUSD+_5_1_LONG_1742424600_312",
+        "time_msc": "1742432460038",
+        "entry_volume": 0.19,
+        "old_swap_cash": -43.41,
+        "current_swap_cash": -42.28,
+        "old_realized_swap_per_lot": -228.4736842105263,
+        "current_realized_swap_per_lot": -222.5263157894737
+      },
+      {
+        "setup_id": "W33_XAUUSD+_5_1_LONG_1753374600_801",
+        "time_msc": "1753406823380",
+        "entry_volume": 0.1,
+        "old_swap_cash": -7.62,
+        "current_swap_cash": -7.42,
+        "old_realized_swap_per_lot": -76.2,
+        "current_realized_swap_per_lot": -74.19999999999999
+      },
+      {
+        "setup_id": "W33_XAUUSD+_5_1_SHORT_1754428500_833",
+        "time_msc": "1754442078244",
+        "entry_volume": 0.16,
+        "old_swap_cash": 5.85,
+        "current_swap_cash": 4.57,
+        "old_realized_swap_per_lot": 36.5625,
+        "current_realized_swap_per_lot": 28.5625
+      },
+      {
+        "setup_id": "W33_XAUUSD+_5_1_SHORT_1755630600_895",
+        "time_msc": "1755658315295",
+        "entry_volume": 0.11,
+        "old_swap_cash": 4.02,
+        "current_swap_cash": 3.14,
+        "old_realized_swap_per_lot": 36.54545454545454,
+        "current_realized_swap_per_lot": 28.545454545454547
+      },
+      {
+        "setup_id": "W33_XAUUSD+_5_1_SHORT_1758838800_1024",
+        "time_msc": "1758848610863",
+        "entry_volume": 0.14,
+        "old_swap_cash": 5.12,
+        "current_swap_cash": 4.0,
+        "old_realized_swap_per_lot": 36.57142857142857,
+        "current_realized_swap_per_lot": 28.57142857142857
+      },
+      {
+        "setup_id": "W33_XAUUSD+_5_1_LONG_1762556100_1189",
+        "time_msc": "1762736461122",
+        "entry_volume": 0.07,
+        "old_swap_cash": -5.33,
+        "current_swap_cash": -5.19,
+        "old_realized_swap_per_lot": -76.14285714285714,
+        "current_realized_swap_per_lot": -74.14285714285714
+      },
+      {
+        "setup_id": "W33_XAUUSD+_5_1_SHORT_1764881400_1288",
+        "time_msc": "1764898822999",
+        "entry_volume": 0.12,
+        "old_swap_cash": 4.39,
+        "current_swap_cash": 3.42,
+        "old_realized_swap_per_lot": 36.58333333333333,
+        "current_realized_swap_per_lot": 28.5
+      }
+    ],
+    "mechanism": "All control prices/times/reasons match; realized swaps differ first and three later risk-sized volumes differ. Changed costs plausibly propagate through balance-sized lots, but exact historical swap specification was not recorded."
+  },
+  "post_run_symbol_databases": [
+    {
+      "source_database_index": 1,
+      "pre_run_sha256": "3aee137d63904fc7a9f5229067243c84a59b902625cf14ea3d7e2851007948a3",
+      "post_run_sha256": "c2292b3a55792eb34735dca3458b287f8386616fc99e240c572501842521f80e",
+      "same": false
+    },
+    {
+      "source_database_index": 2,
+      "pre_run_sha256": "8372a2c85157acaeba5a6a8f170b24462612f65ea1424e2e4ee804e73022e986",
+      "post_run_sha256": "8372a2c85157acaeba5a6a8f170b24462612f65ea1424e2e4ee804e73022e986",
+      "same": true
+    }
+  ],
+  "limitations": [
+    "Prespecified control economic reproduction gate failed. Do not promote or treat this as a completed successful fixed comparison.",
+    "Recorded native contract fields omit direct long/short swap rates and swap calculation mode. Realized cash per lot is not a direct observation of those contract rates.",
+    "Sidecar has no simultaneous Bid/Ask on market-close request. Actual exit beyond target is consistent but cannot independently prove exact trigger quote or same-tick sequencing.",
+    "CapON has26 market-close attempts rejected as Market closed over two positions. Eventual exits beyond target do not mean those close requests were accepted or caused the exits.",
+    "ORDER ledger initial risk cash is a legacy unmerged zero. Cash denominator consistency is verified from first actual FILL through confirmation/EXIT and sidecar; structural SL is compared with ORDER.",
+    "Post-run symbol database byte changes are not decoded; no claim they are selection-only or exactly explain swap changes.",
+    "Previously examined2025, not new OOS. Original cache/bar identity preserves known generated/mismatched-source limitations; no pure real-tick claim.",
+    "All native347 positions closed in each arm; unfilled order/candidate rejections remain in source evidence and are not included as executed trades."
+  ],
+  "tester_or_compiler_reexecuted": false
+}

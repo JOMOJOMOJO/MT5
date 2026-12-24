@@ -1,0 +1,43 @@
+{
+  "recorded_at_utc": "2026-11-05T06:25:26.367466+00:00",
+  "status": "DESCRIPTIVE_VIEWED_YEAR_QUARANTINED_NOT_FILTER_VALIDATION",
+  "rows": 347,
+  "wins": 204,
+  "losses": 143,
+  "families": 6,
+  "feature_group_rows": 23,
+  "label_blind_quartiles": {
+    "spread_over_risk": [
+      0.014014028056112224,
+      0.02040816326530612,
+      0.03050123409910765
+    ],
+    "sl_over_m5_atr14": [
+      1.119276250535584,
+      1.3425060392816037,
+      1.629111870167006
+    ],
+    "wave1_duration_minutes": [
+      35.0,
+      50.0,
+      77.5
+    ]
+  },
+  "order_anchors_known": 347,
+  "chop_path_known_checks": 4117,
+  "atr_available": 347,
+  "atr_definition": "SMA14(TR), latest known_at strictly before ORDER timestamp",
+  "atr_windows_with_non5min_gaps": 17,
+  "unavailable_chop": 48,
+  "split": "2025H1/H2 descriptive; already-viewed year, not OOS or independent validation",
+  "hypothetical_skip_scope": "Bookkeeping only; original volume/cost/positions retained, no downstream entry or sizing recomputation",
+  "source_sha256": {
+    "reports/optimization/wave33_w1_cap_2025/20261105_003849_UTC_3f62e74e/analysis/positions_cap_on.csv": "59bd0aa58598408d0f4a30806b2e28769750e1948d402f2dddf0e97e834be0d6",
+    "reports/optimization/wave33_w1_cap_2025/20261105_003849_UTC_3f62e74e/quarantine/cap_on/source/w33cap_20261105_003849_417b1d_XAUUSD+_19FC9F93F7D95A9B_0_events.csv": "498ef9e2a5a39a8e522c01a6f671d2a99fdafb3c63845c61dff6f7cbaf36e1d4",
+    "reports/optimization/wave33_w1_cap_2025/20261105_003849_UTC_3f62e74e/quarantine/cap_on/source/w33cap_20261105_003849_417b1d_XAUUSD+_19FC9F93F7D95A9B_0_wave1_cap.csv": "84ac80066b38a85ea775f5266c45c5dea91704be17f1b7c1d107d14c5697b103",
+    "reports/optimization/wave33_w1_cap_2025/20261105_003849_UTC_3f62e74e/quarantine/cap_on/source/w33cap_20261105_003849_417b1d_XAUUSD+_19FC9F93F7D95A9B_0_chop.csv": "452ff2cef0a6c6ec4388fbf2772855dc7e2ddc9d4c32cea9b29d9d7d5fc2b117",
+    "reports/optimization/wave33_w1_cap_2025/20261105_003849_UTC_3f62e74e/quarantine/cap_on/source/w33cap_20261105_003849_417b1d_XAUUSD+_19FC9F93F7D95A9B_0_upper_bars.csv": "9bbb056b53afe693057a9480ba580f1658106c72036f29ea12352ab20dc4b8af"
+  },
+  "native_or_tester_launched": false,
+  "ea_or_presets_changed": false
+}

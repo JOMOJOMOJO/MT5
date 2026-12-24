@@ -1,0 +1,27 @@
+{
+  "status": "POST_SELECTION_BOOKKEEPING_ONLY_NOT_NATIVE_BACKTEST",
+  "selected_feature": "ORDER.spread_points / ORDER.risk_points",
+  "selected_group": "highest quartile of all347 entry ratios",
+  "cut": 0.03050123409910765,
+  "cut_selection": "quartiles use feature values only; choosing Q4 as candidate is AFTER observing outcomes",
+  "full": {
+    "n": 347,
+    "wins": 204,
+    "losses": 143,
+    "cash": -47.57999999999976
+  },
+  "half_weight_high_ratio": {
+    "n": 347,
+    "wins": 204,
+    "losses": 143,
+    "cash_reweighted": 310.1350000000002,
+    "weight": 0.5
+  },
+  "skip_high_ratio": {
+    "n": 260,
+    "wins": 162,
+    "losses": 98,
+    "cash_fixed_recorded_sizes": 667.85
+  },
+  "limitations": "Recorded outcomes, costs and original quantity paths held fixed/proportional; no lot-step/min-volume/new entries/equity-size recomputation. No optimal weight established."
+}

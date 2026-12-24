@@ -1,0 +1,22 @@
+{
+  "recorded_at_utc": "2026-11-04T10:09:53.341086+00:00",
+  "status": "COMPLETE_WITH_DATA_AND_ARCHIVE_LIMITATIONS",
+  "decision": "DO_NOT_ADOPT_COMBINED_W1_TARGET",
+  "next_hypothesis": "CAP_AT_W1_WITHOUT_EXTENSION_NOT_TESTED_AS_NEW_STRATEGY",
+  "quote_accounting": "PASS",
+  "actual_native_strategy_profit": "NOT_ESTABLISHED_NO_ORDERS",
+  "delta_price_r": -2.0663749379299983,
+  "delta_historical_cost_proxy_r": -2.066374937932002,
+  "group_deltas": {
+    "EXTEND": -15.729786656276003,
+    "SAME": 0.0,
+    "SHORTEN": 13.663411718346001
+  },
+  "root_independent_reconcile": true,
+  "protected_assets_unchanged": 140,
+  "missing_original_compile_logs": 3,
+  "byte_identical_archive_items_recovered": 3,
+  "original_manifest_or_source_results_modified": false,
+  "tester_or_compiler_reexecuted": false,
+  "new_strategy_or_parameters_changed_after_results": false
+}

@@ -1,0 +1,265 @@
+{
+  "recorded_at_utc": "2026-11-05T06:21:52.875362+00:00",
+  "status": "DESCRIPTIVE_ONLY_QUARANTINED_NATIVE_CONTROL_DRIFT_NO_STRATEGY_PROMOTION",
+  "cohort": "2025 XAUUSD+ v2.03 cap ON; all347 original native positions",
+  "baseline": {
+    "n": 347,
+    "wins": 204,
+    "losses": 143,
+    "win_rate": 0.5878962536023055,
+    "net_cash": -47.57999999999976,
+    "net_r": 0.702287718617221,
+    "costs": {
+      "price_profit": 314.61,
+      "commission": -292.26,
+      "swap": -69.92999999999999,
+      "fee": 0.0
+    }
+  },
+  "side": {
+    "LONG": {
+      "n": 186,
+      "wins": 104,
+      "losses": 82,
+      "win_rate": 0.5591397849462365,
+      "net_cash": -576.8100000000001,
+      "net_r": -12.595905294222577,
+      "costs": {
+        "price_profit": -340.80999999999995,
+        "commission": -149.21999999999997,
+        "swap": -86.78,
+        "fee": 0.0
+      }
+    },
+    "SHORT": {
+      "n": 161,
+      "wins": 100,
+      "losses": 61,
+      "win_rate": 0.6211180124223602,
+      "net_cash": 529.23,
+      "net_r": 13.2981930128398,
+      "costs": {
+        "price_profit": 655.4200000000001,
+        "commission": -143.04000000000002,
+        "swap": 16.85,
+        "fee": 0.0
+      }
+    }
+  },
+  "natural_design_cells": [
+    {
+      "direction": "LONG",
+      "cap_applied": false,
+      "n": 82,
+      "wins": 35,
+      "losses": 47,
+      "win_rate": 0.4268292682926829,
+      "net_cash": -647.0099999999999,
+      "net_r": -14.5057052533402,
+      "costs": {
+        "price_profit": -543.98,
+        "commission": -74.1,
+        "swap": -28.93,
+        "fee": 0.0
+      }
+    },
+    {
+      "direction": "LONG",
+      "cap_applied": true,
+      "n": 104,
+      "wins": 69,
+      "losses": 35,
+      "win_rate": 0.6634615384615384,
+      "net_cash": 70.20000000000003,
+      "net_r": 1.9097999591176227,
+      "costs": {
+        "price_profit": 203.16999999999996,
+        "commission": -75.12,
+        "swap": -57.85,
+        "fee": 0.0
+      }
+    },
+    {
+      "direction": "SHORT",
+      "cap_applied": false,
+      "n": 75,
+      "wins": 44,
+      "losses": 31,
+      "win_rate": 0.5866666666666667,
+      "net_cash": 509.41,
+      "net_r": 12.097319915412406,
+      "costs": {
+        "price_profit": 565.9399999999999,
+        "commission": -73.38000000000001,
+        "swap": 16.85,
+        "fee": 0.0
+      }
+    },
+    {
+      "direction": "SHORT",
+      "cap_applied": true,
+      "n": 86,
+      "wins": 56,
+      "losses": 30,
+      "win_rate": 0.6511627906976745,
+      "net_cash": 19.82000000000002,
+      "net_r": 1.2008730974273913,
+      "costs": {
+        "price_profit": 89.47999999999995,
+        "commission": -69.65999999999998,
+        "swap": 0.0,
+        "fee": 0.0
+      }
+    }
+  ],
+  "winner_loss_feature_summaries": {
+    "losses": {
+      "n": 143,
+      "mean": {
+        "risk_money": 43.771258741258734,
+        "order_risk_price": 3.874195804195841,
+        "request_rr": 0.847853815521975,
+        "spread_r": 0.028900395571084033,
+        "wave1_minutes": 135.34965034965035,
+        "wave1_span_r": 4.407297812270327
+      },
+      "median": {
+        "risk_money": 43.96,
+        "order_risk_price": 3.2899999999999636,
+        "request_rr": 0.9999999999997473,
+        "spread_r": 0.021806853582604115,
+        "wave1_minutes": 55.0,
+        "wave1_span_r": 3.707317073170725
+      },
+      "q25": {
+        "risk_money": 41.85,
+        "order_risk_price": 2.1700000000000728,
+        "request_rr": 0.6975766238946446,
+        "spread_r": 0.01536774628878515,
+        "wave1_minutes": 35.0,
+        "wave1_span_r": 3.005814366998555
+      },
+      "q75": {
+        "risk_money": 45.75,
+        "order_risk_price": 4.779999999999973,
+        "request_rr": 1.0,
+        "spread_r": 0.0348913043478495,
+        "wave1_minutes": 95.0,
+        "wave1_span_r": 5.136428332824858
+      }
+    },
+    "wins": {
+      "n": 204,
+      "mean": {
+        "risk_money": 43.24867647058824,
+        "order_risk_price": 4.526274509803914,
+        "request_rr": 0.7383014457910904,
+        "spread_r": 0.021518828211220645,
+        "wave1_minutes": 89.68137254901961,
+        "wave1_span_r": 3.8689485444436698
+      },
+      "median": {
+        "risk_money": 43.365,
+        "order_risk_price": 3.7200000000000273,
+        "request_rr": 0.8256951053414724,
+        "spread_r": 0.018842564414730912,
+        "wave1_minutes": 45.0,
+        "wave1_span_r": 3.2617658460943177
+      },
+      "q25": {
+        "risk_money": 41.504999999999995,
+        "order_risk_price": 2.447499999999877,
+        "request_rr": 0.4670102804027574,
+        "spread_r": 0.013024775074750645,
+        "wave1_minutes": 35.0,
+        "wave1_span_r": 2.639244731524261
+      },
+      "q75": {
+        "risk_money": 45.1575,
+        "order_risk_price": 5.427499999999895,
+        "request_rr": 1.0,
+        "spread_r": 0.02877780423102375,
+        "wave1_minutes": 70.0,
+        "wave1_span_r": 4.295707273091647
+      }
+    }
+  },
+  "risk_weighting": {
+    "cash_identity_residual": 1.7053025658242404e-13,
+    "fixed50cash_algebraic_counterfactual": 35.11438593086105,
+    "counterfactual_is_executable_backtest": false,
+    "fixed50_note": "Recorded returns reweighted to equal cashrisk only; ignores broker lot steps/minimum, endogenous cost/entry paths. Not a sizing recommendation.",
+    "uniform_proportional_scaling_note": "Ideal proportional scaling of every trade scales profit and loss together and cannot change the sign of cash expectancy. Native lot constraints can change actual paths."
+  },
+  "one_followup_priority": {
+    "candidate": "Investigate LONG trades whose original1R remains before frozenW1 target (cap not applied)",
+    "why": "Largest negative inherent design cell, not a searched numerical threshold; sideprice imbalance remains before commission/swap.",
+    "mechanically_omitted_sample": {
+      "n": 82,
+      "wins": 35,
+      "losses": 47,
+      "win_rate": 0.4268292682926829,
+      "net_cash": -647.0099999999999,
+      "net_r": -14.5057052533402,
+      "costs": {
+        "price_profit": -543.98,
+        "commission": -74.1,
+        "swap": -28.93,
+        "fee": 0.0
+      }
+    },
+    "mechanically_retained_sample": {
+      "n": 265,
+      "wins": 169,
+      "losses": 96,
+      "win_rate": 0.6377358490566037,
+      "net_cash": 599.43,
+      "net_r": 15.207992971957419,
+      "costs": {
+        "price_profit": 858.59,
+        "commission": -218.15999999999997,
+        "swap": -41.0,
+        "fee": 0.0
+      }
+    },
+    "warning": "Selected after observing outcomes. Removing this group discards35 existing wins and47 losses. Future entries/sizing/costs change; no native filtered backtest or OOS evidence."
+  },
+  "path_data_applicability": {
+    "current_native_mfe_rows": 347,
+    "all_current_max_favorable_r_zero": true,
+    "current_mfe_usable": false,
+    "reason": "v2.03 fixed-RR OnTick does not invoke stepSL tracker; zero is inactive/default, not proof winners/losers never had favorable movement.",
+    "prior_path_cohort_counts": {
+      "archive_2020_v180B": 353,
+      "archive_2023_2024_v180B": 674,
+      "current_2025_v192": 100
+    },
+    "prior2025_source_version": "1.92",
+    "prior2025_source_exit": "half1R_stepSL_24h",
+    "prior2025_rows": 100,
+    "same_setup_overlap": 28,
+    "same_entry_sl_overlap": 28,
+    "prior_path_transfer_allowed": false,
+    "stop_change_requirement": "Need actual path order for current347, including winners that touch a proposed tighter stop before their original TP. MFE alone and old OHLC/Bid labels cannot establish this."
+  },
+  "daytrade_reason_repairs_in_memory": 347,
+  "definitions": {
+    "request_rr": "Signed final selected orderTP minus orderentry divided by original orderSL width; entry-known geometry.",
+    "spread_r": "Order spread_points times native point0.01 divided by original orderSL width; excludes commission/swap and is not total cost.",
+    "order_risk_price": "Absolute orderentry minus originalSL; do not infer a volatility-normalized threshold.",
+    "wave1_minutes": "Confirmed signal W1 peak source time minus origin source time; not future-held duration.",
+    "risk_money": "Recorded monetary risk budget/lot outcome; current balance and lotsteps are endogenous, so winner/loss averages are not causal risk predictors."
+  },
+  "limits": [
+    "Original strict control economic reproduction failed (swap/quantity drift); current numbers remain quarantined.",
+    "All2025 already viewed, no independent validation. Natural cells and continuous summaries are hypothesis generation only.",
+    "No feature cutoff/SL/TP search, no MT5 launch, no source/preset change.",
+    "Narrower stops can remove existing winners; farther TP can remove existing winners; neither preserves winrate by construction."
+  ],
+  "input_sha256": {
+    "reports/optimization/wave33_w1_cap_2025/20261105_003849_UTC_3f62e74e/analysis/positions_cap_on.csv": "59bd0aa58598408d0f4a30806b2e28769750e1948d402f2dddf0e97e834be0d6",
+    "reports/optimization/wave33_w1_cap_2025/20261105_003849_UTC_3f62e74e/quarantine/cap_on/source/w33cap_20261105_003849_417b1d_XAUUSD+_19FC9F93F7D95A9B_0_wave1_cap.csv": "84ac80066b38a85ea775f5266c45c5dea91704be17f1b7c1d107d14c5697b103",
+    "reports/optimization/wave33_w1_cap_2025/20261105_003849_UTC_3f62e74e/quarantine/cap_on/source/w33cap_20261105_003849_417b1d_XAUUSD+_19FC9F93F7D95A9B_0_daytrade.csv": "946ae8373de4813b09d9d48436572928a3268b77499b48e54c09cf095ac04ebf",
+    "reports/backtest/analysis/wave33_winner_features_20261027/paths/metadata.csv": "23561530e24e4a6fd9e51f691916ce65b85f716584bc2116b8280fe2d4ed4eb9"
+  }
+}

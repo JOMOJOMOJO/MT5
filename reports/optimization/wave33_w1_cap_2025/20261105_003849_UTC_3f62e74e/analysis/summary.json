@@ -1,0 +1,143 @@
+{
+  "cap_off": {
+    "n": 347,
+    "wins": 171,
+    "losses": 176,
+    "flat": 0,
+    "win_rate": 0.49279538904899134,
+    "net_cash": -682.7599999999999,
+    "net_r": -12.298326575099614,
+    "mean_r": -0.03544186332881733,
+    "pf_cash": 0.9063322710267424,
+    "pf_r": 0.9326268204880771,
+    "max_loss_streak": 8,
+    "max_win_streak": 6,
+    "initial_risk_money_mean": 39.37302593659942,
+    "hold_hours_mean": 0.8303582548831253,
+    "over24h": 2,
+    "signal_count": 471,
+    "request_orders": 348,
+    "wait_events": {
+      "ENTRY_GATE": 348
+    },
+    "wait_csv_repaired_rows": 0,
+    "costs": {
+      "price_profit": -378.3500000000001,
+      "commission": -267.12,
+      "swap": -37.29,
+      "fee": 0.0
+    },
+    "native_optimization_row": {
+      "Pass": "0",
+      "Result": "4317.24",
+      "Profit": "-682.76",
+      "Expected Payoff": "-1.967608",
+      "Profit Factor": "0.907887",
+      "Recovery Factor": "-0.479574",
+      "Sharpe Ratio": "-4.580045",
+      "Custom": "0",
+      "Equity DD %": "28.3097",
+      "Trades": "347",
+      "InpCapTPAtWave1": "false"
+    },
+    "native_equity_dd_percent": 28.3097,
+    "closed_cash_dd": 1366.8999999999996,
+    "closed_r_dd": 31.728583818815405,
+    "average_win_r": 0.9955676320419147,
+    "average_loss_magnitude_r": 1.0371613162174265,
+    "average_win_cash": 38.63397660818713,
+    "average_loss_magnitude_cash": 41.415738636363635
+  },
+  "cap_on": {
+    "n": 347,
+    "wins": 204,
+    "losses": 143,
+    "flat": 0,
+    "win_rate": 0.5878962536023055,
+    "net_cash": -47.57999999999993,
+    "net_r": 0.7022877186172183,
+    "mean_r": 0.002023883915323396,
+    "pf_cash": 0.992686211094578,
+    "pf_r": 1.0047271861083593,
+    "max_loss_streak": 7,
+    "max_win_streak": 11,
+    "initial_risk_money_mean": 43.46403458213257,
+    "hold_hours_mean": 0.69948445325008,
+    "over24h": 2,
+    "signal_count": 472,
+    "request_orders": 348,
+    "wait_events": {
+      "ENTRY_GATE": 348
+    },
+    "wait_csv_repaired_rows": 0,
+    "costs": {
+      "price_profit": 314.61,
+      "commission": -292.26,
+      "swap": -69.92999999999999,
+      "fee": 0.0
+    },
+    "native_optimization_row": {
+      "Pass": "1",
+      "Result": "4952.42",
+      "Profit": "-47.58",
+      "Expected Payoff": "-0.137118",
+      "Profit Factor": "0.992863",
+      "Recovery Factor": "-0.053055",
+      "Sharpe Ratio": "-0.382732",
+      "Custom": "0",
+      "Equity DD %": "17.6811",
+      "Trades": "347",
+      "InpCapTPAtWave1": "true"
+    },
+    "native_equity_dd_percent": 17.6811,
+    "closed_cash_dd": 863.91,
+    "closed_r_dd": 18.228643460629122,
+    "average_win_r": 0.7316954580258195,
+    "average_loss_magnitude_r": 1.0389061938367128,
+    "average_win_cash": 31.65656862745098,
+    "average_loss_magnitude_cash": 45.493146853146854
+  },
+  "status": "QUARANTINED_DESCRIPTIVE_ONLY_CONTROL_ECONOMIC_PARITY_FAILED",
+  "adoption_allowed": false,
+  "comparison": {
+    "delta_r": 13.000614293716833,
+    "delta_cash": 635.1800000000001,
+    "attribution": [
+      {
+        "category": "RETAINED_SAME_ENTRY",
+        "n": 347,
+        "delta_r": 13.000614293716833,
+        "delta_cash": 635.1800000000001
+      }
+    ],
+    "migrations": {
+      "matched": 347,
+      "wins_to_losses": 0,
+      "losses_to_wins": 33,
+      "wins_kept": 171,
+      "losses_kept": 143
+    },
+    "entry_time_changes": 0,
+    "entry_price_changes": 0,
+    "initial_sl_changes": 0,
+    "volume_changes": 259,
+    "exit_time_changes": 122,
+    "cash_improved_months": 7,
+    "positive_cash_months_off": 3,
+    "positive_cash_months_on": 5,
+    "weekly_clusters": 53,
+    "bootstrap_reps": 20000,
+    "weekly_bootstrap_95_delta_r_per_off_position": [
+      -0.024012506339735375,
+      0.10649246888230433
+    ],
+    "inference": "DESCRIPTIVE_ONLY_VIEWED2025_CONTROL_PARITY_FAILED_NOT_NEW_OOS"
+  },
+  "limits": [
+    "Original strict control economic reproduction gate FAILED; no accepted comparison or adoption",
+    "Actual native deal costs reflect this run, not proof of historical swap fidelity",
+    "Cash and sum R have different trade risk weights; a positive R sum can coexist with cash loss",
+    "2025 is already viewed, no new OOS; generated/mismatched tick limitations remain",
+    "Future entries and quantities are native EA outcomes, not frozen cohort positions"
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "status": "PASS_WITH_DATA_AND_ARCHIVE_LIMITATIONS",
+  "check_evaluations": 27609,
+  "check_families": {
+    "collected status": 1,
+    "single no-order diagnostic identity": 1,
+    "frozen deployment identity": 1,
+    "frozen artifact hash": 24,
+    "current implementation artifact hash": 24,
+    "recovery records original six missing files": 1,
+    "recovery did not alter manifest or rerun": 1,
+    "recovery original expected digest": 6,
+    "recovered frozen bytes match original digest": 3,
+    "result evidence hash": 13,
+    "original source preserved": 9,
+    "protected count140": 1,
+    "old asset unchanged": 140,
+    "runtime binary/preset hash": 4,
+    "runtime private ini hash": 1,
+    "frozen FILE_COMMON cohort hash": 1,
+    "archived compile proof available": 2,
+    "no trade submission source": 1,
+    "paired identical Tick source": 1,
+    "frozen known boundary source": 1,
+    "native executing journal exists": 1,
+    "native complete year": 1,
+    "native full quote count": 1,
+    "RR54 native helpers": 1,
+    "W1 59 native helpers": 1,
+    "no init/test failure": 1,
+    "no affirmative broker order": 1,
+    "native account stayed flat": 1,
+    "exact source match": 7,
+    "metadata unique key": 233,
+    "actual diagnostic scope": 1,
+    "actual source symbol": 1,
+    "contract/build parity": 6,
+    "native digits2": 1,
+    "347 input cohort": 1,
+    "347 output IDs": 2,
+    "62 output columns": 2,
+    "mode identity": 2,
+    "symbol identity": 2,
+    "shared full native tick count": 2,
+    "diagnostic zero order summary": 2,
+    "no bad quote or profit failures": 2,
+    "all347 explicitly accounted": 2,
+    "all347 closed this cohort": 2,
+    "immutable input entry_msc": 694,
+    "immutable input entry_price": 694,
+    "immutable input sl_price": 694,
+    "immutable input volume": 694,
+    "immutable input initial_risk_money": 694,
+    "immutable input direction": 694,
+    "immutable input native_exit_msc": 694,
+    "immutable input native_exit_price": 694,
+    "immutable input native_net_cash": 694,
+    "immutable input native_net_r": 694,
+    "immutable input wave1_peak_price": 694,
+    "immutable input wave1_peak_known_msc": 694,
+    "immutable input signal_known_msc": 694,
+    "immutable input spread_points": 694,
+    "immutable input extra_buffer_points": 694,
+    "immutable input source_point": 694,
+    "immutable input source_tick_size": 694,
+    "immutable input source_digits": 694,
+    "native reference reason": 694,
+    "historical cost unchanged": 2082,
+    "entry-known anchors": 694,
+    "entry activation causal": 694,
+    "exit causal": 694,
+    "24h deadline immutable": 694,
+    "independent target price": 694,
+    "independent baseline target": 694,
+    "independent W1 target": 694,
+    "independent frozen buffer": 694,
+    "independent group": 694,
+    "all profitable target": 694,
+    "W1 inside source buffer": 694,
+    "RR derives from fixed target": 694,
+    "TP crossing": 346,
+    "price R arithmetic": 694,
+    "USD contract100 profit arithmetic": 694,
+    "fixed initial money R": 694,
+    "historical proxy arithmetic": 694,
+    "SL crossing": 343,
+    "time limit precedence": 5,
+    "predefined156/190/1 groups": 2,
+    "paired same initial information": 8,
+    "old baseline same347 IDs": 1,
+    "prior RR1 observer baseline parity": 18,
+    "four inherited native residual cases": 1,
+    "inherited native residual sum": 1
+  },
+  "errors": [],
+  "archive_status": "INCOMPLETE_ORIGINAL_BUILD_LOG_EVIDENCE",
+  "archive_issues": [
+    {
+      "check": "frozen artifact hash",
+      "detail": "reports/qa/w33_w1_target_20261102/build/ea_compile.log"
+    },
+    {
+      "check": "current implementation artifact hash",
+      "detail": "reports/qa/w33_w1_target_20261102/build/ea_compile.log"
+    },
+    {
+      "check": "frozen artifact hash",
+      "detail": "reports/qa/w33_w1_target_20261102/build/ea_compile_final.log"
+    },
+    {
+      "check": "current implementation artifact hash",
+      "detail": "reports/qa/w33_w1_target_20261102/build/ea_compile_final.log"
+    },
+    {
+      "check": "frozen artifact hash",
+      "detail": "reports/qa/w33_w1_target_20261102/build/pure_tests_compile.log"
+    },
+    {
+      "check": "current implementation artifact hash",
+      "detail": "reports/qa/w33_w1_target_20261102/build/pure_tests_compile.log"
+    },
+    {
+      "check": "archived compile proof available",
+      "detail": "ea_compile_final.log"
+    },
+    {
+      "check": "archived compile proof available",
+      "detail": "pure_tests_compile.log"
+    }
+  ],
+  "original_missing_frozen_files": [
+    "mql/Experts/Wave33Wave1TargetDiagnostic.ex5",
+    "mql/Scripts/Wave33Wave1TargetDiagnosticTests.ex5",
+    "presets/wave33/Wave33Wave1Target_v202_DIAG.set",
+    "reports/qa/w33_w1_target_20261102/build/ea_compile.log",
+    "reports/qa/w33_w1_target_20261102/build/ea_compile_final.log",
+    "reports/qa/w33_w1_target_20261102/build/pure_tests_compile.log"
+  ],
+  "byte_identical_recovered_frozen_files": [
+    "mql/Experts/Wave33Wave1TargetDiagnostic.ex5",
+    "mql/Scripts/Wave33Wave1TargetDiagnosticTests.ex5",
+    "presets/wave33/Wave33Wave1Target_v202_DIAG.set"
+  ],
+  "missing_frozen_files": [
+    "reports/qa/w33_w1_target_20261102/build/ea_compile.log",
+    "reports/qa/w33_w1_target_20261102/build/ea_compile_final.log",
+    "reports/qa/w33_w1_target_20261102/build/pure_tests_compile.log"
+  ],
+  "missing_current_compile_logs": [
+    "reports/qa/w33_w1_target_20261102/build/ea_compile.log",
+    "reports/qa/w33_w1_target_20261102/build/ea_compile_final.log",
+    "reports/qa/w33_w1_target_20261102/build/pure_tests_compile.log"
+  ],
+  "frozen_artifacts_declared": 24,
+  "frozen_artifacts_present_and_hash_matched": 21,
+  "result_artifacts_checked": 13,
+  "old_assets_unchanged": 140,
+  "native_helper_checks_passed": 113,
+  "contracts": {
+    "point": "0.01",
+    "tick_size": "0.01",
+    "contract_size": "100.0",
+    "account_currency": "USD",
+    "symbol_currency_profit": "USD",
+    "terminal_build": "6230",
+    "digits": "2"
+  },
+  "arms": {
+    "rr1": {
+      "rows": 347,
+      "outcomes": {
+        "SL": 175,
+        "TP": 170,
+        "TIME_LIMIT_24H": 2
+      },
+      "groups": {
+        "SHORTEN": 190,
+        "EXTEND": 156,
+        "SAME": 1
+      },
+      "quote_ticks": 71083382,
+      "first_valid_tick_msc": 1735779602502,
+      "last_valid_tick_msc": 1767225479740
+    },
+    "w1": {
+      "rows": 347,
+      "outcomes": {
+        "TP": 176,
+        "SL": 168,
+        "TIME_LIMIT_24H": 3
+      },
+      "groups": {
+        "SHORTEN": 190,
+        "EXTEND": 156,
+        "SAME": 1
+      },
+      "quote_ticks": 71083382,
+      "first_valid_tick_msc": 1735779602502,
+      "last_valid_tick_msc": 1767225479740
+    }
+  },
+  "baseline_prior_observer_parity": "EXACT347_OUTCOME_TIME_PRICE_AND_PNL",
+  "native_residual_cases": 4,
+  "native_residual_r": -0.7593782296280001,
+  "limitations": [
+    "Three original compile logs are absent; fresh compilation with zero warnings is not established by this archive. Native executed113 helper checks all pass. Three original binary/preset omissions recovered byte-identically are explicitly recorded in archive_recovery.json",
+    "Quote prices are not assured broker-executable, especially during session reopening",
+    "All347 activation lags0 still do not establish intra-millisecond execution order",
+    "Changed-exit swap/fee are not recomputed; historical-cost proxy not native counterfactual netprofit",
+    "No orders sent: native report0trades is expected; later entries/compounding of a full strategy are not represented",
+    "Previously viewed2025 and identical data inherits known generated6minutes/mismatch14minutes limitations"
+  ]
+}

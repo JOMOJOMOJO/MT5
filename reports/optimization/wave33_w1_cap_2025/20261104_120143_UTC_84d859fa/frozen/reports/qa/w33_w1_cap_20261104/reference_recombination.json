@@ -1,0 +1,34 @@
+{
+  "recorded_at_utc": "2026-11-04T11:55:04.003696+00:00",
+  "status": "POST_SELECTION_REFERENCE_ONLY_NOT_NEW_VALIDATION",
+  "source": "reports/backtest/runs/wave33_w1_target_2025/20261104_072803_UTC_4d1acd7f/analysis/paired_paths.csv",
+  "source_sha256": "80bf6771b85b27db6ab79a5382740572952b7a1ad71cab5d1ac9c76b453415f3",
+  "rows": 347,
+  "shortened": 190,
+  "other_baseline": 157,
+  "metrics": {
+    "price_r": {
+      "baseline": -5.571633051309009,
+      "recombined": 8.091778667037003,
+      "difference": 13.663411718346012
+    },
+    "price_cash": {
+      "baseline": -410.69000000000113,
+      "recombined": 176.96000000000055,
+      "difference": 587.6500000000017
+    },
+    "cost_proxy_r": {
+      "baseline": -12.795753058559992,
+      "recombined": 0.8676586597809973,
+      "difference": 13.663411718340988
+    },
+    "cost_proxy_cash": {
+      "baseline": -704.4600000000002,
+      "recombined": -116.81000000000053,
+      "difference": 587.6499999999996
+    }
+  },
+  "actual_native_profit": "NOT_ESTABLISHED",
+  "new_costs_reestimated": false,
+  "warning": "Different original risk cash per trade: positive sum R need not mean positive cash. No future entries or sizing recomputed."
+}

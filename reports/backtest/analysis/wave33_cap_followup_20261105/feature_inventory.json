@@ -1,0 +1,188 @@
+{
+  "recorded_at_utc": "2026-11-05T06:22:48.515772+00:00",
+  "status": "CAUSAL_FEATURE_AVAILABILITY_AUDITED_NOT_A_STRATEGY_VALIDATION",
+  "population": {
+    "current_native_cap_on": 347,
+    "winners": 204,
+    "losses": 143,
+    "rescued_original_losses": 33,
+    "comparison_gate": "QUARANTINED_CONTROL_ECONOMIC_REPRODUCTION_FAILED"
+  },
+  "recommended_fixed_families": [
+    {
+      "family": "direction",
+      "source": "ORDER events.csv direction",
+      "definition": "LONG/SHORT fixed at original order",
+      "coverage": 347,
+      "availability": "Before OrderSend; no future labels"
+    },
+    {
+      "family": "request_tp_r",
+      "source": "ORDER events.csv entry_price,sl_price,tp_price",
+      "definition": "d*(tp_price-entry_price)/(d*(entry_price-sl_price)), d=+1 LONG/-1 SHORT",
+      "coverage": 347,
+      "availability": "Request target only; never replace by EXIT actual_rr/realized_r or future MFE"
+    },
+    {
+      "family": "spread_to_risk",
+      "source": "ORDER events.csv spread_points,risk_points",
+      "definition": "spread_points/risk_points",
+      "coverage": 347,
+      "availability": "Final request quote, risk_points>0; not fill slippage or realized commission"
+    },
+    {
+      "family": "structural_sl_to_m5_atr14",
+      "source": "ORDER entry_price,sl_price + upper_bars.csv",
+      "definition": "d*(entry_price-sl_price)/SMA14(TR), TR=max(high-low,abs(high-prevclose),abs(low-prevclose))",
+      "coverage": 347,
+      "availability": "Only M5 bars with closed_at<=ORDER and known_at<=ORDER. 14 observed bars, not necessarily70 clock minutes. Not MT5 Wilder iATR equivalence.",
+      "atr_window_gap_nonzero": 17
+    },
+    {
+      "family": "wave1_chop",
+      "source": "chop.csv source_event=ORDER",
+      "definition": "Sum max(0,-d*(Pi-Pi-1)) along fixed W1 start, normalized known lower pivots inside W1, fixed W1 end, divided by d*(W1end-W1start). Existing threshold0.5 retained.",
+      "coverage": 347,
+      "usable": 299,
+      "unknown": 48,
+      "status_counts": {
+        "CHOPPY": 233,
+        "CLEAN": 66,
+        "UNAVAILABLE": 48
+      },
+      "unknown_reasons": {
+        "SAME_TIME_HIGH_LOW_AMBIGUOUS": 48
+      },
+      "availability": "evaluation_at==ORDER; all anchor and path known_at<=ORDER; UNAVAILABLE zero is not clean zero"
+    },
+    {
+      "family": "wave1_duration",
+      "source": "ORDER events.csv wave1_start_time,wave1_peak_time,wave1_start_known_at,wave1_peak_known_at",
+      "definition": "(wave1_peak_time-wave1_start_time)/60 elapsed broker-clock minutes; final ORDER-known anchors",
+      "coverage": 347,
+      "availability": "Duration positive and both anchor known_at<=ORDER all347. Never use later redrawn peak."
+    }
+  ],
+  "causal_coverage_checks": {
+    "one_ORDER_per_filled_id": 347,
+    "ORDER_at_or_before_first_fill": 347,
+    "chop_ORDER_rows": 347,
+    "chop_unique_ids": 347,
+    "chop_evaluation_equals_ORDER": 347,
+    "chop_all_path_known_by_ORDER": 347,
+    "chop_all_anchor_known_by_ORDER": 347,
+    "M5_atr14_positive": 347,
+    "M5_source_known_and_closed_by_ORDER": 347,
+    "positive_W1_duration": 347,
+    "W1_anchors_known_by_ORDER": 347,
+    "spread_and_risk_valid": 347
+  },
+  "source_ordering": {
+    "ea_publish": "Publish calls g_chop.Event then g_prior.Event then g_ledger.Write",
+    "ea_submit": "Emit ORDER immediately precedes OrderSend in SubmitFixedOrder",
+    "ea_source_lines": [
+      274,
+      619,
+      620
+    ],
+    "chop_prefix_rule": "Evaluate before adding current event pivot; diagnostic event_serial is observer-local, not shared global serial"
+  },
+  "available_but_excluded_from_fixed_six": {
+    "native_h1_er12": {
+      "rows": 347,
+      "valid": 347,
+      "decision_at_equals_ORDER": 347,
+      "last_close_not_after_decision": 347,
+      "gap_count_positive": 174,
+      "definition": "abs(C12-C0)/sum(abs(dC)) over13closednativeH1closes/12intervals; roundtrip=1-ER",
+      "reason_excluded": "Previously investigated fixed0.25filter remainsOFF; no new retuning in current plan.12bars must not be called12clockhours."
+    },
+    "prior_context": {
+      "ORDER_rows": 347,
+      "all_evaluation_equals_ORDER": true,
+      "all_selected_source_known_by_ORDER": true,
+      "all_latest_close_known_by_ORDER": true,
+      "all_candidate_known_by_ORDER": true,
+      "status_counts": {
+        "CLEAR": 347
+      },
+      "blocked_counts": {
+        "0": 347
+      },
+      "wave1_near_band_counts": {
+        "1": 239,
+        "0": 108
+      },
+      "reason_counts": {
+        "FINAL_TP_NOT_BEYOND_BAND": 239,
+        "WAVE1_NOT_NEAR_PRIOR_BAND": 108
+      },
+      "reason_excluded": "Existing blocked flag constant; raw near is variable but would be an additional feature family outside fixed plan."
+    },
+    "htf_structure": {
+      "availability_rule": "Use ORDER-asof snapshots/line_available_at+origin known_at<=ORDER; never latest postentry line state/crossing",
+      "reason_excluded": "Not needed for fixed six; line-state lifetime joins require a separate bounded plan."
+    }
+  },
+  "incompatible_older_tables": [
+    {
+      "path": "reports/backtest/analysis/wave33_regime_diagnosis_20261027/all_features.csv",
+      "rows": 100,
+      "current_id_overlap": 28,
+      "reason": "January/native_jan subset, not current347 population"
+    },
+    {
+      "path": "reports/backtest/analysis/wave33_regime_diagnosis_20261027/structure/annual_h1_direction/features.csv",
+      "rows": 353,
+      "current_id_overlap": 0,
+      "reason": "Older2020cohort"
+    },
+    {
+      "path": "reports/backtest/analysis/wave33_regime_diagnosis_20261027/structure/annual_extension/features.csv",
+      "rows": 353,
+      "current_id_overlap": 0,
+      "reason": "Older2020cohort"
+    }
+  ],
+  "prior_rejections_to_preserve": [
+    {
+      "path": "knowledge/experiments/2026-10-27-wave33-h1-er-fixed-comparison.md",
+      "decision": "ER12<=0.25 did not establish profitability; standardOFF; no threshold rescue"
+    },
+    {
+      "path": "knowledge/experiments/2026-10-28-wave33-h1-channel-fixed-rejection.md",
+      "decision": "DO_NOT_PROMOTE_INSIDE_FILTER; remaining averageR negative all3years"
+    },
+    {
+      "path": "knowledge/experiments/2026-10-29-wave33-h1-breakout-wait-rejected.md",
+      "decision": "DO_NOT_PROMOTE_H1_WAIT;15losses avoided but8wins lost after delay; totalR worsened"
+    },
+    {
+      "path": "knowledge/experiments/2026-10-28-wave33-winner-features-no-promotion.md",
+      "decision": "Broad93continuous+7categorical screen and shallow tree did not yield validated crossyear candidate; do not restart uncontrolled scan"
+    }
+  ],
+  "excluded_leaky_inputs": [
+    "EXIT realized_r/net_cash/hold duration",
+    "native MFE/MAE after entry",
+    "postentry updated Wave1 peak",
+    "last chop/context/HTF row after entry",
+    "future fill slippage/latency",
+    "win/loss label-selected cuts"
+  ],
+  "source_sha256": {
+    "reports/optimization/wave33_w1_cap_2025/20261105_003849_UTC_3f62e74e/analysis/positions_cap_on.csv": "59bd0aa58598408d0f4a30806b2e28769750e1948d402f2dddf0e97e834be0d6",
+    "reports/optimization/wave33_w1_cap_2025/20261105_003849_UTC_3f62e74e/analysis/positions_cap_off.csv": "30305f4fc5bb9948952ece93674af955afa5df65efeb31363efb933da928c6ac",
+    "reports/optimization/wave33_w1_cap_2025/20261105_003849_UTC_3f62e74e/quarantine/cap_on/source/w33cap_20261105_003849_417b1d_XAUUSD+_19FC9F93F7D95A9B_0_events.csv": "498ef9e2a5a39a8e522c01a6f671d2a99fdafb3c63845c61dff6f7cbaf36e1d4",
+    "reports/optimization/wave33_w1_cap_2025/20261105_003849_UTC_3f62e74e/quarantine/cap_on/source/w33cap_20261105_003849_417b1d_XAUUSD+_19FC9F93F7D95A9B_0_chop.csv": "452ff2cef0a6c6ec4388fbf2772855dc7e2ddc9d4c32cea9b29d9d7d5fc2b117",
+    "reports/optimization/wave33_w1_cap_2025/20261105_003849_UTC_3f62e74e/quarantine/cap_on/source/w33cap_20261105_003849_417b1d_XAUUSD+_19FC9F93F7D95A9B_0_h1_efficiency.csv": "fa6cac28d9483fa60727027e1f0ab4390f2591376f490f52a1de9a1ad4862f99",
+    "reports/optimization/wave33_w1_cap_2025/20261105_003849_UTC_3f62e74e/quarantine/cap_on/source/w33cap_20261105_003849_417b1d_XAUUSD+_19FC9F93F7D95A9B_0_context.csv": "e81ccfc98e0121a60071acd0cceda7522c596f1d7604f4c0b855dd3d60804c3f",
+    "reports/optimization/wave33_w1_cap_2025/20261105_003849_UTC_3f62e74e/quarantine/cap_on/source/w33cap_20261105_003849_417b1d_XAUUSD+_19FC9F93F7D95A9B_0_upper_bars.csv": "9bbb056b53afe693057a9480ba580f1658106c72036f29ea12352ab20dc4b8af",
+    "mql/Experts/Wave33Wave1CapVerifier.mq5": "21ef5daf23072ff4ab883bf83794f18d2af6865fd5b1ac9dc2a5f434b32af45e",
+    "mql/Include/Wave33Visual/Chop.mqh": "f2d72b5c9c99ae21e47d90bdf6077a3aea93b422dd2831748b3695edcb124b49",
+    "mql/Include/Wave33Visual/PriorContext.mqh": "909f116ab7bedc0695c8ae8fb30c0e247fcc854d6297da9eb87e060a534aa51d"
+  },
+  "new_EA_or_native_test": false,
+  "threshold_optimization": false,
+  "protected_2026_opened": false
+}

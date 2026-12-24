@@ -1,0 +1,57 @@
+{
+  "recorded_at_utc": "2026-11-04T10:05:29.850709+00:00",
+  "scope": "TRANSPARENT_POSTRUN_ARCHIVE_RECOVERY_ONLY",
+  "original_missing": [
+    {
+      "file": "mql/Experts/Wave33Wave1TargetDiagnostic.ex5",
+      "expected_sha256": "8b2ce214b2382ed3edb7a0b909083a585319d81247ebdaabb999fa86dfdfc5b0",
+      "original_frozen_file_present": false,
+      "status": "RECOVERED_BYTE_IDENTICAL",
+      "recovery_source": "canonical/mql/Experts/Wave33Wave1TargetDiagnostic.ex5",
+      "recovered_sha256": "8b2ce214b2382ed3edb7a0b909083a585319d81247ebdaabb999fa86dfdfc5b0"
+    },
+    {
+      "file": "mql/Scripts/Wave33Wave1TargetDiagnosticTests.ex5",
+      "expected_sha256": "1d5d017c6b1e2bb4a4f5834d945aafee67b121105d58037dbd36d8eedc116bb0",
+      "original_frozen_file_present": false,
+      "status": "RECOVERED_BYTE_IDENTICAL",
+      "recovery_source": "canonical/mql/Scripts/Wave33Wave1TargetDiagnosticTests.ex5",
+      "recovered_sha256": "1d5d017c6b1e2bb4a4f5834d945aafee67b121105d58037dbd36d8eedc116bb0"
+    },
+    {
+      "file": "presets/wave33/Wave33Wave1Target_v202_DIAG.set",
+      "expected_sha256": "aeb0f3d55abe288d2c97511260881da97effa2be5d9d0586c6ebcd1d2769fcd2",
+      "original_frozen_file_present": false,
+      "status": "RECOVERED_BYTE_IDENTICAL",
+      "recovery_source": "canonical/presets/wave33/Wave33Wave1Target_v202_DIAG.set",
+      "recovered_sha256": "aeb0f3d55abe288d2c97511260881da97effa2be5d9d0586c6ebcd1d2769fcd2"
+    },
+    {
+      "file": "reports/qa/w33_w1_target_20261102/build/ea_compile.log",
+      "expected_sha256": "7d59d9d73a10b885bcda1577749756f62b50c775dd2b408e2dcb02be86d65b8b",
+      "original_frozen_file_present": false,
+      "status": "MISSING_ORIGINAL_BUILD_LOG_NOT_RECONSTRUCTED",
+      "canonical_present": false
+    },
+    {
+      "file": "reports/qa/w33_w1_target_20261102/build/ea_compile_final.log",
+      "expected_sha256": "4eccee7a3d9a7a2b6f5c0532192f011ed61b72308aceacab6bc6bdc3cfb4bf40",
+      "original_frozen_file_present": false,
+      "status": "MISSING_ORIGINAL_BUILD_LOG_NOT_RECONSTRUCTED",
+      "canonical_present": false
+    },
+    {
+      "file": "reports/qa/w33_w1_target_20261102/build/pure_tests_compile.log",
+      "expected_sha256": "b7bba59dfda6766c98181dacb293e8a8f09eaacd954a509e29b1f73e55cf62d2",
+      "original_frozen_file_present": false,
+      "status": "MISSING_ORIGINAL_BUILD_LOG_NOT_RECONSTRUCTED",
+      "canonical_present": false
+    }
+  ],
+  "recovered": 3,
+  "unrecovered": 3,
+  "original_manifest_modified": false,
+  "source_or_result_csv_modified": false,
+  "compiler_or_tester_reexecuted": false,
+  "known_root_cause": "UNESTABLISHED; do not infer why ignored-suffix artifacts disappeared"
+}

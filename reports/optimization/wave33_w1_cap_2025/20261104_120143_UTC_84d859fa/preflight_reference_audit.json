@@ -1,0 +1,102 @@
+{
+  "reference_basis": "FROZEN_PRE_V200_DATABASE_FILES_STATUS_AND_ORIGINAL_AUDIT_JSON",
+  "reference_status_file": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\backtest\\runs\\wave33_opposite_conflict_2025\\20261031_035821_UTC_83f4aca4\\status.json",
+  "reference_audit_file": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\2FA8A7E69CED7DC259B1AD86A247F675\\MQL5\\Experts\\dev\\reports\\backtest\\runs\\wave33_opposite_conflict_2025\\20261031_035821_UTC_83f4aca4\\symbol_snapshot_audit.json",
+  "reference_audit_sha256": "2aa61431e8e49fd0573e064850bafa11dc384e2f906435e5d65b904150b4ba12",
+  "frozen_status_and_original_audit_database_entries_equal": true,
+  "source_database_files_match_frozen_pre_v200": true,
+  "frozen_pre_v200_database_files": [
+    {
+      "name": "\\symbols-ACCOUNT.dat",
+      "sha256": "3aee137d63904fc7a9f5229067243c84a59b902625cf14ea3d7e2851007948a3",
+      "bytes": 307200,
+      "modified_at_utc": "2026-10-28T13:58:52.1572143Z"
+    },
+    {
+      "name": "\\symbols-ACCOUNT.dat",
+      "sha256": "8372a2c85157acaeba5a6a8f170b24462612f65ea1424e2e4ee804e73022e986",
+      "bytes": 110592,
+      "modified_at_utc": "2025-08-15T10:27:36.8194695Z"
+    }
+  ],
+  "current_source_database_files": [
+    {
+      "name": "\\symbols-ACCOUNT.dat",
+      "sha256": "3aee137d63904fc7a9f5229067243c84a59b902625cf14ea3d7e2851007948a3"
+    },
+    {
+      "name": "\\symbols-ACCOUNT.dat",
+      "sha256": "8372a2c85157acaeba5a6a8f170b24462612f65ea1424e2e4ee804e73022e986"
+    }
+  ],
+  "current_source_full_tree_sha256": "d810ec3827aef40b3f380b6d8f53ed2da34ffc4094c0e027a17f8ec2cff16830",
+  "current_completed_runtime_database_files": {
+    "on": [
+      {
+        "name": "\\symbols-ACCOUNT.dat",
+        "sha256": "30b6f00dca0258a574d92fdc7a5d724ea9f9ba908231b68f6cd8fc6924d1b14b"
+      },
+      {
+        "name": "\\symbols-ACCOUNT.dat",
+        "sha256": "8372a2c85157acaeba5a6a8f170b24462612f65ea1424e2e4ee804e73022e986"
+      }
+    ],
+    "off": [
+      {
+        "name": "\\symbols-ACCOUNT.dat",
+        "sha256": "b31bb1271e485c8e785c91778823db876c97ff18590653d7c7001d01e548b393"
+      },
+      {
+        "name": "\\symbols-ACCOUNT.dat",
+        "sha256": "8372a2c85157acaeba5a6a8f170b24462612f65ea1424e2e4ee804e73022e986"
+      }
+    ]
+  },
+  "current_completed_runtime_full_tree_digests": {
+    "on": "900eebf30084966b7d635a0063c6408d89f5893bdd0fcba28f8a0b9976fd90fa",
+    "off": "d0b7fb5d1112f983d83981b6ba634666032698a174564cbe9e37f5a038ad6a4b"
+  },
+  "postrun_database_differences": [
+    {
+      "arm": "off",
+      "name": "\\symbols-ACCOUNT.dat",
+      "status": "OPERATIONAL_POSTRUN_MUTATION_UNEXPLAINED",
+      "pre_v200": [
+        {
+          "name": "\\symbols-ACCOUNT.dat",
+          "sha256": "3aee137d63904fc7a9f5229067243c84a59b902625cf14ea3d7e2851007948a3",
+          "bytes": 307200,
+          "modified_at_utc": "2026-10-28T13:58:52.1572143Z"
+        }
+      ],
+      "current_postrun": [
+        {
+          "name": "\\symbols-ACCOUNT.dat",
+          "sha256": "b31bb1271e485c8e785c91778823db876c97ff18590653d7c7001d01e548b393"
+        }
+      ]
+    },
+    {
+      "arm": "on",
+      "name": "\\symbols-ACCOUNT.dat",
+      "status": "OPERATIONAL_POSTRUN_MUTATION_UNEXPLAINED",
+      "pre_v200": [
+        {
+          "name": "\\symbols-ACCOUNT.dat",
+          "sha256": "3aee137d63904fc7a9f5229067243c84a59b902625cf14ea3d7e2851007948a3",
+          "bytes": 307200,
+          "modified_at_utc": "2026-10-28T13:58:52.1572143Z"
+        }
+      ],
+      "current_postrun": [
+        {
+          "name": "\\symbols-ACCOUNT.dat",
+          "sha256": "30b6f00dca0258a574d92fdc7a5d724ea9f9ba908231b68f6cd8fc6924d1b14b"
+        }
+      ]
+    }
+  ],
+  "postrun_mutation_explanation": "UNEXPLAINED; not assumed to be selection-only or contract-neutral",
+  "runtime_contract_equivalence": "PENDING_NATIVE_INIT_CONFIG_AND_RR1_ECONOMIC_PARITY",
+  "full_tree_policy": "Freeze current preserved source identically; historical DB source identity is proved against PRE-v200 entries, not post-run runtime files"
+}

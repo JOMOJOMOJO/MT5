@@ -1,0 +1,85 @@
+{
+  "recorded_at_utc": "2026-11-04T12:23:42.938880+00:00",
+  "status": "CENSORED_AT_USER_STOP",
+  "batch": "20261104_120143_UTC_84d859fa",
+  "expected_passes": 2,
+  "completed_passes": 0,
+  "requested_to_date": "2026.01.01",
+  "evidence": [
+    {
+      "source": "D:\\CodexMT5Wave33W1Cap\\20261104_120143_UTC_84d859fa\\Tester\\logs\\20261104.log",
+      "sha256": "e92602f4450dd30559b2400bc7466c3c5326849fd94884da993c74d55f4cfc6c",
+      "markers": [
+        {
+          "line": 48,
+          "text": "DF\t0\t21:20:58.634\tTester\toptimization finished, total passes 0"
+        },
+        {
+          "line": 54,
+          "text": "NO\t3\t21:20:58.636\tTester\tstopped by user"
+        }
+      ]
+    },
+    {
+      "source": "D:\\CodexMT5Wave33W1Cap\\20261104_120143_UTC_84d859fa\\Tester\\Agent-127.0.0.1-39790\\logs\\20261104.log",
+      "sha256": "8053a6168bcb3f99e965cd5df1ff3d065c9bcdd7ddec4217e757f2823364eb86",
+      "markers": [
+        {
+          "line": 26,
+          "text": "CS\t0\t21:03:53.926\tWave33Wave1CapVerifier (XAUUSD+,M1)\t2025.01.01 00:00:00   WAVE1_CAP_TEST_SUMMARY checks=46 failures=0"
+        },
+        {
+          "line": 27,
+          "text": "CS\t0\t21:03:53.926\tWave33Wave1CapVerifier (XAUUSD+,M1)\t2025.01.01 00:00:00   REWARD_RATIO_TEST_SUMMARY checks=54 failures=0"
+        },
+        {
+          "line": 92,
+          "text": "CS\t0\t21:20:58.634\t127.0.0.1\ttester forced to stop"
+        }
+      ]
+    },
+    {
+      "source": "D:\\CodexMT5Wave33W1Cap\\20261104_120143_UTC_84d859fa\\Tester\\Agent-127.0.0.1-39791\\logs\\20261104.log",
+      "sha256": "045433d84f0c328b8655e18fc5a42b0b0fea56b324a9c8cd041558e77142a0cd",
+      "markers": [
+        {
+          "line": 26,
+          "text": "CS\t0\t21:03:53.926\tWave33Wave1CapVerifier (XAUUSD+,M1)\t2025.01.01 00:00:00   WAVE1_CAP_TEST_SUMMARY checks=46 failures=0"
+        },
+        {
+          "line": 27,
+          "text": "CS\t0\t21:03:53.926\tWave33Wave1CapVerifier (XAUUSD+,M1)\t2025.01.01 00:00:00   REWARD_RATIO_TEST_SUMMARY checks=54 failures=0"
+        },
+        {
+          "line": 92,
+          "text": "CS\t0\t21:20:58.635\t127.0.0.1\ttester forced to stop"
+        }
+      ]
+    }
+  ],
+  "arms": [
+    {
+      "cap_enabled": "true",
+      "tag": "w33cap_20261104_120143_f4af67_XAUUSD+_0061199EEDBC65AC_0",
+      "config_sha256": "d021ac6f48a1d72308162db2f70e7ada5dd556d99365af3ab8179352539557c2",
+      "events_file": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\Common\\Files\\w33cap_20261104_120143_f4af67_XAUUSD+_0061199EEDBC65AC_0_events.csv",
+      "events_bytes": 181167535,
+      "last_observed_event_at": "2025.12.08 17:42:00",
+      "normal_annual_result": false
+    },
+    {
+      "cap_enabled": "false",
+      "tag": "w33cap_20261104_120143_f4af67_XAUUSD+_84DAF58992B161A5_0",
+      "config_sha256": "313c722285ffa9b3900652c563045f8e4946b99c93c4469050dfb172ab99bd54",
+      "events_file": "C:\\Users\\windows\\AppData\\Roaming\\MetaQuotes\\Terminal\\Common\\Files\\w33cap_20261104_120143_f4af67_XAUUSD+_84DAF58992B161A5_0_events.csv",
+      "events_bytes": 180098709,
+      "last_observed_event_at": "2025.12.08 07:18:00",
+      "normal_annual_result": false
+    }
+  ],
+  "who_requested_stop": "NOT_ESTABLISHED_BY_LOG",
+  "normal_collection_or_performance_analysis_executed": false,
+  "restarted": false,
+  "frozen_inputs_modified": false,
+  "decision": "NO_ANNUAL_COMPARISON; preserve interrupted evidence; a fresh full run is required"
+}
