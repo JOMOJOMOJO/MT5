@@ -18,6 +18,7 @@
 - Keep EA code under `mql/Experts/` and shared logic under `mql/Include/`.
 - Use `scripts/compile.ps1` for builds and `scripts/backtest.ps1` for tester runs when possible.
 - Use `scripts/optimize.ps1` for MT5 optimization jobs when an optimization `.ini` has been saved into the repo.
+- MT5のバックテスト・最適化を起動したら、起動の成否だけ確認し、対象と再開に必要な情報を短く伝えてそのターンを終了する。実行中はトークン節約のため、完了待ち、定期確認、ログ監視、集計、追加作業を行わない。停止するのは会話側で、MT5は止めない。ユーザーが「終わった」「確認して」「続けて」などと声をかけたら再開し、まだ実行中ならその旨だけ伝えて再び終了する。ユーザーが明示的に監視や並行作業を依頼した場合はその指示を優先する。
 - Use `.company/git/branch-strategy.md` plus `scripts/git-start-task.ps1` and `scripts/git-publish-task.ps1` when Codex is managing branch, commit, and push flow for this repo.
 - When changing strategy behavior, connect the code change to a backtest or QA note under `.company/` or `reports/`.
 - Treat positive expectancy, capital survival, and compounding as top-level design goals.

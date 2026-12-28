@@ -39,7 +39,11 @@ void Wave1CapFillObservation(const int i,const W33Setup &s)
   {
    double tick=SymbolInfoDouble(_Symbol,SYMBOL_TRADE_TICK_SIZE);if(tick<=0)tick=_Point;
    double base=0;
+#ifdef W33_EMA_RUNNER
+   bool valid=W33RewardTarget(s.entry_price,g_records[i].initial_sl_price,s.direction,RunnerMultiple(i),tick,_Digits,base);
+#else
    bool valid=W33RewardTarget(s.entry_price,g_records[i].initial_sl_price,s.direction,EffectiveRewardR(),tick,_Digits,base);
+#endif
    W33Wave1CapResult r=W33SelectFrozenWave1Cap(EffectiveCapTPAtWave1(),s.direction,s.entry_price,base,g_records[i].cap_frozen_target,tick);
    if(!valid){r.valid=false;r.reason="W1_CAP_FILL_INVALID_BASE_TARGET";}
    if(EffectiveCapTPAtWave1() && !g_records[i].cap_frozen){r.valid=false;r.reason="W1_CAP_FILL_MISSING_ORDER_FREEZE";}
@@ -280,11 +284,19 @@ void ReconcileRewardRatio()
       if(risk<=0 || MathAbs(sl-g_records[i].initial_sl_price)>size*.5)
         {if(g_records[i].fixed_tp_wait_reason!="SL_MISMATCH"){g_records[i].fixed_tp_wait_reason="SL_MISMATCH";Emit(g_records[i].setup,"FIXED_TP_REBASE_WAIT","MEASUREMENT","original SL mismatch; no stop overwritten");}continue;}
       double target=0;
+#ifdef W33_EMA_RUNNER
+      if(!W33RewardTarget(entry,g_records[i].initial_sl_price,d,RunnerMultiple(i),size,_Digits,target))
+#else
       if(!W33RewardTarget(entry,g_records[i].initial_sl_price,d,EffectiveRewardR(),size,_Digits,target))
+#endif
         {if(g_records[i].fixed_tp_wait_reason!="INVALID_REWARD_TARGET"){g_records[i].fixed_tp_wait_reason="INVALID_REWARD_TARGET";Emit(g_records[i].setup,"FIXED_TP_REBASE_WAIT","MEASUREMENT","invalid requested reward target; original SL unchanged");}continue;}
 
       double base_target=target;
+#ifdef W33_EMA_RUNNER
+      if(!g_records[i].runner)g_records[i].setup.tp_rr_price=base_target;
+#else
       if(InpFixedOneRWithWave1Room)g_records[i].setup.tp_rr_price=base_target;
+#endif
       W33Wave1CapResult cap=W33SelectFrozenWave1Cap(EffectiveCapTPAtWave1(),d,entry,base_target,g_records[i].cap_frozen_target,size);
       if(EffectiveCapTPAtWave1() && (!g_records[i].cap_frozen || !cap.valid))
         {
@@ -313,7 +325,11 @@ void ReconcileRewardRatio()
         {
          if(g_records[i].fixed_tp_confirmed!=target)
            {g_records[i].fixed_tp_confirmed=target;g_records[i].setup.tp_price=old;g_records[i].setup.actual_rr=d*(old-entry)/risk;
+#ifdef W33_EMA_RUNNER
+            Emit(g_records[i].setup,"FIXED_RR_TP_CONFIRMED","OBSERVATION",EffectiveCapTPAtWave1()?"broker TP confirmed at cap(actual-fill requestedRR,immutable knownW1); originalSL unchanged":"broker TP observed at actual weighted fill +/- original risk * requested RR="+DoubleToString(RunnerMultiple(i),8)+", rounded away to tick");
+#else
             Emit(g_records[i].setup,"FIXED_RR_TP_CONFIRMED","OBSERVATION",EffectiveCapTPAtWave1()?"broker TP confirmed at cap(actual-fill requestedRR,immutable knownW1); originalSL unchanged":"broker TP observed at actual weighted fill +/- original risk * requested RR="+DoubleToString(EffectiveRewardR(),8)+", rounded away to tick");
+#endif
             if(EffectiveCapTPAtWave1())Wave1CapLog(i,g_records[i].setup,"CONFIRMED",cap,base_target,old);}
          continue;
         }
@@ -333,7 +349,11 @@ void ReconcileRewardRatio()
       if(!OrderCheck(request,check))
         {if(g_records[i].fixed_tp_wait_reason!=check.comment){g_records[i].fixed_tp_wait_reason=check.comment;Emit(g_records[i].setup,"FIXED_TP_REBASE_WAIT","MEASUREMENT",check.comment);}continue;}
       if(reached){g_records[i].day_close_pending=true;g_records[i].day_close_prior_exit=g_records[i].exit_volume;g_records[i].day_close_reason=EffectiveCapTPAtWave1()?"W1_CAP_TP_FILL_DRIFT":"FIXED_RR_TP_FILL_DRIFT";}
+#ifdef W33_EMA_RUNNER
+      Emit(g_records[i].setup,reached?"FIXED_TP_MARKET_CLOSE_REQUEST":"FIXED_TP_REBASE_REQUEST","OBSERVATION","requested RR="+DoubleToString(RunnerMultiple(i),8)+" actual fill target="+DoubleToString(target,_Digits)+" previous broker TP="+DoubleToString(old,_Digits));
+#else
       Emit(g_records[i].setup,reached?"FIXED_TP_MARKET_CLOSE_REQUEST":"FIXED_TP_REBASE_REQUEST","OBSERVATION","requested RR="+DoubleToString(EffectiveRewardR(),8)+" actual fill target="+DoubleToString(target,_Digits)+" previous broker TP="+DoubleToString(old,_Digits));
+#endif
       if(EffectiveCapTPAtWave1())Wave1CapLog(i,g_records[i].setup,reached?"CLOSE_REQUEST":"MODIFY_REQUEST",cap,base_target,old);
       bool sent=OrderSend(request,result);
       if(reached)

@@ -41,14 +41,22 @@ public:
       if(m_lower_file==INVALID_HANDLE)return;
       FileWrite(m_lower_file,symbol,EnumToString(tf),W33Time(bar.time),W33Time(bar.time+PeriodSeconds(tf)),W33Time(knownAt),
                 DoubleToString(bar.open,10),DoubleToString(bar.high,10),DoubleToString(bar.low,10),DoubleToString(bar.close,10));
+#ifdef W33_EMA_RUNNER
+      if((long)bar.time%3600==0)FileFlush(m_lower_file);
+#else
       FileFlush(m_lower_file);
+#endif
      }
    void WriteUpperBar(const string symbol,const ENUM_TIMEFRAMES tf,const MqlRates &bar,const datetime knownAt)
      {
       if(m_upper_file==INVALID_HANDLE)return;
       FileWrite(m_upper_file,symbol,EnumToString(tf),W33Time(bar.time),W33Time(bar.time+PeriodSeconds(tf)),W33Time(knownAt),
                 DoubleToString(bar.open,10),DoubleToString(bar.high,10),DoubleToString(bar.low,10),DoubleToString(bar.close,10));
+#ifdef W33_EMA_RUNNER
+      if((long)bar.time%3600==0)FileFlush(m_upper_file);
+#else
       FileFlush(m_upper_file);
+#endif
      }
    void Write(const W33Event &e)
      {

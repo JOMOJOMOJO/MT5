@@ -1,8 +1,20 @@
 #ifndef W33_STRUCTURE_ENTRY_COMPARISON
+#ifdef W33_EMA_RUNNER
+#ifdef W33_EMA_SHORT_ONLY
+#define W33_CURRENT_VERSION "2.09"
+#else
+#define W33_CURRENT_VERSION "2.08"
+#endif
+#else
+#ifdef W33_BOTH_ONE_R
+#define W33_CURRENT_VERSION "2.10"
+#else
 #property strict
 #property version "2.07"
 #property description "Confirmed structural W1 and lower reversal. At least 1R to W1, full-position 1R TP, original SL, 24h. Tester orders only."
 #define W33_CURRENT_VERSION "2.07"
+#endif
+#endif
 #else
 #define W33_CURRENT_VERSION "2.06"
 #endif
@@ -76,8 +88,16 @@ input bool InpRejectDeepFib=false;
 input bool InpRejectDeepFibClose=true; // 上位足の確定終値がFib61.8%より深ければ候補終了（ヒゲは許容）
 input bool InpStrictWaveLifecycle=true; // 同じ第2波に属する転換だけを使い、初動を逃した候補を終了
 #ifndef W33_STRUCTURE_ENTRY_COMPARISON
+#ifdef W33_BOTH_ONE_R
+input W33LowerRecognitionMode InpLowerRecognition=W33_NORMALIZED_OR_SIMPLE; // 2は山谷4点に加え、②後の最初の確定反応の終値突破も許可
+#else
 input W33LowerRecognitionMode InpLowerRecognition=W33_NORMALIZED_COUNTERTREND; // 下位足の転換に山2点・谷2点が必要。旧設定値2は1として動作
+#endif
+#ifdef W33_EMA_RUNNER
+const bool InpFixedOneRWithWave1Room=true;
+#else
 input bool InpFixedOneRWithWave1Room=true; // ①頂点まで1R以上で発注・全量を固定1Rで利確
+#endif
 #else
 const bool InpFixedOneRWithWave1Room=false;
 #endif
@@ -112,7 +132,19 @@ input bool InpKeepObjects=true;
 input bool InpScreenshots=false;
 input int InpScreenshotLimit=12;
 #ifndef W33_STRUCTURE_ENTRY_COMPARISON
+#ifdef W33_EMA_RUNNER
+#ifdef W33_EMA_SHORT_ONLY
+input string InpRunTag="wave33_ema_short_only";
+#else
+input string InpRunTag="wave33_ema_runner";
+#endif
+#else
+#ifdef W33_BOTH_ONE_R
+input string InpRunTag="wave33_both_one_r";
+#else
 input string InpRunTag="wave33_current_v207";
+#endif
+#endif
 #endif
 input bool InpChopDiagnostic=true; // 往復指標を記録。除外ON時はfalseでも必要な観測を継続する。
 input bool InpSkipChoppyWave1=false; // true: ①内部の逆行合計/①値幅が0.5以上なら未発注シグナルを見送る。
@@ -170,6 +202,12 @@ struct W33Execution
    double relative_raw_lots,relative_volume,relative_one_lot_loss;
    W33H1WaitState h1_wait;
    bool h1_delayed_entry;
+#ifdef W33_EMA_RUNNER
+   bool runner,lock_due,lock_confirmed;
+   double ema_now,ema_prior,runner_trigger,runner_stop;
+   datetime ema_bar;
+   long runner_retry_ms;
+#endif
    double fixed_tp_confirmed;
    datetime fixed_tp_next_retry;
    string fixed_tp_wait_reason;
@@ -213,6 +251,9 @@ W33Execution g_records[];
 #include "../Include/Wave33Visual/DayTradePartialExecution.mqh"
 #include "../Include/Wave33Visual/DayTradePartialStops.mqh"
 #include "../Include/Wave33Visual/H1EfficiencyExecution.mqh"
+#ifdef W33_EMA_RUNNER
+#include "../Include/Wave33Visual/EmaRunner.mqh"
+#endif
 #include "../Include/Wave33Visual/CurrentCapExecution.mqh"
 #include "../Include/Wave33Visual/CurrentCostObservation.mqh"
 #include "../Include/Wave33Visual/RelativeCostRiskAudit.mqh"
@@ -225,7 +266,11 @@ bool TesterExecutionContext()
 bool CurrentStructuralWave1() { return true; }
 W33LowerRecognitionMode CurrentLowerRecognition()
   {
+#ifdef W33_BOTH_ONE_R
+   return InpLowerRecognition;
+#else
    return InpLowerRecognition==W33_NORMALIZED_OR_SIMPLE ? W33_NORMALIZED_COUNTERTREND : InpLowerRecognition;
+#endif
   }
 #endif
 string RunInputHash()
@@ -234,7 +279,11 @@ string RunInputHash()
    string value="2.06_STRUCTURE_ENTRY_COMPARISON|"+EnumToString(InpResearchArm)+"|"+(string)CurrentStructuralWave1()+"|"+EnumToString(InpPattern)+"|"+EnumToString(InpTriggerMode);
    value+="|ENTRY_CUTOFF|"+(string)(long)InpEntryCutoff;
 #else
+#ifdef W33_BOTH_ONE_R
+   string value="2.10_BOTH_1R|SHORT_MAX_AGE="+(string)InpShortMaxAgeMinutes+"|"+EnumToString(InpPattern)+"|"+EnumToString(InpTriggerMode);
+#else
    string value="2.07_CURRENT|STRUCTURAL_W1|APEX_1R_ENTRY|"+(string)InpFixedOneRWithWave1Room+"|"+EnumToString(InpPattern)+"|"+EnumToString(InpTriggerMode);
+#endif
 #endif
    value+="|"+(string)InpSwingLeft+"|"+(string)InpSwingRight+"|"+DoubleToString(InpFibMin,16)+"|"+DoubleToString(InpFibMax,16);
    value+="|"+(string)InpRequireFibTouch+"|"+(string)InpExtendWave1BeforeFib+"|"+(string)InpRejectDeepFib+"|"+(string)InpRejectDeepFibClose;
@@ -265,6 +314,9 @@ string RunInputHash()
    value+="|PARAMETERIZED_REWARD_R_V1|"+(string)InpFixedEntryRRAudit+"|"+InpFixedEntryRRFile;
    value+="|W1_CAP_ONLY_V1|"+(string)EffectiveCapTPAtWave1();
    value+="|RELATIVE_COST_RISK_V204|"+(string)InpReduceHighRelativeCostRisk+"|"+DoubleToString(InpRelativeCostThreshold,16)+"|"+DoubleToString(InpHighRelativeCostMultiplier,16);
+#ifdef W33_EMA_RUNNER
+   value+="|"+W33_CURRENT_VERSION+"_EMA_SHORT|"+(string)InpShortRunner+"|"+DoubleToString(InpLockR,12);
+#endif
    return W33Hash(value);
   }
 
@@ -530,7 +582,11 @@ void HandleSignal(W33Event &signal)
    bool h1Rejected=W33H1EfficiencyShouldSkip(InpSkipH1LowEfficiency,h1ER);
    // Reuse the display's rejected-signal status so a filtered setup does not
    // paint a green ENTRY arrow. The canonical SKIP reason below identifies chop.
-   s.entry_status=(chopRejected || contextRejected || h1Rejected)?"SIGNAL_RISK_REJECTED":(valid?"DIAGNOSTIC_SIGNAL":"SIGNAL_RISK_REJECTED");
+   bool ageRejected=false;
+#ifdef W33_BOTH_ONE_R
+   ageRejected=!BothOneRAgeOK(s.direction,s.wave2_extreme_time,signal.at,InpShortMaxAgeMinutes);
+#endif
+   s.entry_status=(chopRejected || contextRejected || h1Rejected || ageRejected)?"SIGNAL_RISK_REJECTED":(valid?"DIAGNOSTIC_SIGNAL":"SIGNAL_RISK_REJECTED");
    signal.setup=s;Publish(signal); // Preserve the decision snapshot; rejected signals never paint a filled ENTRY.
    if(s.tp_extended_to_wave1)Emit(s,"TP_WAVE1_EXTENDED","OBSERVATION",s.tp_adjustment_reason);
    int n=ArraySize(g_records);ArrayResize(g_records,n+1);ZeroMemory(g_records[n]);g_records[n].setup=s;
@@ -595,6 +651,16 @@ void HandleSignal(W33Event &signal)
       if(!g_engine.FinishUnordered(s.setup_id,TimeCurrent(),s.skip_reason))Emit(s,"H1_ER_FINISH_REJECTED","OBSERVATION","unsubmitted lane release failed; no order attempted");
       Screenshot(s,"SKIP");return;
      }
+#ifdef W33_BOTH_ONE_R
+   if(ageRejected)
+     {
+      s.skip_reason="SHORT_W2_AGE";s.entry_status="SKIPPED";g_records[n].setup=s;
+      Emit(s,"SKIP","EXCLUSION",s.skip_reason+" elapsed_sec="+(string)(signal.at-s.wave2_extreme_time));
+      if(!g_engine.FinishUnordered(s.setup_id,TimeCurrent(),s.skip_reason))
+         Emit(s,"AGE_FINISH_REJECTED","OBSERVATION","unsubmitted lane release failed");
+      Screenshot(s,"SKIP");return;
+     }
+#endif
    EvaluateH1Wait(n,s);
   }
 void SubmitFixedOrder(const int n,W33Setup &s)
@@ -615,6 +681,23 @@ void SubmitFixedOrder(const int n,W33Setup &s)
       Screenshot(s,"SKIP");return;}
    if(!RefreshFixedEntry(n,s,reason))
      {s.entry_status="SKIPPED";s.skip_reason=reason;g_records[n].setup=s;Emit(s,"SKIP","EXCLUSION",reason);g_engine.FinishUnordered(s.setup_id,TimeCurrent(),reason);return;}
+#ifdef W33_EMA_RUNNER
+#ifdef W33_EMA_SHORT_ONLY
+   // Retain both directions in the structural engine. Only gate submission.
+   if(!RunnerEligible(s.direction,g_ema_count,g_ema[0],g_ema[3]))
+     {
+      s.entry_status="SKIPPED";
+      s.skip_reason=s.direction>0?"RUNNER_ONLY_LONG":(g_ema_count<4?"RUNNER_ONLY_NOT_READY":"RUNNER_ONLY_EMA_NOT_DOWN");
+      g_records[n].setup=s;
+      Emit(s,"SKIP","EXCLUSION",s.skip_reason);
+      if(!g_engine.FinishUnordered(s.setup_id,TimeCurrent(),s.skip_reason))
+         Emit(s,"RUNNER_FINISH_REJECTED","MEASUREMENT",s.skip_reason);
+      return;
+     }
+#endif
+   if(!RunnerPlan(n,s))
+     {s.entry_status="SKIPPED";s.skip_reason="RUNNER_INVALID_TARGET";g_records[n].setup=s;Emit(s,"SKIP","EXCLUSION",s.skip_reason);return;}
+#endif
    W33CostObserve("PRE_ORDER",s.setup_id); // 観測のみ。為替換算tick値やswap変更で入口を止めない。
    ENUM_ORDER_TYPE type=s.direction>0?ORDER_TYPE_BUY:ORDER_TYPE_SELL;
    double loss=0;
@@ -709,6 +792,9 @@ void FeedClosed()
    for(int i=0;i<n;i++)
      {
       bool accepted=g_engine.Feed(periods[i],pending[i],now);
+#ifdef W33_EMA_RUNNER
+      if(accepted && periods[i]==PERIOD_M1)RunnerBar(pending[i]);
+#endif
       if(accepted)g_prior.ClosedBar(periods[i],pending[i],now);
       if(accepted && periods[i]==g_upper)g_ledger.WriteUpperBar(_Symbol,g_upper,pending[i],now);
       if(accepted && periods[i]==g_lower)
@@ -725,8 +811,20 @@ void Panel()
    text+="Last "+g_last.setup_id+" | "+g_last.entry_status+"\nW1 "+W33Time(g_last.wave1_start_time)+" @"+DoubleToString(g_last.wave1_start_price,_Digits)+" -> "+DoubleToString(g_last.wave1_peak_price,_Digits)+"\n";
    text+="Peak located "+W33Time(g_last.wave1_peak_time)+" | known "+W33Time(g_last.wave1_peak_known_at)+"\n";
    text+="Fib "+DoubleToString(g_last.retracement_ratio*100,1)+"% | trigger "+DoubleToString(g_last.trigger_line_price,_Digits)+"\n";
+#ifdef W33_EMA_RUNNER
+   text+="Initial risk "+DoubleToString(g_last.risk_points,1)+" pt | hold 24h\n";
+#else
    text+="Initial risk "+DoubleToString(g_last.risk_points,1)+" pt | full TP "+DoubleToString(EffectiveRewardR(),2)+"R / original SL | hold "+DoubleToString(InpMaxHoldHours,1)+"h | W1 room "+DoubleToString(g_last.wave1_room_r,2)+"R\n";
+#endif
+#ifdef W33_EMA_RUNNER
+#ifdef W33_EMA_SHORT_ONLY
+   text+="売り限定 | EMA20下降・TP5R、1RでSL +"+DoubleToString(InpLockR,2)+"R\n";
+#else
+   text+=InpShortRunner?"①余地1R以上 | EMA下降売りTP5R、1RでSL +"+DoubleToString(InpLockR,2)+"R\n":"固定1R\n";
+#endif
+#else
    if(InpFixedOneRWithWave1Room)text+="①頂点まで1R以上・全量固定1R\n";
+#endif
    text+="Candidate "+W33Time(g_last.candidate_detected_at)+"\nSignal "+W33Time(g_last.signal_at)+" | known "+W33Time(g_last.signal_known_at)+"\n";
    text+="Order "+W33Time(g_last.order_sent_at)+" | fill "+W33Time(g_last.fill_at)+"\nH1 "+g_last.h1_direction+"\nLast skip "+g_lastReason;
    g_display.Panel(text);
@@ -781,6 +879,10 @@ bool Config()
    FileWrite(file,"lower_recognition_requested",EnumToString(InpLowerRecognition));
 #endif
    FileWrite(file,"lower_recognition_mode",EnumToString(CurrentLowerRecognition()));
+#ifdef W33_BOTH_ONE_R
+   FileWrite(file,"short_max_age_minutes",InpShortMaxAgeMinutes);
+   FileWrite(file,"short_age_reference","signal.at minus wave2_extreme_time; inclusive; 0 disables");
+#endif
    FileWrite(file,"minimum_wave1_room_r",EffectiveMinWave1RoomR());FileWrite(file,"wave1_room_assumption",InpFixedOneRWithWave1Room?"at signal and pre-order, executable 1R TP must be at or inside the known raw W1 endpoint; no buffer":"signed executable quote to fixed W1 endpoint divided by rounded structural stop risk; zero disables");
 #ifndef W33_STRUCTURE_ENTRY_COMPARISON
    FileWrite(file,"fixed_one_r_with_wave1_room",InpFixedOneRWithWave1Room);
@@ -802,7 +904,15 @@ bool Config()
    FileWrite(file,"h1_wait_cancel","max60 elapsed minutes; executable originalSL touch; engine inactive/revision/origin/timeout/connected-pair; no additional post-signal Fib-close filter");
    FileWrite(file,"h1_wait_room",InpFixedOneRWithWave1Room?"fixed 1R room checked at signal and refreshed order quote":"original minW1room check only; deliberate delayed breakout must not be vetoed by reapplying W1 room on release");
    FileWrite(file,"h1_wait_missing","ALLOW_UNAVAILABLE; no fabricated numeric zero or line; OFF still logs gate selection");
+#ifdef W33_EMA_RUNNER
+   FileWrite(file,"daytrade_mode",InpShortRunner?"SHORT_EMA20_LAG3_5R_ONCE_24H":"FULL_FIXED_RR_ORIGINAL_SL_24H");
+#ifdef W33_EMA_SHORT_ONLY
+   FileWrite(file,"runner_only",true);
+#endif
+   FileWrite(file,"lock_r",InpLockR);
+#else
    FileWrite(file,"daytrade_mode","FULL_FIXED_RR_ORIGINAL_SL_24H");
+#endif
    FileWrite(file,"partial_at_r",InpPartialAtR);
    FileWrite(file,"skip_h1_low_efficiency",InpSkipH1LowEfficiency);FileWrite(file,"h1_er_definition","NATIVE_H1_CLOSED_ER12_025_V1");
    FileWrite(file,"h1_er_lookback",12);FileWrite(file,"h1_er_close_count",13);FileWrite(file,"h1_er_threshold",0.25);
@@ -814,10 +924,22 @@ bool Config()
    FileWrite(file,"step_sl",InpStepSL);FileWrite(file,"step_start_r",InpStepStartR);FileWrite(file,"step_size_r",InpStepSizeR);FileWrite(file,"step_lag_r",InpStepLagR);
    FileWrite(file,"max_hold_hours",InpMaxHoldHours);FileWrite(file,"close_before_weekend",InpCloseBeforeWeekend);FileWrite(file,"weekend_buffer_minutes",InpWeekendBufferMinutes);
    FileWrite(file,"time_exit_policy","FIRST actual fill millisecond +24 elapsed hours, first executable tick; no weekend early exit in this experiment");
+#ifdef W33_EMA_RUNNER
+#ifdef W33_EMA_SHORT_ONLY
+   FileWrite(file,"fixed_tp","only short with falling EMA20, full 5R");
+#else
+   FileWrite(file,"fixed_tp",InpShortRunner?"falling EMA shorts 5R, others 1R":"all 1R");
+#endif
+#else
    FileWrite(file,"fixed_tp",InpFixedOneRWithWave1Room?"full volume; fixed 1R from actual weighted fill to original SL; round outward to symbol tick, verify broker TP":"W1_CAP_ONLY_V1; base=actualweightedfill+direction*originalSLrisk*InpRewardR; nearer frozen W1 target caps base; broker confirmation required; original SL unchanged");
+#endif
    FileWrite(file,"scale_out",InpScaleOut);FileWrite(file,"scale_out_policy","DISABLED_BY_INIT_GUARD; full-position requested RR only");
    FileWrite(file,"scale_out_small_volume","NORMAL_RISK_VOLUME_DOWN; no even-half sizing requirement");
+#ifdef W33_EMA_RUNNER
+   FileWrite(file,"scale_out_break_even",InpShortRunner?"NO_PARTIAL; one SL adjustment at 1R":"NO_PARTIAL; original SL");
+#else
    FileWrite(file,"scale_out_break_even","NO_PARTIAL_NO_BE_NO_STEP; original SL immutable");
+#endif
    FileWrite(file,"tp_wave1_policy",InpFixedOneRWithWave1Room?"fixed signal-known W1 endpoint gates entry only; inclusive 1R, no W1 buffer or TP cap":"W1_CAP_ONLY_V1; no extension; freeze signal-known peak/order-spread buffer; cap current actual-fill requestedRR; original SL unchanged; fill-cross retained until quote reaches");
    FileWrite(file,"cap_tp_at_wave1",EffectiveCapTPAtWave1());
    FileWrite(file,"reduce_high_relative_cost_risk",InpReduceHighRelativeCostRisk);
@@ -878,10 +1000,23 @@ bool Config()
   }
 int OnInit()
   {
+#ifdef W33_BOTH_ONE_R
+   if(!MQLInfoInteger(MQL_TESTER) || _Period!=PERIOD_M1 || InpPattern!=M5_M1 ||
+      !InpFixedOneRWithWave1Room || InpTriggerMode!=W33_PIVOT_BREAK ||
+      InpShortMaxAgeMinutes<0 || InpMaxHoldHours!=24.0 || InpScaleOut || InpStepSL ||
+      InpExitOnOppositeWave1 || InpCloseBeforeWeekend)
+     {Print("BothOneR requires MT5 tester, M5/M1 pivot, fixed 1R, 24h, original SL and nonnegative age");return INIT_PARAMETERS_INCORRECT;}
+   if(!BothOneRTests())return INIT_FAILED;
+#endif
 #ifdef W33_STRUCTURE_ENTRY_COMPARISON
    if(!MQLInfoInteger(MQL_TESTER)) {Print("Structure entry comparison requires Strategy Tester.");return INIT_FAILED;}
    if(InpEntryCutoff<=0 || InpResearchArm<W33_OLD_W1_ALLOW_SIMPLE || InpResearchArm>W33_STRUCTURAL_W1_FOUR_PIVOTS)
       return INIT_PARAMETERS_INCORRECT;
+#endif
+#ifdef W33_EMA_RUNNER
+   if(!MQLInfoInteger(MQL_TESTER) || InpPattern!=M5_M1 || _Period!=PERIOD_M1 ||
+      !MathIsValidNumber(InpLockR) || InpLockR<0 || InpLockR>=1 || !InpEnableTesterOrders)
+     {Print("EMA runner requires Strategy Tester M1, M5_M1, tester orders ON and 0 <= lock < 1.");return INIT_PARAMETERS_INCORRECT;}
 #endif
    if(MQLInfoInteger(MQL_TESTER) && W33RunStructuralBreakTests()!=0)
      {Print("INIT_STRUCTURAL_WAVE1_TEST_FAILED");return INIT_FAILED;}
@@ -1001,6 +1136,12 @@ int OnInit()
      {Print("Wave33 INIT_CHOP_CSV_OPEN_FAILED tag=",g_tag," error=",GetLastError());g_ledger.Close();return INIT_FAILED;}
    if(!g_prior.Open(g_tag,g_prefix,InpPriorContext,g_effective_draw,InpSkipPriorLevelRetest,InpPriorContextBandFraction))
      {Print("Wave33 INIT_CONTEXT_CSV_OPEN_FAILED tag=",g_tag," error=",GetLastError());g_chop.Close();g_ledger.Close();return INIT_FAILED;}
+#ifdef W33_EMA_RUNNER
+#ifdef W33_EMA_SHORT_ONLY
+   if(!RunnerEligibilityTests()){Print("RUNNER_GATE_TEST_FAILED");return INIT_FAILED;}
+#endif
+   if(!RunnerOpen())return INIT_FAILED;
+#endif
    if(!ScaleOutOpen()){Print("Wave33 INIT_SCALEOUT_OR_RAW_DEALS_OPEN_FAILED tag=",g_tag," error=",GetLastError());return INIT_FAILED;}
    if(!DayTradeOpen())return INIT_FAILED;
    if(!H1EfficiencyOpen() || !H1WaitOpen())return INIT_FAILED;
@@ -1024,9 +1165,21 @@ int OnInit()
   }
 void OnTick()
   {
+#ifdef W33_EMA_RUNNER
+   if(!g_ready)return;
+   g_tick_order++;
+   RunnerTick();
+   // H1 wait and cohort audit are disabled by OnInit. Poll all closed frames on the first M1 tick.
+   static datetime last_minute=0;
+   datetime minute=TimeCurrent()/60;
+   if(minute==last_minute)return;
+   UpdateH1WaitSource();g_htf.Update(TimeCurrent());FeedClosed();
+   if(g_lastOpen[3]/60==minute)last_minute=minute;
+#else
    if(!g_ready)return;UpdateH1WaitSource();g_htf.Update(TimeCurrent());g_tick_order++;DayTradeReconcile();ManageDayTradeTimeExits();
    MqlTick cohortTick;if(SymbolInfoTick(_Symbol,cohortTick))g_rr_observer.Tick(cohortTick);
    FeedClosed();ProcessH1Waits();ReconcileRewardRatio();
+#endif
    static datetime last=0;if(last!=TimeCurrent()){last=TimeCurrent();Panel();if(InpReadableLabels)g_display.Layout(g_htf.TakeLayoutDirty());}
   }
 void OnChartEvent(const int id,const long &lparam,const double &dparam,const string &sparam)
@@ -1090,6 +1243,10 @@ void OnTradeTransaction(const MqlTradeTransaction &trans,const MqlTradeRequest &
       else Emit(s,"RISK_RECALC_FAILED","MEASUREMENT","fill risk uses pre-order estimate error="+IntegerToString(GetLastError()));
       s.execution_net_cash=g_records[index].net_cash;s.execution_initial_risk_money=g_records[index].initial_risk_money;s.execution_position_id=pos;
       g_records[index].pending=false;
+#ifdef W33_EMA_RUNNER
+      g_runner_index=index;
+      RunnerLog(index,"FILL","");
+#endif
       Wave1CapFillObservation(index,s);
       RelativeRiskLog(index,s,"FILL");
       g_engine.MarkExecution(s.setup_id,true,TimeCurrent());Emit(s,"FILL","OBSERVATION","position filled");
@@ -1122,6 +1279,9 @@ void OnTradeTransaction(const MqlTradeTransaction &trans,const MqlTradeRequest &
       Emit(s,closed?"EXIT":"PARTIAL_EXIT","OBSERVATION",s.exit_reason);
       g_records[index].setup=s;
       if(scaleDeal)DayPartialEvent(index,"DAY_PARTIAL_FILLED","deal="+(string)trans.deal+" volume="+DoubleToString(volume,8)+" confirmed="+DoubleToString(g_records[index].scale.confirmed_closed_volume,8));
+#ifdef W33_EMA_RUNNER
+      if(closed && g_runner_index==index){RunnerLog(index,"EXIT",s.exit_reason);g_runner_index=-1;}
+#endif
       if(closed){g_engine.MarkExecution(s.setup_id,false,TimeCurrent());W33ResolveOppositeExitRequest(g_records[index].opposite,false);}
      }
    // MarkExecution queues observations at the actual callback time. Publish
@@ -1133,6 +1293,9 @@ void OnTradeTransaction(const MqlTradeTransaction &trans,const MqlTradeRequest &
   }
 void OnDeinit(const int reason)
   {
+#ifdef W33_EMA_RUNNER
+   if(g_runner_file!=INVALID_HANDLE)FileClose(g_runner_file);
+#endif
    Wave1CapClose();
    g_rr_observer.Close();
    for(int i=0;i<ArraySize(g_records);i++)if(g_records[i].h1_wait.active)

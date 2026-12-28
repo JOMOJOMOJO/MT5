@@ -1,0 +1,35 @@
+{
+  "tag": "w33er_lock_239934ac",
+  "arm": "lock",
+  "source_sha256": "025ead98a7e9ebe4015892308353658ba99628c96d4e703b8907e934208c8fda",
+  "ex5_sha256": "68a3e6f397b7c03eb2f027c111431d74f9092f8383ca79f1f4b8b41eb9d08a86",
+  "preset_sha256": "33c0cbef5c2fe710fb0d9fc8b3b369acb77f098a8e8cf03f386755df5a714268",
+  "start": "2020.01.01",
+  "end_exclusive": "2023.01.01",
+  "status": "RECONCILED",
+  "events": {
+    "FILL": 400,
+    "EXIT": 400,
+    "ARMED": 96,
+    "ONE_R": 41,
+    "LOCK_CONFIRMED": 41
+  },
+  "verified_deals": 800,
+  "matched_prefix_deals": {
+    "w33er_lock_9f430431": 382
+  },
+  "hashes": {
+    "config.csv": "2e19756f5f5c7e80393ad9fc725f4bd624dda437367d2335d83308e932967391",
+    "daytrade.csv": "d313603123930da3fbe1dcfd47df1cdd09dbccbb15ad8b1c5bdd70a633c8664a",
+    "ema_checks.csv": "1a66482a973869c03b53b76c91de58692fd92917ad8398d7015f3065e8d5aa64",
+    "inputs.set": "33c0cbef5c2fe710fb0d9fc8b3b369acb77f098a8e8cf03f386755df5a714268",
+    "native.json": "f59871b57bfb5f315735cd6b88913ee00831fd6892f107db1541bf084f50ac54",
+    "native_deals.csv": "8b1be7b0aa6c223e20acd0fd403614db664c8891e8da3bedaa0be92b6d2b3ed6",
+    "raw_deals.csv": "589582e40f0446b2bce9ced190470c57f843d9f3dfb79d09e8c328a4074a088f",
+    "relative_cost_risk.csv": "50599e0de991b766237d91274fca86e0222fbcb05d7526224b81c57f84639783",
+    "runner.csv": "948272da212c3071e43e8d9e6089dd82d7e21634fead236491b68b048f752390",
+    "tester_public.ini": "ec6b8beab5fed8bd9c9fbbe6dab15bb1769d1e207a31b9288e96db0695b9d3d7",
+    "trades.csv": "9d05c607dc7ae52909283d4cb98236f09f7d3deca5e1baeae0f137ef098f0e31",
+    "wave1_cap.csv": "fde24058c4cc408669a9df56b0f7d6b4294d5a32eaa132747836bd08df0f80a4"
+  }
+}

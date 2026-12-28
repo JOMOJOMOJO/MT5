@@ -1,0 +1,3 @@
+# Wave33 B small positive stops, frozen before replay
+Only change the first and only SL adjustment at +1R. Retain 100% size. Original 467 entries, short descending confirmed M1 EMA20 vs three bars back, same 60 triggers. Stop distance from entry in profit, rounded down to whole points. 0, 5, 10, 15, 20, 25% of 1R. First Ask crossing, 5R or original 24h limit. Match both endpoints to previous replay.
+Prioritize zero negative net trades among the 60 triggers, followed by 5R retention and net USD over all 467. Show robustness to extra 0.05R per extended trade, closed DD, top two reversions and split at 2025-12-01. Both periods are known. No adoption without independent testing and order validation.

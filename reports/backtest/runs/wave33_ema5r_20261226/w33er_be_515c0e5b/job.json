@@ -1,0 +1,33 @@
+{
+  "tag": "w33er_be_515c0e5b",
+  "arm": "be",
+  "source_sha256": "025ead98a7e9ebe4015892308353658ba99628c96d4e703b8907e934208c8fda",
+  "ex5_sha256": "68a3e6f397b7c03eb2f027c111431d74f9092f8383ca79f1f4b8b41eb9d08a86",
+  "preset_sha256": "d8225d018b49b1277224114955000adfba12c542ad414f5bea3bcbada67f44e3",
+  "start": "2020.01.01",
+  "end_exclusive": "2023.01.01",
+  "status": "RECONCILED",
+  "events": {
+    "FILL": 399,
+    "EXIT": 399,
+    "ARMED": 96,
+    "ONE_R": 41,
+    "LOCK_CONFIRMED": 41
+  },
+  "verified_deals": 798,
+  "matched_prefix_deals": {},
+  "hashes": {
+    "config.csv": "a10f0467f016ae45f5bc02c012b96b81fd7c680c8350d43ae1fe07cb842551c0",
+    "daytrade.csv": "69dac9e0ee6d714c761baaaab0a57414ff4b8212982f6b57d23debe0fda61073",
+    "ema_checks.csv": "216ac8838068a770d67b511c1ca549606c3b6afa9f6fdf3a06a7104a3800e040",
+    "inputs.set": "d8225d018b49b1277224114955000adfba12c542ad414f5bea3bcbada67f44e3",
+    "native.json": "764d2e05829926b0c70b310e75ef613844f11cd29764407245795e3e03bcb0f2",
+    "native_deals.csv": "0e74faee182bc99b4f8c0537db294c458fc4f7d4ee2565876cce09287e1a88ec",
+    "raw_deals.csv": "2a85938481fd1c540f1dac83509daed3b612781efff73ff923d8910aac791d32",
+    "relative_cost_risk.csv": "fc6a50dc77ea28c995a190596269d14dfbdfb508fcf3575815c4900f0d2a0f1c",
+    "runner.csv": "cda64ce7483be4727b4588e8f8dba019472b22b1e0a7f7871bfa89c31d662157",
+    "tester_public.ini": "8060f74c905bf85e4c38faa944a23ede70c325367957eed6c99f726b8ca1667b",
+    "trades.csv": "ef0d46e31612d50ae3871fcb37278beaa7fdef19dc7955610a030a80056497a2",
+    "wave1_cap.csv": "2fa5d51938504695b49969a5289595aa6e5c53a8afce92146f31ce5bd5a53d94"
+  }
+}

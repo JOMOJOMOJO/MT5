@@ -1,0 +1,25 @@
+{
+  "tag": "w33fine_726d39fc3",
+  "source_sha256": "275536e7a8cfb75bafb523aca5b0bd63ee98fb60decac5681cb470012c28726e",
+  "ex5_sha256": "7beb323a350e7c0c85981684347244cf6e8d5bf1e59f7bf481a5dd9a3ce14d39",
+  "plan_sha256": "ae497e6bb3e929690bab6b18f38adfe89566a1c2224596691d96e039ebb5a79a",
+  "shorts_sha256": "3400ff25ea6d41cd8e2e06936082f26991ae4e1c5077629aa83615b210f82282",
+  "config_sha256": "7adce30ffed8b3150bbc4a15cd2c661e4b9749173a9a64f51d0787ee597c54ab",
+  "set_sha256": "923fe0ea86b77e1827971bda928ff3349c041934559a9c1fa513bc630c681c75",
+  "status": "COLLECTED",
+  "paths_sha256": "bfd58c0cd2259383762d5070a707fc8e31892135a3dfaffd0ac1db8e8a4e92c1",
+  "compile": "Result: 0 errors, 0 warnings, 947 ms elapsed, cpu='X64 Regular'",
+  "history_quality_pct": 81,
+  "report_sha256": "9eeba574c94c49c815acbba48de7097864ed9a72e2274fe2e3850904ba86cd8e",
+  "journal": [
+    "  InpFineStops=true",
+    "2023.12.01 00:00:00   SHORT_PROBE_READY n=60",
+    "XAUUSD+ : real ticks begin from 2024.06.24 00:00:00",
+    "XAUUSD+ : 2023.12.01 00:00 - 2026.12.01 00:00  real ticks absent for 1845 minutes of 1060213 total minute bars, every tick generation used",
+    "XAUUSD+ : 2023.12.01 00:00 - 2026.12.01 00:00  real ticks discarded for 37291 minutes of 1060213 total minute bars, every tick generation used",
+    "XAUUSD+ : 2023.12.01 00:00 - 2026.12.01 00:00  real ticks absent for 1 whole days",
+    "XAUUSD+ : 2023.12.01 00:00 - 2026.12.01 00:00  real ticks discarded for 11 whole days",
+    "2026.11.30 23:57:59   SHORT_PROBE_CLOSED completed=60 reason=1",
+    "XAUUSD+,M1: 258190325 ticks, 1060213 bars generated. Test passed in 0:00:57.913 (including ticks preprocessing 0:00:28.078)."
+  ]
+}
