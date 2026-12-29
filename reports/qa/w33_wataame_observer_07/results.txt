@@ -1,0 +1,17 @@
+test_deals (__main__.Checks.test_deals) ... ok
+test_events (__main__.Checks.test_events) ... ok
+test_observer (__main__.Checks.test_observer) ... ok
+test_source (__main__.Checks.test_source) ... ok
+test_stop (__main__.Checks.test_stop) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.049s
+
+OK
+SOURCE_OK 17 base sha256 d02e261fa1db59e8b8c46a74a23bce2c2cffe0d35329aae43ca49119b9983f1b
+observer sha256 8e4ac6282acffd69ec509027f1db465b6b699d1492135547676037e0acb5f032
+header sha256 32211a6f36977f95434a2c02b9ba7c8a3a70c4bdb0a7113d963d40162c8dd1e1
+REFERENCE_OK
+DRY_RUN_ONLY STOP isolated_machine,no_secrets,network_denied,history_closed,input_identity,symbol_costs,exclusive_agent,build_verified,scope_approved
+DRY_RUN_EXIT=2 (expected)
+NOT RUN: MetaEditor, MT5, acquisition, diagnostic candidate comparison

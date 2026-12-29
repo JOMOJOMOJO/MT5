@@ -1,0 +1,37 @@
+{
+  "events": {
+    "counts": {
+      "A": 171,
+      "FILL": 524,
+      "H1_PREORDER": 571,
+      "INVALIDATE": 2415,
+      "LOWER_STRUCTURE_CONFIRMED": 12818,
+      "LOWER_STRUCTURE_LOST": 5305,
+      "MATURITY_CHECK": 742,
+      "OPPOSITE_W1_CONFLICT": 34,
+      "ORDER": 524,
+      "RISK_CHECK": 1620,
+      "SIGNAL": 1620,
+      "SKIP": 1306,
+      "WAVE1_EXTENSION_STARTED": 2225,
+      "expired": 226,
+      "inside": 47,
+      "other": 210,
+      "room": 878
+    },
+    "fields": 128,
+    "rows": 507432,
+    "sha256": "fe3b255d336b8809873b1b38f36b333e0cf47aa41186f4be9ed7a35c0298201e"
+  },
+  "lower_bars": "f819575d388909fd231e124ebe2470b0dd3a0530e71c4a31b8d597b1ddd2d190",
+  "raw_deals": {
+    "counts": {
+      "DEAL_ENTRY_IN": 524,
+      "DEAL_ENTRY_OUT": 524
+    },
+    "fields": 14,
+    "rows": 1048,
+    "sha256": "1bb66a9f3af34a637a57bb4eaa0709e34cfcf2841a6c31814ff7c4a9a70f58bf"
+  },
+  "upper_bars": "bcde9541397c4455a1d0024b0b533acd098460b4d47fcebc1742801425adb33c"
+}

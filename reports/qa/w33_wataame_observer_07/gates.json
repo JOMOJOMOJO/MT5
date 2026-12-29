@@ -1,0 +1,38 @@
+{
+  "isolated_machine": {
+    "status": "UNKNOWN",
+    "basis": "旧runtimeと共用しない隔離VM、専用OSユーザー・端末・Common・エージェントの分離証明なし。"
+  },
+  "no_secrets": {
+    "status": "UNKNOWN",
+    "basis": "認証情報・既存の口座・設定・プロファイルを一切含めず起動可能か未確認。既存設定は開かない。"
+  },
+  "network_denied": {
+    "status": "UNKNOWN",
+    "basis": "事前に外部通信が遮断され、ローカル専用エージェント以外に通信できない独立証拠なし。"
+  },
+  "history_closed": {
+    "status": "BLOCKED",
+    "basis": "新規同期なし、2026年12月の価格等を読めない期間限定入力・キャッシュの存在未確認。年単位ファイルを丸ごと許可しない。"
+  },
+  "input_identity": {
+    "status": "UNKNOWN",
+    "basis": "旧実行時の全入力ハッシュなし。2024年6月以降の30か月のファイル名と生成済み足だけではティック同一性を証明できない。"
+  },
+  "symbol_costs": {
+    "status": "UNKNOWN",
+    "basis": "同じ銘柄仕様・手数料・スワップ・換算をオフラインで復元できる根拠なし。"
+  },
+  "exclusive_agent": {
+    "status": "UNKNOWN",
+    "basis": "実行時の重複プロセス・予約・専用ポート・空の出力先・固有タグを未確認。"
+  },
+  "build_verified": {
+    "status": "BLOCKED",
+    "basis": "診断版は未コンパイル。端末・コンパイラ・エージェントの同版性、安全なビルドとEX5の同一性未確認。"
+  },
+  "scope_approved": {
+    "status": "BLOCKED",
+    "basis": "今回は作成・静的検査のみ。仮想注文を伴う観測の実行承認なし。"
+  }
+}
