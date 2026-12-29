@@ -6,6 +6,8 @@ from pathlib import Path
 import pandas as pd
 import numpy as np
 from both_one_r import OUT, COMMON, rows, cents, sha, full
+from ema_entry_quality import signals
+from apex_after_one_r import SOURCE
 
 TAG="w33both_3f51ce28"
 FOLDER=OUT/TAG
@@ -62,7 +64,9 @@ def verify(lines):
     return dict(parts=parts,ending_balance=balance/100,relative_balance_dd=dd)
 
 
-def trends(frame,bars):
+def trends(frame,bars,tag):
+    events=signals(COMMON/(tag+"_events.csv"),set(frame.setup))
+    frame["swing_h1"]=[events[k]["h1_direction"] for k in frame.setup]
     for hours in [1,4]:
         h=bars.resample(f"{hours}h",label="right",closed="left").agg(dict(close="last",known_at="max")).dropna()
         h["available"]=h.known_at.where(h.known_at>=h.index,h.index)
@@ -94,6 +98,8 @@ def summary(data,source):
         for label,g in data.groupby(col): add(("year_" if col=="sample" else "")+label,g)
     for age,frame in [("",data),("8min_",data[data.early==1])]:
         add(age+"any",frame)
+        for label,v in frame.groupby("swing_h1"):
+            add(age+label,v)
         for k in ["h1_aligned","h4_aligned","both"]:
             add(age+k,frame[frame[k]])
         add(age+"not_both",frame[~frame.both])
@@ -112,13 +118,13 @@ def main():
     bars.index=pd.to_datetime(bars.pop("bar_time"),format="%Y.%m.%d %H:%M:%S")
     bars["known_at"]=pd.to_datetime(bars.known_at,format="%Y.%m.%d %H:%M:%S")
     cutoff=bars.known_at.max()
-    data=trends(pd.DataFrame(full(FOLDER,COMMON)),bars)
+    data=trends(pd.DataFrame(full(FOLDER,COMMON)),bars,TAG)
     assert (data[data.side=="sell"].early==1).all()
     assert len(data)==313 and round(5000+data.profit.sum(),2)==totals["ending_balance"]
     data.to_csv(RESULT/"positions.csv",index=False)
     base=pd.read_csv(OUT/"baseline_positions.csv")
     base["at"]=pd.to_datetime(base["at"],format="mixed")
-    base=trends(base[base["at"]<cutoff].copy(),bars)
+    base=trends(base[base["at"]<cutoff].copy(),bars,SOURCE.name)
     report=pd.concat([summary(data,"v210"),summary(base,"v207")])
     report.to_csv(RESULT/"summary.csv",index=False)
     totals.update(last_m1_known=str(cutoff),paired=len(data),unmatched=0,verified_deals=626,
@@ -127,7 +133,7 @@ def main():
     job.update(status="CENSORED_AT_STOP",last_m1_known=str(cutoff),verified_deals=626)
     (FOLDER/"job.json").write_text(json.dumps(job,indent=2),encoding="utf8")
     print(totals)
-    print(report[report.group.isin(["all","year_2023-12","year_2024-12","last_12_full_months","both","8min_both","8min_any","late","8min_warm_both","h1_aligned","h4_aligned","NORMALIZED_COUNTERTREND","SIMPLE_REACTION_BREAK"]) & ~report.group.isin(["2023-12","2024-12"])].to_string(index=False))
+    print(report[report.group=="all"].to_string(index=False))
 
 
 if __name__=="__main__":
