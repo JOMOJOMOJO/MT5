@@ -48,6 +48,8 @@
 
 ## Logging Rules For Codex
 
+- 共同作業者が履歴から再開できるよう、コミットは目的別に分け、既存の接頭辞に続けて変更内容を具体的に書く。本文は原則日本語で、背景と変更点、確認方法と結果、残る制約・採否、次に行うことと参照先を簡潔に残す。未実施の検証は明記する。
+- EAの検証では対象・期間・比較条件、主要な数値、レポートの相対パスを記載し、中断・完走・独立検証を区別する。複数コミットをまとめてプッシュするときは最後の本文から引き継ぎ先をたどれるようにし、共有時はブランチ名と先頭コミットを伝える。
 - Before changing strategy behavior or validation stance, review the relevant `.company/` file when one exists, then connect the work to `reports/`, `.company/`, or `knowledge/`.
 - Create or update a file in `docs/devlog/` when the task changes EA logic, changes validation direction, rejects a meaningful option, or turns a failed test into a concrete next step.
 - Create or update a file in `content/seeds/` when the task yields a reusable insight that could plausibly become an external post.
