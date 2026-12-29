@@ -8,6 +8,9 @@ private:
    int m_file;
    int m_upper_file;
    int m_lower_file;
+#ifdef W33_BOTH_ONE_R
+   int m_lower_pending,m_upper_pending,m_events_pending;
+#endif
    string m_row;
    void C(string value){StringReplace(value,"\"","\"\"");if(m_row!="")m_row+=";";m_row+="\""+value+"\"";}
    void T(datetime v){C(W33Time(v));}
@@ -16,6 +19,9 @@ public:
    CWave33Ledger(){m_file=INVALID_HANDLE;m_upper_file=INVALID_HANDLE;m_lower_file=INVALID_HANDLE;}
    bool Open(const string tag)
      {
+#ifdef W33_BOTH_ONE_R
+      m_lower_pending=0;m_upper_pending=0;m_events_pending=0;
+#endif
       m_file=FileOpen(tag+"_events.csv",FILE_WRITE|FILE_TXT|FILE_ANSI|FILE_COMMON|FILE_SHARE_READ,0,CP_UTF8);
       if(m_file==INVALID_HANDLE)return false;
       string header="event_at;event_type;reason_kind;reason;setup_id;symbol;upper_tf;lower_tf;direction;state;candidate_detected_at;upper_break_level;upper_break_confirmed_at;wave1_start_time;wave1_start_price;wave1_peak_time;wave1_peak_price;wave1_peak_known_at;fib_382_price;fib_618_price;wave2_extreme_time;wave2_extreme_price;retracement_ratio;lower_pivot_times;lower_pivot_prices;trigger_type;trigger_line_price;trigger_known_at;signal_at;order_sent_at;fill_at;entry_price;sl_price;tp_price;risk_points;intended_rr;nearest_obstacle_price;nearest_obstacle_tf;nearest_obstacle_known_at;obstacle_distance_r;h1_direction;entry_status;skip_reason;exit_at;exit_reason;realized_r;spread_points;upper_break_bar_time;upper_break_level_time;upper_break_level_known_at;wave1_start_known_at;wave1_peak_fixed;wave2_extreme_known_at;fib_touch_at;fib_touch_known_at;lower_structure_known_at;lower_entry_stage;signal_known_at;pivot_trigger_at;pivot_trigger_known_at;pivot_trigger_price;trendline_trigger_at;trendline_trigger_known_at;trendline_trigger_price;trigger_delta_points;observed_pivot_time;observed_pivot_known_at;observed_pivot_price;observed_pivot_tf;observed_pivot_label";
@@ -41,10 +47,14 @@ public:
       if(m_lower_file==INVALID_HANDLE)return;
       FileWrite(m_lower_file,symbol,EnumToString(tf),W33Time(bar.time),W33Time(bar.time+PeriodSeconds(tf)),W33Time(knownAt),
                 DoubleToString(bar.open,10),DoubleToString(bar.high,10),DoubleToString(bar.low,10),DoubleToString(bar.close,10));
+#ifdef W33_BOTH_ONE_R
+      if(++m_lower_pending>=60){FileFlush(m_lower_file);m_lower_pending=0;}
+#else
 #ifdef W33_EMA_RUNNER
       if((long)bar.time%3600==0)FileFlush(m_lower_file);
 #else
       FileFlush(m_lower_file);
+#endif
 #endif
      }
    void WriteUpperBar(const string symbol,const ENUM_TIMEFRAMES tf,const MqlRates &bar,const datetime knownAt)
@@ -52,10 +62,14 @@ public:
       if(m_upper_file==INVALID_HANDLE)return;
       FileWrite(m_upper_file,symbol,EnumToString(tf),W33Time(bar.time),W33Time(bar.time+PeriodSeconds(tf)),W33Time(knownAt),
                 DoubleToString(bar.open,10),DoubleToString(bar.high,10),DoubleToString(bar.low,10),DoubleToString(bar.close,10));
+#ifdef W33_BOTH_ONE_R
+      if(++m_upper_pending>=12){FileFlush(m_upper_file);m_upper_pending=0;}
+#else
 #ifdef W33_EMA_RUNNER
       if((long)bar.time%3600==0)FileFlush(m_upper_file);
 #else
       FileFlush(m_upper_file);
+#endif
 #endif
      }
    void Write(const W33Event &e)
@@ -90,7 +104,23 @@ public:
       T(s.wave1_extension_lock_bar_time);T(s.wave1_extension_lock_known_at);C(s.wave1_extension_lock_reason);T(s.wave1_provisional_time);D(s.wave1_provisional_price);
       D(s.tp_rr_price);D(s.tp_wave1_target_price);D(s.tp_wave1_buffer_points);C(s.tp_extended_to_wave1?"1":"0");C(s.tp_adjustment_reason);
       C(s.connected_opposite_cancelled?"1":"0");C(s.connected_opposite_setup_id);T(s.connected_opposite_known_at);T(s.connected_shared_time);D(s.connected_shared_price);
-      FileWriteString(m_file,m_row+"\r\n");FileFlush(m_file);
+      FileWriteString(m_file,m_row+"\r\n");
+#ifdef W33_BOTH_ONE_R
+      // Batch high-frequency observations only. Checkpoint all three streams
+      // at every other event, including order, fill, exit and invalidation.
+      if(e.event_type=="PIVOT_CONFIRMED" || e.event_type=="WAVE2_EXTREME")
+        {
+         if(++m_events_pending>=64){FileFlush(m_file);m_events_pending=0;}
+        }
+      else
+        {
+         FileFlush(m_file);m_events_pending=0;
+         if(m_lower_pending>0){FileFlush(m_lower_file);m_lower_pending=0;}
+         if(m_upper_pending>0){FileFlush(m_upper_file);m_upper_pending=0;}
+        }
+#else
+      FileFlush(m_file);
+#endif
       if(e.event_type!="PIVOT_CONFIRMED" && e.event_type!="WAVE2_EXTREME")
          Print("W33 ",W33Time(e.at)," ",s.setup_id," ",e.event_type," ",e.reason_kind," ",e.reason);
      }

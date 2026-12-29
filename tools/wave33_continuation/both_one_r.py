@@ -83,8 +83,8 @@ def full(folder, source):
                    **snapshot(e,h))
 
 
-def summarize(data,name):
-    data.to_csv(OUT/(name+"_positions.csv"),index=False)
+def summarize(data,name,dest=OUT):
+    data.to_csv(dest/(name+"_positions.csv"),index=False)
     summary=[]
     for key,g in list(data.groupby("sample"))+[("all",data)]:
         for side,b in list(g.groupby("side"))+[("both",g)]:
@@ -97,24 +97,28 @@ def summarize(data,name):
                    pf=round(p[p>0].sum()/-p[p<0].sum(),4) if (p<0).any() else None,
                    **{("planned_at_least_1r" if name=="old_reaction" else "tp_exits"):int(v.tp.sum())}))
     s=pd.DataFrame(summary)
-    s.to_csv(OUT/(name+"_summary.csv"),index=False)
+    s.to_csv(dest/(name+"_summary.csv"),index=False)
     print(s[((s.period=="all") & (s.branch!="NORMALIZED_COUNTERTREND")) |
             ((s.period!="all") & (s.branch=="all"))].to_string(index=False))
 
 
-def collect(tag):
+def collect(tag, dest=OUT, expected_age=8, maturity=False):
     assert tag.startswith("w33both_") and tag.isidentifier()
-    folder=OUT/tag
+    folder=dest/tag
     job=json.loads((folder/"job.json").read_text(encoding="utf8"))
     runtime=Path(job["runtime"])
-    assert sha(runtime/"MQL5/Experts/Wave33BothOneR.ex5")==job["ex5_sha256"]
+    expert="Wave33MaturityOneR.ex5" if maturity else "Wave33BothOneR.ex5"
+    assert sha(runtime/"MQL5/Experts"/expert)==job["ex5_sha256"]
     assert sha(runtime/"MQL5/Profiles/Tester"/(tag+".set"))==job["preset_sha256"]
     info,deals=native(runtime/job["report"])
     for key in ("config","raw_deals","wave1_cap","daytrade","relative_cost_risk"):
         fn=tag+"_"+key+".csv"
         shutil.copyfile(COMMON/fn,folder/fn)
     config={r["parameter"]:r["value"] for r in rows(folder/(tag+"_config.csv"))}
-    assert config["ea_version"]=="2.10" and config["short_max_age_minutes"]=="8"
+    assert config["ea_version"]==("2.11" if maturity else "2.10") and config["short_max_age_minutes"]==str(expected_age)
+    if maturity:
+        assert job["arm"] in (1,2) and config["maturity_arm"]==str(job["arm"])
+    assert config["fixed_one_r_with_wave1_room"]=="true"
     assert config["lower_recognition_mode"]=="W33_NORMALIZED_OR_SIMPLE"
     raw=list(rows(folder/(tag+"_raw_deals.csv")))
     assert len(raw)==len(deals)==info["deals"]
@@ -124,9 +128,31 @@ def collect(tag):
             assert cents(t[k])==cents(u[k])
     df=pd.DataFrame(full(folder,COMMON))
     assert len(df)==info["count"] and abs(df.profit.sum()-info["net_usd"])<.005
-    assert (df.loc[df.side=="sell","delay"].between(0,8)).all()
+    assert (df.delay>=0).all()
+    if expected_age:
+        assert (df.loc[df.side=="sell","delay"]<=expected_age).all()
     assert set(df.side)=={"buy","sell"}
-    summarize(df,"both")
+    if maturity:
+        baseline=pd.read_csv(OUT.parent/"wave33_symmetric_20261229"/"both_positions.csv")
+        base_inputs=(OUT.parent/"wave33_symmetric_20261229"/job["reference"]/"inputs.set").read_text().splitlines()
+        inputs=(folder/"inputs.set").read_text().splitlines()
+        def strategy(lines):
+            return [line for line in lines if not line.startswith((";","InpRunTag=","InpMaturityArm="))]
+        assert strategy(base_inputs)==strategy(inputs)
+        assert "InpMaturityArm="+str(job["arm"]) in inputs
+        # The setup serial may change when a rejected order releases the lane.
+        # Identify an entry by its direction, initial origin and actual signal timestamp.
+        def identity(table,run_tag):
+            sig=signals(COMMON/(run_tag+"_events.csv"),set(table.setup))
+            return table.assign(origin=[sig[k]["wave1_start_time"] for k in table.setup],
+                                signal=[sig[k]["event_at"] for k in table.setup])
+        match=identity(baseline,job["reference"]).merge(identity(df,tag),on=["side","origin","signal"],how="outer",
+                  validate="one_to_one",indicator=True,suffixes=("_before","_after"))
+        match["delta_usd"]=match.profit_after.fillna(0)-match.profit_before.fillna(0)
+        assert abs(match.delta_usd.sum()-(info["net_usd"]-baseline.profit.sum()))<.005
+        match.to_csv(folder/"entry_changes.csv",index=False)
+        info["entry_comparison"]=match._merge.value_counts().to_dict()
+    summarize(df,"both",folder if maturity else dest)
     years=df.groupby("sample").size().to_dict()
     assert set(years)=={"2023-12","2024-12","2025-12"}
     info.update(counts=years,min150=min(years.values())>=150,min240=min(years.values())>=240)
@@ -136,6 +162,12 @@ def collect(tag):
 
 
 if __name__=="__main__":
+    if len(sys.argv)==3 and sys.argv[1]=="--collect-maturity":
+        collect(sys.argv[2],OUT.parent/"wave33_maturity_20261229",0,True)
+        sys.exit()
+    if len(sys.argv)==3 and sys.argv[1]=="--collect-symmetric":
+        collect(sys.argv[2],OUT.parent/"wave33_symmetric_20261229",0)
+        sys.exit()
     if len(sys.argv)==3 and sys.argv[1]=="--collect":
         collect(sys.argv[2])
         sys.exit()

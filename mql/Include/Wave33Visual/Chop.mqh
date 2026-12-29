@@ -46,7 +46,7 @@ void W33ChopPush(W33ChopResult &out,const W33Pivot &point,const string type)
 // event. known_at filters future records as an additional check; it cannot repair
 // same-timestamp event ordering in a caller that passes later unpublished pivots.
 bool W33ChopEvaluate(const W33Setup &s,const W33Pivot &published[],const datetime evaluation_at,
-                     const datetime first_lower_bar_time,W33ChopResult &out)
+                     const datetime first_lower_bar_time,W33ChopResult &out,const bool time_sorted=false)
   {
    out.status="UNAVAILABLE";out.reason="";out.adverse=0;out.span=0;out.ratio=0;
    out.raw_pivots=0;out.normalized_pivots=0;ArrayResize(out.path,0);
@@ -66,8 +66,21 @@ bool W33ChopEvaluate(const W33Setup &s,const W33Pivot &published[],const datetim
    if(first_lower_bar_time<=0 || first_lower_bar_time>s.wave1_start_time)
       return W33ChopUnavailable(out,"LOWER_HISTORY_INCOMPLETE");
    W33Pivot normalized[];datetime last_source=0,last_known=0;bool last_type=false,has_last=false;
-   for(int i=0;i<ArraySize(published);i++)
+   // Only the observer can attest that pivot times have remained sorted.
+   // Exclude both anchors, preserving publication order for equal times.
+   int begin=0,upper=ArraySize(published);
+   if(time_sorted)
      {
+      while(begin<upper)
+        {
+         int mid=begin+(upper-begin)/2;
+         if(published[mid].time<=s.wave1_start_time)begin=mid+1;
+         else upper=mid;
+        }
+     }
+   for(int i=begin;i<ArraySize(published);i++)
+     {
+      if(time_sorted && published[i].time>=s.wave1_peak_time)break;
       W33Pivot p=published[i];
       if(p.tf!=s.lower_tf || p.known_at>evaluation_at || p.time<=s.wave1_start_time || p.time>=s.wave1_peak_time)continue;
       out.raw_pivots++;
@@ -105,7 +118,7 @@ private:
    datetime m_first_lower;
    ENUM_TIMEFRAMES m_lower;
    int m_file,m_event_serial;
-   bool m_enabled,m_draw,m_entry_filter_enabled;
+   bool m_enabled,m_draw,m_entry_filter_enabled,m_time_sorted;
    string m_prefix;
    bool EvaluationEvent(const string event) const
      {
@@ -147,6 +160,7 @@ public:
    bool Open(const string tag,const string prefix,const ENUM_TIMEFRAMES lower,const bool enabled,const bool draw,const bool entry_filter_enabled=false)
      {
       Close();ArrayResize(m_pivots,0);m_first_lower=0;m_event_serial=0;m_entry_filter_enabled=entry_filter_enabled;
+      m_time_sorted=true;
       m_enabled=enabled || entry_filter_enabled;m_draw=draw && m_enabled;m_prefix=prefix+"CHOP_";m_lower=lower;
       if(!m_enabled)return true;
       m_file=FileOpen(tag+"_chop.csv",FILE_WRITE|FILE_CSV|FILE_ANSI|FILE_COMMON|FILE_SHARE_READ,';',CP_UTF8);
@@ -164,7 +178,7 @@ public:
         {
          ZeroMemory(result);result.status="UNAVAILABLE";result.reason="OBSERVER_DISABLED";return false;
         }
-      return W33ChopEvaluate(setup,m_pivots,evaluation_at,m_first_lower,result);
+      return W33ChopEvaluate(setup,m_pivots,evaluation_at,m_first_lower,result,m_time_sorted);
      }
    void AcceptedLowerBar(const datetime source_time)
      {if(m_enabled && (m_first_lower==0 || source_time<m_first_lower))m_first_lower=source_time;}
@@ -175,7 +189,7 @@ public:
       // Evaluate before adding this event's pivot: event order, not timestamp alone.
       if(e.setup.setup_id!="" && EvaluationEvent(e.event_type))
         {
-         W33ChopResult r;W33ChopEvaluate(e.setup,m_pivots,e.at,m_first_lower,r);
+         W33ChopResult r;Evaluate(e.setup,e.at,r);
          const W33Setup s=e.setup;
          if(m_file!=INVALID_HANDLE)
             FileWrite(m_file,W33_CHOP_VERSION,DoubleToString(W33_CHOP_THRESHOLD,16),s.setup_id,s.symbol,EnumToString(s.upper_tf),EnumToString(s.lower_tf),
@@ -187,7 +201,11 @@ public:
          Draw(e,r,m_event_serial);
         }
       if(e.has_pivot && e.pivot.tf==m_lower)
-        {int n=ArraySize(m_pivots);ArrayResize(m_pivots,n+1);m_pivots[n]=e.pivot;}
+        {
+         int n=ArraySize(m_pivots);
+         if(n>0 && e.pivot.time<m_pivots[n-1].time)m_time_sorted=false;
+         ArrayResize(m_pivots,n+1,1024);m_pivots[n]=e.pivot;
+        }
      }
    void Close(){if(m_file!=INVALID_HANDLE){FileFlush(m_file);FileClose(m_file);m_file=INVALID_HANDLE;}}
    void Clear(){ObjectsDeleteAll(0,m_prefix);}

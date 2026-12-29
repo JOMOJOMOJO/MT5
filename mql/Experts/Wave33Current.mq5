@@ -248,6 +248,24 @@ struct W33Execution
    string scale_last_wait,scale_last_be_reason;
   };
 W33Execution g_records[];
+// Append-only ledger. The fill callback is the sole writer of position_id
+// and reuses the existing record on subsequent fills of the same position.
+int g_last_fill_record=-1;
+void TickPositionRange(int &first,int &limit)
+  {
+   first=0;
+   limit=ArraySize(g_records);
+   int total=PositionsTotal();
+   if(total==0){limit=0;return;}
+   // Unknown ownership, multiple positions, or a delayed deal callback:
+   // retain the original scan. OwnedPosition still checks every selected row.
+   if(total!=1 || g_last_fill_record<0 || g_last_fill_record>=limit)return;
+   if(PositionGetTicket(0)==0)return;
+   ulong id=(ulong)PositionGetInteger(POSITION_IDENTIFIER);
+   if(id==0 || g_records[g_last_fill_record].position_id!=id)return;
+   first=g_last_fill_record;
+   limit=first+1;
+  }
 #include "../Include/Wave33Visual/DayTradePartialExecution.mqh"
 #include "../Include/Wave33Visual/DayTradePartialStops.mqh"
 #include "../Include/Wave33Visual/H1EfficiencyExecution.mqh"
@@ -589,7 +607,7 @@ void HandleSignal(W33Event &signal)
    s.entry_status=(chopRejected || contextRejected || h1Rejected || ageRejected)?"SIGNAL_RISK_REJECTED":(valid?"DIAGNOSTIC_SIGNAL":"SIGNAL_RISK_REJECTED");
    signal.setup=s;Publish(signal); // Preserve the decision snapshot; rejected signals never paint a filled ENTRY.
    if(s.tp_extended_to_wave1)Emit(s,"TP_WAVE1_EXTENDED","OBSERVATION",s.tp_adjustment_reason);
-   int n=ArraySize(g_records);ArrayResize(g_records,n+1);ZeroMemory(g_records[n]);g_records[n].setup=s;
+   int n=ArraySize(g_records);ArrayResize(g_records,n+1,64);ZeroMemory(g_records[n]);g_records[n].setup=s;
    PrepareDayPartial(n);
    H1EfficiencyObservation(s,h1ER,h1Window,h1Decision,h1Rejected,
       chopRejected?"CHOP_PRECEDENCE":(contextRejected?"PRIOR_PRECEDENCE":(!valid?"RISK_PRECEDENCE":"ELIGIBLE")));
@@ -1163,6 +1181,18 @@ int OnInit()
    Emit(initial,"INIT","OBSERVATION","SEARCH_STRUCTURE | prospective warmup | max(stops,freeze) SL buffer | manual display only");
    g_ready=true;return INIT_SUCCEEDED;
   }
+#ifdef W33_BOTH_ONE_R
+// This tester runs on M1. All source periods are whole minutes, and their
+// readers consume closed candles only. Never cache a failed boundary read.
+bool BothSourcesCurrent(const datetime now)
+  {
+   if(!g_h1_wait_source_ready || g_h1_wait_source_open<=0 ||
+      now<g_h1_wait_source_open || now>=g_h1_wait_source_open+3600)return false;
+   for(int f=0;f<4;f++)
+      if(g_lastOpen[f]<=0 || now<g_lastOpen[f] || now>=g_lastOpen[f]+PeriodSeconds(g_frames[f]))return false;
+   return g_htf.CurrentAt(now);
+  }
+#endif
 void OnTick()
   {
 #ifdef W33_EMA_RUNNER
@@ -1176,9 +1206,38 @@ void OnTick()
    UpdateH1WaitSource();g_htf.Update(TimeCurrent());FeedClosed();
    if(g_lastOpen[3]/60==minute)last_minute=minute;
 #else
-   if(!g_ready)return;UpdateH1WaitSource();g_htf.Update(TimeCurrent());g_tick_order++;DayTradeReconcile();ManageDayTradeTimeExits();
-   MqlTick cohortTick;if(SymbolInfoTick(_Symbol,cohortTick))g_rr_observer.Tick(cohortTick);
-   FeedClosed();ProcessH1Waits();ReconcileRewardRatio();
+   if(!g_ready)return;
+   datetime now=TimeCurrent();
+   bool poll=true;
+#ifdef W33_BOTH_ONE_R
+   static datetime processed_minute=-1;
+   poll=(now/60!=processed_minute);
+#endif
+   if(poll){UpdateH1WaitSource();g_htf.Update(now);}
+   g_tick_order++;
+#ifdef W33_BOTH_ONE_R
+   // This variant rejects H1 waits and weekend exits at initialization.
+   // Orders and fills still arrive through OnTradeTransaction.
+   if(!poll && !InpFixedEntryRRAudit && !InpShowInfoPanel && !InpReadableLabels &&
+      !InpH1BreakoutWait && !InpCloseBeforeWeekend && PositionsTotal()==0)return;
+#endif
+   int first,limit;
+   TickPositionRange(first,limit);
+   if(first<limit)DayTradeReconcile(first,limit);
+   if(first<limit || InpCloseBeforeWeekend)ManageDayTradeTimeExits(first,limit);
+   if(InpFixedEntryRRAudit)
+     {MqlTick cohortTick;if(SymbolInfoTick(_Symbol,cohortTick))g_rr_observer.Tick(cohortTick);}
+   if(poll)
+     {
+      FeedClosed();
+#ifdef W33_BOTH_ONE_R
+      processed_minute=BothSourcesCurrent(now) ? now/60 : -1;
+#endif
+     }
+   if(InpH1BreakoutWait)ProcessH1Waits();
+   // Time exits and new orders may have changed the terminal's positions.
+   TickPositionRange(first,limit);
+   if(first<limit)ReconcileRewardRatio(first,limit);
 #endif
    static datetime last=0;if(last!=TimeCurrent()){last=TimeCurrent();Panel();if(InpReadableLabels)g_display.Layout(g_htf.TakeLayoutDirty());}
   }
@@ -1217,6 +1276,7 @@ void OnTradeTransaction(const MqlTradeTransaction &trans,const MqlTradeRequest &
       if(g_records[index].fill_order_key==0)g_records[index].fill_order_key=++g_knowledge_order;
       g_records[index].entry_costs+=MathMax(0,-HistoryDealGetDouble(trans.deal,DEAL_COMMISSION))+MathMax(0,-HistoryDealGetDouble(trans.deal,DEAL_FEE));
       g_records[index].position_id=pos;double prior=g_records[index].filled_volume;
+      g_last_fill_record=index;
       g_records[index].entry_order_ticket=(ulong)HistoryDealGetInteger(trans.deal,DEAL_ORDER);
       s.entry_price=(s.entry_price*prior+price*volume)/(prior+volume);g_records[index].filled_volume+=volume;
       long fillMSC=(long)HistoryDealGetInteger(trans.deal,DEAL_TIME_MSC);

@@ -269,11 +269,12 @@ void ProcessH1Waits()
 // Keep the request-time broker TP while waiting for actual fill information.
 // Once the entry order settles, reconcile full TP to actual weighted fill R.
 // Never modify initial SL; broker confirmation, not request success, commits TP.
-void ReconcileRewardRatio()
+void ReconcileRewardRatio(const int first=0,const int limit=-1)
   {
    if(!InpEnableTesterOrders || !TesterExecutionContext())return;
    MqlTick tick;if(!SymbolInfoTick(_Symbol,tick) || tick.bid<=0 || tick.ask<tick.bid)return;
-   for(int i=0;i<ArraySize(g_records);i++)
+   int end=limit<0 ? ArraySize(g_records) : limit;
+   for(int i=first;i<end;i++)
      {
       ulong ticket;if(!OwnedPosition(i,ticket) || !ScaleOutEntrySettled(i) || !PositionSelectByTicket(ticket))continue;
       DayTradeEnsureState(i); // Retry initialization after asynchronous entry settlement, even with step SL disabled.

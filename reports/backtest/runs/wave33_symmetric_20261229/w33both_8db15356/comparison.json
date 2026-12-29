@@ -1,0 +1,66 @@
+{
+  "baseline": "w33both_8560fc01",
+  "candidate": "w33both_8db15356",
+  "native": {
+    "quality": "81% リアルティック",
+    "bars": 1060213,
+    "ticks": 258190325,
+    "net_usd": -1146.75,
+    "balance_dd": "1 271.52 (24.99%)",
+    "equity_dd": "1 327.95 (25.98%)",
+    "relative_balance_dd": "24.99% (1 271.52)",
+    "relative_equity_dd": "25.98% (1 327.95)",
+    "pf": "0.92",
+    "count": 740,
+    "deals": 1480
+  },
+  "identical_csv": [
+    "raw_deals",
+    "events",
+    "upper_bars",
+    "lower_bars",
+    "chop",
+    "context",
+    "htf_structure"
+  ],
+  "ledger_seconds": [
+    9350.292,
+    471.686
+  ],
+  "ledger_speedup": 19.8231,
+  "tester": [
+    {
+      "tag": "w33both_8560fc01",
+      "ex5_sha256": "8560fc018d93375dac688fb614914df4cb248a8004b5945e851653129e51dbd0",
+      "report_sha256": "d94238f5aaa4ec3c7087cb36fb395b5c69c417af4f53442218bd7c0a3c5993e6",
+      "tester_finish": "XAUUSD+,M1: 258190325 ticks, 1060213 bars generated. Test passed in 2:35:50.584 (including ticks preprocessing 0:00:37.188).",
+      "seconds": 9350.584,
+      "real_ticks_from": "2024-06-24"
+    },
+    {
+      "tag": "w33both_8db15356",
+      "ex5_sha256": "8db15356ee70b771e8a8d2e26c3c0bb2854fa3091ec72f98d4059a372e922764",
+      "report_sha256": "be00b9759b81fa42fd7a395a96008352c12a4ff8d57d3c387a3214246fa9ac9b",
+      "tester_finish": "XAUUSD+,M1: 258190325 ticks, 1060213 bars generated. Test passed in 0:07:52.624 (including ticks preprocessing 0:00:41.406).",
+      "seconds": 472.624,
+      "real_ticks_from": "2024-06-24"
+    }
+  ],
+  "speedup": 19.7844,
+  "reduction_percent": 94.9455,
+  "saved_seconds": 8877.96,
+  "net_wins": 360,
+  "tp_exits": 360,
+  "net_win_pct": 48.65,
+  "extra_matching_csv": [
+    "cost_contract",
+    "daytrade",
+    "h1efficiency_policy_tests",
+    "h1_breakout_wait",
+    "h1_efficiency",
+    "htf_source_points",
+    "partial",
+    "relative_cost_risk",
+    "wave1_cap"
+  ]
+}

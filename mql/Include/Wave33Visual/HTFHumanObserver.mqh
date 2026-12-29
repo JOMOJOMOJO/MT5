@@ -346,6 +346,19 @@ public:
       if(m_file!=INVALID_HANDLE && m_dirty){FileFlush(m_file);m_dirty=false;}
       if(m_points_file!=INVALID_HANDLE)FileFlush(m_points_file);
      }
+   // Only skip a repeat poll if every enabled reader consumed the current
+   // source period. Failed chart copies and unprimed HTFs must retry.
+   bool CurrentAt(const datetime now) const
+     {
+      if(!m_enabled)return true;
+      if(m_dirty)return false;
+      if(m_chart_breaks && (m_chart_seen_open<=0 || now<m_chart_seen_open ||
+         now>=m_chart_seen_open+PeriodSeconds((ENUM_TIMEFRAMES)_Period)))return false;
+      for(int frame=0;frame<2;frame++)
+         if(!m_primed[frame] || m_open_seen[frame]<=0 || now<m_open_seen[frame] ||
+            now>=m_open_seen[frame]+PeriodSeconds(m_tf[frame]))return false;
+      return true;
+     }
    void Update(const datetime now)
      {
       if(!m_enabled || now<=0)return;

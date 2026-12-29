@@ -112,6 +112,12 @@ bool W33PriorContextEvaluate(const W33Setup &s,const W33Pivot &published[],const
    bool selected=false;
    int candidate_count=0,near_count=0,unavailable_count=0;
    string sources="",prices="",known="";
+#ifdef W33_BOTH_ONE_R
+   // Long runs can have thousands of eligible historical levels per row.
+   // Reserve space without changing the visible string or dropping levels.
+   int capacity=ArraySize(published)*16;
+   if(capacity>0){StringReserve(sources,capacity);StringReserve(prices,capacity);StringReserve(known,capacity);}
+#endif
    for(int i=0;i<ArraySize(published);i++)
      {
       W33Pivot p=published[i];
@@ -171,6 +177,23 @@ private:
    bool m_enabled,m_draw,m_filter_enabled;
    double m_band_fraction;
    string m_prefix;
+#ifdef W33_BOTH_ONE_R
+   // SIGNAL, PRIOR_CONTEXT_FILTER and ORDER commonly observe exactly the
+   // same decision. Never share a result across a new pivot or source bar.
+   bool m_cached,m_cached_ok;
+   W33Setup m_cached_setup;
+   W33PriorContextResult m_cached_result;
+   bool SameObservation(const W33Setup &s,const datetime at) const
+     {
+      return m_cached && m_cached_result.evaluation_at==at && m_cached_setup.setup_id==s.setup_id &&
+         m_cached_setup.direction==s.direction && m_cached_setup.wave1_revision==s.wave1_revision &&
+         m_cached_setup.wave1_peak_fixed==s.wave1_peak_fixed && m_cached_setup.wave1_extension_pending==s.wave1_extension_pending &&
+         m_cached_setup.wave1_start_time==s.wave1_start_time && m_cached_setup.wave1_start_known_at==s.wave1_start_known_at &&
+         m_cached_setup.wave1_peak_time==s.wave1_peak_time && m_cached_setup.wave1_peak_known_at==s.wave1_peak_known_at &&
+         m_cached_setup.wave1_start_price==s.wave1_start_price && m_cached_setup.wave1_peak_price==s.wave1_peak_price &&
+         m_cached_setup.entry_price==s.entry_price && m_cached_setup.sl_price==s.sl_price && m_cached_setup.tp_price==s.tp_price;
+     }
+#endif
    string CompactHash(const string value) const
      {
       uint hash=2166136261;
@@ -268,6 +291,9 @@ public:
    bool Open(const string tag,const string prefix,const bool diagnostic,const bool draw,const bool skip,const double band_fraction)
      {
       Close();ArrayResize(m_pivots,0);ArrayResize(m_bars,0);m_serial=0;
+#ifdef W33_BOTH_ONE_R
+      m_cached=false;
+#endif
       m_enabled=diagnostic || skip;m_draw=draw && m_enabled;m_filter_enabled=skip;m_band_fraction=band_fraction;
       m_prefix="W33PC_"+CompactHash(prefix)+"_";
       if(!m_enabled)return true;
@@ -288,11 +314,21 @@ public:
       // Invalid/future bars are never admitted, even if a caller errs.
       if(bar.time<=0 || known_at<bar.time+PeriodSeconds(tf) || !MathIsValidNumber(bar.close) || bar.close<=0)return;
       int n=ArraySize(m_bars);ArrayResize(m_bars,n+1,2048);m_bars[n].tf=tf;m_bars[n].bar=bar;m_bars[n].known_at=known_at;
+#ifdef W33_BOTH_ONE_R
+      m_cached=false;
+#endif
      }
-   bool Evaluate(const W33Setup &s,const datetime at,W33PriorContextResult &result) const
+   bool Evaluate(const W33Setup &s,const datetime at,W33PriorContextResult &result)
      {
       if(!m_enabled){ZeroMemory(result);result.evaluation_at=at;return W33PriorContextUnavailable(result,"OBSERVER_DISABLED");}
+#ifdef W33_BOTH_ONE_R
+      if(SameObservation(s,at)){result=m_cached_result;return m_cached_ok;}
+      m_cached_ok=W33PriorContextEvaluate(s,m_pivots,m_bars,at,m_band_fraction,result);
+      m_cached_setup=s;m_cached_result=result;m_cached=true;
+      return m_cached_ok;
+#else
       return W33PriorContextEvaluate(s,m_pivots,m_bars,at,m_band_fraction,result);
+#endif
      }
    void Event(const W33Event &e)
      {
@@ -301,7 +337,12 @@ public:
       // Confirmed-pivot events are distinct from evaluation events. The cache
       // contains only published observations; same timestamp is insufficient.
       if(e.event_type=="PIVOT_CONFIRMED" && e.has_pivot && (e.pivot.tf==PERIOD_M15 || e.pivot.tf==PERIOD_H1))
-        {int n=ArraySize(m_pivots);ArrayResize(m_pivots,n+1,512);m_pivots[n]=e.pivot;}
+        {
+         int n=ArraySize(m_pivots);ArrayResize(m_pivots,n+1,512);m_pivots[n]=e.pivot;
+#ifdef W33_BOTH_ONE_R
+         m_cached=false;
+#endif
+        }
       if(e.setup.setup_id=="" || !EvaluationEvent(e.event_type))return;
       W33PriorContextResult result;Evaluate(e.setup,e.at,result);Write(e,result);Draw(e,result);
      }

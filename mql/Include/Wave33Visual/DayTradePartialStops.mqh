@@ -121,10 +121,11 @@ bool DayTradeEnsureState(const int i)
       g_records[i].setup.entry_price,g_records[i].initial_sl_price))return false;
    DayTradeEvent(i,"DAYTRADE_RISK_FROZEN","actual weighted fill; first fill deadline; original SL and monetary R immutable");return true;
   }
-void DayTradeReconcile()
+void DayTradeReconcile(const int first=0,const int limit=-1)
   {
    if(!InpEnableTesterOrders || !TesterExecutionContext())return;
-   for(int i=0;i<ArraySize(g_records);i++)
+   int end=limit<0 ? ArraySize(g_records) : limit;
+   for(int i=first;i<end;i++)
      {
       ulong ticket;if(!OwnedPosition(i,ticket))continue;
       if(g_records[i].day_sl_pending)
@@ -166,12 +167,13 @@ void DayTradeRequestResult(const MqlTradeRequest &request,const MqlTradeResult &
         }
      }
   }
-void ManageDayTradeTimeExits()
+void ManageDayTradeTimeExits(const int first=0,const int limit=-1)
   {
    if(!InpEnableTesterOrders || !TesterExecutionContext())return;
    MqlTick tick;if(!SymbolInfoTick(_Symbol,tick) || tick.bid<=0 || tick.ask<tick.bid)return;
    bool weekend=DayTradeWeekendDue();
-   for(int i=0;i<ArraySize(g_records);i++)
+   int end=limit<0 ? ArraySize(g_records) : limit;
+   for(int i=first;i<end;i++)
      {
       ulong ticket;if(!OwnedPosition(i,ticket) || g_records[i].day_first_fill_msc<=0)continue;
       long deadline=g_records[i].day_first_fill_msc+(long)MathRound(InpMaxHoldHours*3600000.0);
