@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Wave33　③初動の目視レビュー</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f5;color:#152838;font:15px/1.55 system-ui,"Yu Gothic UI",sans-serif}
+main{max-width:1230px;margin:auto;padding:18px clamp(10px,2vw,25px) 36px}
+header,.row,nav,.head{display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap}
+header{padding-bottom:14px}h1,h2,p{margin:0}h1{font-size:clamp(18px,2.1vw,24px);letter-spacing:.02em}
+h1 span{color:#147268;font-size:13px;letter-spacing:.1em;display:block}
+small,.muted{color:#546476;font-size:13px}button,select,textarea{font:inherit;color:inherit;background:white;border:1px solid #b7c6ce;border-radius:9px;padding:9px 11px;max-width:100%}
+button,select,summary{cursor:pointer}button:disabled{opacity:.48;cursor:default}button[aria-pressed=true],.primary{background:#106459;color:white;border-color:#106459}
+button:focus-visible,select:focus-visible,summary:focus-visible,textarea:focus-visible{outline:3px solid #1484ae}
+nav{margin-bottom:12px}.row{justify-content:start;gap:6px}
+details{background:white;padding:10px 14px;border:1px solid #d4deda;border-radius:10px;margin-bottom:13px}
+details p{margin:7px 0;font-size:14px}summary{font-weight:650}
+#cols{display:grid;grid-template-columns:minmax(0,1fr) 324px;gap:16px;align-items:start}
+.panel{min-width:0;border-radius:15px;background:#102333;color:#eff8fa;padding:15px 16px}
+.head{border-bottom:1px solid #314355;padding-bottom:8px}h2{font-size:18px}
+#side{border:1px solid #65828f;border-radius:6px;padding:2px 8px;font-size:14px}
+.panel small,.panel .muted{color:#b2c8d8}.bar{display:flex;align-items:center;gap:10px;color:#bfd0dd;margin-top:9px;font-size:13px;flex-wrap:wrap}
+.bar strong{color:#f0f6fa}svg{width:100%;display:block;overflow:visible}
+#stats{display:grid;grid-template-columns:1fr 1fr;gap:7px;border-top:1px solid #324858;padding-top:10px;margin-top:5px}
+#stats div{font-size:13px;line-height:1.4}#stats b{font-variant-numeric:tabular-nums;font-size:15px}
+aside{background:white;border:1px solid #d9e1e2;border-radius:15px;padding:16px}
+fieldset{min-width:0;border:0;margin:0 0 14px;padding:0}legend{font-weight:700;margin:0 0 7px;padding:0}
+.choices{display:grid;grid-template-columns:1fr;gap:6px}
+label{cursor:pointer;display:flex;align-items:center;line-height:1.3;gap:4px;padding:9px 5px;border:1px solid #d0dadd;border-radius:8px;min-height:42px;font-size:14px}
+input{accent-color:#116a5b}label:has(:checked){border-color:#137565;color:#0c5d52;background:#e4f5ee}
+#depth{grid-template-columns:1fr 1fr 1fr}#depth label{padding:7px 2px;gap:1px;font-size:13px}
+input{margin:0 4px}textarea{width:100%;font-size:16px;resize:vertical}.primary{width:100%;font-weight:650;margin:6px 0}
+#saveInfo{display:block;margin-top:10px}footer{font-size:13px;color:#586979;margin-top:13px}
+#complete{background:#d9efe7;border-radius:8px;padding:10px;margin-bottom:9px}
+[hidden]{display:none!important}
+@media(max-width:860px){#cols{grid-template-columns:minmax(0,1fr);gap:10px}.choices{grid-template-columns:1fr 1fr}
+main{padding-top:10px}.panel{padding:10px}aside{padding:12px}h1 span{display:none}
+nav .row{flex:1}nav button{flex:auto;padding:8px 5px;font-size:14px}nav select{flex:auto;font-size:16px}
+header{padding-bottom:9px}header button{font-size:14px;padding:8px}
+#stats{gap:5px}#stats div{font-size:12px}#stats b{font-size:14px}
+}
+nav .row:first-child{flex-wrap:nowrap}
+@media(max-width:540px){nav{display:grid;grid-template-columns:minmax(0,1fr);gap:6px}nav select{padding:6px 10px}nav .row:last-child{justify-content:space-between}nav button{min-height:40px}}
+.scroller{width:100%;overflow-x:auto}#zoom{padding:3px 8px;border-color:#446176;color:#d9ecf5;background:transparent;margin-left:auto;font-size:13px}
+@media(max-width:410px){.choices label{font-size:13px}#depth label{font-size:12px}#depth input{margin:0 2px}}
+</style>
+<main>
+<header><h1><span>WAVE33　/　02</span>③初動の目視レビュー</h1><button id="csv">回答CSVを保存</button></header>
+<nav>
+<div class="row"><button id="quick">優先 6件</button><button id="A">A　30件</button><button id="B">B　30件</button></div>
+<div class="row"><select id="pick" aria-label="事例を選択"></select><span id="progress" class="muted"></span></div>
+</nav>
+<details id="help"><summary>判定の目安と線の読み方</summary>
+<p>初回は優先6件から。1件につき2〜3時点、合計約6〜9分です。上段で①の根拠、下段で②を作った直前の反対スイングを探します。選択後に次へ進み、先を見てから判定を変えないでください。</p>
+<p>買いなら戻り高値の上、売りなら押し安値の下へ、既知の線を新しく終値で越えたら「既に構造転換」。まだなら「まだ必要な線の否定なし」。必要な線を選べず反応点も未成立なら「反応未確定」。順序や根拠が曖昧なら「判断不能」。黄色の比較線は候補であり、ご自身の見立てを優先してください。</p>
+<p>補助判定は①の値幅に対する②の戻り。半分未満を「浅い②」の目安にします。表示値は②極値を0にした相対値で、1点は0.01。右端が最後の確定足。灰色の縦破線は足の間隔が通常より長い箇所です。</p>
+<p>②判明は①確定・②ピボット確定・フィボ接触の情報がそろった時点です。丸は線の根拠の足。線は判明後に使える足から始まります。小さな菱形は今判明した線で、その足には使えません。水色と黄が重なると交互に見えます。①はM5頂点足をM1上で帯表示。SLは判定時の計画値がある場合だけ表示します。足内の順序と約定は不明です。</p>
+<p>回答は同じ端末・ファイルのブラウザ内に保存を試みます。保存不可の端末や移動に備え、閉じる前に回答CSVを保存してください。優先とA・Bで同じ事例の回答は共有されます。</p>
+</details>
+<p id="complete" hidden></p>
+<div id="cols">
+<section class="panel">
+<div class="head"><div class="row"><h2 id="name"></h2><b id="side"></b></div><small id="clock"></small></div>
+<div class="bar"><strong>M5　①の背景</strong><span style="color:#acc7ff">青 ①</span><span style="color:#c5a5fa">紫 突破基準</span></div>
+<svg id="top" role="img" aria-label="確定した5分足と第1波"></svg>
+<div class="bar"><strong>M1　②からの反応</strong><span style="color:#63dafa">水色 現行</span><span style="color:#ffd266">黄 比較</span><span style="color:#f4a678">橙 ②</span></div>
+<div class="bar" id="tools" hidden><small>拡大時は横にスクロール</small><button id="zoom">M1を拡大</button></div>
+<div class="scroller"><svg id="bottom" role="img" aria-label="判定までの確定1分足と構造線"></svg></div>
+<div id="stats"></div>
+</section>
+<aside>
+<fieldset><legend>今、転換していますか？</legend><div class="choices" id="mainPick"></div></fieldset>
+<fieldset><legend>①に対する②の戻り</legend><div class="choices" id="depth"></div></fieldset>
+<textarea id="note" aria-label="根拠メモ" placeholder="任意メモ　別の起点や気になった点" rows="2" maxlength="400"></textarea>
+<button class="primary" id="next">記録して次へ</button>
+<div class="row"><button id="prev">前の時点</button><small id="state"></small></div>
+<small id="saveInfo" role="status"></small>
+</aside>
+</div>
+<footer>確定足だけの匿名資料　／　人間の判定待ち　／　外部送信なし</footer>
+</main>
+<script type="application/json" id="frames">__FRAMES__</script>
+<script>
+"use strict";
+const el=id=>document.getElementById(id);
+const {deck,priority,labels,depth,fields}=JSON.parse(el("frames").textContent);
+const names=Object.keys(deck),sets={quick:priority,A:names.slice(0,30),B:names.slice(30)};
+const storeKey="wave33.review.02.332528", token=(id,i)=>id+"-"+(i+1);
+const seq=ids=>ids.flatMap(id=>deck[id].frames.map((_,i)=>token(id,i)));
+let records={},id="",step=0,mode="quick",draft={},zoom=false;
+try{records=JSON.parse(localStorage.getItem(storeKey)||"{}")}catch{}
+function save(){
+  try{localStorage.setItem(storeKey,JSON.stringify(records));el("saveInfo").textContent="端末に記録済み。終了前にCSVも保存してください。"}
+  catch{el("saveInfo").textContent="端末に自動保存できません。閉じる前に回答CSVを保存してください。"}
+}
+function choices(box,items){
+  el(box).innerHTML=items.map((v,i)=>'<label><input type="radio" name="'+box+'" value="'+i+'">'+v+'</label>').join("");
+}
+choices("mainPick",labels);choices("depth",depth);
+const fmt=n=>(n>0?"+":"")+n;
+function plot(box,f,small){
+ const svg=el(box);
+ if(!small){
+   const dense=f.lower.length*8+60>svg.parentElement.clientWidth;
+   el("tools").hidden=!dense;
+   svg.style.width=dense&&zoom?(f.lower.length*10+60)+"px":"100%";
+   el("zoom").textContent=zoom?"全体に戻す":"M1を拡大";
+ }
+ const width=Math.max(245,Math.floor(svg.getBoundingClientRect().width)), h=small?(width<550?120:158):(width<550?230:286);
+ const bars=small?f.upper:f.lower, n=bars.length, l=5, r=width-55, gap=(r-l)/n;
+ const vals=bars.flatMap(v=>v.slice(0,4));if(!small)vals.push(0,f.top[0],...(f.sl===null?[]:[f.sl]));
+ const hi=Math.max(...vals),lo=Math.min(...vals);
+ const X=i=>+(l+(i+.5)*gap).toFixed(2), Y=p=>+(12+(hi-p)*(h-26)/Math.max(1,hi-lo)).toFixed(2);
+ let g="";
+ function path(d,c,w=1,dash="none"){g+='<path d="'+d+'" stroke="'+c+'" stroke-width="'+w+'" stroke-dasharray="'+dash+'" fill="none"/>'}
+ function dot(x,y,c,rad=3.2){g+='<circle cx="'+x+'" cy="'+y+'" fill="'+c+'" r="'+rad+'"/>'}
+ function text(x,y,v,c="#9eb7c8"){g+='<text x="'+x+'" y="'+y+'" font-size="11" fill="'+c+'">'+v+'</text>'}
+ const ticks=small?2:4;
+ for(let i=0;i<=ticks;i++){
+   const v=Math.round(lo+(hi-lo)*i/ticks);
+   path("M"+l+" "+Y(v)+"H"+r,"#243d50");text(r+6,Y(v)+4,fmt(v));
+ }
+ if(!small)g+='<rect x="'+(X(f.top[1])-gap/2)+'" y="2" width="'+(gap*5)+'" height="'+(h-5)+'" fill="#83a8ff" opacity=".09"/>';
+ bars.forEach(([o,high,low,c,skip],i)=>{
+   const col=c>=o?"#62cbb6":"#fb8b86",x=X(i);
+   if(skip)path("M"+(x-gap/2)+" 5V"+(h-5),"#8299af",1,"3 4");
+   path("M"+x+" "+Y(high)+"V"+Y(low),col,Math.min(1.2,gap));
+   path("M"+x+" "+Y(o)+"V"+(Y(c)+(o===c?1:0)),col,Math.min(12,gap*.64));
+ });
+ function line(arr,c,dash="none",marker=true){
+   if(!arr)return;
+   const [p,src,born]=arr,y=Y(p);
+   if(marker)dot(X(src),y,c);
+   if(born<n)path("M"+(X(born)-gap/2)+" "+y+"H"+r,c,1.9,dash);
+   else path("M"+r+" "+(y-5)+"l5 5 -5 5 -5 -5Z",c,1.6);
+ }
+ if(small){
+   line(f.reference,"#c5a5fa","6 4");
+   const [a,i]=f.origin,[b,j]=f.peak;
+   path("M"+X(i)+" "+Y(a)+"L"+X(j)+" "+Y(b),"#8fb3ff",2.5);
+   dot(X(i),Y(a),"#8fb3ff");dot(X(j),Y(b),"#8fb3ff");
+ }else{
+   line(f.top,"#8fb3ff","4 5",false);line(f.low,"#f4a678");
+   line(f.active,"#63dafa");line(f.compare,"#ffd266","6 5");
+   if(f.sl!==null){path("M"+Math.max(l,r-48)+" "+Y(f.sl)+"H"+r,"#ff9388",2,"4 3");text(r-66,Y(f.sl)+3,"SL","#ffaea5")}
+   dot(X(n-1),Y(bars[n-1][3]),"#ffffff",2.5);
+ }
+ svg.setAttribute("viewBox","0 0 "+width+" "+h);svg.setAttribute("height",h);svg.innerHTML=g;
+ if(!small&&zoom)svg.parentElement.scrollLeft=svg.parentElement.scrollWidth;
+}
+function redraw(){
+ const f=deck[id].frames[step];plot("top",f,true);plot("bottom",f,false);
+ const show=line=>line?fmt(line[0])+(line[3]?"　既知":"　今判明"):"未確定";
+ const values=[["①頂点",fmt(f.peak[0]),"#acc7ff"],["②極値","0　確定","#f4a678"],
+ ["現行線",show(f.active),"#63dafa"],["比較線",show(f.compare),"#ffd266"],
+ ["M1終値",fmt(f.lower.at(-1)[3]),"#fff"],["計画SL",f.sl===null?"未観測":fmt(f.sl),"#ffaea5"]];
+ el("stats").innerHTML=values.map(([k,v,c])=>'<div>'+k+'　<b style="color:'+c+'">'+v+'</b></div>').join("");
+}
+const done=x=>deck[x].frames.every((f,i)=>!!records[token(x,i)]);
+function gotoCase(key,i){
+ id=key;zoom=false;
+ const fs=deck[key].frames;
+ const first=fs.findIndex((_,j)=>!records[token(key,j)]);
+ step=i===undefined?(first<0?0:first):i;
+ const fr=fs[step],list=sets[mode],row=records[token(id,step)];
+ el("name").textContent=id+"　時点 "+(step+1);
+ el("side").textContent=deck[id].buy?"買い":"売り";
+ el("clock").textContent="②判明から "+Math.floor(fr.elapsed/60)+"分"+(fr.elapsed%60?fr.elapsed%60+"秒":"");
+ el("progress").textContent=list.filter(done).length+" / "+list.length+" 件完了";
+ el("pick").innerHTML=list.map(k=>'<option value="'+k+'">'+k+(done(k)?"　済":"")+'</option>').join("");
+ el("pick").value=id;
+ for(const k of Object.keys(sets))el(k).setAttribute("aria-pressed",k===mode?"true":"false");
+ const finish=list.every(done);
+ el("complete").hidden=!finish;
+ el("complete").textContent="この組の回答がそろいました。回答CSVを保存できます。";
+ const vals=row||draft[token(id,step)]||[-1,-1,""];
+ for(const [j,k] of ["mainPick","depth"].entries()){
+   for(const btn of el(k).querySelectorAll("input")){btn.checked=Number(btn.value)===vals[j];btn.disabled=!!row}
+ }
+ el("note").value=vals[2];el("note").disabled=!!row;
+ el("prev").disabled=step===0;el("state").textContent=row?"記録済み・閲覧のみ":"判定と深さを選択";
+ el("next").disabled=finish&&step===fs.length-1;
+ el("next").textContent=row?"次へ":"記録して次へ";
+ redraw();
+}
+function enter(k){mode=k;gotoCase(sets[k].find(x=>!done(x))||sets[k][0])}
+for(const k of Object.keys(sets))el(k).onclick=()=>enter(k);
+el("pick").onchange=e=>gotoCase(e.target.value);
+el("prev").onclick=()=>gotoCase(id,step-1);
+function getValue(k){return Number(el(k).querySelector(":checked")?.value??-1)}
+document.querySelector("aside").oninput=()=>{
+ draft[token(id,step)]=[getValue("mainPick"),getValue("depth"),el("note").value];
+};
+el("next").onclick=()=>{
+ const key=token(id,step),list=sets[mode];
+ if(!records[key]){
+   const a=getValue("mainPick"),b=getValue("depth");
+   if(a<0||b<0){el("state").textContent="2項目を選んでください";return}
+   records[key]=[a,b,el("note").value];save();
+ }
+ if(step+1<deck[id].frames.length)gotoCase(id,step+1);
+ else {
+   const p=list.indexOf(id)+1,next=list.slice(p).concat(list.slice(0,p)).find(x=>!done(x));
+   if(next)gotoCase(next);else gotoCase(id,step);
+ }
+ window.scrollTo(0,0);
+};
+el("csv").onclick=()=>{
+ const table=[fields];
+ for(const name of names)deck[name].frames.forEach((f,i)=>{
+   const v=records[token(name,i)];
+   const note=v&&/^[\s]*[=+@-]/.test(v[2])?"'"+v[2]:v?.[2]||"";
+   table.push([name,i+1,v?labels[v[0]]:"",v?depth[v[1]]:"",note]);
+ });
+ const out=table.map(r=>r.map(c=>'"'+String(c).replaceAll('"','""')+'"').join(",")).join("\r\n");
+ const a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["\ufeff",out,"\r\n"],{type:"text/csv;charset=utf-8"}));
+ a.download="wave33-review-02.csv";document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),30000);
+};
+el("zoom").onclick=()=>{zoom=!zoom;redraw()};
+window.addEventListener("resize",redraw);
+enter("quick");
+</script>
+</html>
