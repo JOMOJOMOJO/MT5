@@ -7,7 +7,11 @@
 #endif
 #else
 #ifdef W33_BOTH_ONE_R
+#ifdef W33_MATURITY_1R
+#define W33_CURRENT_VERSION "2.11"
+#else
 #define W33_CURRENT_VERSION "2.10"
+#endif
 #else
 #property strict
 #property version "2.07"
@@ -298,7 +302,10 @@ string RunInputHash()
    value+="|ENTRY_CUTOFF|"+(string)(long)InpEntryCutoff;
 #else
 #ifdef W33_BOTH_ONE_R
-   string value="2.10_BOTH_1R|SHORT_MAX_AGE="+(string)InpShortMaxAgeMinutes+"|"+EnumToString(InpPattern)+"|"+EnumToString(InpTriggerMode);
+   string value=W33_CURRENT_VERSION+"_BOTH_1R|SHORT_MAX_AGE="+(string)InpShortMaxAgeMinutes+"|"+EnumToString(InpPattern)+"|"+EnumToString(InpTriggerMode);
+#ifdef W33_MATURITY_1R
+   value+="|MATURITY_V1|"+EnumToString(InpMaturityArm);
+#endif
 #else
    string value="2.07_CURRENT|STRUCTURAL_W1|APEX_1R_ENTRY|"+(string)InpFixedOneRWithWave1Room+"|"+EnumToString(InpPattern)+"|"+EnumToString(InpTriggerMode);
 #endif
@@ -604,7 +611,13 @@ void HandleSignal(W33Event &signal)
 #ifdef W33_BOTH_ONE_R
    ageRejected=!BothOneRAgeOK(s.direction,s.wave2_extreme_time,signal.at,InpShortMaxAgeMinutes);
 #endif
-   s.entry_status=(chopRejected || contextRejected || h1Rejected || ageRejected)?"SIGNAL_RISK_REJECTED":(valid?"DIAGNOSTIC_SIGNAL":"SIGNAL_RISK_REJECTED");
+   int maturityDecision=0;
+#ifdef W33_MATURITY_1R
+   W33MaturityObservation maturity=W33MeasureMaturity(g_maturity_hours,s.direction,(long)s.wave1_start_time,
+      (long)s.wave2_extreme_time,(long)signal.at,s.wave1_peak_price,s.wave2_extreme_price,s.entry_price);
+   if(valid)maturityDecision=W33MaturityDecision((int)InpMaturityArm,maturity);
+#endif
+   s.entry_status=(chopRejected || contextRejected || h1Rejected || ageRejected || maturityDecision!=0)?"SIGNAL_RISK_REJECTED":(valid?"DIAGNOSTIC_SIGNAL":"SIGNAL_RISK_REJECTED");
    signal.setup=s;Publish(signal); // Preserve the decision snapshot; rejected signals never paint a filled ENTRY.
    if(s.tp_extended_to_wave1)Emit(s,"TP_WAVE1_EXTENDED","OBSERVATION",s.tp_adjustment_reason);
    int n=ArraySize(g_records);ArrayResize(g_records,n+1,64);ZeroMemory(g_records[n]);g_records[n].setup=s;
@@ -676,6 +689,23 @@ void HandleSignal(W33Event &signal)
       Emit(s,"SKIP","EXCLUSION",s.skip_reason+" elapsed_sec="+(string)(signal.at-s.wave2_extreme_time));
       if(!g_engine.FinishUnordered(s.setup_id,TimeCurrent(),s.skip_reason))
          Emit(s,"AGE_FINISH_REJECTED","OBSERVATION","unsubmitted lane release failed");
+      Screenshot(s,"SKIP");return;
+     }
+#endif
+#ifdef W33_MATURITY_1R
+   string detail="arm="+(string)(int)InpMaturityArm+" elapsed_sec="+(string)maturity.elapsed+
+      " progress="+(maturity.available_a?DoubleToString(maturity.progress,12):"NA")+
+      " edge_atr="+(maturity.available_b?DoubleToString(maturity.edge,12):"NA")+
+      " h1_level="+DoubleToString(maturity.level,_Digits)+" atr14="+DoubleToString(maturity.atr,12)+
+      " last_known="+(string)maturity.last_known+" A="+(string)(int)maturity.late_weak+" B="+(string)(int)maturity.beyond;
+   Emit(s,"MATURITY_CHECK","OBSERVATION",detail);
+   if(maturityDecision!=0)
+     {
+      s.skip_reason=maturityDecision==1?"W2_LATE_WEAK":"W1_BEYOND_H1_24";
+      s.entry_status="SKIPPED";g_records[n].setup=s;
+      Emit(s,"SKIP","EXCLUSION",s.skip_reason+" "+detail);
+      if(!g_engine.FinishUnordered(s.setup_id,TimeCurrent(),s.skip_reason))
+         Emit(s,"MATURITY_FINISH_REJECTED","OBSERVATION","unsubmitted lane release failed");
       Screenshot(s,"SKIP");return;
      }
 #endif
@@ -810,6 +840,9 @@ void FeedClosed()
    for(int i=0;i<n;i++)
      {
       bool accepted=g_engine.Feed(periods[i],pending[i],now);
+#ifdef W33_MATURITY_1R
+      if(accepted && periods[i]==PERIOD_M1)W33MaturityBar(pending[i],now);
+#endif
 #ifdef W33_EMA_RUNNER
       if(accepted && periods[i]==PERIOD_M1)RunnerBar(pending[i]);
 #endif
@@ -899,6 +932,10 @@ bool Config()
    FileWrite(file,"lower_recognition_mode",EnumToString(CurrentLowerRecognition()));
 #ifdef W33_BOTH_ONE_R
    FileWrite(file,"short_max_age_minutes",InpShortMaxAgeMinutes);
+#ifdef W33_MATURITY_1R
+   FileWrite(file,"maturity_arm",(int)InpMaturityArm);
+   FileWrite(file,"maturity_rules","A elapsed >480s and progress <=1/3 | B prior 24 H1 extreme exceeded by >0.25 ATR14 at W1 origin | missing allows");
+#endif
    FileWrite(file,"short_age_reference","signal.at minus wave2_extreme_time; inclusive; 0 disables");
 #endif
    FileWrite(file,"minimum_wave1_room_r",EffectiveMinWave1RoomR());FileWrite(file,"wave1_room_assumption",InpFixedOneRWithWave1Room?"at signal and pre-order, executable 1R TP must be at or inside the known raw W1 endpoint; no buffer":"signed executable quote to fixed W1 endpoint divided by rounded structural stop risk; zero disables");
@@ -1018,6 +1055,11 @@ bool Config()
   }
 int OnInit()
   {
+#ifdef W33_MATURITY_1R
+   ArrayResize(g_maturity_hours,0);
+   if(InpShortMaxAgeMinutes!=0 || InpMaturityArm<W33_MATURITY_OFF || InpMaturityArm>W33_MATURITY_AB ||
+      InpLowerRecognition!=W33_NORMALIZED_OR_SIMPLE)return INIT_PARAMETERS_INCORRECT;
+#endif
 #ifdef W33_BOTH_ONE_R
    if(!MQLInfoInteger(MQL_TESTER) || _Period!=PERIOD_M1 || InpPattern!=M5_M1 ||
       !InpFixedOneRWithWave1Room || InpTriggerMode!=W33_PIVOT_BREAK ||
