@@ -1,0 +1,15 @@
+Wave33MaturityOneR, v2.11, InpMaturityArm=3, isolated MetaEditor /portable
+Result: 0 errors, 0 warnings, 22870 ms elapsed, cpu='X64 Regular'
+EX5 SHA256 a4a07a6535cd8380105ff686203294413ae30fb008f899018dd6bdd4dfdbe18c
+
+powershell -NoProfile -ExecutionPolicy Bypass -File reports/qa/w33_maturity_20261229/replay.ps1
+First test harness run failed to translate the added MQL reference argument to C#.
+Fixed parameter conversion and reran the offline test.
+PASS boundaries on both sides; matched 740 decisions; A=171, B=156, overlap=44, A+B=283
+Also passed both signs for missing, equal, inside, outside, non-B, and a poisoned post-origin H1.
+The replay tests the numerical filter and old signal decisions, not the new MT5 trade path.
+
+python -B tools/wave33_continuation/wataame_h1.py check
+A  571 trades, 293 wins, +167.58 USD, -1.414479R, commission/swap/fee -484.44 USD
+AB 459 trades, 245 wins, +1071.61 USD, +17.953471R, commission/swap/fee -406.76 USD
+457 common, 114 A-only, 2 AB-only

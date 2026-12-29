@@ -117,7 +117,7 @@ def collect(tag, dest=OUT, expected_age=8, maturity=False):
     config={r["parameter"]:r["value"] for r in rows(folder/(tag+"_config.csv"))}
     assert config["ea_version"]==("2.11" if maturity else "2.10") and config["short_max_age_minutes"]==str(expected_age)
     if maturity:
-        assert job["arm"] in (1,2) and config["maturity_arm"]==str(job["arm"])
+        assert job["arm"] in (1,2,3) and config["maturity_arm"]==str(job["arm"])
     assert config["fixed_one_r_with_wave1_room"]=="true"
     assert config["lower_recognition_mode"]=="W33_NORMALIZED_OR_SIMPLE"
     raw=list(rows(folder/(tag+"_raw_deals.csv")))
@@ -146,7 +146,16 @@ def collect(tag, dest=OUT, expected_age=8, maturity=False):
             sig=signals(COMMON/(run_tag+"_events.csv"),set(table.setup))
             return table.assign(origin=[sig[k]["wave1_start_time"] for k in table.setup],
                                 signal=[sig[k]["event_at"] for k in table.setup])
-        match=identity(baseline,job["reference"]).merge(identity(df,tag),on=["side","origin","signal"],how="outer",
+        if job["arm"]==3:
+            # Use the archived baseline keys. Never read another tester's event stream.
+            saved=OUT.parent/"wave33_maturity_20261229"/"w33both_70363541"/"entry_changes.csv"
+            keys=pd.read_csv(saved).dropna(subset=["setup_before"])
+            baseline=baseline.merge(keys[["setup_before","origin","signal"]].rename(columns={"setup_before":"setup"}),
+                                    on="setup",validate="1:1")
+            assert len(baseline)==len(keys)==740
+        else:
+            baseline=identity(baseline,job["reference"])
+        match=baseline.merge(identity(df,tag),on=["side","origin","signal"],how="outer",
                   validate="one_to_one",indicator=True,suffixes=("_before","_after"))
         match["delta_usd"]=match.profit_after.fillna(0)-match.profit_before.fillna(0)
         assert abs(match.delta_usd.sum()-(info["net_usd"]-baseline.profit.sum()))<.005

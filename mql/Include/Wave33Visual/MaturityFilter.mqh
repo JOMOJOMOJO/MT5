@@ -4,7 +4,8 @@ enum W33MaturityArm
   {
    W33_MATURITY_OFF=0,
    W33_MATURITY_A=1,
-   W33_MATURITY_AB=2
+   W33_MATURITY_AB=2,
+   W33_MATURITY_A_INSIDE=3
   };
 
 struct W33MaturityHour
@@ -83,5 +84,20 @@ int W33MaturityDecision(const int arm,const W33MaturityObservation &r)
    if(r.late_weak)return 1;
    if(arm==2 && r.beyond)return 2;
    return 0;
+  }
+
+// Arm 3 keeps A at signal time. Test B only at the executable pre-order quote.
+// 0 missing, 1 inside, 2 equal, 3 outside. Never infer the intervening path.
+int W33MaturityLocation(const W33MaturityObservation &r,const int d,const double quote)
+  {
+   if(!r.available_b || (d!=1 && d!=-1) || !MathIsValidNumber(quote) || quote<=0 ||
+      !MathIsValidNumber(r.level) || r.level<=0)return 0;
+   double gap=d*(quote-r.level);
+   if(gap<0)return 1;
+   return gap>0 ? 3 : 2;
+  }
+bool W33SkipInside(const int arm,const W33MaturityObservation &r,const int location)
+  {
+   return arm==3 && r.available_b && r.beyond && location==1;
   }
 #endif

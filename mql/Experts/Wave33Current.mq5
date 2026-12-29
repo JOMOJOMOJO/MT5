@@ -202,6 +202,9 @@ W33Setup g_last;
 struct W33Execution
   {
    W33Setup setup;
+#ifdef W33_MATURITY_1R
+   W33MaturityObservation frozen_maturity;
+#endif
    W33RelativeCostRiskResult relative_cost_plan;
    double relative_raw_lots,relative_volume,relative_one_lot_loss;
    W33H1WaitState h1_wait;
@@ -699,6 +702,7 @@ void HandleSignal(W33Event &signal)
       " h1_level="+DoubleToString(maturity.level,_Digits)+" atr14="+DoubleToString(maturity.atr,12)+
       " last_known="+(string)maturity.last_known+" A="+(string)(int)maturity.late_weak+" B="+(string)(int)maturity.beyond;
    Emit(s,"MATURITY_CHECK","OBSERVATION",detail);
+   if(InpMaturityArm==W33_MATURITY_A_INSIDE)g_records[n].frozen_maturity=maturity;
    if(maturityDecision!=0)
      {
       s.skip_reason=maturityDecision==1?"W2_LATE_WEAK":"W1_BEYOND_H1_24";
@@ -729,6 +733,27 @@ void SubmitFixedOrder(const int n,W33Setup &s)
       Screenshot(s,"SKIP");return;}
    if(!RefreshFixedEntry(n,s,reason))
      {s.entry_status="SKIPPED";s.skip_reason=reason;g_records[n].setup=s;Emit(s,"SKIP","EXCLUSION",reason);g_engine.FinishUnordered(s.setup_id,TimeCurrent(),reason);return;}
+#ifdef W33_MATURITY_1R
+   if(InpMaturityArm==W33_MATURITY_A_INSIDE)
+     {
+      W33MaturityObservation frozen=g_records[n].frozen_maturity;
+      int loc=W33MaturityLocation(frozen,s.direction,s.entry_price);
+      bool skipInside=W33SkipInside((int)InpMaturityArm,frozen,loc);
+      string location=loc==0?"MISSING":(loc==1?"INSIDE":(loc==2?"EQUAL":"OUTSIDE"));
+      string audit="location="+location+" pre_order="+DoubleToString(s.entry_price,_Digits)+
+         " side="+(s.direction>0?"ASK":"BID")+" level="+(frozen.available_b?DoubleToString(frozen.level,_Digits):"NA")+
+         " last_known="+(string)frozen.last_known+" B="+(string)(int)frozen.beyond+" skip="+(string)(int)skipInside;
+      Emit(s,"H1_PREORDER","OBSERVATION",audit);
+      if(skipInside)
+        {
+         s.skip_reason="W1_BEYOND_H1_INSIDE";s.entry_status="SKIPPED";g_records[n].setup=s;
+         Emit(s,"SKIP","EXCLUSION",s.skip_reason+" "+audit);
+         if(!g_engine.FinishUnordered(s.setup_id,TimeCurrent(),s.skip_reason))
+            Emit(s,"MATURITY_FINISH_REJECTED","OBSERVATION","unsubmitted lane release failed");
+         Screenshot(s,"SKIP");return;
+        }
+     }
+#endif
 #ifdef W33_EMA_RUNNER
 #ifdef W33_EMA_SHORT_ONLY
    // Retain both directions in the structural engine. Only gate submission.
@@ -934,6 +959,8 @@ bool Config()
    FileWrite(file,"short_max_age_minutes",InpShortMaxAgeMinutes);
 #ifdef W33_MATURITY_1R
    FileWrite(file,"maturity_arm",(int)InpMaturityArm);
+   if(InpMaturityArm==W33_MATURITY_A_INSIDE)
+      FileWrite(file,"h1_preorder","A or (B and direction*(preorder_quote-frozen_level)<0). Equal and missing pass H1 check.");
    FileWrite(file,"maturity_rules","A elapsed >480s and progress <=1/3 | B prior 24 H1 extreme exceeded by >0.25 ATR14 at W1 origin | missing allows");
 #endif
    FileWrite(file,"short_age_reference","signal.at minus wave2_extreme_time; inclusive; 0 disables");
@@ -1057,7 +1084,7 @@ int OnInit()
   {
 #ifdef W33_MATURITY_1R
    ArrayResize(g_maturity_hours,0);
-   if(InpShortMaxAgeMinutes!=0 || InpMaturityArm<W33_MATURITY_OFF || InpMaturityArm>W33_MATURITY_AB ||
+   if(InpShortMaxAgeMinutes!=0 || InpMaturityArm<W33_MATURITY_OFF || InpMaturityArm>W33_MATURITY_A_INSIDE ||
       InpLowerRecognition!=W33_NORMALIZED_OR_SIMPLE)return INIT_PARAMETERS_INCORRECT;
 #endif
 #ifdef W33_BOTH_ONE_R

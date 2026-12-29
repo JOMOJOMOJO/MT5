@@ -10,7 +10,7 @@ $body=$body.Replace('long start,known;','public long start,known;').Replace('dou
 $body=$body.Replace('long elapsed,last_known;','public long elapsed,last_known;').Replace('double progress,edge,level,atr;','public double progress,edge,level,atr;').Replace('bool available_a,available_b,late_weak,beyond;','public bool available_a,available_b,late_weak,beyond;')
 $body=$body.Replace('W33MaturityHour g_maturity_hours[];', 'W33MaturityHour[] g_maturity_hours=new W33MaturityHour[0];')
 $body=$body.Replace('const ','').Replace('&bar','bar').Replace('&hours[]','[] hours').Replace('&r)','r)').Replace('datetime','long')
-$body=$body.Replace('ZeroMemory(r);','r=new W33MaturityObservation();').Replace('MathMax','Math.Max').Replace('MathMin','Math.Min')
+$body=$body.Replace('&r,','r,').Replace('ZeroMemory(r);','r=new W33MaturityObservation();').Replace('MathMax','Math.Max').Replace('MathMin','Math.Min')
 $body=$body.Replace('ArrayResize(g_maturity_hours,n+1,512);','if(n==g_maturity_hours.Length)Array.Resize(ref g_maturity_hours,n+512);used++;')
 Add-Type -TypeDefinition @"
 using System;
@@ -38,6 +38,19 @@ public class MaturityReplay {
             Check(!fast.late_weak && fast.beyond && W33MaturityDecision(1,fast)==0 && W33MaturityDecision(2,fast)==2);
             var missing=W33MeasureMaturity(h,d,1022,0,1681,100+4*d,100,100+2*d);
             Check(!missing.available_a && !missing.available_b && W33MaturityDecision(2,missing)==0);
+            Check(W33MaturityDecision(3,slow)==1 && W33MaturityDecision(3,fast)==0);
+            Check(W33MaturityLocation(missing,d,100)==0 && !W33SkipInside(3,missing,1));
+            Check(W33MaturityLocation(fast,d,double.NaN)==0 && !W33SkipInside(3,fast,0));
+            Check(W33MaturityLocation(fast,d,fast.level)==2 && !W33SkipInside(3,fast,2));
+            Check(W33MaturityLocation(fast,d,fast.level+d*.01)==3 && !W33SkipInside(3,fast,3));
+            Check(W33MaturityLocation(fast,d,fast.level-d*.01)==1 && W33SkipInside(3,fast,1));
+            Check(!W33SkipInside(3,eq,1) && !W33SkipInside(1,fast,1) && !W33SkipInside(2,fast,1));
+            // Poison the next H1 observation. It is closed after origin, before signal.
+            var future=new W33MaturityHour[25];
+            Array.Copy(h,future,24);
+            future[24]=new W33MaturityHour{known=1024,high=9000,low=1,close=2};
+            var unchanged=W33MeasureMaturity(future,d,1023,1200,1681,100+4*d,100,100+2*d);
+            Check(unchanged.last_known==1023 && unchanged.level==fast.level && unchanged.atr==fast.atr && unchanged.beyond);
         }
         using(var stream=new StreamReader(bars)){
             stream.ReadLine();
