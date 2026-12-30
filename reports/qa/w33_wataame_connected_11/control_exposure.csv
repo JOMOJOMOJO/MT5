@@ -1,0 +1,14 @@
+arm,prior,status,n
+check,absent_in_scope,EXACT,647
+check,absent_in_scope,EXACT_WITH_EXECUTION,1807
+check,absent_in_scope,STATE_UNKNOWN,28
+check,not_fixed,EXACT,2
+check,not_fixed,EXACT_WITH_EXECUTION,3
+check,position,EXACT_WITH_EXECUTION,9
+check,time_diff,EXACT,3
+check,time_diff,EXACT_WITH_EXECUTION,6
+dev,absent_in_scope,EXACT,171
+dev,absent_in_scope,EXACT_WITH_EXECUTION,406
+dev,absent_in_scope,STATE_UNKNOWN,19
+dev,time_diff,EXACT,2
+dev,time_diff,EXACT_WITH_EXECUTION,6
