@@ -1,0 +1,252 @@
+{
+  "authenticity": "UNKNOWN",
+  "checks": [
+    {
+      "case": "consistent",
+      "exit_code": 3,
+      "legacy": "same_pending",
+      "match": true,
+      "outcome": "MANUAL_ONLY",
+      "reasons": [],
+      "same_view": true
+    },
+    {
+      "case": "absent",
+      "exit_code": 2,
+      "legacy": "rejected",
+      "match": true,
+      "outcome": "UNKNOWN",
+      "reasons": [
+        "missing"
+      ],
+      "same_view": false
+    },
+    {
+      "case": "unknown",
+      "exit_code": 2,
+      "legacy": "extra_pending",
+      "match": true,
+      "outcome": "UNKNOWN",
+      "reasons": [
+        "unknown"
+      ],
+      "same_view": false
+    },
+    {
+      "case": "duplicate",
+      "exit_code": 2,
+      "legacy": "same_pending",
+      "match": true,
+      "outcome": "CONFLICT",
+      "reasons": [
+        "duplicate"
+      ],
+      "same_view": true
+    },
+    {
+      "case": "blank",
+      "exit_code": 2,
+      "legacy": "rejected",
+      "match": true,
+      "outcome": "UNKNOWN",
+      "reasons": [
+        "blank"
+      ],
+      "same_view": false
+    },
+    {
+      "case": "unsupported",
+      "exit_code": 2,
+      "legacy": "same_pending",
+      "match": true,
+      "outcome": "CONFLICT",
+      "reasons": [
+        "reference"
+      ],
+      "same_view": false
+    },
+    {
+      "case": "bad_hash",
+      "exit_code": 2,
+      "legacy": "same_pending",
+      "match": true,
+      "outcome": "CONFLICT",
+      "reasons": [
+        "hash"
+      ],
+      "same_view": true
+    },
+    {
+      "case": "earlier",
+      "exit_code": 2,
+      "legacy": "same_pending",
+      "match": true,
+      "outcome": "CONFLICT",
+      "reasons": [
+        "content",
+        "period"
+      ],
+      "same_view": true
+    },
+    {
+      "case": "later",
+      "exit_code": 2,
+      "legacy": "same_pending",
+      "match": true,
+      "outcome": "CONFLICT",
+      "reasons": [
+        "content",
+        "period"
+      ],
+      "same_view": true
+    },
+    {
+      "case": "bars_as_ticks",
+      "exit_code": 2,
+      "legacy": "same_pending",
+      "match": true,
+      "outcome": "CONFLICT",
+      "reasons": [
+        "content",
+        "provenance"
+      ],
+      "same_view": true
+    },
+    {
+      "case": "cost",
+      "exit_code": 2,
+      "legacy": "same_pending",
+      "match": true,
+      "outcome": "CONFLICT",
+      "reasons": [
+        "content",
+        "costs"
+      ],
+      "same_view": true
+    },
+    {
+      "case": "build",
+      "exit_code": 2,
+      "legacy": "same_pending",
+      "match": true,
+      "outcome": "CONFLICT",
+      "reasons": [
+        "build",
+        "content"
+      ],
+      "same_view": true
+    },
+    {
+      "case": "expired",
+      "exit_code": 2,
+      "legacy": "same_pending",
+      "match": true,
+      "outcome": "CONFLICT",
+      "reasons": [
+        "expired"
+      ],
+      "same_view": true
+    },
+    {
+      "case": "future",
+      "exit_code": 2,
+      "legacy": "same_pending",
+      "match": true,
+      "outcome": "CONFLICT",
+      "reasons": [
+        "future"
+      ],
+      "same_view": true
+    },
+    {
+      "case": "other_case",
+      "exit_code": 2,
+      "legacy": "same_pending",
+      "match": true,
+      "outcome": "CONFLICT",
+      "reasons": [
+        "experiment"
+      ],
+      "same_view": true
+    },
+    {
+      "case": "other_box",
+      "exit_code": 2,
+      "legacy": "same_pending",
+      "match": true,
+      "outcome": "CONFLICT",
+      "reasons": [
+        "environment"
+      ],
+      "same_view": true
+    },
+    {
+      "case": "foreign_scope_ref",
+      "exit_code": 2,
+      "legacy": "same_pending",
+      "match": true,
+      "outcome": "CONFLICT",
+      "reasons": [
+        "content",
+        "scope"
+      ],
+      "same_view": true
+    },
+    {
+      "case": "missing_material",
+      "exit_code": 2,
+      "legacy": "same_pending",
+      "match": true,
+      "outcome": "UNKNOWN",
+      "reasons": [
+        "no_material"
+      ],
+      "same_view": true
+    },
+    {
+      "case": "rehashed_input",
+      "exit_code": 2,
+      "legacy": "same_pending",
+      "match": true,
+      "outcome": "CONFLICT",
+      "reasons": [
+        "content"
+      ],
+      "same_view": true
+    },
+    {
+      "case": "compound",
+      "exit_code": 2,
+      "legacy": "extra_pending",
+      "match": true,
+      "outcome": "CONFLICT",
+      "reasons": [
+        "content",
+        "costs",
+        "environment",
+        "expired",
+        "hash",
+        "provenance",
+        "unknown"
+      ],
+      "same_view": false
+    }
+  ],
+  "code": {
+    "consistency.py": "5b05d7b772afc978dd51ceeaaa2d714d9ffd3996041793155e7a8cc9b1ab7783",
+    "verify18.py": "255e42e5393f2bb0ef03e0020c2aa49e47439badb8c9900cf5938149bbae7115"
+  },
+  "counts": {
+    "CONFLICT": 15,
+    "MANUAL_ONLY": 1,
+    "UNKNOWN": 4
+  },
+  "identical_projection_negative": 14,
+  "legacy_exits": [
+    2,
+    3
+  ],
+  "quality": "PASS",
+  "real_environment": "BLOCK",
+  "seal": "3a436eed7d33c6af0173a254559daa5eac4f330f9ee0096cac961179cccea0c6"
+}
