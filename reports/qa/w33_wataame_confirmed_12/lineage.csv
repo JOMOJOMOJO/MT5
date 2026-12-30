@@ -1,0 +1,11 @@
+group,prior_reason,source,status,n
+negative,masked_prior,masked_prior,EXACT,5
+negative,masked_prior,masked_prior,EXACT_WITH_EXECUTION,6
+negative,new,new,EXACT,1
+negative,prior_release,masked_prior,EXACT,7
+negative,prior_release,masked_prior,EXACT_WITH_EXECUTION,28
+positive,affected_prior,masked_prior,EXACT,2
+positive,affected_prior,masked_prior,EXACT_WITH_EXECUTION,1
+positive,masked_prior,masked_prior,EXACT,1
+positive,prior_release,masked_prior,EXACT,5
+positive,prior_release,masked_prior,EXACT_WITH_EXECUTION,5
