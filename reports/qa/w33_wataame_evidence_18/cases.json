@@ -1,0 +1,176 @@
+{
+  "baseline": "0efeb2b00cfbb203e8c3d29e67267ee65b049e707c7f41811284b3204401a29d",
+  "cases": [
+    {
+      "expected": "MANUAL_ONLY",
+      "name": "consistent",
+      "reasons": [],
+      "sha": "cbb92f629f4398ae0e4f702139381c5c7a97cd8bac304749089074b16a5dbdb5"
+    },
+    {
+      "expected": "UNKNOWN",
+      "name": "absent",
+      "reasons": [
+        "missing"
+      ],
+      "sha": "0f47fe27fd75af8c2e4c3a3cf443edc2213ef208d4f029d2cb59e9add121ff0c"
+    },
+    {
+      "expected": "UNKNOWN",
+      "name": "unknown",
+      "reasons": [
+        "unknown"
+      ],
+      "sha": "ab40781eebbea98f4e63d5424f2860c75f16f9bc4cf03cc50f43f08fe7d23760"
+    },
+    {
+      "expected": "CONFLICT",
+      "name": "duplicate",
+      "reasons": [
+        "duplicate"
+      ],
+      "sha": "5c7f204fcffe2a687f87fee0e0bad284b3ac41e20968f70c5402009f42830066"
+    },
+    {
+      "expected": "UNKNOWN",
+      "name": "blank",
+      "reasons": [
+        "blank"
+      ],
+      "sha": "6f15bb2f7b06ded437e3c671ba1753d81ce1fcdde1f3104488797890e0f09498"
+    },
+    {
+      "expected": "CONFLICT",
+      "name": "unsupported",
+      "reasons": [
+        "reference"
+      ],
+      "sha": "fc938c21085d02a19d65dd6d70d43082f5b06c86fb4e5c566d858bf9fb1b1d0b"
+    },
+    {
+      "expected": "CONFLICT",
+      "name": "bad_hash",
+      "reasons": [
+        "hash"
+      ],
+      "sha": "b6547a9edc1b515219e814e960d51fe2bdfc7ba37b354162169f91958c96683d"
+    },
+    {
+      "expected": "CONFLICT",
+      "name": "earlier",
+      "reasons": [
+        "content",
+        "period"
+      ],
+      "sha": "f994665d1fe123e15136dfb1ccbf7b43c289dd2a015418421e6273bb29769f23"
+    },
+    {
+      "expected": "CONFLICT",
+      "name": "later",
+      "reasons": [
+        "content",
+        "period"
+      ],
+      "sha": "faf7b17c5cbf8de4b73343587ffb7d491428a41cb1c24fb459ef231388f2832c"
+    },
+    {
+      "expected": "CONFLICT",
+      "name": "bars_as_ticks",
+      "reasons": [
+        "content",
+        "provenance"
+      ],
+      "sha": "3b978c546aac8c51dfccc130c0a811ae78e80e81dc495ae5f39f2b2f06197314"
+    },
+    {
+      "expected": "CONFLICT",
+      "name": "cost",
+      "reasons": [
+        "content",
+        "costs"
+      ],
+      "sha": "8b4e0e136bf89b03d3cb95b7da5afc2664e37164866264fc397918836c97207a"
+    },
+    {
+      "expected": "CONFLICT",
+      "name": "build",
+      "reasons": [
+        "build",
+        "content"
+      ],
+      "sha": "71fe8ff8b173c88f86cfdb15050a5ae1125f21cac492ecfb73b4cf2bc2e7bd7e"
+    },
+    {
+      "expected": "CONFLICT",
+      "name": "expired",
+      "reasons": [
+        "expired"
+      ],
+      "sha": "7c7d86c15ccbd131f79b630ab21192a1b4e643e8a924184660ad0b8fb10e04ed"
+    },
+    {
+      "expected": "CONFLICT",
+      "name": "future",
+      "reasons": [
+        "future"
+      ],
+      "sha": "9dba136774a60cbc37d08c516226d8c7f163a7c8d3f35b93344969bd8b94c5d2"
+    },
+    {
+      "expected": "CONFLICT",
+      "name": "other_case",
+      "reasons": [
+        "experiment"
+      ],
+      "sha": "9b1a56c6156bce9c731a32069d856a8801c668164b232d2f5157e6466909d7ff"
+    },
+    {
+      "expected": "CONFLICT",
+      "name": "other_box",
+      "reasons": [
+        "environment"
+      ],
+      "sha": "ee609773dde9756b15237e9af63c37370156c37fb5aa7383a212b9970651f28f"
+    },
+    {
+      "expected": "CONFLICT",
+      "name": "foreign_scope_ref",
+      "reasons": [
+        "content",
+        "scope"
+      ],
+      "sha": "f41fd053b7b5a78895dc13c52468edc8f1a09dc90c05ece133a112b04029970c"
+    },
+    {
+      "expected": "UNKNOWN",
+      "name": "missing_material",
+      "reasons": [
+        "no_material"
+      ],
+      "sha": "2960cfcbceedd32c48fee370cbdaa05fb2a6adf17fc3f4ab1af97b0d3f82690a"
+    },
+    {
+      "expected": "CONFLICT",
+      "name": "rehashed_input",
+      "reasons": [
+        "content"
+      ],
+      "sha": "2df659bd7549edffeb6cccdbdcd4d8e858daaf379376f3727c3b2b5c5edfde05"
+    },
+    {
+      "expected": "CONFLICT",
+      "name": "compound",
+      "reasons": [
+        "content",
+        "costs",
+        "environment",
+        "expired",
+        "hash",
+        "provenance",
+        "unknown"
+      ],
+      "sha": "97395af01e46ab0f11318cbac093fc96b5002f284df0a16cf234630e98eeca1c"
+    }
+  ],
+  "source": "06f89d59356993bce1bc7d4140ad00b13ed90fee784553e027753b5dfb877a94"
+}
