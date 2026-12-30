@@ -1,0 +1,80 @@
+{
+  "as_of": "2001-01-08T12:00:00Z",
+  "digest": {
+    "build_verified": "1d9c0735583f5f2b8e15c90137c80375ad46be2a76f94b5bfeb55c9462a23e6f",
+    "exclusive_agent": "99281220dd3da243fcd669548097fc2b277e12a090fe1172ac799c7643e09963",
+    "history_closed": "56394926426f1da9d3b958c2e6e54dbfe01bf85e9ef3131b6ee2a4732d89a43a",
+    "input_identity": "5f5ab41620518c10aef5bf76e4c31a332442b0980000b7d66b16b23f13a0e25a",
+    "isolated_machine": "648e4e2a4ac9607e456aba2b9694e106bb99048c045252e8b578730d217e09f6",
+    "network_denied": "58c47cc1c66680ab69c71986da7118e73834682c3f05bd27619aa8a57995948b",
+    "no_secrets": "ebcbf7ea7696fc6f4acd580ce9dea54e85592fd934f6ba38100674af64389859",
+    "scope_ref": "322fa8da42c72be4468469b958ba0c15f671f95de6d5128e522344d53e2fa981",
+    "symbol_costs": "933ea1b167ecafd012487c5a62191730d507482e59d28f4892fd5fb078ea657a"
+  },
+  "environment": "fiction-box-X",
+  "experiment": "fiction-18",
+  "frozen": {
+    "mql/Experts/Wave33EntryObserver.mq5": "8e4ac6282acffd69ec509027f1db465b6b699d1492135547676037e0acb5f032",
+    "mql/Include/Wave33Visual/EntryObserver.mqh": "32211a6f36977f95434a2c02b9ba7c8a3a70c4bdb0a7113d963d40162c8dd1e1",
+    "reports/qa/w33_wataame_evidence_18/PLAN.md": "08ca13b75495b440073a10dc28faa989a8500943f079179e819f80713664ca46",
+    "reports/qa/w33_wataame_observer_07/gates.json": "b7b0134ef59e89c962bdc6e6815377dda90b0b18df4b8c4c1f75b5312aafb987",
+    "tools/wave33_continuation/evidence_qa/scope18.py": "f20cd142ed1ca3003cf29768ef74bf2ee05b228a11117856aaf2ff2d0112cac9",
+    "tools/wave33_continuation/observer_qa/preflight.py": "21ed717048862e0558a11134e2e5cec5cd4ec67307ab37196810c8b842d5cb60",
+    "tools/wave33_continuation/observer_qa/source.py": "5c09f0dfeac8ad320b6ce6a56539aa6b752b7a33de902f023349062fead1a762"
+  },
+  "interval": [
+    "2001-01-01T00:00:00Z",
+    "2001-01-03T00:00:00Z"
+  ],
+  "materials": {
+    "build_verified": {
+      "agent": "toy-b1",
+      "editor": "toy-b1",
+      "object": "toy-text",
+      "terminal": "toy-b1"
+    },
+    "exclusive_agent": {
+      "slot": "toy-only"
+    },
+    "history_closed": {
+      "period": [
+        "2001-01-01T00:00:00Z",
+        "2001-01-03T00:00:00Z"
+      ],
+      "symbol": "TOY"
+    },
+    "input_identity": {
+      "claim": "toy-tick-match",
+      "sample": [
+        1,
+        3,
+        2
+      ],
+      "source": "toy-ticks"
+    },
+    "isolated_machine": {
+      "layout": "toy-separated"
+    },
+    "network_denied": {
+      "boundary": "toy-closed"
+    },
+    "no_secrets": {
+      "inventory": "toy-empty"
+    },
+    "scope_ref": {
+      "binding": "fiction-18",
+      "marker": "NO_AUTHORITY"
+    },
+    "symbol_costs": {
+      "conversion": "unit",
+      "fee_units": 7,
+      "swap_units": -2,
+      "symbol": "TOY"
+    }
+  },
+  "origin": "6542d21538fd1bc93e825f68aa5adb9a083edae6",
+  "review_window": [
+    "2001-01-08T10:00:00Z",
+    "2001-01-08T13:00:00Z"
+  ]
+}
