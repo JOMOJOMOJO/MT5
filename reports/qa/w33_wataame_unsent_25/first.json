@@ -1,0 +1,27 @@
+{
+  "adoption": "BLOCK",
+  "counts": {
+    "PROTECTED": 60,
+    "RELEASED": 40,
+    "UNKNOWN": 16,
+    "existing_controls": 28,
+    "extra": 12,
+    "extra_new_B": 2,
+    "guard": 48,
+    "guard_PROTECTED": 32,
+    "guard_UNKNOWN": 16,
+    "matrix": 56,
+    "matrix_new_B": 8,
+    "reverse_confirmed": 2,
+    "reverse_connected": 8
+  },
+  "failures": [],
+  "scripts": {
+    "adapter.py": "2af3341dab549fc572366c04e41c15a30c704feab6c0f7e09a06b81767caf30e",
+    "check25.py": "9897c6b8e7168f15d6cefc5116c1dc18552fe50b7c00298a831798ff381eb441",
+    "lane.py": "377204f76b9f329f921b0877545621760bb4e07e197cf58e1021d769369552e4"
+  },
+  "status": "PASS",
+  "total": 116,
+  "trace_sha256": "a4b9f4b907c38fd3643a0b6d9e3a544150658dfd8cf94de72cb5d853b65393ed"
+}
