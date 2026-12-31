@@ -1,0 +1,204 @@
+{
+  "groups": {
+    "2024_all": {
+      "no_tp1": {
+        "SL": 26
+      },
+      "selected": 61,
+      "total": 153,
+      "tp1_median_elapsed_ms": 1038815,
+      "tp1_ms": 35,
+      "unchanged": 92,
+      "unknown": 0
+    },
+    "2024_buy": {
+      "no_tp1": {
+        "SL": 17
+      },
+      "selected": 33,
+      "total": 79,
+      "tp1_median_elapsed_ms": 1175500.0,
+      "tp1_ms": 16,
+      "unchanged": 46,
+      "unknown": 0
+    },
+    "2024_sell": {
+      "no_tp1": {
+        "SL": 9
+      },
+      "selected": 28,
+      "total": 74,
+      "tp1_median_elapsed_ms": 988092,
+      "tp1_ms": 19,
+      "unchanged": 46,
+      "unknown": 0
+    },
+    "2025_all": {
+      "no_tp1": {
+        "SL": 37
+      },
+      "selected": 85,
+      "total": 169,
+      "tp1_median_elapsed_ms": 1096169.5,
+      "tp1_ms": 48,
+      "unchanged": 84,
+      "unknown": 0
+    },
+    "2025_buy": {
+      "no_tp1": {
+        "SL": 17
+      },
+      "selected": 43,
+      "total": 89,
+      "tp1_median_elapsed_ms": 1024661.5,
+      "tp1_ms": 26,
+      "unchanged": 46,
+      "unknown": 0
+    },
+    "2025_sell": {
+      "no_tp1": {
+        "SL": 20
+      },
+      "selected": 42,
+      "total": 80,
+      "tp1_median_elapsed_ms": 1096169.5,
+      "tp1_ms": 22,
+      "unchanged": 38,
+      "unknown": 0
+    },
+    "2026_all": {
+      "no_tp1": {
+        "SL": 56
+      },
+      "selected": 116,
+      "total": 202,
+      "tp1_median_elapsed_ms": 725852.0,
+      "tp1_ms": 60,
+      "unchanged": 86,
+      "unknown": 0
+    },
+    "2026_buy": {
+      "no_tp1": {
+        "SL": 22
+      },
+      "selected": 45,
+      "total": 83,
+      "tp1_median_elapsed_ms": 778048,
+      "tp1_ms": 23,
+      "unchanged": 38,
+      "unknown": 0
+    },
+    "2026_sell": {
+      "no_tp1": {
+        "SL": 34
+      },
+      "selected": 71,
+      "total": 119,
+      "tp1_median_elapsed_ms": 673656,
+      "tp1_ms": 37,
+      "unchanged": 48,
+      "unknown": 0
+    },
+    "all_all": {
+      "no_tp1": {
+        "SL": 119
+      },
+      "selected": 262,
+      "total": 524,
+      "tp1_median_elapsed_ms": 901856,
+      "tp1_ms": 143,
+      "unchanged": 262,
+      "unknown": 0
+    },
+    "all_buy": {
+      "no_tp1": {
+        "SL": 56
+      },
+      "selected": 121,
+      "total": 251,
+      "tp1_median_elapsed_ms": 917135,
+      "tp1_ms": 65,
+      "unchanged": 130,
+      "unknown": 0
+    },
+    "all_sell": {
+      "no_tp1": {
+        "SL": 63
+      },
+      "selected": 141,
+      "total": 273,
+      "tp1_median_elapsed_ms": 837360.5,
+      "tp1_ms": 78,
+      "unchanged": 132,
+      "unknown": 0
+    }
+  },
+  "matches": {
+    "all": {
+      "funnel": {
+        "ambiguous_economic": 0,
+        "entry_terms": 286,
+        "id": 322,
+        "plan_fill_price_diff": 0,
+        "plan_peak": 286,
+        "probe_start": 151,
+        "same_money": 20,
+        "same_quantity": 20,
+        "selection_diff": 0,
+        "send_fill_second_diff": 0,
+        "tp1": 280,
+        "tp1_exact": 151,
+        "tp1_gap_to_target": 0,
+        "tp1_price_diff": 204,
+        "tp1_without_probe_match": 129,
+        "unique_economic": 286,
+        "unique_economic_tp1": 151
+      },
+      "old_only": {
+        "BE_censored": 53,
+        "threshold_seen": 97,
+        "time_window_ended": 1
+      }
+    },
+    "selected": {
+      "funnel": {
+        "ambiguous_economic": 0,
+        "entry_terms": 171,
+        "id": 188,
+        "plan_fill_price_diff": 0,
+        "plan_peak": 171,
+        "probe_start": 93,
+        "same_money": 12,
+        "same_quantity": 12,
+        "selection_diff": 0,
+        "send_fill_second_diff": 0,
+        "tp1": 143,
+        "tp1_exact": 93,
+        "tp1_gap_to_target": 0,
+        "tp1_price_diff": 106,
+        "tp1_without_probe_match": 50,
+        "unique_economic": 171,
+        "unique_economic_tp1": 93
+      },
+      "old_only": {
+        "BE_censored": 36,
+        "threshold_seen": 56,
+        "time_window_ended": 1
+      }
+    }
+  },
+  "possible_exposure_only": {
+    "entries": {
+      "boundary_pairs": 0,
+      "pairs": 83,
+      "unique": 75,
+      "windows_with_overlap": 60
+    },
+    "signals": {
+      "boundary_pairs": 0,
+      "pairs": 264,
+      "unique": 249,
+      "windows_with_overlap": 119
+    }
+  }
+}
