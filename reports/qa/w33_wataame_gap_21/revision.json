@@ -1,0 +1,35 @@
+{
+  "classes": {
+    "CONFLICT": 11,
+    "NO_QUOTES": 2,
+    "QUOTE_OFF": 1,
+    "TEMPORARY": 13,
+    "UNKNOWN": 47
+  },
+  "corrected": {
+    "accepted": 303,
+    "attempts": 1,
+    "complete": true,
+    "drops": 0,
+    "first_query": 1,
+    "late_query": 2,
+    "missing_at": 300,
+    "reason": "same_source_late",
+    "replies": 1,
+    "seen": 300,
+    "used_bytes": 1274,
+    "used_rows": 4,
+    "verdict": "TEMPORARY"
+  },
+  "failures": [],
+  "first_reproduced": true,
+  "operational": "BLOCK",
+  "reports_sha256": "02f1361dd6112183797e534c0233d26af538cd903c3e5bf0c9a83d89a1fff778",
+  "same_W": {
+    "w_late": "same_source_late",
+    "w_still_missing": "no_absence_proof",
+    "w_version": "late_unverified"
+  },
+  "status": "PASS",
+  "unchanged": 73
+}
