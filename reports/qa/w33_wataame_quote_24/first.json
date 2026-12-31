@@ -1,0 +1,206 @@
+{
+  "code": {
+    "check24.py": "2c37ca9d604348ca7a9f6238f83f4c7972b4f6958fccb304414ef8fe73415bd5",
+    "observe.py": "a069547d88b7feb40e61700d22e95c1b3123aa26a87aef7ec0197c58f2ccd6df"
+  },
+  "columns": [
+    "fixture",
+    "request_binding",
+    "classification",
+    "downstream"
+  ],
+  "common_projections": 1,
+  "counts": {
+    "CONFLICT": 12,
+    "CONSISTENT": 2,
+    "NEW_EQUAL": 1,
+    "PRICE_DIFF": 3,
+    "UNKNOWN": 11
+  },
+  "enriched_first_six": {
+    "CONSISTENT": 1,
+    "NEW_EQUAL": 1,
+    "PRICE_DIFF": 3,
+    "UNKNOWN": 1
+  },
+  "failures": [],
+  "native": "BLOCK",
+  "projected_unknown": 6,
+  "synthetic": [
+    [
+      "same",
+      "BOUND",
+      "CONSISTENT",
+      "SAME_PRICE"
+    ],
+    [
+      "same_second_new",
+      "BOUND",
+      "NEW_EQUAL",
+      "SAME_PRICE"
+    ],
+    [
+      "ask_changed_old_request",
+      "BOUND",
+      "PRICE_DIFF",
+      "SAME_PRICE"
+    ],
+    [
+      "spread_only",
+      "BOUND",
+      "PRICE_DIFF",
+      "SAME_PRICE"
+    ],
+    [
+      "returned",
+      "BOUND",
+      "PRICE_DIFF",
+      "SAME_PRICE"
+    ],
+    [
+      "no_observation",
+      "BOUND",
+      "UNKNOWN",
+      "SAME_PRICE"
+    ],
+    [
+      "same_second_unproven",
+      "BOUND",
+      "UNKNOWN",
+      "SAME_PRICE"
+    ],
+    [
+      "no_initial_generation",
+      "BOUND",
+      "UNKNOWN",
+      "SAME_PRICE"
+    ],
+    [
+      "sequence_missing",
+      "UNKNOWN",
+      "UNKNOWN",
+      "SAME_PRICE"
+    ],
+    [
+      "missing_receive",
+      "UNKNOWN",
+      "UNKNOWN",
+      "SAME_PRICE"
+    ],
+    [
+      "missing_binding",
+      "UNKNOWN",
+      "UNKNOWN",
+      "SAME_PRICE"
+    ],
+    [
+      "missing_known",
+      "UNKNOWN",
+      "UNKNOWN",
+      "SAME_PRICE"
+    ],
+    [
+      "check_out_missing",
+      "UNKNOWN",
+      "UNKNOWN",
+      "SAME_PRICE"
+    ],
+    [
+      "truncated",
+      "BOUND",
+      "UNKNOWN",
+      "SAME_PRICE"
+    ],
+    [
+      "only_after_send",
+      "BOUND",
+      "UNKNOWN",
+      "SAME_PRICE"
+    ],
+    [
+      "same_market_unproven",
+      "BOUND",
+      "UNKNOWN",
+      "SAME_PRICE"
+    ],
+    [
+      "mixed_cost",
+      "CONFLICT",
+      "CONFLICT",
+      "SAME_PRICE"
+    ],
+    [
+      "mixed_distance",
+      "CONFLICT",
+      "CONFLICT",
+      "SAME_PRICE"
+    ],
+    [
+      "mixed_budget",
+      "CONFLICT",
+      "CONFLICT",
+      "SAME_PRICE"
+    ],
+    [
+      "changed_sl",
+      "CONFLICT",
+      "CONFLICT",
+      "SAME_PRICE"
+    ],
+    [
+      "changed_h1",
+      "CONFLICT",
+      "CONFLICT",
+      "SAME_PRICE"
+    ],
+    [
+      "future_w1",
+      "CONFLICT",
+      "CONFLICT",
+      "SAME_PRICE"
+    ],
+    [
+      "crossed",
+      "BOUND",
+      "CONFLICT",
+      "SAME_PRICE"
+    ],
+    [
+      "alias",
+      "BOUND",
+      "CONFLICT",
+      "SAME_PRICE"
+    ],
+    [
+      "same_gen_drift",
+      "BOUND",
+      "CONFLICT",
+      "SAME_PRICE"
+    ],
+    [
+      "check_reordered",
+      "CONFLICT",
+      "CONFLICT",
+      "SAME_PRICE"
+    ],
+    [
+      "send_changed",
+      "CONFLICT",
+      "CONFLICT",
+      "SAME_PRICE"
+    ],
+    [
+      "wrong_attempt",
+      "CONFLICT",
+      "CONFLICT",
+      "SAME_PRICE"
+    ],
+    [
+      "different_fill",
+      "BOUND",
+      "CONSISTENT",
+      "FILL_DIFF"
+    ]
+  ],
+  "verdict": "PASS"
+}
