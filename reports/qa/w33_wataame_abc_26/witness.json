@@ -1,0 +1,301 @@
+{
+  "adoption": "BLOCK",
+  "code": "dedc7f5bd86456f91f52443e18d897b0bb93eeb9e875534355fad086c1df3ca2",
+  "conditional_conjunction": "BLOCK",
+  "original": "BLOCK",
+  "supplemental_check": "BLOCK",
+  "synthetic": {
+    "-1": {
+      "errors": [
+        "break coordinates, confirmation or disposition"
+      ],
+      "solutions": [],
+      "traces": {
+        "current": {
+          "breaks": [
+            {
+              "bar": 15,
+              "d": -1,
+              "level": [
+                8,
+                259.0
+              ],
+              "origin": [
+                11,
+                341.0
+              ],
+              "origin_known": 4500,
+              "outcome": "active",
+              "peak": [
+                17,
+                199.0,
+                6300,
+                0
+              ],
+              "received": 5100
+            },
+            {
+              "bar": 31,
+              "d": -1,
+              "level": [
+                24,
+                244.0
+              ],
+              "origin": [
+                27,
+                311.0
+              ],
+              "origin_known": 9300,
+              "outcome": "skipped",
+              "received": 9900
+            },
+            {
+              "bar": 43,
+              "d": 1,
+              "level": [
+                37,
+                221.0
+              ],
+              "origin": [
+                40,
+                139.0
+              ],
+              "origin_known": 13200,
+              "outcome": "active",
+              "received": 13500
+            }
+          ],
+          "pairs": [],
+          "signal": [
+            7440,
+            "SIMPLE_REACTION_BREAK",
+            271.0,
+            254.99,
+            253.6
+          ]
+        },
+        "release": {
+          "breaks": [
+            {
+              "bar": 15,
+              "d": -1,
+              "level": [
+                8,
+                259.0
+              ],
+              "origin": [
+                11,
+                341.0
+              ],
+              "origin_known": 4500,
+              "outcome": "finished",
+              "peak": [
+                17,
+                199.0,
+                6300,
+                0
+              ],
+              "received": 5100
+            },
+            {
+              "bar": 31,
+              "d": -1,
+              "level": [
+                24,
+                244.0
+              ],
+              "origin": [
+                27,
+                311.0
+              ],
+              "origin_known": 9300,
+              "outcome": "paired",
+              "peak": [
+                40,
+                139.0,
+                13200,
+                1
+              ],
+              "received": 9900
+            },
+            {
+              "bar": 43,
+              "d": 1,
+              "level": [
+                37,
+                221.0
+              ],
+              "origin": [
+                40,
+                139.0
+              ],
+              "origin_known": 13200,
+              "outcome": "paired",
+              "received": 13500
+            }
+          ],
+          "pairs": [
+            [
+              1,
+              2,
+              13500
+            ]
+          ],
+          "signal": [
+            7440,
+            "SIMPLE_REACTION_BREAK",
+            271.0,
+            254.99,
+            253.6
+          ]
+        }
+      }
+    },
+    "1": {
+      "errors": [
+        "break coordinates, confirmation or disposition"
+      ],
+      "solutions": [],
+      "traces": {
+        "current": {
+          "breaks": [
+            {
+              "bar": 15,
+              "d": 1,
+              "level": [
+                8,
+                141.0
+              ],
+              "origin": [
+                11,
+                59.0
+              ],
+              "origin_known": 4500,
+              "outcome": "active",
+              "peak": [
+                17,
+                201.0,
+                6300,
+                0
+              ],
+              "received": 5100
+            },
+            {
+              "bar": 31,
+              "d": 1,
+              "level": [
+                24,
+                156.0
+              ],
+              "origin": [
+                27,
+                89.0
+              ],
+              "origin_known": 9300,
+              "outcome": "skipped",
+              "received": 9900
+            },
+            {
+              "bar": 43,
+              "d": -1,
+              "level": [
+                37,
+                179.0
+              ],
+              "origin": [
+                40,
+                261.0
+              ],
+              "origin_known": 13200,
+              "outcome": "active",
+              "received": 13500
+            }
+          ],
+          "pairs": [],
+          "signal": [
+            7440,
+            "SIMPLE_REACTION_BREAK",
+            129.0,
+            145.01,
+            146.4
+          ]
+        },
+        "release": {
+          "breaks": [
+            {
+              "bar": 15,
+              "d": 1,
+              "level": [
+                8,
+                141.0
+              ],
+              "origin": [
+                11,
+                59.0
+              ],
+              "origin_known": 4500,
+              "outcome": "finished",
+              "peak": [
+                17,
+                201.0,
+                6300,
+                0
+              ],
+              "received": 5100
+            },
+            {
+              "bar": 31,
+              "d": 1,
+              "level": [
+                24,
+                156.0
+              ],
+              "origin": [
+                27,
+                89.0
+              ],
+              "origin_known": 9300,
+              "outcome": "paired",
+              "peak": [
+                40,
+                261.0,
+                13200,
+                1
+              ],
+              "received": 9900
+            },
+            {
+              "bar": 43,
+              "d": -1,
+              "level": [
+                37,
+                179.0
+              ],
+              "origin": [
+                40,
+                261.0
+              ],
+              "origin_known": 13200,
+              "outcome": "paired",
+              "received": 13500
+            }
+          ],
+          "pairs": [
+            [
+              1,
+              2,
+              13500
+            ]
+          ],
+          "signal": [
+            7440,
+            "SIMPLE_REACTION_BREAK",
+            129.0,
+            145.01,
+            146.4
+          ]
+        }
+      }
+    }
+  }
+}
