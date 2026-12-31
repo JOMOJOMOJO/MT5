@@ -1,0 +1,464 @@
+{
+  "adoption": "BLOCK",
+  "counterexamples": [],
+  "errors": [
+    [
+      "B_only_buy",
+      "current",
+      "ValueError",
+      "early end or B signal"
+    ],
+    [
+      "B_only_buy",
+      "release",
+      "ValueError",
+      "early end or B signal"
+    ],
+    [
+      "B_only_sell",
+      "current",
+      "ValueError",
+      "early end or B signal"
+    ],
+    [
+      "B_only_sell",
+      "release",
+      "ValueError",
+      "early end or B signal"
+    ],
+    [
+      "no_B_buy",
+      "current",
+      "A signal phase"
+    ],
+    [
+      "no_B_buy",
+      "release",
+      "A signal phase"
+    ],
+    [
+      "no_B_sell",
+      "current",
+      "A signal phase"
+    ],
+    [
+      "no_B_sell",
+      "release",
+      "A signal phase"
+    ]
+  ],
+  "scripts": {
+    "check26.py": "dd6a4904c0702895813b5ed78f1c66c742d9a00ed2ffe7e5c291fb6cbd2f4326",
+    "path26.py": "fc6912f02da5ff720d539008b6e44afcc6e8931d5e2d1b71234337bbe35b1fd5"
+  },
+  "synthetic": {
+    "A_only_buy": {
+      "current": {
+        "breaks": [
+          {
+            "bar": 15,
+            "d": 1,
+            "level": [
+              8,
+              141.0
+            ],
+            "origin": [
+              11,
+              59.0
+            ],
+            "origin_known": 4500,
+            "outcome": "paired",
+            "peak": [
+              23,
+              221.0,
+              8100,
+              1
+            ],
+            "received": 5100
+          },
+          {
+            "bar": 30,
+            "d": -1,
+            "level": [
+              20,
+              144.0
+            ],
+            "origin": [
+              23,
+              221.0
+            ],
+            "origin_known": 8100,
+            "outcome": "paired",
+            "received": 9600
+          }
+        ],
+        "pairs": [
+          [
+            0,
+            1,
+            9600
+          ]
+        ],
+        "signal": [
+          9240,
+          "SIMPLE_REACTION_BREAK",
+          151.0,
+          162.0,
+          163.8
+        ]
+      },
+      "release": {
+        "breaks": [
+          {
+            "bar": 15,
+            "d": 1,
+            "level": [
+              8,
+              141.0
+            ],
+            "origin": [
+              11,
+              59.0
+            ],
+            "origin_known": 4500,
+            "outcome": "finished",
+            "peak": [
+              23,
+              221.0,
+              8100,
+              1
+            ],
+            "received": 5100
+          },
+          {
+            "bar": 30,
+            "d": -1,
+            "level": [
+              20,
+              144.0
+            ],
+            "origin": [
+              23,
+              221.0
+            ],
+            "origin_known": 8100,
+            "outcome": "active",
+            "received": 9600
+          }
+        ],
+        "pairs": [],
+        "signal": [
+          9240,
+          "SIMPLE_REACTION_BREAK",
+          151.0,
+          162.0,
+          163.8
+        ]
+      }
+    },
+    "A_only_sell": {
+      "current": {
+        "breaks": [
+          {
+            "bar": 15,
+            "d": -1,
+            "level": [
+              8,
+              259.0
+            ],
+            "origin": [
+              11,
+              341.0
+            ],
+            "origin_known": 4500,
+            "outcome": "paired",
+            "peak": [
+              23,
+              179.0,
+              8100,
+              1
+            ],
+            "received": 5100
+          },
+          {
+            "bar": 30,
+            "d": 1,
+            "level": [
+              20,
+              256.0
+            ],
+            "origin": [
+              23,
+              179.0
+            ],
+            "origin_known": 8100,
+            "outcome": "paired",
+            "received": 9600
+          }
+        ],
+        "pairs": [
+          [
+            0,
+            1,
+            9600
+          ]
+        ],
+        "signal": [
+          9240,
+          "SIMPLE_REACTION_BREAK",
+          249.0,
+          238.0,
+          236.2
+        ]
+      },
+      "release": {
+        "breaks": [
+          {
+            "bar": 15,
+            "d": -1,
+            "level": [
+              8,
+              259.0
+            ],
+            "origin": [
+              11,
+              341.0
+            ],
+            "origin_known": 4500,
+            "outcome": "finished",
+            "peak": [
+              23,
+              179.0,
+              8100,
+              1
+            ],
+            "received": 5100
+          },
+          {
+            "bar": 30,
+            "d": 1,
+            "level": [
+              20,
+              256.0
+            ],
+            "origin": [
+              23,
+              179.0
+            ],
+            "origin_known": 8100,
+            "outcome": "active",
+            "received": 9600
+          }
+        ],
+        "pairs": [],
+        "signal": [
+          9240,
+          "SIMPLE_REACTION_BREAK",
+          249.0,
+          238.0,
+          236.2
+        ]
+      }
+    },
+    "B_only_buy": {},
+    "B_only_sell": {},
+    "no_B_buy": {
+      "current": {
+        "breaks": [
+          {
+            "bar": 15,
+            "d": 1,
+            "level": [
+              8,
+              141.0
+            ],
+            "origin": [
+              11,
+              59.0
+            ],
+            "origin_known": 4500,
+            "outcome": "active",
+            "peak": [
+              17,
+              201.0,
+              6300,
+              0
+            ],
+            "received": 5100
+          },
+          {
+            "bar": 43,
+            "d": -1,
+            "level": [
+              37,
+              179.0
+            ],
+            "origin": [
+              40,
+              261.0
+            ],
+            "origin_known": 13200,
+            "outcome": "active",
+            "received": 13500
+          }
+        ],
+        "pairs": [],
+        "signal": [
+          9780,
+          "SIMPLE_REACTION_BREAK",
+          129.0,
+          156.0,
+          159.0
+        ]
+      },
+      "release": {
+        "breaks": [
+          {
+            "bar": 15,
+            "d": 1,
+            "level": [
+              8,
+              141.0
+            ],
+            "origin": [
+              11,
+              59.0
+            ],
+            "origin_known": 4500,
+            "outcome": "finished",
+            "peak": [
+              17,
+              201.0,
+              6300,
+              0
+            ],
+            "received": 5100
+          },
+          {
+            "bar": 43,
+            "d": -1,
+            "level": [
+              37,
+              179.0
+            ],
+            "origin": [
+              40,
+              261.0
+            ],
+            "origin_known": 13200,
+            "outcome": "active",
+            "received": 13500
+          }
+        ],
+        "pairs": [],
+        "signal": [
+          9780,
+          "SIMPLE_REACTION_BREAK",
+          129.0,
+          156.0,
+          159.0
+        ]
+      }
+    },
+    "no_B_sell": {
+      "current": {
+        "breaks": [
+          {
+            "bar": 15,
+            "d": -1,
+            "level": [
+              8,
+              259.0
+            ],
+            "origin": [
+              11,
+              341.0
+            ],
+            "origin_known": 4500,
+            "outcome": "active",
+            "peak": [
+              17,
+              199.0,
+              6300,
+              0
+            ],
+            "received": 5100
+          },
+          {
+            "bar": 43,
+            "d": 1,
+            "level": [
+              37,
+              221.0
+            ],
+            "origin": [
+              40,
+              139.0
+            ],
+            "origin_known": 13200,
+            "outcome": "active",
+            "received": 13500
+          }
+        ],
+        "pairs": [],
+        "signal": [
+          9780,
+          "SIMPLE_REACTION_BREAK",
+          271.0,
+          244.0,
+          241.0
+        ]
+      },
+      "release": {
+        "breaks": [
+          {
+            "bar": 15,
+            "d": -1,
+            "level": [
+              8,
+              259.0
+            ],
+            "origin": [
+              11,
+              341.0
+            ],
+            "origin_known": 4500,
+            "outcome": "finished",
+            "peak": [
+              17,
+              199.0,
+              6300,
+              0
+            ],
+            "received": 5100
+          },
+          {
+            "bar": 43,
+            "d": 1,
+            "level": [
+              37,
+              221.0
+            ],
+            "origin": [
+              40,
+              139.0
+            ],
+            "origin_known": 13200,
+            "outcome": "active",
+            "received": 13500
+          }
+        ],
+        "pairs": [],
+        "signal": [
+          9780,
+          "SIMPLE_REACTION_BREAK",
+          271.0,
+          244.0,
+          241.0
+        ]
+      }
+    }
+  },
+  "technical": "BLOCK",
+  "three_requirements": "BLOCK"
+}
