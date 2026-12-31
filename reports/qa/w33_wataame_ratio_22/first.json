@@ -1,0 +1,83 @@
+{
+  "by_direction": {
+    "buy_above": {
+      "budget_changed": 0,
+      "candidate_wrong": 0,
+      "current_wrong": 0,
+      "n": 33
+    },
+    "buy_below": {
+      "budget_changed": 0,
+      "candidate_wrong": 0,
+      "current_wrong": 0,
+      "n": 32
+    },
+    "buy_equal": {
+      "budget_changed": 18,
+      "candidate_wrong": 0,
+      "current_wrong": 18,
+      "n": 32
+    },
+    "sell_above": {
+      "budget_changed": 0,
+      "candidate_wrong": 0,
+      "current_wrong": 0,
+      "n": 33
+    },
+    "sell_below": {
+      "budget_changed": 0,
+      "candidate_wrong": 0,
+      "current_wrong": 0,
+      "n": 32
+    },
+    "sell_equal": {
+      "budget_changed": 18,
+      "candidate_wrong": 0,
+      "current_wrong": 18,
+      "n": 31
+    }
+  },
+  "counts": {
+    "grid": 194,
+    "off": 4,
+    "unknown": 50
+  },
+  "epsilon": [
+    "floor_epsilon"
+  ],
+  "errors": [
+    [
+      "sell_8_100000000_x1_0",
+      "stop/eligibility",
+      1.00002001,
+      "grid"
+    ]
+  ],
+  "models": {
+    "candidate.py": "e3653b3c7625daa401d010454ce8010f19fdc8b944cafc7c497ab2ec957eaa17",
+    "check22.py": "f104339273e9506b9274b8ac65dd09054837f0c703066ce4f360e9083d9737ed",
+    "current22.py": "6f8112f1a259668f82cafe099f5b7e3ae358acac618b06c69dde4b39732ca1cd",
+    "fixtures22.py": "de1e4d2b31eaa34452d1e359394bd6ff2e17b9f753eaa4949a7429b1e7587d6e",
+    "scope22.py": "6d5e1d5e0473ca2598c86c02985a64280321ff6c48db59d124a55d0413a38043"
+  },
+  "operational": "BLOCK",
+  "reasons": {
+    "budget": 3,
+    "digits": 1,
+    "direction": 1,
+    "not_frozen": 5,
+    "off_point": 5,
+    "off_tick": 12,
+    "other_threshold": 5,
+    "point_range": 4,
+    "product_range": 1,
+    "provenance": 5,
+    "quote": 2,
+    "scale": 3,
+    "token": 3
+  },
+  "regression": 48,
+  "regression_failed": [],
+  "status": "FAIL",
+  "total": 248
+}
